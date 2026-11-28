@@ -6,10 +6,11 @@
       {{- $posts := where .Site.RegularPages "Section" "posts" -}}
 
       {{- with index $posts 4 -}}
+      {{- $page := . -}}
       <section class="spotlight-banner">
         <a href="{{ .RelPermalink }}" class="spotlight-link">
           {{- with .Params.featured_image -}}
-            <img src="{{ . | relURL }}" alt="{{ .Title }}" class="spotlight-img" loading="lazy">
+            <img src="{{ . | relURL }}" alt="{{ $page.Title }}" class="spotlight-img" loading="lazy">
           {{- else -}}
             <div class="spotlight-img hero-placeholder"></div>
           {{- end -}}

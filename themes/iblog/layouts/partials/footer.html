@@ -4,10 +4,11 @@
       <h3 class="footer-heading">Επιλεγμένες αναρτήσεις</h3>
       <ul class="footer-post-list">
         {{- range first 3 (where .Site.RegularPages "Section" "posts") -}}
+          {{- $page := . -}}
           <li>
             <a href="{{ .RelPermalink }}" class="footer-post-item">
               {{- with .Params.featured_image -}}
-                <img src="{{ . | relURL }}" alt="{{ .Title }}" loading="lazy">
+                <img src="{{ . | relURL }}" alt="{{ $page.Title }}" loading="lazy">
               {{- end -}}
               <div>
                 <span class="footer-post-title">{{ .Title }}</span>
@@ -23,10 +24,11 @@
       <h3 class="footer-heading">Τελευταίες αναρτήσεις</h3>
       <ul class="footer-post-list">
         {{- range first 3 (after 3 (where .Site.RegularPages "Section" "posts")) -}}
+          {{- $page := . -}}
           <li>
             <a href="{{ .RelPermalink }}" class="footer-post-item">
               {{- with .Params.featured_image -}}
-                <img src="{{ . | relURL }}" alt="{{ .Title }}" loading="lazy">
+                <img src="{{ . | relURL }}" alt="{{ $page.Title }}" loading="lazy">
               {{- end -}}
               <div>
                 <span class="footer-post-title">{{ .Title }}</span>

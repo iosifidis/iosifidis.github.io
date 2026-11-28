@@ -3,8 +3,10 @@ languageCode = "el"
 defaultContentLanguage = "el"
 title = "iBlog Efstathios Iosifidis"
 theme = "iblog"
-paginate = 12
 enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 12
 
 [permalinks]
   posts = "/:year/:month/:slug.html"

@@ -44,9 +44,10 @@
                 {{- if $term -}}
                   <div class="mega-grid">
                     {{- range first 5 $term.Pages -}}
+                      {{- $page := . -}}
                       <a href="{{ .RelPermalink }}" class="mega-card">
                         {{- with .Params.featured_image -}}
-                          <img src="{{ . | relURL }}" alt="{{ .Title }}" loading="lazy" class="mega-thumb">
+                          <img src="{{ . | relURL }}" alt="{{ $page.Title }}" loading="lazy" class="mega-thumb">
                         {{- else -}}
                           <div class="mega-thumb post-thumb--placeholder"><span>{{ substr .Title 0 1 }}</span></div>
                         {{- end -}}
