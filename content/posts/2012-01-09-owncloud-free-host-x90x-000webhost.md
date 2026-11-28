@@ -36,7 +36,7 @@ http://username.vipfree.us/owncloud/index.php
   
 Θα σας ανοίξει η εικόνα (αφού παρήσετε Advanced):  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/owncloud/owncloud.png)  
+![](/images/nextcloud/opensuse/owncloud/owncloud.png)  
   
 Εδώ συμπληρώνετε τα στοιχεία. Αυτά που μας ενδιαφέρουν είναι της MySQL.  
   

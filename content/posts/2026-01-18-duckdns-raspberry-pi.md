@@ -10,11 +10,11 @@ categories:
   - "raspberry"
   - "raspberry pi"
   - "tutorial"
-featured_image: "/images/blogger/duckdns.webp"
+featured_image: "/images/raspberry-pi/duckdns.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Πώς να ρυθμίσετε το DuckDNS στο Raspberry Pi για απομακρυσμένη πρόσβαση](/images/blogger/duckdns.webp) Το DuckDNS είναι μια δωρεάν υπηρεσία Dynamic DNS που σας επιτρέπει να έχετε σταθερή πρόσβαση στο Raspberry Pi σας, ακόμα και αν η δημόσια IP διεύθυνσή σας αλλάζει. Σε αυτόν τον οδηγό, θα δείτε βήμα προς βήμα πώς να ρυθμίσετε το DuckDNS στο Raspberry Pi σας. 
+![Πώς να ρυθμίσετε το DuckDNS στο Raspberry Pi για απομακρυσμένη πρόσβαση](/images/raspberry-pi/duckdns.webp) Το DuckDNS είναι μια δωρεάν υπηρεσία Dynamic DNS που σας επιτρέπει να έχετε σταθερή πρόσβαση στο Raspberry Pi σας, ακόμα και αν η δημόσια IP διεύθυνσή σας αλλάζει. Σε αυτόν τον οδηγό, θα δείτε βήμα προς βήμα πώς να ρυθμίσετε το DuckDNS στο Raspberry Pi σας. 
 
 ## 1\. Δημιουργία Λογαριασμού και Domain στο DuckDNS
 

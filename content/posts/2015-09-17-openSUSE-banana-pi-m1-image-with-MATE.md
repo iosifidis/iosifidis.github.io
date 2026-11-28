@@ -11,11 +11,11 @@ categories:
   - "opensuse-en"
   - "ARM"
   - "arm7l"
-featured_image: "/images/blogger/MATE_3.png"
+featured_image: "/images/opensuse/MATE_3.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/h6sqwp8u5qae6jo/bananapi.jpg?raw=1)  
+![](/images/nextcloud/logos/bananapi.jpg)  
 I won a [Banana Pi from ownCloud](</2014/12/my-banana-pi-and-owncloud-promo.html>). So I tried to install [openSUSE](<https://en.opensuse.org/HCL:BananaPi>).   
   
 There are 3 options:  
@@ -163,4 +163,4 @@ and change it to
   
 Then reboot. Login and type **startx**  
   
-![](/images/blogger/MATE_3.png)
+![](/images/opensuse/MATE_3.png)

@@ -11,11 +11,11 @@ categories:
   - "nextcloud-en"
   - "en"
   - "conference"
-featured_image: "/images/blogger/nextcloud_conference_2024.jpeg"
+featured_image: "/images/nextcloud/nextcloud_conference_2024.jpeg"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud Conference 2024](/images/blogger/nextcloud_conference_2024.jpeg) The Nextcloud Conference 2024 was held in Berlin from September 14-15, 2024. was an inspiring and impactful event that brought together a diverse community of developers, contributors, and users, all focused on the future of open-source. The unveiling of Nextcloud Hub 9 was particularly exciting.  
+![Nextcloud Conference 2024](/images/nextcloud/nextcloud_conference_2024.jpeg) The Nextcloud Conference 2024 was held in Berlin from September 14-15, 2024. was an inspiring and impactful event that brought together a diverse community of developers, contributors, and users, all focused on the future of open-source. The unveiling of Nextcloud Hub 9 was particularly exciting.  
   
 The conference kicked off with a keynote presentation from the Nextcloud team announcing the brand new Nextcloud Hub 9. Nextcloud Hub 9 includes a number of new features and improvements, including (so many, forgive me if I miss any): 
 
@@ -36,7 +36,7 @@ The conference kicked off with a keynote presentation from the Nextcloud team an
   * **Nextcloud Clients:** Two-way sync for Android, new release channels for desktop, and improved native UI.
   * **Ecosystem Growth:** Integration with LLama 3, XWiki, Dovecot, Stalwart Mail Server, and more.
 
-![Stathis Mikhail @Nextcloud conference 2024](/images/blogger/Stathis-Mikhail.jpg)
+![Stathis Mikhail @Nextcloud conference 2024](/images/nextcloud/Stathis-Mikhail.jpg)
 
 ## Keynotes
 
@@ -55,7 +55,7 @@ In his keynote, Professor Björn Lundell explored the socio-technical challenges
   
 In her keynote, Dr. Constanze Kurz delved into the escalating issue of mass surveillance, emphasizing how the scale of data collection has dramatically expanded in recent years. She discussed her technical analyses for the German Constitutional Court on controversial issues such as data retention, predictive policing, and anti-terrorism databases. Dr. Kurz offered unique insights into the ongoing threats to privacy in the post Snowden era.   
   
-![Stathis @Nextcloud conference 2024](/images/blogger/Stathis%20-%20Nextcloud24.jpg)
+![Stathis @Nextcloud conference 2024](/images/nextcloud/Stathis%20-%20Nextcloud24.jpg)
 
 ## More than keynotes
 

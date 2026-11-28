@@ -10,11 +10,11 @@ categories:
   - "live-fat-stick"
   - "Gnome"
   - "multiboot"
-featured_image: "/images/blogger/fallout.gif"
+featured_image: "/images/opensuse/fallout.gif"
 author: "Efstathios Iosifidis"
 ---
 
-![Δημιουργία multiboot USB με τη χρήση του  live-fat-stick](/images/blogger/fallout.gif)  
+![Δημιουργία multiboot USB με τη χρήση του  live-fat-stick](/images/opensuse/fallout.gif)  
 Έχουμε δει στο παρελθόν την δημιουργία multiboot USB με την [χρήση τερματικού](</2015/05/script-multi-liveusb-opensuse.html>) και την δημιουργία ενός [UEFI multiboot USB](</2017/10/multiboot-usb-gpt.html>).  
   
 Εδώ θα δούμε πως μπορεί να γίνει αυτό με την βοήθεια του εργαλείου [live-fat-stick](<https://github.com/cyberorg/live-fat-stick>). Το καλό με το συγκεκριμένο πρόγραμμα είναι ότι δουλεύει ανεξαρτήτως διανομής.  

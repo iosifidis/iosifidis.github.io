@@ -11,17 +11,17 @@ categories:
   - "firefox os"
   - "hamachi"
   - "flash"
-featured_image: "https://www.dropbox.com/s/2savd2sdrnfhrq9/onetouch-fire.jpg?raw=1"
+featured_image: "/images/nextcloud/owncloud/7/firefox_os/onetouch-fire.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/2savd2sdrnfhrq9/onetouch-fire.jpg?raw=1)  
+![](/images/nextcloud/owncloud/7/firefox_os/onetouch-fire.jpg)  
 Έχω γράψει πως να αλλάζετε την [ROM στο Alcatel One Touch Firefox OS](</2015/02/firefox-os-roms-alcatel-one-touch-fire.html>).  
   
 Πρόσφατα, ήθελα να επαναφέρω στις εργοστασιακές ρυθμίσεις το τηλέφωνο. Προσπάθησα να το κάνω μέσα από το τηλέφωνο. Είχα εγκατεστημένη την έκδοση 3. Έκανε επανεκκίνηση και κόλλησε στην splash screen. Ξεκίνησα το ψάξιμο λοιπόν.  
   
   
-![](https://www.dropbox.com/s/zsja9lq3an890dr/alcatel_one_touch_fire_4012.jpg?raw=1)  
+![](/images/nextcloud/firefox_os/alcatel_one_touch_fire_4012.jpg)  
   
 **1\. Hard Reset σε CMW Recovery Menu**  
   

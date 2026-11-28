@@ -6,7 +6,7 @@ slug: "hy-k750i-bluetooth-anyremote"
 categories:
   - "Bluetooth remote control"
   - "k750i"
-featured_image: "/images/000webhost/bluetooth/Rhythmbox_any.png"
+featured_image: "/images/misc/bluetooth/Rhythmbox_any.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -29,15 +29,15 @@ author: "Efstathios Iosifidis"
   
 Παράδειγμα οθόνης κινητού:  
   
-![Rhythmbox](/images/000webhost/bluetooth/Rhythmbox_any.png)  
+![Rhythmbox](/images/misc/bluetooth/Rhythmbox_any.png)  
   
 Το ganyremote δίπλα στο ρολογάκι.  
   
-![Ganyremote Tray](/images/000webhost/bluetooth/ganyremote-tray.png)  
+![Ganyremote Tray](/images/misc/bluetooth/ganyremote-tray.png)  
   
 Το παράθυρο που επεξεργάζεσαι τις εφαρμογές.  
   
-![Επεξεργασία εφαρμογών](/images/000webhost/bluetooth/ganyremote1.jpg)  
+![Επεξεργασία εφαρμογών](/images/misc/bluetooth/ganyremote1.jpg)  
   
 Στο documentation έχει πως να στήσεις τα κουμπιά νεων προγραμμάτων.  
   
@@ -46,4 +46,4 @@ author: "Efstathios Iosifidis"
 [Documentation](<http://anyremote.sourceforge.net/docs.html>)  
   
 Φωτογραφίες προϊόντων:  
-![Bluetooth](/images/000webhost/bluetooth/bluetooth.jpg) ![K750i](/images/000webhost/bluetooth/k750i.jpg)
+![Bluetooth](/images/misc/bluetooth/bluetooth.jpg) ![K750i](/images/misc/bluetooth/k750i.jpg)

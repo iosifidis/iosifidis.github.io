@@ -11,11 +11,11 @@ categories:
   - "owncloud-en"
   - "archlinux"
   - "raspberry pi"
-featured_image: "/images/blogger/owncloud-heart.png"
+featured_image: "/images/nextcloud/owncloud-heart.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![Install ownCloud on Raspberry Pi \(Arch Linux\) using Lighttpd](/images/blogger/owncloud-heart.png)](<http://owncloud.org/>)   
+[![Install ownCloud on Raspberry Pi \(Arch Linux\) using Lighttpd](/images/nextcloud/owncloud-heart.png)](<http://owncloud.org/>)   
 First of all, you can see all my posts about [ownCloud](</categories/owncloud/>) and [Raspberry Pi](</categories/raspberry-pi/>).  
   
 For my project, I used a Raspberry Pi (Model B), a 8GB SD card. It's connected with ethernet and the power plugs on my router (there's a USB that can be used as SAMBA server or Print Server).  
@@ -260,7 +260,7 @@ Check the [documentation](<http://doc.owncloud.org/server/6.0/admin_manual/insta
   
 If there's something wrong, there'll be a message like the following:  
   
-![ownCloud Error](https://dl.dropboxusercontent.com/u/20413076/owncloud/owncloud_error.png)  
+![ownCloud Error](/images/nextcloud/owncloud/owncloud_error.png)  
 Since it wasn't set by default, I followed the Arch Linux tutorial how to do it.  
 Usually there are some PHP modules missing. You can install them or uncomment them on the php.ini file.  
   

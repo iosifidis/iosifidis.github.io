@@ -13,11 +13,11 @@ categories:
   - "archlinux"
   - "opensuse-gr"
   - "Gnome"
-featured_image: "/images/blogger/gnome.png"
+featured_image: "/images/gnome/gnome.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GNOME Logo](/images/blogger/gnome.png)
+![GNOME Logo](/images/gnome/gnome.png)
 
 # ΠΡΟΒΛΗΜΑ
 
@@ -52,7 +52,7 @@ author: "Efstathios Iosifidis"
 ### Η ροή μετάφρασης
 
 Η ροή εργασίας που χρησιμοποιείται για τη διαχείριση των μεταφράσεων ονομάζεται **Vertimus Workflow**. Περιγράφει τις διάφορες καταστάσεις και ενέργειες που είναι διαθέσιμες κατά τη διαδικασία μετάφρασης μιας ενότητας. Την ροή μπορείτε να την δείτε στην παρακάτω φωτογραφία.  
-![Vertimus Workflow](/images/blogger/workflow-translation.png)   
+![Vertimus Workflow](/images/opensuse/workflow-translation.png)   
 Αφού μάθαμε τον κάθε ρόλο, θα δούμε λίγο την διαδικασία.   
 Η [Ελληνική κοινότητα, μεταφράζει εδώ](<https://l10n.gnome.org/languages/el/>).  
   

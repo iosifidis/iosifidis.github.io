@@ -10,11 +10,11 @@ categories:
   - "opi"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/opensuse-stremio.png"
+featured_image: "/images/opensuse/opensuse-stremio.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Stremio σε openSUSE](/images/blogger/opensuse-stremio.png)  
+![Stremio σε openSUSE](/images/opensuse/opensuse-stremio.png)  
 
 ### **ΤΙ ΕΙΝΑΙ ΤΟ STREMIO**
 

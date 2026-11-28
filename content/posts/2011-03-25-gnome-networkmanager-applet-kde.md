@@ -9,11 +9,11 @@ categories:
   - "nm-applet"
   - "KDE"
   - "network"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/nm-applet1.png"
+featured_image: "/images/opensuse/nm-applet1.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/nm-applet1.png)  
+![](/images/opensuse/nm-applet1.png)  
   
 Το NetworkManager plasmoid του KDE που χρησιμοποιείται στην openSUSE 11.4 έχει κάποια θεματάκια που πρέπει να λυθούν. Μερικά θα λυθούν σε κάποια από τις επόμενες ενημερώσεις λογισμικού. Εάν θέλετε να βοηθήσετε ώστε να διορθωθεί το NetworkManager plasmoid μπορείτε να διαβάσετε πως μπορείτε να ενημερώσετε για τα σφάλματα [εδώ](<http://userbase.kde.org/NetworkManagement>).  
   

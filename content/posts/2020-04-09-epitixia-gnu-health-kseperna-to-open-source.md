@@ -7,11 +7,11 @@ categories:
   - "nextcloud"
   - "GNU Health"
   - "DICOM"
-featured_image: "/images/blogger/GNUHealthISO.png"
+featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![](/images/blogger/GNUHealthISO.png)](</categories/gnu-health/>)  
+[![](/images/gnu-health/GNUHealthISO.png)](</categories/gnu-health/>)  
 Αφού είδαμε πως μπορεί το [GNU Health να καταπολεμήσει την COVID-19](</2020/04/gnu-health-katapolemisi-pandimias-covid-19.html>), ας δούμε και πως το GNU Health ξεπερνά την έννοια του απλού λογισμικού;  
   
 Το 2006, ο [Dr. Luis Falcón, MD](<https://twitter.com/meanmicio>) ίδρυσε το [GNU Health](</categories/gnu-health/>), ένα δωρεάν πληροφοριακό σύστημα πληροφόρησης για την υγεία, το οποίο έλαβε το βραβείο "[Best Project of Social Benefit](<https://joinup.ec.europa.eu/software/medical/news/gnu-health-wins-fsfs-project-social-benefit-award>)" που έδωσε το Ίδρυμα Ελεύθερου Λογισμικού.  
@@ -24,7 +24,7 @@ author: "Efstathios Iosifidis"
 ## ΣΥΝΕΝΤΕΥΞΗ ΤΟΥ [Dr. Luis Falcón, MD](<https://twitter.com/meanmicio>)
 
   
-![Dr. Luis Falcón, MD and DVM Efstathios Iosifidis](/images/blogger/luis-falcon.jpg)  
+![Dr. Luis Falcón, MD and DVM Efstathios Iosifidis](/images/nextcloud/luis-falcon.jpg)  
 **Ε: Ποιοι είναι οι 3 καλύτεροι λόγοι για τους οποίους το GNU Health είναι καλύτερο από ένα ιδιοταγές σύστημα που χρησιμοποιείται σήμερα;**  
 A: Το GNU Health είναι ένα επίσημο [πρόγραμμα GNU](<http://www.gnu.org/>) και και στηρίζεται σε κοινότητα, έτσι ...  
 Οι διαχειριστές και οι πάροχοι μπορούν να κατεβάσουν **δωρεάν** το GNU Health, να το μελετήσουν και στη συνέχεια να το προσαρμόσουν στις ανάγκες τους. Δεν υπάρχει κλείδωμα προμηθευτή, επειδή δεν υπάρχει προμηθευτής. Δεν υπάρχουν κρυφά κόστη ή σενάρια αναβάθμισης. Όλοι θα μπορούν πάντα να κάνουν αναβάθμιση στην πιο πρόσφατη έκδοση δωρεάν. Υπάρχει μια διεθνής κοινότητα υποστήριξης γύρω από το GNU Health. Έχουμε κοινό demo server της κοινότητας GNU Health, τεκμηρίωση στο WikiBooks, κανάλια IRC, λίστες αλληλογραφίας, συστήματα εντοπισμού σφαλμάτων και περιβάλλον ανάπτυξης.  

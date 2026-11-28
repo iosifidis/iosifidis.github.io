@@ -7,11 +7,11 @@ categories:
   - "ownCloud Phoenix"
   - "Phoenix"
   - "owncloud"
-featured_image: "/images/blogger/owncloud-heart.png"
+featured_image: "/images/nextcloud/owncloud-heart.png"
 author: "Efstathios Iosifidis"
 ---
 
-![We love ownCloud Phoenix](/images/blogger/owncloud-heart.png)  
+![We love ownCloud Phoenix](/images/nextcloud/owncloud-heart.png)  
 **Ανακοινώνουμε τη γέννηση του ownCloud Phoenix! Ακολουθώντας την πορεία της τυποποίησης, εισάγουμε έναν πραγματικό πελάτη web που περιέχει μόνο αρχεία HTML, JavaScript και CSS. Το WebUI είναι δεν είναι δεσμευμένο από το δικό του διακομιστή. Ο στόχος είναι να έχετε μια καθαρή και κατανοητή δομή κώδικα.**  
   
 Το περιβάλλον χρήστη του ownCloud έχει προχωρήσει πολύ από τα τελευταία 6 χρόνια όσον αφορά την εμπειρία του χρήστη καθώς και τις χρησιμοποιούμενες τεχνολογίες. Επίσης πολύ βασικές σκέψεις μηχανικής μας οδήγησαν στην απόφαση να χαράξουμε ένα νέο μονοπάτι και να αλλάξουμε επίπεδο στο ownCloud: το [ownCloud Phoenix](<https://github.com/owncloud/phoenix>)  

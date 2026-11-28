@@ -10,11 +10,11 @@ categories:
   - "opensuse-gr"
   - "viber"
   - "Gnome"
-featured_image: "/images/blogger/openSUSE-round.png"
+featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/openSUSE-round.png)  
+![openSUSE](/images/opensuse/openSUSE-round.png)  
 Είδαμε πως μπορούμε να [εγκαταστήσουμε το viber μέσω του snap](</2019/07/egatastasi-snap-viber-unofficial-opensuse.html>). Αυτό δεν θεωρείται επίσημος τρόπος για μια διανομή με βάση το GNOME. Πιο επίσημος θεωρείται ο τρόπος της εγκατάστασης του πακέτου flatpak. Πως μπορεί να γίνει αυτό;  
   
 1\. Εγκατάσταση του flatpak.  

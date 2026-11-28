@@ -6,11 +6,11 @@ slug: "origami-geeko"
 categories:
   - "opensuse-gr"
   - "origami"
-featured_image: "/images/blogger/Origami_Geeko_by_tora_no_andoresu.jpg"
+featured_image: "/images/opensuse/Origami_Geeko_by_tora_no_andoresu.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/Origami_Geeko_by_tora_no_andoresu.jpg)  
+![](/images/opensuse/Origami_Geeko_by_tora_no_andoresu.jpg)  
   
   
 Πρόσφατα έπεσα στην διεύθυνση <http://tora-no-andoresu.deviantart.com/#/d2qzgto> όπου υπάρχει ο τρόπος πως να φτιάξεις τον Geeko με Origami.  

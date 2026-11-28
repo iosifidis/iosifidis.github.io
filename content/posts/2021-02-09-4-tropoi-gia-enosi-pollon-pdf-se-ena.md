@@ -18,11 +18,11 @@ categories:
   - "openSUSE"
   - "poppler"
   - "opensuse-gr"
-featured_image: "/images/blogger/pdf.png"
+featured_image: "/images/opensuse/pdf.png"
 author: "Efstathios Iosifidis"
 ---
 
-![4 τρόποι για να ενώσετε πολλά .pdf σε ένα μεγάλο](/images/blogger/pdf.png)
+![4 τρόποι για να ενώσετε πολλά .pdf σε ένα μεγάλο](/images/opensuse/pdf.png)
 
 ## **ΤΟ ΠΡΟΒΛΗΜΑ**
 

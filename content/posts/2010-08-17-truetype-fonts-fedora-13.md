@@ -6,7 +6,7 @@ slug: "truetype-fonts-fedora-13"
 categories:
   - "fonts"
   - "fedora"
-featured_image: "/images/000webhost/fedora13/38.png"
+featured_image: "/images/fedora/fedora13/38.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,4 +25,4 @@ su
   
 Εαν θέλετε να ελέξετε, ανοίξτε το Open Office και θα βρείτε τις γραμματοσειρές εγκατεστημένες εκεί.  
   
-![](/images/000webhost/fedora13/38.png)
+![](/images/fedora/fedora13/38.png)

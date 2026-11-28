@@ -7,11 +7,11 @@ categories:
   - "fedora"
   - "red hat"
   - "CentOS"
-featured_image: "/images/blogger/Fedora_logo.png"
+featured_image: "/images/fedora/Fedora_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Η ιστορία και η εξέλιξη του Fedora Project](/images/blogger/Fedora_logo.png)
+![Η ιστορία και η εξέλιξη του Fedora Project](/images/fedora/Fedora_logo.png)
 
 Το Fedora Project αποτελεί εδώ και δύο δεκαετίες την αιχμή του δόρατος της καινοτομίας στον κόσμο του Linux. Λειτουργώντας ως ένα δυναμικό πεδίο δοκιμών για νέες τεχνολογίες, το Fedora δεν είναι απλώς μια διανομή, αλλά μια παγκόσμια κοινότητα που διαμορφώνει το μέλλον του open-source λογισμικού. Η ιστορία του είναι άρρηκτα συνδεδεμένη με την εξέλιξη του ίδιου του Linux και την εμπορική στρατηγική του μεγάλου του χορηγού, της Red Hat. 
 

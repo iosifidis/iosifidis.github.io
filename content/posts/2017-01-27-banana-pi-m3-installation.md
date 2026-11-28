@@ -402,6 +402,6 @@ Once you have the WebUI up and running, it’s time to connect into it using a w
   
 You’ll be greeted with a password prompt (the default password is **“deluge"**) and be immediately encouraged to change it after you enter it for the first time.  
   
-![](https://www.dropbox.com/s/wk4kcmo9jzfusrq/deluge.png?raw=1)  
+![](/images/raspberry-pi/raspberry/deluge.png)  
   
 Here is how to use [encrypt deluge](<http://www.best-bittorrent-vpn.com/how-to-use-deluge-anonymously.html>).

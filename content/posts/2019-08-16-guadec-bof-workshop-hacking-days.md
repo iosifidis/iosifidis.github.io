@@ -12,11 +12,11 @@ categories:
   - "BoF"
   - "Gnome"
   - "guadec"
-featured_image: "/images/blogger/guadec.jpg"
+featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![GUADEC 2019, Thessaloniki](/images/blogger/guadec.jpg)](<https://2019.guadec.org/>)  
+[![GUADEC 2019, Thessaloniki](/images/events/guadec.jpg)](<https://2019.guadec.org/>)  
 Το πρόγραμμα μπορεί να μην ανακοινώθηκε ακόμα λόγω των αλλαγών της τελευταίας στιγμής, όμως έχει ανακοινωθεί το πρόγραμμα για τα λεγόμενα Birds of a feather ή αλλιώς BoF. Τι σημαίνει αυτό και γιατί ονομάστηκε έτσι; Ρίξτε μια ματιά στο [wiki](<https://en.wikipedia.org/wiki/Birds_of_a_feather_\(computing\)>) για την ιστορία.  
   
 Πάμε να δούμε λοιπόν αναλυτικά τι συναντήσεις θα έχουμε. Όσοι ενδιαφέρεστε για το θέμα, πατήστε επάνω στον τίτλο για να διαβάσετε περισσότερα και εάν θέλετε, μπορείτε να συμμετάσχετε προσθέτοντας το όνομά σας. Εάν δεν μπορείτε, πείτε σε εμένα ή σε κάποιον άλλο από τους οργανωτές να προσθέσει το όνομά σας.  

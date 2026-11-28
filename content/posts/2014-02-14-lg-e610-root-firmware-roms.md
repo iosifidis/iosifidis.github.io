@@ -14,11 +14,11 @@ categories:
   - "firmware"
   - "SRSRoot"
   - "KDZ Update"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/LG_E610/lg-e610.jpg"
+featured_image: "/images/misc/LG_E610/lg-e610.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://dl.dropboxusercontent.com/u/20413076/LG_E610/lg-e610.jpg)  
+![](/images/misc/LG_E610/lg-e610.jpg)  
 My friend has the above phone (LG E610v). It had a custom vodafone rom (that's why the v at the end). She called me to tell me that it's very slow (Android Version 4.0.3). So I did my search on the net and found how to install new ROM.  
   
 Since Alzheimer getting closer, I wanted to write a tutorial how I did it (not only for me but also for the rest of you who struggle with it).  
@@ -123,7 +123,7 @@ Now here is the installation.
 NOTE: If your phone has stuck on the welcome screen or boot screen, just remove the battery and re insert it and do the above steps again.  
   
 Here the phone with 4.3  
-![](https://dl.dropboxusercontent.com/u/20413076/LG_E610/4.3.1.JPG)  
+![](/images/misc/LG_E610/4.3.1.JPG)  
 Here the phone with 4.4  
-![](https://dl.dropboxusercontent.com/u/20413076/LG_E610/4.4.2.JPG)  
+![](/images/misc/LG_E610/4.4.2.JPG)  
 If you want the latest ROMS that slim devs release, you can check their [download](<http://adf.ly/6023302/slim-weekly>) site.

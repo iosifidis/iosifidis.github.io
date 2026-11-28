@@ -36,51 +36,51 @@ openSUSE 13.2 is out. This is the first version that [MATE](<https://en.opensuse
 ![System Probing](https://www.dropbox.com/s/6sj7gjwlgiy5f4r/3.png?raw=1)  
 5\. New part of the installation procedure is this question. Do you want to add extra repositories? Do you want to use add-on products?  
   
-![Extra repositories](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/5.png)  
+![Extra repositories](/images/opensuse/13.2/MATE/5.png)  
 6\. Here is the partitioning. Default filesystem is **btrfs** for root partition.  
   
-![Partitioning](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/6.png)  
+![Partitioning](/images/opensuse/13.2/MATE/6.png)  
 You can change anything you want by clicking on **Expert Partitioner**.  
   
-![Partitioning](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/7.png)  
+![Partitioning](/images/opensuse/13.2/MATE/7.png)  
 7\. Next step is time zone. Set the correct timezone.  
   
-![Time zone](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/8.png)  
+![Time zone](/images/opensuse/13.2/MATE/8.png)  
 8\. Here choose **Minimal X Window**. This will install ICEWM.  
   
-![Install Minimal X Window](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/9_1.png)  
+![Install Minimal X Window](/images/opensuse/13.2/MATE/9_1.png)  
 9\. Write your name/username/password you want to use.  
   
-![Username/password](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/10.png)  
+![Username/password](/images/opensuse/13.2/MATE/10.png)  
 If the password is weak, it'll warn you.  
   
-![Weak password](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/11_1_1.png)  
+![Weak password](/images/opensuse/13.2/MATE/11_1_1.png)  
 10\. All set. You're ready to install.  
   
 Here is an overview.  
-![Install overview](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/12.png)  
+![Install overview](/images/opensuse/13.2/MATE/12.png)  
 Are you sure you want to install?  
-![Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/13.png)  
+![Install](/images/opensuse/13.2/MATE/13.png)  
 11\. Wait until it's over.  
   
-![Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/14.png)  
-![Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/15.png)  
-![Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/16.png)  
-![Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/17.png)  
+![Install](/images/opensuse/13.2/MATE/14.png)  
+![Install](/images/opensuse/13.2/MATE/15.png)  
+![Install](/images/opensuse/13.2/MATE/16.png)  
+![Install](/images/opensuse/13.2/MATE/17.png)  
 12\. Restart and wait for the login screen.  
   
-![Restart](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/18.png)  
-![Boot](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/19.png)  
-![Login Screen](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/20.png)  
+![Restart](/images/opensuse/13.2/MATE/18.png)  
+![Boot](/images/opensuse/13.2/MATE/19.png)  
+![Login Screen](/images/opensuse/13.2/MATE/20.png)  
   
 **MATE Installation**  
 The environment is pretty ugly. You can install MATE over ncurses YaST or terminal.  
   
 Here are some images from ncurses YaST.  
   
-![YaST MATE Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/22.png)  
-![YaST MATE Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/23.png)  
-![YaST MATE Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/24.png)  
+![YaST MATE Install](/images/opensuse/13.2/MATE/22.png)  
+![YaST MATE Install](/images/opensuse/13.2/MATE/23.png)  
+![YaST MATE Install](/images/opensuse/13.2/MATE/24.png)  
 or better use **zypper**. Here what you have to install:  
   
 zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma   
@@ -93,23 +93,23 @@ Setup Window Manager:
   
 Go to YaST to **System-- >/etc/sysconfig Editor**.  
   
-![System /etc/sysconfig Editor](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/25.png)  
+![System /etc/sysconfig Editor](/images/opensuse/13.2/MATE/25.png)  
 Go to **Desktop-- >Window Manager-->DEFAULT_WM** and add **mate-session**.  
   
-![mate-session](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/mate-session.png)  
+![mate-session](/images/opensuse/13.2/MATE/mate-session.png)  
 Personally, I like **LightDM** as Displaymanager. So install it:  
   
 zypper in lightdm  
   
 Then set it up on YaST. Go to **Desktop-- >Display Manager-->DISPLAYMANAGER** and write **lightdm**.  
   
-![lightdm](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/lightdm.png)  
+![lightdm](/images/opensuse/13.2/MATE/lightdm.png)  
 Now restart and you'll see the following login screen. Don't forget to change the session to MATE (as you see here).  
   
-![lightdm](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/lightdm-gui.png)  
+![lightdm](/images/opensuse/13.2/MATE/lightdm-gui.png)  
 The final result is promising. If the sonar theme isn't default, you can change it to that easily.  
   
-![openSUSE MATE with sonar theme](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.2/MATE/opensuse-mate-sonar.png)  
+![openSUSE MATE with sonar theme](/images/opensuse/13.2/MATE/openSUSE-mate-sonar.png)  
 Now you have fully MATE Desktop Environment. For the rest of the programs (firefox, libreoffice etc) go ahead and install them.  
   
 For more information, check our Portal: <https://en.opensuse.org/Portal:MATE> and contact us for any question you have.  

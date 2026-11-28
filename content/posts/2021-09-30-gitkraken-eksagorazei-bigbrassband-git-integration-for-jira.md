@@ -9,11 +9,11 @@ categories:
   - "GitKraken"
   - "BigBrassBand"
   - "Jira"
-featured_image: "/images/blogger/gitkraken-BigBrassBand.png"
+featured_image: "/images/misc/gitkraken-BigBrassBand.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/gitkraken-BigBrassBand.png)
+![](/images/misc/gitkraken-BigBrassBand.png)
 
 ## ΕΞΑΓΟΡΑ ΤΗΣ BigBrassBand ΑΠΟ ΤΟ GitKraken
 

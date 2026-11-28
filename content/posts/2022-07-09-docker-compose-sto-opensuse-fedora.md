@@ -10,11 +10,11 @@ categories:
   - "opensuse-gr"
   - "docker compose"
   - "docker"
-featured_image: "/images/blogger/docker.png"
+featured_image: "/images/opensuse/docker.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Docker](/images/blogger/docker.png) Το [Docker](<https://www.docker.com/>) έφερε μεγάλη επανάσταση στον χώρο της ανάπτυξης εφαρμογών. Πολλοί προγραμματιστές το υιοθέτησαν από την πρώτη στιγμή. Δημιουργήθηκαν αρκετά εργαλεία γύρω από το docker.  
+![Docker](/images/opensuse/docker.png) Το [Docker](<https://www.docker.com/>) έφερε μεγάλη επανάσταση στον χώρο της ανάπτυξης εφαρμογών. Πολλοί προγραμματιστές το υιοθέτησαν από την πρώτη στιγμή. Δημιουργήθηκαν αρκετά εργαλεία γύρω από το docker.  
   
 Εναλλακτική του Docker είναι το [Podman](<https://podman.io/>). Το Podman είναι μια μηχανή κοντέινερ χωρίς να εκτελείται ως υπηρεσία, για την ανάπτυξη, διαχείριση και λειτουργία OCI Containers στο Linux σύστημα σας. Τα κοντέινερ μπορούν να εκτελεστούν είτε ως root είτε σε λειτουργία χωρίς root. Μπορείτε να βάλετε στο _.bashrc_ το **alias docker=podman**.  
   

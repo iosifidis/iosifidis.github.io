@@ -9,11 +9,11 @@ categories:
   - "nautilus"
   - "Gnome"
   - "cloud computing"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/box.com/box-banner.png"
+featured_image: "/images/opensuse/box.com/box-banner.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://dl.dropboxusercontent.com/u/20413076/box.com/box-banner.png) Είδαμε σε [προηγούμενο post](</2013/10/10gb-yandexdisk-arch-linux.html>) πως να πάρουμε 10GB από το [Yandex](<https://disk.yandex.com/invite/?hash=8CKSUBTG>) και πως να δημιουργήσετε τον φάκελο στον υπολογιστή σας, ώστε να στέλνει αυτόματα τα αρχεία στο cloud.  
+![](/images/opensuse/box.com/box-banner.png) Είδαμε σε [προηγούμενο post](</2013/10/10gb-yandexdisk-arch-linux.html>) πως να πάρουμε 10GB από το [Yandex](<https://disk.yandex.com/invite/?hash=8CKSUBTG>) και πως να δημιουργήσετε τον φάκελο στον υπολογιστή σας, ώστε να στέλνει αυτόματα τα αρχεία στο cloud.  
   
 Εδώ θα δούμε άλλη μια υπηρεσία, την [box.com](<http://box.com>). Η υπηρεσία αυτή σας παρέχει επίσης 10GB χώρο, υπάρχουν κατά καιρούς προσφορές. Προσωπικά έχω πάρει 50GB (δεν τα χρησιμοποιώ όλα). Όπως έχουμε αναφέρει και στο [προηγούμενο post](</2013/10/10gb-yandexdisk-arch-linux.html>), μην αποθηκεύετε διαβαθμισμένα αρχεία. Δεν γνωρίζετε τι ασφάλεια μπορεί να σας παρέχει μια τέτοια υπηρεσία.  
   
@@ -25,7 +25,7 @@ author: "Efstathios Iosifidis"
 davs://www.box.com/dav   
   
 Όπως ακριβώς φαίνεται στην εικόνα:  
-![](https://dl.dropboxusercontent.com/u/20413076/box.com/nautilus-settings.png)  
+![](/images/gnome/box.com/nautilus-settings.png)  
   
   
   
@@ -35,7 +35,7 @@ davs://www.box.com/dav
 3\. Θα σας ανοίξει ένα παράθυρο που θα σας ζητήσει το username και το password σας (αυτά που εγγραφήκατε στο βήμα 1).  
   
 Θα ανοίξει λοιπόν ο Nautilus στον προσωπικό σας χώρο.   
-![](https://dl.dropboxusercontent.com/u/20413076/box.com/nautilus.png)  
+![](/images/gnome/box.com/nautilus.png)  
   
   
   

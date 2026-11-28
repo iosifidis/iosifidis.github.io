@@ -16,11 +16,11 @@ categories:
   - "raspbian"
   - "seedbox"
   - "vsftpd"
-featured_image: "/images/blogger/raspberry-pi-logo.png"
+featured_image: "/images/raspberry-pi/raspberry-pi-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![Raspberry Pi logo](/images/blogger/raspberry-pi-logo.png)](<http://www.raspberrypi.org/>)   
+[![Raspberry Pi logo](/images/raspberry-pi/raspberry-pi-logo.png)](<http://www.raspberrypi.org/>)   
 Yesterday, [openSUSE 12.3 was released](<https://news.opensuse.org/2013/03/13/opensuse-12-3-free-open-and-awesome/>). I wanted to help on seeding files before the release. So I decided to create a seedbox that will work 24/7, at least the first critical hours. Again Raspberry Pi was the solution. I used part of my previous tutorial, [how to install owncloud](</2013/03/install-owncloud-on-raspbian-and.html>). Since those are kind of same, I'll use some parts from previous tutorial.  
   
 I used:  
@@ -30,7 +30,7 @@ I used:
 4\. 8GB SD card  
   
 Check out the conectivity:  
-![Torrent seedbox on Raspberry Pi](/images/blogger/PiCloud_router.jpg)  
+![Torrent seedbox on Raspberry Pi](/images/raspberry-pi/PiCloud_router.jpg)  
   
 **INSTALLATON STEPS**  
   
@@ -236,9 +236,9 @@ After saving the settings, reload and restart transmission daemon.
 sudo service transmission-daemon reload  
 sudo service transmission-daemon restart   
   
-You're done. All you have to do is to open your browser to **http://RASPI.IP.ADDRESS:9091/** and use the login/password (default for above config _transmission/transmission_) ![Transmission password prompt](https://www.dropbox.com/s/ari0zrl0fvuck0e/password.png?raw=1)  
+You're done. All you have to do is to open your browser to **http://RASPI.IP.ADDRESS:9091/** and use the login/password (default for above config _transmission/transmission_) ![Transmission password prompt](/images/raspberry-pi/raspberry/torrent/password.png)  
   
-![Transmission in action](https://www.dropbox.com/s/7m4n021tl9eln72/epiphany.jpg?raw=1)  
+![Transmission in action](/images/raspberry-pi/raspberry/torrent/epiphany.jpg)  
   
 This setup worked fine for some time but resulted in frequent hangs if left running for longer periods. To solve the RaspberryPi Kernel panic issue when using transmission downloading make the following changes and reboot your RasPi:  
   

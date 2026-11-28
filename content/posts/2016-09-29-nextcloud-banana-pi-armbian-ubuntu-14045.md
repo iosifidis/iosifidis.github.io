@@ -142,7 +142,7 @@ chown www-data /mnt/nextcloud_data
   
 Τώρα ανοίξτε τον browser στην σελίδα <http://192.168.1.100/nextcloud> (εκτός εάν έχετε βάλει άλλη IP). Θα δείτε την εικόνα:  
   
-![](https://www.dropbox.com/s/koeqkn040f2hdt5/nextcloud_first_install.png?raw=1)  
+![](/images/nextcloud/install/nextcloud_first_install.png)  
 Τώρα πρέπει να εισάγουμε τα δεδομένα που βάλατε (για την βάση δεδομένων και για τον κατάλογο που αποθηκεύουμε δεδομένα).  
   
 ![](https://www.dropbox.com/s/bs0l3decozvkhhn/nextcloud_install.png?raw=1)  
@@ -156,5 +156,5 @@ chown www-data /mnt/nextcloud_data
   
 ![](https://www.dropbox.com/s/mruvj28bu87m7t5/nextcloud_first_login.png?raw=1)  
 Με λίγο παιχνίδι, δείχνει κάπως έτσι:  
-![](https://www.dropbox.com/s/0acwhq4hrfghtv5/nextcloud_theme.png?raw=1)  
+![](/images/nextcloud/install/nextcloud_theme.png)  
 Αυτή ήταν μια πολύ βασική εγκατάσταση του Nextcloud. Θα ακολουθήσει και οδηγός ρυθμίσεων που θα θωρακίσουν την εγκατάσταση που έχουμε κάνει.

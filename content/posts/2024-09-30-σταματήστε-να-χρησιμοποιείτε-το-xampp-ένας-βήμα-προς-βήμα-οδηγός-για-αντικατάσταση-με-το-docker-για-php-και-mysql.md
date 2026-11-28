@@ -9,7 +9,7 @@ categories:
   - "MySQL"
   - "PHP"
   - "docker"
-featured_image: "/images/blogger/file-struct.png"
+featured_image: "/images/misc/file-struct.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -31,7 +31,7 @@ author: "Efstathios Iosifidis"
 
 ### Δομή φακέλου
 
-![Δομή φακέλου](/images/blogger/file-struct.png)
+![Δομή φακέλου](/images/misc/file-struct.png)
 
 ### Ρύθμιση του περιβάλλοντος Docker
 
@@ -243,7 +243,7 @@ RUN docker-php-ext-install mysqli
   
 Πρόσβαση PHP MyAdmin - <http://localhost:9001/>  
   
-![phpMyadmin](/images/blogger/phpmyadmin.png)   
+![phpMyadmin](/images/misc/phpmyadmin.png)   
   
 Διακομιστής - Χρησιμοποιήστε το όνομα κεντρικού υπολογιστή που έχει οριστεί στο docker-compose.yml   
   

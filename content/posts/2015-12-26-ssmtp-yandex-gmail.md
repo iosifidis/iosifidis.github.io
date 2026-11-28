@@ -8,11 +8,11 @@ categories:
   - "ssmtp"
   - "mail"
   - "yandex"
-featured_image: "https://www.dropbox.com/s/lvliggxjsmffqdn/ssmtp.png?raw=1"
+featured_image: "/images/misc/logos/ssmtp.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/lvliggxjsmffqdn/ssmtp.png?raw=1)  
+![](/images/misc/logos/ssmtp.png)  
 Το SSMTP είναι ένα πρόγραμμα που αποστέλλει μηνύματα αλληλογραφίας από ένα τοπικό υπολογιστή σε ένα ρυθμισμένο mailhost (mailhub). Δεν είναι διακομιστής αλληλογραφίας μιας και δεν λαμβάνει αλληλογραφία κλπ. Μια χρήση του είναι η αποστολή αλληλογραφίας αυτόματων μηνυμάτων (όπως ειδοποιήσεις συστήματος) του μηχανήματός σας σε μια εξωτερική διεύθυνση αλληλογραφίας.  
   
 Αρχικά εγκαταστήστε τα προγράμματα **ssmtp** **mailutils**.  

@@ -7,11 +7,11 @@ categories:
   - "onlyoffice"
   - "nextcloud"
   - "tutorial"
-featured_image: "/images/blogger/onlyoffice-connections.png"
+featured_image: "/images/onlyoffice/onlyoffice-connections.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Ενεργοποίηση επεξεργασίας ONLYOFFICE σε κινητά & αύξηση ορίου συνδέσεων](/images/blogger/onlyoffice-connections.png)
+![Ενεργοποίηση επεξεργασίας ONLYOFFICE σε κινητά & αύξηση ορίου συνδέσεων](/images/onlyoffice/onlyoffice-connections.png)
 
 # Τροποποίηση του ONLYOFFICE για επεξεργασία σε κινητά & απεριόριστες συνδέσεις
 

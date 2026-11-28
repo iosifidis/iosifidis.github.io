@@ -11,11 +11,11 @@ categories:
   - "opensuse-gr"
   - "pi"
   - "raspberry pi"
-featured_image: "/images/blogger/GNU_Health_on_a_Raspberry_pi3_and_openSUSE.png"
+featured_image: "/images/raspberry-pi/GNU_Health_on_a_Raspberry_pi3_and_openSUSE.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GNU Health embedded on a Raspberry Pi3 and OpenSUSE tumbleweed.](/images/blogger/GNU_Health_on_a_Raspberry_pi3_and_openSUSE.png)  
+![GNU Health embedded on a Raspberry Pi3 and OpenSUSE tumbleweed.](/images/raspberry-pi/GNU_Health_on_a_Raspberry_pi3_and_openSUSE.png)  
 Το GNU Health Embedded ("GNU Health in a Box") επικεντρώνεται στην εγκατάσταση και χρήση του GNU Health σε συσκευές τύπου Raspberry Pi.  
   
 Η χρήση του GNU Health σε συσκευές όπως το Raspberry Pi, έχει πολλά πλεονεκτήματα (εκτός από το χαμηλό κόστος) όπως η εύκολη ανάπτυξη, η μικρή συντήρηση και η χαμηλή κατανάλωση ενέργειας, γεγονός που το καθιστά υποψήφιο για κάποια από τα παρακάτω σενάρια:  
@@ -98,7 +98,7 @@ systemctl status gnuhealth
 Το GNU Health μπορεί να τρέξει τόσο ως διακομιστής όσο και με γραφική διεπαφή. Προκειμένου να εξοικονομήσετε πόρους, ειδικά μνήμη, η γραφική διεπαφή είναι απενεργοποιημένη από προεπιλογή. Εάν θέλετε να το ενεργοποιήσετε, μπορείτε να το κάνετε ως root.  
   
 systemctl start display-manager  
-![GNU Health σε Raspberry Pi3 με γραφική διεπαφή XFCE σε openSUSE Tumbleweed](/images/blogger/GNU_Health_embedded_on_a_Raspberry_Pi3_-_using_XFCE_on_OpenSUSE.png)  
+![GNU Health σε Raspberry Pi3 με γραφική διεπαφή XFCE σε openSUSE Tumbleweed](/images/raspberry-pi/GNU_Health_embedded_on_a_Raspberry_Pi3_-_using_XFCE_on_OpenSUSE.png)  
   
 
 ### **Φόρτωση δοκιμαστικής βάσης δεδομένων**

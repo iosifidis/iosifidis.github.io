@@ -12,11 +12,11 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "guadec"
-featured_image: "/images/blogger/guadec.jpg"
+featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![GUADEC 2019, Thessaloniki](/images/blogger/guadec.jpg)](<https://2019.guadec.org/>)  
+[![GUADEC 2019, Thessaloniki](/images/events/guadec.jpg)](<https://2019.guadec.org/>)  
 Μετά από ένα χρόνο προετοιμασία, επιτέλους το συνέδριο ξεκίνησε!!!  
   
 Μερικές χρηστικές οδηγίες...  

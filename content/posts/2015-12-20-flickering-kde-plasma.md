@@ -11,7 +11,7 @@ categories:
   - "plasma"
   - "KDE"
   - "kubuntu"
-featured_image: "https://www.dropbox.com/s/h3dsei2ya1alecj/kde-flickering.png?raw=1"
+featured_image: "/images/opensuse/kde/kde-flickering.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -20,7 +20,7 @@ author: "Efstathios Iosifidis"
   
 1\. Ανοίξτε System Setting > Hardware > Display and Monitor > Compositor και αλλάξτε το Tearing Prevention (Αποτροπή κοψίματος εικόνας) σε "Full screen repaints" (Πλήρης ανασχεδίαση οθόνης).  
   
-![](https://www.dropbox.com/s/h3dsei2ya1alecj/kde-flickering.png?raw=1)  
+![](/images/opensuse/kde/kde-flickering.png)  
 Εμένα αυτό το έλυσε μέχρι την επανεκκίνηση, όπου εμφάνισε το ίδιο. Πιθανό αν άλλαζα το Ταχύτητα κίνησης να έλυνε το πρόβλημα. Οπότε προχώρησα στο επόμενο.  
   
 2\. Στην επιλογή Rendering Backend (Σύστημα υποστήριξης αποτύπωσης), το γύρισα σε XRender. Μετά από επανεκκινήσεις, δουλεύει μια χαρά.  

@@ -1,0 +1,63 @@
+<metapackage xmlns:os="http://opensuse.org/Standards/One_Click_Install" xmlns="http://opensuse.org/Standards/One_Click_Install">
+  <group>
+    <repositories>
+      <repository recommended="true">
+        <name>home:Fisiu:lcd</name>
+        <summary>freetype and cairo for lcd monitors</summary>
+        <description>How to setup fonts?
+1. In ~/.Xresources put:
+Xft.autohint: 0 
+Xft.lcdfilter: lcddefault 
+Xft.hintstyle: hintslight 
+Xft.hinting: 1 
+Xft.antialias: 1 
+Xft.dpi: 96 
+Xft.rgba: rgb
+
+2. In ~/.fonts.conf put:
+&lt;?xml version='1.0'?&gt;
+&lt;!DOCTYPE fontconfig SYSTEM 'fonts.dtd'&gt;
+&lt;fontconfig&gt;
+ &lt;match target=&quot;font&quot;&gt;
+  &lt;edit mode=&quot;assign&quot; name=&quot;rgba&quot;&gt;
+   &lt;const&gt;rgb&lt;/const&gt;
+  &lt;/edit&gt;
+ &lt;/match&gt;
+ &lt;match target=&quot;font&quot;&gt;
+  &lt;edit mode=&quot;assign&quot; name=&quot;hinting&quot;&gt;
+   &lt;bool&gt;true&lt;/bool&gt;
+  &lt;/edit&gt;
+ &lt;/match&gt;
+ &lt;match target=&quot;font&quot;&gt;
+  &lt;edit mode=&quot;assign&quot; name=&quot;hintstyle&quot;&gt;
+   &lt;const&gt;hintslight&lt;/const&gt;
+  &lt;/edit&gt;
+ &lt;/match&gt;
+ &lt;match target=&quot;font&quot;&gt;
+  &lt;edit mode=&quot;assign&quot; name=&quot;antialias&quot;&gt;
+   &lt;bool&gt;true&lt;/bool&gt;
+  &lt;/edit&gt;
+ &lt;/match&gt;
+&lt;/fontconfig&gt;</description>
+        <url>http://download.opensuse.org/repositories/home:/Fisiu:/lcd/openSUSE_13.2/</url>
+      </repository>
+      <repository recommended="false">
+        <name>openSUSE:13.2</name>
+        <summary>Test setup for 13.2</summary>
+        <description>This is really just a snapshot of Factory, but we need it to adapt the tools to later test and accept requests to it.</description>
+        <url>http://download.opensuse.org/repositories/openSUSE:/13.2/standard/</url>
+      </repository>
+    </repositories>
+    <software>
+      <item>
+        <name>fontconfig-infinality</name>
+        <summary>A fontconfig configuration to use with Infinality FreeType patches</summary>
+        <description>A configurable fontconfig configuration meant to be used in conjunction
+with Freetype patches from http://www.infinality.net.
+It should drop cleanly into most existing fontconfig setups. While this
+package will work without infinality patches, much of it is tailored to
+rendering when using those patches, and may not look correct otherwise.</description>
+      </item>
+    </software>
+  </group>
+</metapackage>

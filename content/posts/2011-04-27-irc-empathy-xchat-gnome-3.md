@@ -9,7 +9,7 @@ categories:
   - "empathy"
   - "IRC"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/gnome3/IRC/1.png"
+featured_image: "/images/opensuse/gnome3/IRC/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -19,7 +19,7 @@ author: "Efstathios Iosifidis"
   
 1\. Καταρχήν, φτιάξτε τον λογαριασμό και ρυθμίστε το να μπαίνει στο Freenode.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/IRC/1.png)  
+![](/images/opensuse/gnome3/IRC/1.png)  
 
 <!--more-->
 
@@ -28,13 +28,13 @@ author: "Efstathios Iosifidis"
   
 2\. Στη συνέχεια πάμε στο Δωμάτιο>Είσοδος στο δωμάτιο και πληκτρολογούμε το δωμάτιο που θέλουμε. πχ #opensuse-el.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/IRC/2.png)  
+![](/images/opensuse/gnome3/IRC/2.png)  
   
 Όταν πατήσουμε είσοδος, θα εξαφανιστούν όλα και θα βλέπουμε μόνο το παράθυρο Empathy (ειδικά αν το έχουμε μεγιστοποιημένο).  
   
 3\. Αυτό που έχει γίνει στην ουσία, είναι ότι άνοιξε ένα νέο παράθυρο με το IRC. Αυτό μπορούμε να το πάρουμε σε περίπτωση που πατήσουμε δίπλα στο δραστηριότητες, όπου εμφανίζεται το πρόγραμμα Empathy. Μας εμφανίζεται το παρακάτω παράθυρο.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/IRC/3.png)  
+![](/images/opensuse/gnome3/IRC/3.png)  
   
 Τώρα μπορούμε να έχουμε ανοικτό άλλο πρόγραμμα πχ Firefox και όταν μας γράφουν κάτι, εμφανίζεται συννεφάκι-ειδοποίηση.  
   
@@ -42,6 +42,6 @@ author: "Efstathios Iosifidis"
   
 Μετά λοιπόν την ενσωμάτωση του Empathy, ανοίγω και το Xchat (που χρησιμοποιώ σαν πρόγραμμα για IRC). Πήγα στις προτιμήσεις και ενεργοποίησα την πρώτη σειρά (Show tray ballons) όπως δείχνει η εικόνα:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/IRC/xchat.png)  
+![](/images/opensuse/gnome3/IRC/xchat.png)  
   
 Τώρα όταν μιλήσει κάποιος, εμφανίζεται πάλι στο κάτω μέρος της οθόνης μου.

@@ -10,11 +10,11 @@ categories:
   - "opensuse-gr"
   - "εγκατάσταση"
   - "Gnome"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/keep-calm-install_os.png"
+featured_image: "/images/opensuse/13.1/keep-calm-install_os.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/keep-calm-install_os.png)  
+![](/images/opensuse/13.1/keep-calm-install_os.png)  
   
 Από τις 19 Νοεμβρίου είναι διαθέσιμη η [έκδοση 13.1](<http://en.opensuse.org/Portal:13.1>). Μπορείτε να την αποκτήσετε από την [ιστοσελίδα των λήψεων](<http://software.opensuse.org/131>). Προτιμήστε το DVD που έχει όλα τα γραφικά περιβάλλοντα (εάν έχετε 64bit σύστημα, προτιμήστε το αντίστοιχο DVD). Επίσης περιέχει και την Ελληνική γλώσσα. Εναλλακτικά μπορείτε να χρησιμοποιήσετε και τα liveDVD GNOME ή KDE. Εκεί δεν συμπεριλαμβάνεται η Ελληνική γλώσσα. Πρέπει να ξεκινήσετε εγκατάσταση με Αγγλική γλώσσα και να αλλάξετε στην Ελληνική γλώσσα μετά την πλήρη εγκατάσταση (μέσα από το YaST και στη συνέχεια να ελέξετε στο System Settings του GNOME).  
   
@@ -82,23 +82,23 @@ _ΡΥΘΜΙΣΗ ΑΛΛΑΓΗΣ ΠΛΗΚΤΡΟΛΟΓΙΟΥ_
   
 Από την προηγούμενη έκδοση του GNOME, η αλλαγή γλώσσας πληκτρολογίου γίνεται με τα πλήκτρα **Super+Space**. Μπορείτε να το αλλάξετε στο γνωστό σας **ALT+Shift**. Βρείτε την επιλογή **ΠΛΗΚΤΡΟΛΟΓΗΣΗ** και στο Συνδυασμοί Πλήκτρων για Αλλαγή Διάταξης Πληκτρολογίου (MODIFIERS-ONLY INPUT SOURCES) να επιλέξετε _ALT+SHIFT_.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/keyboard-layout.png)  
+![](/images/opensuse/13.1/keyboard-layout.png)  
   
 _ΕΛΕΓΧΟΣ ΕΠΙΦΑΝΕΙΑΣ ΕΡΓΑΣΙΑΣ_  
   
 Το GNOME έχει σχεδιαστεί έτσι ώστε να μην έχετε "λερωμένη" την επιφάνεια εργασίας σας. Εάν επιθυμείτε να έχετε εσείς τον έλεγχο, βρείτε την επιλογή **ΕΠΙΦΑΝΕΙΑ ΕΡΓΑΣΙΑΣ** (Desktop) και ενεργοποιήστε το _Icons on Desktop_.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/desktop.png)  
+![](/images/opensuse/13.1/desktop.png)  
   
 _ΕΛΑΧΙΣΤΟΠΟΙΗΣΗ-ΜΕΓΙΣΤΟΠΟΙΗΣΗ_  
   
 Στο GNOME-shell έχουν αφαιρεθεί τα κουμπιά ελαχιστοποίησης-μεγιστοποίησης. Σε περίπτωση που θέλετε να τα εμφανίσετε, μπορείτε να πάτε στην επιλογή **ΠΑΡΑΘΥΡΑ** (Windows) και να ενεργοποιήσετε το Tittlebar buttons.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/desktop.png)  
+![](/images/opensuse/13.1/desktop.png)  
   
 Σε περίπτωση που θέλετε να μετακινήσετε τα κουμπιά στα αριστερά, ανοίξτε το dconf (το κάνατε εγκατάσταση παραπάνω), και μετακινηθείτε **gnome >shell>overrides** και αλλάξτε το _button-layout_ από **:close** σε **close,minimize,maximize:menu**.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/gnome/dconf-left.png)  
+![](/images/gnome/dconf-left.png)  
   
 **6\. ΡΥΘΜΙΣΕΙΣ ΣΥΣΤΗΜΑΤΟΣ (ΕΙΚΟΝΙΔΙΟ ΣΤΟ ΜΕΝΟΥ ΧΡΗΣΤΗ)**  
   
@@ -108,13 +108,13 @@ _ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ ΚΛΕΙΔΩΜΑΤΟΣ ΟΘΟΝΗΣ_
   
 Εάν δεν θέλετε να κλειδώνει η οθόνη κάθε φορά που μπαίνει η προφύλαξη οθόνης, μπορείτε να το απενεργοποιήσετε από το **Ιδιωτικότητα >Κλείδωμα οθόνης**.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/screenlock.png)  
+![](/images/opensuse/13.1/screenlock.png)  
   
 _ΓΛΩΣΣΑ-ΤΟΠΙΚΟΠΟΙΗΣΗ_  
   
 Μερικές φορές δεν εγκαθίστανται όλα σωστά, οπότε πρέπει να ανοίξετε **ΠΕΡΙΟΧΗ και ΓΛΩΣΣΑ** και εκεί να ορίσετε στο Μορφές τα Ελληνικά και στις πηγές εισόδου να εισάγετε Αγγλικά και Ελληνικά.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/language.png)  
+![](/images/opensuse/13.1/language.png)  
   
 Δείτε τι νέο φέρνει η έκδοση [openSUSE 13.1 με GNOME](<https://news.opensuse.org/2013/10/29/sneak-peek-opensuse-13-1-what-we-have-for-gnome-users/>).  
   
@@ -122,7 +122,7 @@ _ΓΛΩΣΣΑ-ΤΟΠΙΚΟΠΟΙΗΣΗ_
   
 Όταν κάνετε μια εγκατάσταση, το YaST είναι ρυθμισμένο να κλείνει μετά την εγκατάσταση. Μερικοί χρήστες θέλουν να βλέπουν μια περίληψη τι έχει αλλάξει στον υπολογιστή τους. Αυτό μπορεί να αλλάξει ανοίγοντας μέσα από το YaST το **/etc/sysconfig Editor > ‘System’ > GUI > Yast2** και την παράμετρο **PKGMGR_ACTION_AT_EXIT** από _‘close’_ , να την αλλάξετε σε _‘summary’_.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/13.1/yast2.png)  
+![](/images/opensuse/13.1/yast2.png)  
   
 Επίσης ανοίγω την **Ρύθμιση του Boot Loader** και ελαχιστοποιώ τον χρόνο αναμονής στην αρχή από 8 δευτερόλεπτα σε 3.  
   

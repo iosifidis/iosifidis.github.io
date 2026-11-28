@@ -10,7 +10,7 @@ categories:
   - "Huawei"
   - "vodafone"
   - "E620"
-featured_image: "http://dl.dropbox.com/u/20413076/vodafone/vodafone_thumb.jpg"
+featured_image: "/images/opensuse/vodafone/vodafone_thumb.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -22,33 +22,33 @@ author: "Efstathios Iosifidis"
 H lsusb δίνει αποτέλεσμα  
 Bus 001 Device 006: ID 12d1:1001 Huawei Technologies Co., Ltd. E620 USB Modem  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/vodafone_thumb.jpg)  
+![](/images/opensuse/vodafone/vodafone_thumb.jpg)  
   
 1\. Τοποθετήστε το USB σε μια θύρα. Ανοίξτε το Network Center. Θα σας ζητήσει να καταχωρήσετε το PIN.   
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/gnome/1_thumb.png)  
+![](/images/gnome/vodafone/pclos/gnome/1_thumb.png)  
   
 2\. Βλέπουμε ότι έχει αναγνωρίσει το modem μας. Στη συνέχεια επιλέξτε Configure.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/gnome/2_thumb.png)  
+![](/images/gnome/vodafone/pclos/gnome/2_thumb.png)  
   
 3\. Επιλέξτε Ελλάδα (Greece) και επιλέξτε Vodafone.  
 Σαν APN γράψτε web.session.  
 Username: user  
 Password: pass  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/gnome/3_thumb.png)  
+![](/images/gnome/vodafone/pclos/gnome/3_thumb.png)  
   
 και πατήστε ΟΚ.  
   
 4\. Βλέπουμε ότι έχει συνδεθεί στο δίκτυο.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/gnome/4_thumb.png)  
+![](/images/gnome/vodafone/pclos/gnome/4_thumb.png)  
   
 5\. Ανοίξτε τον περιηγητή σας για να επισκεφθείτε τις σελίδες που θέλετε.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/gnome/6_thumb.png)  
+![](/images/gnome/vodafone/pclos/gnome/6_thumb.png)  
   
 6\. Αν ανοίξετε το Network Center για να δείτε ότι είναι συνδεδεμένο με το Broadband.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/gnome/5_thumb.png)
+![](/images/gnome/vodafone/pclos/gnome/5_thumb.png)

@@ -8,7 +8,7 @@ categories:
   - "opensuse-gr"
   - "1 click install"
   - "epiphany"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/market/1.png"
+featured_image: "/images/opensuse/market/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,21 +21,21 @@ So I thought why don't create a cool "search engine" with goodies? Since I'm not
   
 1\. Open this URL  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/market/1.png)  
+![](/images/opensuse/market/1.png)  
   
 2\. Save as web application.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/market/2.png)  
+![](/images/opensuse/market/2.png)  
   
   
 3\. Save the icon and the name you prefer. I saved it as market.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/market/3.png)  
+![](/images/opensuse/market/3.png)  
   
 4\. Now search for market.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/market/4.png)  
+![](/images/opensuse/market/4.png)  
   
 5\. Search what you want and install it using the feature one click install that YaST provides us.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/market/5.png)
+![](/images/opensuse/market/5.png)

@@ -24,6 +24,6 @@ yum-config-manager --add-repo http://download.opensuse.org/repositories/X11:/Enl
 Ωραία, τώρα άνοιξα το πρόγραμμα για εγκατάσταση software και έψαξα για **E17** και μου επέστρεψε αποτέλεσμα Enlightenment Window Manager όπου και το επέλεξα. Βρήκε τις εξαρτήσεις κλπ μόνο του και τις εγκατέστησε.  
 Τελείωσα με αποσύνδεση και κατά την επανασύνδεση επέλεξα το Enlightenment ως default. Έκανα τις ρυθμίσεις και είχα το παρακάτω αποτέλεσμα:  
   
-![E17 on CentOS](http://dl.dropbox.com/u/20413076/opensuse/e17/centos-e17.jpg)  
+![E17 on CentOS](/images/opensuse/e17/centos-e17.jpg)  
   
 Περισσότερες πληροφορίες σχετικά με το openSUSE και το Enlightenment, μπορείτε να βρείτε στο [Portal](<https://en.opensuse.org/Portal:Enlightenment>).

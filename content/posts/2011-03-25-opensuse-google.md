@@ -7,11 +7,11 @@ categories:
   - "opensuse-gr"
   - "openSUSE"
   - "search engine"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/search.jpg"
+featured_image: "/images/opensuse/search.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/search.jpg)  
+![](/images/opensuse/search.jpg)  
   
 Το μέλος της κοινότητας Brandon Philips παρουσίασε την υπηρεσία [search.opensuse.org](<http://search.opensuse.org/>) στην [λίστα ταχυδρομείου](<http://en.opensuse.org/openSUSE:Mailing_lists>) του opensuse-project. Η ιστοσελίδα αυτή είναι απλή, γρήγορη Google-powered μηχανή αναζήτησης για το openSUSE.org, τα [forums](<http://forums.opensuse.org/>), το [wiki](<http://el.opensuse.org/>) και τις [λίστες ταχυδρομείου](<http://en.opensuse.org/openSUSE:Mailing_lists>).  
   

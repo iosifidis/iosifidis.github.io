@@ -9,11 +9,11 @@ categories:
   - "opensuse-gr"
   - "παιχνίδια"
   - "tutorial"
-featured_image: "/images/blogger/openSUSE-gaming.png"
+featured_image: "/images/opensuse/openSUSE-gaming.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Gaming στο Linux](/images/blogger/openSUSE-gaming.png)
+![Gaming στο Linux](/images/opensuse/openSUSE-gaming.png)
 
 Εκατομμύρια παίκτες βρίσκονται αντιμέτωποι με μια κρίσιμη απόφαση: να αναβαθμίσουν το λειτουργικό τους σύστημα, να επενδύσουν σε νέο hardware ή να αναζητήσουν εναλλακτικές λύσεις όπως το Linux, με τη λήξη της υποστήριξης του Windows 10 τον Οκτώβριο του επόμενου έτους.
 

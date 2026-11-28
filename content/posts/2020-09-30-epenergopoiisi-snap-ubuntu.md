@@ -10,11 +10,11 @@ categories:
   - "απενεργοποίηση"
   - "απεγκατάσταση"
   - "snap"
-featured_image: "/images/blogger/ubuntu-snap.jpg"
+featured_image: "/images/ubuntu/ubuntu-snap.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Απενεργοποίηση snap σε εγκατάσταση Ubuntu](/images/blogger/ubuntu-snap.jpg)
+![Απενεργοποίηση snap σε εγκατάσταση Ubuntu](/images/ubuntu/ubuntu-snap.jpg)
 
 ## Πρόλογος
 

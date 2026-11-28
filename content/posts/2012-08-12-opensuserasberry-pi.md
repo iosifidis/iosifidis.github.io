@@ -8,7 +8,7 @@ categories:
   - "raspberry"
   - "ARM"
   - "raspberry pi"
-featured_image: "/images/blogger/piou%20case.JPG"
+featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---
 
@@ -63,7 +63,7 @@ author: "Efstathios Iosifidis"
 
   
   
-![](/images/blogger/piou%20case.JPG)  
+![](/images/nextcloud/piou%20case.JPG)  
   
 Για περισσότερες πληροφορίες για την τεχνολογία ARM, μπορείτε να βρείτε στο [Portal:ARM](<http://en.opensuse.org/Portal:ARM>) στο wiki του openSUSE (ή στα [Ελληνικά](<http://el.opensuse.org/Portal:ARM>), όπως μεταφράστηκε για λογαριασμό του Google Code In).  
 Τέλος μπορείτε να γραφτείτε στην mailing list στέλνοντας ένα κενό mail στο  

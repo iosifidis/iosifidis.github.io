@@ -10,11 +10,11 @@ categories:
   - "opensuse-gr"
   - "tumbleweed"
   - "rolling release"
-featured_image: "/images/blogger/Tumbleweed.png"
+featured_image: "/images/opensuse/Tumbleweed.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE Tumbleweed](/images/blogger/Tumbleweed.png)  
+![openSUSE Tumbleweed](/images/opensuse/Tumbleweed.png)  
 Διαβάζω συχνά απόψεις σχετικά με το μέλλον των desktop υπολογιστών ότι βρίσκεται στις διανομές rolling. Αυτό είναι κάτι που είχα εκφράσει στην κοινότητα openSUSE εδώ και πολύ καιρό (μάλλον όταν είχε ξεκινήσει το αποθετήριο Tumbleweed). Συχνά με ρωτάνε γιατί να χρησιμοποιήσουμε [openSUSE Tumbleweed](<https://en.opensuse.org/Portal:Tumbleweed>) και πως μπορεί να συγκριθεί με άλλες διανομές όπως Fedora ή Ubuntu. Η αλήθεια είναι ότι το Tumbleweed είναι δύσκολο ή ακόμα και αδύνατο να συγκριθεί με διανομές όπως Fedora ή Ubuntu.  
   
 Και οι δύο είναι "παραδοσιακές", διανομές με βάση το μοντέλο ανάπτυξης και κυκλοφορίας. Τις κατασκευάζουν προσεκτικά μέσα σε λίγους μήνες, γίνεται η κυκλοφορία και στη συνέχεια διορθώνουν προσεκτικά τα σφάλματα (συχνά διατηρώντας τις αλλαγές όσο το δυνατόν πιο μικρές) για να είναι ασφαλείς/χρήσιμες για τους χρήστες τους κατά τη διάρκεια ζωής τους.  

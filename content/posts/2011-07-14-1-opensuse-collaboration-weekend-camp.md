@@ -11,11 +11,11 @@ categories:
   - "Gnome"
   - "KDE"
   - "camp"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/collaboration_camp.jpg"
+featured_image: "/images/opensuse/collaboration_camp.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/collaboration_camp.jpg)  
+![](/images/opensuse/collaboration_camp.jpg)  
   
 Παρασκευή  
 17:30 - 17:45 Καλωσόρισμα  

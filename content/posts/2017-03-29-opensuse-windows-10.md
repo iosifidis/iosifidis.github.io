@@ -36,16 +36,16 @@ author: "Efstathios Iosifidis"
 Κατεβάστε το DVD ή το Net Install. Η εγκατάσταση είναι ίδια εδώ και πολλές εκδόσεις. Οπότε αυτό που ενδιαφέρει είναι οι κατατμήσεις.  
 Καλό είναι το BTRFS αλλά συνήθως το χρησιμοποιώ όταν εγκαθιστώ μόνο του το λειτουργικό σύστημα. Δεν ξέρω πως θα συμπεριφερθεί με το dual boot και ειδικότερα με Windows. Οπότε για το παράδειγμα, πατήστε _Create Partition Setup…_ και κάντε αλλαγές.  
   
-![](https://www.dropbox.com/s/q2pbx9xgbu190fu/uefidualboot_1.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_1.jpg)  
 Πατήστε Create Partition Setup…  
 Επιλέξτε _Custom Partitioning (for experts)_ και πατήστε _Next_  
   
-![](https://www.dropbox.com/s/4njqjyuzcf2j1hd/uefidualboot_2.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_2.jpg)  
 Πατήστε Custom Partitioning (for experts)  
 Πατήστε δεξί κλικ στον δίσκο που θέλετε να εγκαταστήσετε το openSUSE και πατήστε _Add Partition_  
 Φτιάξτε μια κατάτμηση swap, περίπου 2-4GB ανάλογα με τη μνήμη RAM που έχετε.  
   
-![](https://www.dropbox.com/s/rkmu1ymemktj5jm/uefidualboot_3.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_3.jpg)  
 Add Partition  
 Εάν πρόκειται για δίσκο SSD συνήθως χρησιμοποιώ σύστημα αρχείων ext4. Έχουν αναφερθεί περιπτώσεις ότι και το brtfs είναι ΟΚ.  
 Στο παράδειγμα ο δίσκος έχει σύστημα αρχείων Ext4, και τις παραμέτρους για τον SSD   
@@ -54,34 +54,34 @@ Add Partition
   
 Αυτές τις παραμέτρους μπορείτε να τις προσθέσετε στο _/etc/fstab_ αργότερα.  
   
-![](https://www.dropbox.com/s/xp5zsefpe6ltsam/uefidualboot_4.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_4.jpg)  
 Επεξεργασία fstab  
 **Το επόμενο βήμα είναι το πιο σημαντικό διότι χωρίς αυτό ΔΕΝ θα εκκινήσει ο υπολογιστής σας.**  
 Πατήστε δεξί κλικ στην κατάτμηση **Windows EFI** κι επιλέξτε _Edit_  
   
-![](https://www.dropbox.com/s/7dn3rhk8t8hfese/uefidualboot_5.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_5.jpg)  
 Επεξεργασία fstab  
 Επιλέξτε **Mount partition**  
 Επιλέξτε την κατάτμηση **/boot/efi**  
 Πατήστε **Finish**  
   
-![](https://www.dropbox.com/s/uawut4ffddj9ana/uefidualboot_6.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_6.jpg)  
 Επεξεργασία /boot/efi  
 Αφού ολοκληρώσετε με τις κατατμήσεις πατήστε _Accept_. Δείτε μια περίληψη με τις αλλαγές στις κατατμήσεις του παραδείγματος.  
   
-![](https://www.dropbox.com/s/72bcw40v0d73myq/uefidualboot_7.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_7.jpg)  
 Περίληψη αλλαγών κατατμήσεων  
 Αυτές οι αλλαγές θα γίνουν στις κατατμήσεις. Πατώντας Next θα εφαρμοστούν οι αλλαγές.  
   
-![](https://www.dropbox.com/s/z1trj734s3926vh/uefidualboot_8_.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_8_.jpg)  
 Περίληψη αλλαγών κατατμήσεων  
 Δεν χρησιμοποιούμε το _Secure Boot_. Απενεργοποιήστε το εδώ:  
   
-![](https://www.dropbox.com/s/gbydth8jxtdowbu/uefidualboot_9.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/uefidualboot_9.jpg)  
 Αλλάξτε το Secure Boot σε False  
 Όταν τελειώσει η εγκατάσταση, θα κάνετε επανεκκίνηση και ανοίξτε με Windows.  
   
-![](https://www.dropbox.com/s/c4ckmxoo38budc8/bootmenu.jpg?raw=1)  
+![](/images/opensuse/dual_boot_efi/bootmenu.jpg)  
 Boot Menu  
 Τα Windows θα προσπαθήσουν να εγκαταστήσουν το δικό τους bootloader οπότε δεν θα υπάρχει επιλογή να εκκινήσει ο υπολογιστής σας με openSUSE.  
   

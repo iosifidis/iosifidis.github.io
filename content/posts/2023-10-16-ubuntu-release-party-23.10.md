@@ -9,13 +9,13 @@ categories:
   - "Mantic Minotaur"
   - "Κρήτη"
   - "FOSSCOMM 2023"
-featured_image: "/images/blogger/wallpaper_minotaur_colour_3840x2160.jpg"
+featured_image: "/images/events/wallpaper_minotaur_colour_3840x2160.jpg"
 author: "Efstathios Iosifidis"
 ---
 
 Μετά την επιτυχία της πρώτης ημέρας του συνεδρίου [FOSSCOMM 2023](<https://2023.fosscomm.gr/?rel=iosifidis.gr>), ετοιμαστείτε για μια νύχτα γεμάτη λειτουργικά συστήματα ανοικτού κώδικα, κοινότητες και, φυσικά, γιορτές! Το Ubuntu Release Party 23.10 Mantic Minotaur είναι εδώ για να σας καλωσορίσει σε ένα ξεχωριστό γεγονός που θα πραγματοποιηθεί στο Ηράκλειο, την πρωτεύουσα της Κρήτης. Το πάρτι θα είναι μια ευκαιρία για τους χρήστες του Ubuntu να γιορτάσουν την κυκλοφορία της νέας έκδοσης και να γνωριστούν με άλλους χρήστες και μέλη της κοινότητας.  
   
-![Ubuntu 23.10 Mantic Minotaur](/images/blogger/wallpaper_minotaur_colour_3840x2160.jpg) Το πάρτι θα ξεκινήσει μετά το πέρας του συνεδρίου και θα περιλαμβάνει: 
+![Ubuntu 23.10 Mantic Minotaur](/images/events/wallpaper_minotaur_colour_3840x2160.jpg) Το πάρτι θα ξεκινήσει μετά το πέρας του συνεδρίου και θα περιλαμβάνει: 
 
   * Δωρεάν φαγητό και ποτό
   * Τούρτα

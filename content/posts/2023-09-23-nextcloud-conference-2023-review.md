@@ -10,11 +10,11 @@ categories:
   - "Nextcloud conference"
   - "nextcloud-en"
   - "en"
-featured_image: "/images/blogger/Nextcloud-Conference-2023.jpeg"
+featured_image: "/images/nextcloud/Nextcloud-Conference-2023.jpeg"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud Conference 2023](/images/blogger/Nextcloud-Conference-2023.jpeg) The Nextcloud Conference 2023 was held in Berlin from September 16-17, 2023. Αfter surviving the pandemic, this was my first conference after so long since the pandemic banned us from traveling. I was so happy to meet my friends again, Jos, Frank, Jan, Ivan, Christoph, Joas, Björn, Camila (and Pop-Corn), Arthur, Robin and they were all well. I also met new friends from the Nextcloud team, namely Brent, Mikaela, Fabrice, Marija, Sébastien. The conference brought together Nextcloud enthusiasts, contributors, developers, users, and industry experts from around the world to learn about the latest developments in Nextcloud and to discuss the future of open source self-hosted cloud computing.  
+![Nextcloud Conference 2023](/images/nextcloud/Nextcloud-Conference-2023.jpeg) The Nextcloud Conference 2023 was held in Berlin from September 16-17, 2023. Αfter surviving the pandemic, this was my first conference after so long since the pandemic banned us from traveling. I was so happy to meet my friends again, Jos, Frank, Jan, Ivan, Christoph, Joas, Björn, Camila (and Pop-Corn), Arthur, Robin and they were all well. I also met new friends from the Nextcloud team, namely Brent, Mikaela, Fabrice, Marija, Sébastien. The conference brought together Nextcloud enthusiasts, contributors, developers, users, and industry experts from around the world to learn about the latest developments in Nextcloud and to discuss the future of open source self-hosted cloud computing.  
   
 The theme of the conference was "Trust, Transparency, and Togetherness". This theme reflects Nextcloud's commitment to providing users with a secure and reliable self-hosted cloud platform, as well as its commitment to building a strong and inclusive community.  
   
@@ -26,7 +26,7 @@ The conference kicked off with a keynote presentation from the Nextcloud team an
   * Improved performance and scalability.
 
 ![Nextcloud Conference 2023](https://nextcloud.com/wp-content/uploads/2023/09/IMG_20230916_111736-scaled.jpg)   
-**Max Schrems** ' keynote address at the Nextcloud Conference 2023 was one of the most anticipated events of the conference. Schrems is a privacy activist and lawyer who is best known for his successful lawsuits against the Safe Harbor agreement and the EU-US Privacy Shield. In his keynote address, Schrems discussed the newly adopted Transatlantic Data Privacy Framework (TDPF). The TDPF is a new agreement between the United States and the European Union that is designed to facilitate the transfer of personal data between the two regions. Schrems was critical of the TDPF, arguing that it does not provide adequate protections for European citizens' data. He also warned that the TDPF is likely to be challenged in court, just like the Safe Harbor agreement and the EU-US Privacy Shield were. ![Nextcloud Conference 2023](/images/blogger/Max-Schrems-stamp.jpg) Schrems' keynote address was a powerful reminder of the importance of data privacy and the challenges that remain in protecting European citizens' data. It also served as a reminder of the importance of Nextcloud's work in providing a secure and private collaboration platform for its users. In addition to his discussion of the TDPF, Schrems also talked about the importance of local hosting for data privacy. He argued that local hosting gives users more control over their data and makes it more difficult for governments and corporations to access their data.  
+**Max Schrems** ' keynote address at the Nextcloud Conference 2023 was one of the most anticipated events of the conference. Schrems is a privacy activist and lawyer who is best known for his successful lawsuits against the Safe Harbor agreement and the EU-US Privacy Shield. In his keynote address, Schrems discussed the newly adopted Transatlantic Data Privacy Framework (TDPF). The TDPF is a new agreement between the United States and the European Union that is designed to facilitate the transfer of personal data between the two regions. Schrems was critical of the TDPF, arguing that it does not provide adequate protections for European citizens' data. He also warned that the TDPF is likely to be challenged in court, just like the Safe Harbor agreement and the EU-US Privacy Shield were. ![Nextcloud Conference 2023](/images/nextcloud/Max-Schrems-stamp.jpg) Schrems' keynote address was a powerful reminder of the importance of data privacy and the challenges that remain in protecting European citizens' data. It also served as a reminder of the importance of Nextcloud's work in providing a secure and private collaboration platform for its users. In addition to his discussion of the TDPF, Schrems also talked about the importance of local hosting for data privacy. He argued that local hosting gives users more control over their data and makes it more difficult for governments and corporations to access their data.  
   
 Schrems' keynote address was a valuable contribution to the Nextcloud Conference 2023. It provided attendees with a unique perspective on the state of data privacy in the world today and the challenges that remain. It also served as a reminder of the importance of Nextcloud's work in providing a secure and private collaboration platform for its users.  
   
@@ -45,7 +45,7 @@ Of course, you might be wondering if the conference only had keynote speeches. T
   * Nextcloud use cases
   * Nextcloud community
 
-![Nextcloud Conference 2023](/images/blogger/Nextcloud-2023-stage.jpg)
+![Nextcloud Conference 2023](/images/nextcloud/Nextcloud-2023-stage.jpg)
 
 ### Conclusion
 

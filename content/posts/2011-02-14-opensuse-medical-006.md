@@ -6,11 +6,11 @@ slug: "opensuse-medical-006"
 categories:
   - "opensuse-gr"
   - "medical"
-featured_image: "/images/blogger/Opensuse_medical_logo11.png"
+featured_image: "/images/gnu-health/Opensuse_medical_logo11.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/Opensuse_medical_logo11.png)  
+![](/images/gnu-health/Opensuse_medical_logo11.png)  
   
 Εδώ και αρκετό καιρό, η Ιατρική ομάδα είχε αποσυρθεί στην εντατική, όχι για να κάνει κάποια εγχείρηση αλλά για να ολοκληρώσει την Ιατρική διανομή. Και η εγχείριση πέτυχε. Με χαρά σας παρουσιάζουμε την Ιατρική έκδοση 0.0.6 με νέα πακέτα.  
 

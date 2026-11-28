@@ -17,11 +17,11 @@ categories:
   - "opensuse-gr"
   - "Linux Mint"
   - "prtscr"
-featured_image: "/images/blogger/camera.png"
+featured_image: "/images/opensuse/camera.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Camera](/images/blogger/camera.png)
+![Camera](/images/opensuse/camera.png)
 
 # ΠΡΟΒΛΗΜΑ
 

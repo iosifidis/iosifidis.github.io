@@ -17,13 +17,13 @@ author: "Efstathios Iosifidis"
 ![](https://www.dropbox.com/s/31608hwtdwselje/opensuse.png?raw=1)  
 Το [Budgie](<https://budgie-desktop.org/home>) είναι ένα από τα εξωτικά γραφικά περιβάλλοντα. Πρωτοξεκίνησε το 2013 και υιοθετήθηκε από λίγες διανομές. Έχει καταπληκτική ομοιότητα με το MAC OSX.  
   
-![](https://www.dropbox.com/s/fualovne3xelk7u/osb3.png?raw=1)  
+![](/images/opensuse/budgie/osb3.png)  
 Έχει σχεδιαστεί για τον σύγχρονο χρήστη και εστιάζει στην απλότητα και την κομψότητα. Η απλότητα και η ομορφιά του το καθιστούν εκλυστικό στον μέσο χρήστη και είναι μια καλή εναλλακτική για την χρήση του ως γραφικό περιβάλλον.  
   
-![](https://www.dropbox.com/s/m01oko5c3ktcsno/osb1.png?raw=1)  
+![](/images/opensuse/budgie/osb1.png)  
 Το Budgie έχει επιλεχτεί από το Solus. Το Solus παρέχει επίσημη υποστήριξη για το openSUSE μέσω του OBS.  
   
-![](https://www.dropbox.com/s/79pqa00akvo4b00/osb2.png?raw=1)  
+![](/images/opensuse/budgie/osb2.png)  
 Η εγκατάσταση στο openSUSE Tumbleweed είναι απλή. Μπορείτε να το εγκαταστήσετε πάνω από το GNOME και να το έχετε ως εναλλακτικό γραφικό περιβάλλον είτε να κάνετε εγκατάσταση minimal γραφικού περιβάλλοντος και στη συνέχεια να το ενεργοποιήσετε ως κύριο γραφικό περιβάλλον. Η εγκατάσταση γίνεται με την εντολή:  
   
 zypper install budgie-desktop  

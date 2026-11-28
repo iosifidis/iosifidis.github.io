@@ -10,11 +10,11 @@ categories:
   - "opensuse-gr"
   - "nautilus"
   - "Gnome"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/logos/yandex.png"
+featured_image: "/images/nextcloud/logos/yandex.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![](https://dl.dropboxusercontent.com/u/20413076/logos/yandex.png)](<https://disk.yandex.com/invite/?hash=8CKSUBTG>)  
+[![](/images/nextcloud/logos/yandex.png)](<https://disk.yandex.com/invite/?hash=8CKSUBTG>)  
   
 Έχουμε δει πως να εγκαταστήσουμε και να χρησιμοποιήσουμε το [Yandex.Disk](<https://disk.yandex.com/invite/?hash=8CKSUBTG>) στην [διανομή Arch Linux](</2013/10/10gb-yandexdisk-arch-linux.html>). Εδώ θα δούμε πως μπορείτε να χρησιμοποιήσετε τον χώρο που σας δίνεται και σε άλλες διανομές.  
   

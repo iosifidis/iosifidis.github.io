@@ -9,7 +9,7 @@ categories:
   - "openSUSE"
   - "KDE"
   - "tumbleweed"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/1.png"
+featured_image: "/images/opensuse/tumbleweed/plasma5/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,24 +21,24 @@ author: "Efstathios Iosifidis"
   
 2\. Στην συνέχεια ανοίξτε το YaST στην εγκατάσταση προγραμμάτων και αναζητείστε το **plasma5-session**.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/1.png)
+![](/images/opensuse/tumbleweed/plasma5/1.png)
 
 <!--more-->
 
   
 3\. Όταν πατήσετε αποδοχή, θα σας ερωτήσει αν θέλετε να απεγκαταστήσετε το KDE 4. Επιλέξτε να απεγκατασταθεί.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/2.png)  
+![](/images/opensuse/tumbleweed/plasma5/2.png)  
 4\. Θα δείτε μια ενημέρωση τι πακέτα θα αλλάξουν.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/3.png)  
+![](/images/opensuse/tumbleweed/plasma5/3.png)  
 5\. Και εδώ χρειάζεται λίγο αναμονή.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/4.png)  
+![](/images/opensuse/tumbleweed/plasma5/4.png)  
 6\. Όταν τελειώσει, πατήστε Finish και κάντε μια επανεκκίνηση.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/5.png)  
+![](/images/opensuse/tumbleweed/plasma5/5.png)  
 Όταν θα μπει, εάν έχετε ενεργοποιημένη την επιλογεί να μπαίνει αυτόματα στον λογαριασμό σας, θα μπεί σε ICEWM. Οπότε θα χρειαστεί να εξέλθετε (Logout) και όταν εισέλθετε να επιλέξετε το KDE Plasma 5.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/plasma5/6.png)  
+![](/images/opensuse/tumbleweed/plasma5/6.png)  
 Εντυπωσιάστηκα διότι το είχα εγκαταστήσει σε Virtual Box, άνοιξα το Firefox και η μνήμη ήταν στα 510ΜΒ. Εντάξει, το Firefox δεν έπαιζε Youtube ή παρόμοιες τεχνολογίες. Έστω και έτσι, είχε καλή ανταπόκριση στο άνοιγμα των προγραμμάτων κλπ. Πολύ καλή δουλειά. Μπράβο.

@@ -6,11 +6,11 @@ slug: "nextcloud-AI-assistant"
 categories:
   - "nextcloud"
   - "Nextcloud AI Assistant"
-featured_image: "/images/blogger/Nextcloud-ethical-AI.png"
+featured_image: "/images/nextcloud/Nextcloud-ethical-AI.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud AI Assistant](/images/blogger/Nextcloud-ethical-AI.png) Η τεχνητή νοημοσύνη (AI) έχει γίνει τόσο χρήσιμη και προσβάσιμη που είναι αδύνατο να την αγνοήσει κανείς. Ωστόσο, πολλοί χρήστες αναγκάζονται να θυσιάσουν την ιδιωτικότητά τους για να απολαύσουν τα οφέλη της. Στην εποχή μας, η προστασία των δεδομένων είναι πιο σημαντική από ποτέ, και γι' αυτό το λόγο υπάρχει μια νέα λύση που σέβεται την ιδιωτικότητά σας.   
+![Nextcloud AI Assistant](/images/nextcloud/Nextcloud-ethical-AI.png) Η τεχνητή νοημοσύνη (AI) έχει γίνει τόσο χρήσιμη και προσβάσιμη που είναι αδύνατο να την αγνοήσει κανείς. Ωστόσο, πολλοί χρήστες αναγκάζονται να θυσιάσουν την ιδιωτικότητά τους για να απολαύσουν τα οφέλη της. Στην εποχή μας, η προστασία των δεδομένων είναι πιο σημαντική από ποτέ, και γι' αυτό το λόγο υπάρχει μια νέα λύση που σέβεται την ιδιωτικότητά σας.   
   
 
 ## Η καινοτομία του Nextcloud AI Assistant

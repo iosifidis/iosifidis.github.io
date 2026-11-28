@@ -9,11 +9,11 @@ categories:
   - "pi-hole"
   - "ODROID"
   - "pihole"
-featured_image: "https://www.dropbox.com/s/x4utohv8087uzr2/odroid.jpg?raw=1"
+featured_image: "/images/opensuse/odroid/odroid.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/x4utohv8087uzr2/odroid.jpg?raw=1)  
+![](/images/opensuse/odroid/odroid.jpg)  
 Η πρώτη κίνηση που κάνει κάποιος μετά που θα εγκαταστήσει το λειτουργικό σύστημα ή κάποιον νέο browser, αυτό που κάνει είναι να ψάξει ένα πρόσθετο που να του κόβει τις διαφημήσεις και τα αναδυόμενα παράθυρα. Κάποια από τα πιο γνωστά προγράμματα είναι το ublock origin, το ublock addblocker plus, το add block plus.  
   
 Η πιο αποδοτική λύση είναι να γίνεται αυτό σε επίπεδο DNS. Να μπορείτε να συνδέετε τις συσκευές σας στο router σας, χωρίς να έχετε εγκατεστημένο κάποιο πρόσθετο. Άλλωσε η χρήση υπηρεσίας που να κόβει τις διαφημήσεις στο κινητό είναι άγνωστη για πολλούς.  

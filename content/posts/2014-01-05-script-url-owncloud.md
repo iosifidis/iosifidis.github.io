@@ -21,10 +21,10 @@ author: "Efstathios Iosifidis"
 
 <!--more-->
 
-![ownCloud Share Link Creator – Context Menu](https://dl.dropboxusercontent.com/u/20413076/owncloud/thunar/context_menu.png)  
+![ownCloud Share Link Creator – Context Menu](/images/nextcloud/owncloud/thunar/context_menu.png)  
   
 Εάν ρυθμίσετε μια "προσαρμοσμένη ενέργεια" στο Thunar, βεβαιωθείτε ότι θα περάσετε τις διαδρομές από όλα τα επιλεγμένα αρχεία στο πρόγραμμα με την χρήση της παραμέτρου “%F”. Το πρόγραμμα δέχεται τις απόλυτες διαδρομές των αρχείων. Στην καρτέλα “Appearance and Conditions” ενεργοποιήστε όλους τους τύπους αρχείων και καταλόγων. Μόλις ρυθμίσετε την προσαρμοσμένη ενέργεια, μπορείτε να εκτελέσετε το πρόγραμμα με δεξί πλήκτρο, από το μενού που εμφανίζεται (παραπάνω εικόνα). Το πρόγραμμα δουλεύει για όλους τους τύπους των αρχείων αλλά και των καταλόγων. Μόλις το script εκτελεστεί, θα ανεβάσει τα αρχεία/καταλόγους στο ownCloud και στη συνέχεια θα δημιουργήσει το URL που θα διαμοιράσετε τα αρχεία/καταλόγους. Αυτός ο σύνδεσμος θα αντιγραφεί στο πρόχειρο και θα εμφανιστεί και διάλογος που θα σας ενημερώνει για το URL.  
   
-![ownCloud Share Link Creator – File Upload](https://dl.dropboxusercontent.com/u/20413076/owncloud/thunar/upload.png)  
+![ownCloud Share Link Creator – File Upload](/images/nextcloud/owncloud/thunar/upload.png)  
   
 Για περισσότερες πληροφορίες και απορίες, δείτε στο άρθρο [The ownCloud Public Link Creator](<http://blog.schiessle.org/2013/12/30/the-owncloud-public-link-creator/>).

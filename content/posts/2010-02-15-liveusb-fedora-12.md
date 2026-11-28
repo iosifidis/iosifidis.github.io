@@ -6,7 +6,7 @@ slug: "liveusb-fedora-12"
 categories:
   - "liveusb"
   - "creator"
-featured_image: "/images/000webhost/fedora/liveusb/1.jpg"
+featured_image: "/images/fedora/liveusb/1.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -22,13 +22,13 @@ author: "Efstathios Iosifidis"
   
 2\. Όταν ανοίξει, αναζητήστε το πρόγραμμα liveusb creator.  
   
-![](/images/000webhost/fedora/liveusb/1.jpg)  
+![](/images/fedora/liveusb/1.jpg)  
   
 Τικάρετε και πατήστε εφαρμογή.  
   
 2\. Αφού ψάξει τον κεντρικό server θα σας επιστρέψει το μήνυμα ότι θα προσθέσει τις εξαρτήσεις.  
   
-![](/images/000webhost/fedora/liveusb/2.jpg)  
+![](/images/fedora/liveusb/2.jpg)  
   
 Πατήστε εγκατάσταση.  
   
@@ -36,11 +36,11 @@ author: "Efstathios Iosifidis"
   
 4\. Όταν τελειώσει η εγκατάσταση θα σας πει που το έχει εγκαταστήσει και αν θέλετε να το ανοίξετε.  
   
-![](/images/000webhost/fedora/liveusb/3.jpg)  
+![](/images/fedora/liveusb/3.jpg)  
   
 5\. Αν πατήσετε το εκτέλεση, θα σας ανοίξει το πρόγραμμα.  
   
-![](/images/000webhost/fedora/liveusb/4.jpg)  
+![](/images/fedora/liveusb/4.jpg)  
   
 Αυτό που βλέπετε έχει τις εξής λειτουργίες:  
 Browse: Ψάχνετε το ISO αρχείο που έχετε κατεβασμένο τοπικά στον υπολογιστή σας.  
@@ -52,27 +52,27 @@ Persistent storage: Εδώ μπορείτε να ορίσετε πόσο χώρ�
   
 1\. Αφού τοποθετήσετε το USB στον υπολογιστή, θα το αναγνωρίσει αυτόματα (/dev/sdb1).  
   
-![](/images/000webhost/fedora/liveusb/5.jpg)  
+![](/images/fedora/liveusb/5.jpg)  
   
 2\. Επιλέξτε με το Browse που έχετε το ISO αρχείο. Αν δεν υπάρχει, τότε επιλέξτε την έκδοση που θέλετε από το Download Fedora και περιμένετε μέχρι να κατέβει.  
   
-![](/images/000webhost/fedora/liveusb/6.jpg)  
+![](/images/fedora/liveusb/6.jpg)  
   
 Πατήστε το Create Live USB  
   
 3\. Θα κάνει ένα έλεγχο αν το αρχείο δεν είναι κατεστραμμένο.  
   
-![](/images/000webhost/fedora/liveusb/6_1.jpg)  
+![](/images/fedora/liveusb/6_1.jpg)  
   
 4\. Και ξεκινάει να δημιουργεί το liveUSB.  
   
-![](/images/000webhost/fedora/liveusb/8.jpg)  
-![](/images/000webhost/fedora/liveusb/9.jpg)  
-![](/images/000webhost/fedora/liveusb/10.jpg)  
+![](/images/fedora/liveusb/8.jpg)  
+![](/images/fedora/liveusb/9.jpg)  
+![](/images/fedora/liveusb/10.jpg)  
   
 5\. Είστε έτοιμοι να χρησιμοποιήσετε το liveusb.  
   
-![](/images/000webhost/fedora/liveusb/11.jpg)  
+![](/images/fedora/liveusb/11.jpg)  
   
 ΣΗΜΕΙΩΣΗ: Υπάρχει και αντίστοιχο αρχείο εγκατάστασης για δημιουργία LiveUSB στα windows. [Κατεβάστε](<https://fedorahosted.org/releases/l/i/liveusb-creator/liveusb-creator-3.9.1-setup.exe>) το και εγκαταστήστε το. Δουλεύει με ακριβώς τον ίδιο τρόπο.  
   

@@ -14,7 +14,7 @@ featured_image: "https://connect.opensuse.org/pg/groupicon/42079/large/135360228
 author: "Efstathios Iosifidis"
 ---
 
-[![](https://connect.opensuse.org/pg/groupicon/42079/large/1353602288.jpg)](<https://en.opensuse.org/Portal:Enlightenment>) [![](https://www.dropbox.com/s/xgj7ywmg3nfpdsw/rpi.png?raw=1)](<http://www.raspberrypi.org/>)   
+[![](https://connect.opensuse.org/pg/groupicon/42079/large/1353602288.jpg)](<https://en.opensuse.org/Portal:Enlightenment>) [![](/images/raspberry-pi/raspberry/rpi.png)](<http://www.raspberrypi.org/>)   
   
 Lately, I was translating the great tutorial by Nelson Marques, about [XBMC kiosk](<https://en.opensuse.org/SDB:Tutorial_XBMC>). I was trying to install E17 on openSUSE version of Raspberry Pi that Bernhard maintains. Everytime I was failing. I didn't know why though. This time I followed couple of steps from Nelson's tutorial and voila...  
   
@@ -111,4 +111,4 @@ and add the line:
 exec /usr/bin/ck-launch-session /usr/bin/enlightenment_start   
   
 Now everytime you use **startx** , it'll open the following environment:  
-![openSUSE's Enlightenment \(E17\) on Raspberry Pi](https://www.dropbox.com/s/jnto9c60e9jjmow/opensuse-pi.jpg?raw=1)
+![openSUSE's Enlightenment \(E17\) on Raspberry Pi](/images/opensuse/e17/opensuse-pi.jpg)

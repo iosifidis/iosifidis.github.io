@@ -11,11 +11,11 @@ categories:
   - "raspbian"
   - "raspberry pi"
   - "ReadyMedia"
-featured_image: "/images/blogger/raspberry-pi-logo.png"
+featured_image: "/images/raspberry-pi/raspberry-pi-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![Raspberry Pi ligo](/images/blogger/raspberry-pi-logo.png)](<https://www.raspberrypi.org/>)
+[![Raspberry Pi ligo](/images/raspberry-pi/raspberry-pi-logo.png)](<https://www.raspberrypi.org/>)
 
 # Τι είναι και γιατί χρειαζόμαστε το MiniDLNA
 

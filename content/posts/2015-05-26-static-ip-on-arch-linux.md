@@ -9,11 +9,11 @@ categories:
   - "στατική IP"
   - "arch linux"
   - "ARM"
-featured_image: "/images/blogger/arch-8bit.jpg"
+featured_image: "/images/arch/arch-8bit.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Arch Linux](/images/blogger/arch-8bit.jpg)   
+![Arch Linux](/images/arch/arch-8bit.jpg)   
 I was searching how to set static IP on Arch Linux Raspberry Pi.  
 Here is what I did.  
   

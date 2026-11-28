@@ -7,11 +7,11 @@ categories:
   - "γραμματοσειρά"
   - "fonts"
   - "onlyoffice"
-featured_image: "/images/blogger/onlyoffice-logo.png"
+featured_image: "/images/onlyoffice/onlyoffice-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![ONLYOFFICE](/images/blogger/onlyoffice-logo.png)  
+![ONLYOFFICE](/images/onlyoffice/onlyoffice-logo.png)  
 ---  
   
   

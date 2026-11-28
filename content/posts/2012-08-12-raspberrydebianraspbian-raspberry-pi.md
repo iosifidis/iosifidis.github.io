@@ -45,7 +45,7 @@ author: "Efstathios Iosifidis"
 2\. Στην αρχή θα χρειαστεί να κάνετε ρυθμίσεις. Αυτές οι ρυθμίσεις μπορούν να γίνουν και αργότερα. Για να μπείτε στο γραφικό περιβάλλον, δώστε την εντολή **startx**.  
   
 Επειδή το δοκίμασα στην παλιά μου τηλεόραση, σας δίνω μια εικόνα:  
-![](http://dl.dropbox.com/u/20413076/raspberry/raspbian.jpg)   
+![](/images/raspberry-pi/raspberry/raspbian.jpg)   
 Δείτε και ένα βίντεο: 
 
 <iframe width="560" height="315" src="http://www.youtube.com/embed/h_qhFL_bzPs" frameborder="0" allowfullscreen></iframe>

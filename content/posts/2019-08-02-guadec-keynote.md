@@ -18,11 +18,11 @@ categories:
   - "opensuse-gr"
   - "προληπτική ιατρική"
   - "Gnome"
-featured_image: "/images/blogger/guadec.jpg"
+featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![GUADEC 2019, Thessaloniki](/images/blogger/guadec.jpg)](<https://2019.guadec.org/>)  
+[![GUADEC 2019, Thessaloniki](/images/events/guadec.jpg)](<https://2019.guadec.org/>)  
 Αφού αποφασίσατε να [έρθετε στο συνέδριο GUADEC](</2019/07/guadec-registration.html>), η επόμενη κίνηση είναι να ψάξετε στο πρόγραμμα για ποια ομιλία θέλετε να παρακολουθήσετε. Είπαμε, μην είστε ανυπόμονοι. Θα ανακοινωθεί στην ιστοσελίδα <https://2019.guadec.org/>. Μάλιστα θα ανακοινωθεί και η εφαρμογή που θα μπορείτε να βλέπετε το πρόγραμμα πιο εύκολα.  
   
 Η συνηθισμένη δομή όλων των συνεδρίων είναι:  

@@ -12,11 +12,11 @@ categories:
   - "fedora"
   - "opensuse-gr"
   - "εγκατάσταση"
-featured_image: "/images/blogger/gitkraken-logo-dark-sq.png"
+featured_image: "/images/opensuse/gitkraken-logo-dark-sq.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GitKraken](/images/blogger/gitkraken-logo-dark-sq.png)
+![GitKraken](/images/opensuse/gitkraken-logo-dark-sq.png)
 
 ## ΠΡΟΒΛΗΜΑ
 

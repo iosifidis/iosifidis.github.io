@@ -12,7 +12,7 @@ categories:
   - "tutorial"
   - "Gnome"
   - "community"
-featured_image: "/images/blogger/P1020207.JPG"
+featured_image: "/images/nextcloud/P1020207.JPG"
 author: "Efstathios Iosifidis"
 ---
 
@@ -49,7 +49,7 @@ If your project is small and you don't have enough money to support it, try to h
 Other promo materials are stickers, posters, T-Shirts, buttons, cubes, caps, plush toys etc.  
 Here comes the confusion. In my country (Greece), people think the swag is free. On the other hand, they ask us "how the community/project earn money?". Well, personally, I think someone who wants something should "donate" to the project. Unfortunately, some countries have strict financial rules and it's hard to "sell" something unless you give a receipt. Well, I won't analyze this now since it's out of the scope of this post.  
   
-![](/images/blogger/P1020207.JPG)![](https://lh6.googleusercontent.com/-IzrSREgSEjw/TtumChUGXBI/AAAAAAAADTc/vIp7dkyaXLc/w958-h719-no/SAM_1932.JPG)  
+![](/images/nextcloud/P1020207.JPG)![](https://lh6.googleusercontent.com/-IzrSREgSEjw/TtumChUGXBI/AAAAAAAADTc/vIp7dkyaXLc/w958-h719-no/SAM_1932.JPG)  
   
 **5\. We're at the conference**  
 Tips to remember:  

@@ -8,11 +8,11 @@ categories:
   - "Mail clients"
   - "iCloud"
   - "mail.com"
-featured_image: "https://www.dropbox.com/s/h3kw2cfjal0q1d8/icloud.png?raw=1"
+featured_image: "/images/misc/Android/icloud.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/h3kw2cfjal0q1d8/icloud.png?raw=1)  
+![](/images/misc/Android/icloud.png)  
   
 Oι χρήστες κινητού iPhone και υπολογιστή Mac OSX έχουν την δυνατότητα να χρησιμοποιησουν το **@icloud**.  
 Η ερωτηση είναι εάν μπορείτε να χρησιμοποιήσετε το mail σας από το Android κινητό σας; Γίνεται άνετα.  

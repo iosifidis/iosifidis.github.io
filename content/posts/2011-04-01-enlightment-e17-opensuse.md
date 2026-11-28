@@ -40,7 +40,7 @@ http://download.opensuse.org/repositories/X11:/Enlightenment:/Factory/openSUSE_1
 ΒΗΜΑ 2  
 Ανοίξτε την προσθαφαίρεση λογισμικού. Θα εγκαταστήσετε το e17 όπως βλέπετε στην φωτογραφία.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/e17/e17.jpg)   
+![](/images/opensuse/e17/e17.jpg)   
   
 Πατήστε Εφαρμογή.  
   
@@ -52,6 +52,6 @@ BHMA 4
   
 Θέλει λίγο εξάσκηση στη χρήση.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/e17/e17-desktop.jpg)  
+![](/images/opensuse/e17/e17-desktop.jpg)  
   
 Δείτε το [Portal](<https://en.opensuse.org/Portal:Enlightenment>) για περισσότερες πληροφορίες.

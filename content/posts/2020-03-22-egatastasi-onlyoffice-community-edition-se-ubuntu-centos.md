@@ -9,11 +9,11 @@ categories:
   - "office"
   - "community edition"
   - "onlyoffice"
-featured_image: "/images/blogger/onlyoffice-logo.png"
+featured_image: "/images/onlyoffice/onlyoffice-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![ONLYOFFICE](/images/blogger/onlyoffice-logo.png)](</categories/onlyoffice/>)  
+[![ONLYOFFICE](/images/onlyoffice/onlyoffice-logo.png)](</categories/onlyoffice/>)  
 Κάθε χρόνο, όλοι οι χρήστες πρέπει να δημιουργούν, να συνθέτουν, να συνεργάζονται ή να μοιράζονται έγγραφα κειμένου, υπολογιστικά φύλλα και παρουσιάσεις. Για αυτό έχουμε τις σουίτες γραφείων.  
   
 Στο Linux έχουμε μια μεγάλη ποικιλία εφαρμογών αυτού του τύπου (μερικές φορές προ-εγκατεστημένες) και ανάλογα με τα γούστα και τις ανάγκες μας, μπορούμε να επιλέξουμε μεταξύ της μιας ή της άλλης λύσης. Όπως αναφέρει ο τίτλος αυτού του άρθρου, θα δούμε το [ONLYOFFICE](<https://www.onlyoffice.com/>).  
@@ -24,7 +24,7 @@ author: "Efstathios Iosifidis"
   
 Στο σημερινό άρθρο θα δούμε πώς να εγκαταστήσουμε το ONLYOFFICE στο Ubuntu/CentOS.  
   
-![ONLYOFFICE Παρουσιάσεις](/images/blogger/onlyoffice-presentation.png)  
+![ONLYOFFICE Παρουσιάσεις](/images/onlyoffice/onlyoffice-presentation.png)  
 
 ## **Εγκατάσταση ONLYOFFICE Community Edition στο Ubuntu/CentOS**
 

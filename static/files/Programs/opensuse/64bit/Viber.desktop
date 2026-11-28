@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Viber
+Exec=~/bin/Viber/Viber
+Icon=~/bin/Viber/Viber_icon.png
+Type=Application
+Categories=GTK;GNOME;Internet;

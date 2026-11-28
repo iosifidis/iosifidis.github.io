@@ -33,26 +33,26 @@ author: "Efstathios Iosifidis"
   
 1\. Θα σας ζητηθεί η γλώσσα:  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/1.png)  
+![](/images/pclinuxos/libreoffice/1.png)  
   
 Επιλέξτε Ελληνικά και πιέστε Εντάξει.  
   
 2\. Περιμένετε μέχρι να κατεβάσει τα αρχεία.  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/2.png)  
+![](/images/pclinuxos/libreoffice/2.png)  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/3.png)  
+![](/images/pclinuxos/libreoffice/3.png)  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/4.png)  
+![](/images/pclinuxos/libreoffice/4.png)  
   
 3\. Ολοκληρώθηκε η εγκατάσταση και σας ζητάει αν θέλετε να διαγράψετε τα δεδομένα που κατεβάσατε.  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/5.png)  
+![](/images/pclinuxos/libreoffice/5.png)  
   
 4\. Τώρα μπορείτε να ανοίξτετε το Libre Office.  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/6.png)  
+![](/images/pclinuxos/libreoffice/6.png)  
   
-![](http://dl.dropbox.com/u/20413076/pclos/libreoffice/7.png)  
+![](/images/pclinuxos/libreoffice/7.png)  
   
 Μπορείτε να το χρησιμοποιήσετε.

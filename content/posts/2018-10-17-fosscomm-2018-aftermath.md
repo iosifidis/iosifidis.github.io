@@ -12,11 +12,11 @@ categories:
   - "fosscomm"
   - "opensuse-en"
   - "Gnome"
-featured_image: "/images/blogger/fscm2018-logo.gif"
+featured_image: "/images/nextcloud/fscm2018-logo.gif"
 author: "Efstathios Iosifidis"
 ---
 
-![FOSSCOMM 2018](/images/blogger/fscm2018-logo.gif)  
+![FOSSCOMM 2018](/images/nextcloud/fscm2018-logo.gif)  
 [FOSSCOMM (Free and Open Source Software Communities Meeting)](<https://fosscomm2018.gr/index.php/front-page-en/>) is the pan-Hellenic conference of free and open source software communities. It is addressed at programmers, students and anyone else interested in the open source movement, despite their background. This year hosted by our friends at Heraklion, Crete.  
   
 Personally, I've been to many conferences during the year and I wanted to present the projects I'm rooting for.  
@@ -47,19 +47,19 @@ I had a booth with promo materials from all 3 projects and some I got from my tr
   
 Here are some pictures...  
   
-![FOSSCOMM day 1, openSUSE-GNOME-GNUHealth booth](/images/blogger/FOSSCOMM-day-1.jpg)FOSSCOMM Day 1 at the booth  
+![FOSSCOMM day 1, openSUSE-GNOME-GNUHealth booth](/images/events/FOSSCOMM-day-1.jpg)FOSSCOMM Day 1 at the booth  
   
-![FOSSCOMM GNOME presentation](/images/blogger/FOSSCOMM-GNOME.jpg)FOSSCOMM minutes before my GNOME presentation.  
+![FOSSCOMM GNOME presentation](/images/events/FOSSCOMM-GNOME.jpg)FOSSCOMM minutes before my GNOME presentation.  
   
-![FOSSCOMM GNUHealth presentation](/images/blogger/FOSSCOMM-GNUHealth.jpg)GNUHealth presentation  
+![FOSSCOMM GNUHealth presentation](/images/gnu-health/FOSSCOMM-GNUHealth.jpg)GNUHealth presentation  
   
-![FOSSCOMM day 2, openSUSE-GNOME-GNUHealth booth](/images/blogger/FOSSCOMM-day-2.jpg)FOSSCOMM Day 2 at the booth  
+![FOSSCOMM day 2, openSUSE-GNOME-GNUHealth booth](/images/events/FOSSCOMM-day-2.jpg)FOSSCOMM Day 2 at the booth  
   
-![FOSSCOMM, openSUSE-GNOME-GNUHealth booth with promo materials](/images/blogger/FOSSCOMM-booth.jpg)FOSSCOMM booth, promo materials  
+![FOSSCOMM, openSUSE-GNOME-GNUHealth booth with promo materials](/images/events/FOSSCOMM-booth.jpg)FOSSCOMM booth, promo materials  
   
   
 When they will upload our talks, I will add them here.  
   
 I would like to thank [GNOME Foundation](<https://www.gnome.org/foundation/>) for sponsoring my trip to Heraklion.  
   
-[![Sponsored by GNOME Foundation](/images/blogger/sponsored-by-foundation-round.png)](<https://www.gnome.org/foundation/>)
+[![Sponsored by GNOME Foundation](/images/nextcloud/sponsored-by-foundation-round.png)](<https://www.gnome.org/foundation/>)

@@ -8,11 +8,11 @@ categories:
   - "onmydisk"
   - "nextcloud-en"
   - "en"
-featured_image: "/images/blogger/on-my-disk.jpg"
+featured_image: "/images/nextcloud/on-my-disk.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![onmydisk connector](/images/blogger/on-my-disk.jpg)](<https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvc8x7EfBh1fuoSagXdEDjyPlfvrMyldheGO5m27nTBSulG_PjH1g8n0Oyp_UPpsdg461ptp2t2tK2cBWrIMZd434oY85LQk8Z9nfLiWHJJJqHeWn0zTWQLcyVrmmsgU2Ee8fLHiR-OQHK/>)  
+[![onmydisk connector](/images/nextcloud/on-my-disk.jpg)](<https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvc8x7EfBh1fuoSagXdEDjyPlfvrMyldheGO5m27nTBSulG_PjH1g8n0Oyp_UPpsdg461ptp2t2tK2cBWrIMZd434oY85LQk8Z9nfLiWHJJJqHeWn0zTWQLcyVrmmsgU2Ee8fLHiR-OQHK/>)  
 **What is on my disk?**  
 The modern problem of our society is the data and safety of the data. What it means? The best solution to backup-store data is obviously the cloud. It means that you can access your data from all around the world, no matter the device you will use (your laptop or any other pc, your mobile phone etc). It is also the best solution just in case your local hard drive dies and you will cry a river for your lost data (or the money you have to spend to recover your hard disk).   
 But here comes another question. Where is the data stored? Who has also access to them? You can choose a [trusted provider](<https://nextcloud.com/providers/>) or you can choose to [onmydisk](<https://onmydisk.com/>) solution.  

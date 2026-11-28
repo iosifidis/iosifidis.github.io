@@ -46,12 +46,12 @@ sudo zypper in zypper-upgraderepo-plugin
   
 zypper upgraderepo --check-current  
   
-![zypper --check-current](https://www.dropbox.com/s/54rhiyeih9thpel/check_current.png?raw=1)  
+![zypper --check-current](/images/opensuse/zypper-upgraderepo-plugin/check_current.png)  
 Για να μάθετε αν όλα τα διαθέσιμα αποθετήρια είναι έτοιμα για αναβάθμιση ή όχι, χρησιμοποιείστε την εντολή:  
   
 zypper upgraderepo --check-next  
   
-![zypper --check-next](https://www.dropbox.com/s/bkw26v8u5ixr6dd/check_next.png?raw=1)  
+![zypper --check-next](/images/opensuse/zypper-upgraderepo-plugin/check_next.png)  
 Όπως μπορείτε να δείτε από το παραπάνω παράδειγμα, όλα τα ενεργοποιημένα αποθετήρια είναι έτοιμα να αναβαθμιστούν εκτός από το OSS repo που έχει μια ελαφρώς διαφορετική διεύθυνση URL.  
   
 **# Η URL που χρησιμοποιείται στην έκδοση openSUSE Leap 42.3**  
@@ -64,7 +64,7 @@ _http://download.opensuse.org/distribution/leap/15.0/repo/oss/_
   
 zypper upgraderepo --check-next --override-url 8,http://download.opensuse.org/distribution/leap/15.0/repo/oss/  
   
-![zypper --check-current](https://www.dropbox.com/s/ycehs1a79hlwq2u/check_next_override.png?raw=1)  
+![zypper --check-current](/images/opensuse/zypper-upgraderepo-plugin/check_next_override.png)  
 Αφού όλα είναι εντάξει, και αφού δημιουργήσετε ένα αντίγραφο ασφαλείας που περιλαμβάνει όλα τα αποθετήρια, ήρθε η ώρα να αναβαθμίσετε όλα τα αποθετήρια ταυτόχρονα:  
   
 zypper upgraderepo --upgrade --override-url 8,http://download.opensuse.org/distribution/leap/15.0/repo/oss/  

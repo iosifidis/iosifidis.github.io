@@ -7,7 +7,7 @@ categories:
   - "δικαιώματα"
   - "Linux"
   - "σύστημα αρχείων"
-featured_image: "/images/blogger/file-permissions.gif"
+featured_image: "/images/misc/file-permissions.gif"
 author: "Efstathios Iosifidis"
 ---
 
@@ -67,4 +67,4 @@ author: "Efstathios Iosifidis"
 \- 𝗢𝘄𝗻𝗲𝗿 𝗮𝗻𝗱 𝗚𝗿𝗼𝘂𝗽 𝗡𝗮𝗺𝗲𝘀: Προσδιορίστε τον κάτοχο του αρχείου και την ομάδα.  
 \- 𝗙𝗶𝗹𝗲 𝗦𝗶𝘇𝗲: Εμφανίζει το μέγεθος του αρχείου σε byte.  
 \- 𝗦𝗽𝗲𝗰𝗶𝗮𝗹 𝗣𝗲𝗿𝗺𝗶𝘀𝘀𝗶𝗼𝗻𝘀: Σύμβολα όπως 's' ή 't' αντιπροσωπεύουν ειδικά δικαιώματα ενός αρχείου με δικαιώματα εκτέλεσης, όπως οι ιδιοκτήτες.  
-![](/images/blogger/file-permissions.gif)
+![](/images/misc/file-permissions.gif)

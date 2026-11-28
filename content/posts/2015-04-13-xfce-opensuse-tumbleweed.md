@@ -16,11 +16,11 @@ categories:
   - "XFCE"
   - "εγκατάσταση"
   - "tumbleweed"
-featured_image: "https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1"
+featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1)  
+![](/images/opensuse/logos/geeko-head-black.png)  
 Πιθανό να γνωρίζετε οι περισσότεροι ότι χρησιμοποιώ GNOME ως βασικό γραφικό περιβάλλον. Τελευταία μου έχουν τύχει αδύναμα μηχανήματα όπου αναγκαστικά χρησιμοποιώ γραφικά περιβάλλοντα που δεν απαιτούν μεγάλη μνήμη. Σε αυτούς τους υπολογιστές, φροντίζω να βρω μνήμες, για να δυναμώσουν κάπως. Στα περισσότερα είμαι με 1GB και σε αρκετά την αναβαθμίζω σε 2GB. Σε τέτοια μνήμη, μπορεί να εγκατασταθεί και GNOME, όμως το περιορίζει λίγο ο επεξεργαστής (ATOM) και ίσως και η κάρτα γραφικών.  
   
 Έτσι οι επιλογές μου είναι MATE ή XFCE. Το MATE είναι πιο οικείο σε μένα λόγω GNOME 2. Όμως και το XFCE δεν πάει πίσω, διότι έχει τις ίδιες ρίζες. Εδώ θα δείξω από την αρχή πως εγκαθιστώ αλλά κυριότερα τι ρυθμίσεις κάνω μετά και τι προγράμματα χρησιμοποιώ.   
@@ -141,7 +141,7 @@ _[numix-gtk-theme](<http://software.opensuse.org/ymp/X11:MATE:Next/openSUSE_Fact
   
 Εγώ χρησιμοποιώ την παρακάτω.  
   
-![](https://www.dropbox.com/s/7f4kv1tzakc878p/SUSE-Linux-Free-Download.jpg?raw=1)  
+![](/images/opensuse/xfce/wallpaper/SUSE-Linux-Free-Download.jpg)  
 * Επεξεργασία του bashrc  
   
 Δώστε την εντολή:  

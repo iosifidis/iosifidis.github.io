@@ -40,7 +40,7 @@ author: "Efstathios Iosifidis"
 
   
 Η δεύτερη ομιλία ονομαζόταν Boothing. Το περιεχόμενό της αφορά την μη λεκτική επικοινωνία που πρέπει να χρησιμοποιήσουμε στις εκδηλώσεις, ώστε να κάνουμε τον επισκέπτη να νιώσει άνετα και φιλικά με εμάς.  
-![](https://www.dropbox.com/s/vec7ecic0u4vdpb/boothing.jpg?raw=1)  
+![](/images/opensuse/summer_camp/2/boothing.jpg)  
 Μπορείτε να δείτε τα slides της ομιλίας εδώ:  
 
 <iframe allowfullscreen="true" frameborder="0" height="389" mozallowfullscreen="true" src="https://docs.google.com/presentation/embed?id=16xmy5VvLy9DDFDxP0yAd2T-fRQ7IhaplOak9t0Hv5Fk&amp;start=false&amp;loop=false&amp;delayms=3000" webkitallowfullscreen="true" width="480"></iframe>
@@ -50,7 +50,7 @@ author: "Efstathios Iosifidis"
   
 Η διοργάνωση κρίνεται επιτυχημένη. Επόμενο ραντεβού στο τετραπλό συνέδριο στην Πράγα.  
   
-[![](https://www.dropbox.com/s/hcp2w3rrqlbrt11/conference.png?raw=1)](<http://conference.opensuse.org/>)  
+[![](/images/opensuse/summer_camp/2/conference.png)](<http://conference.opensuse.org/>)  
   
   
 **Ανυπομονούμε για το 3ο openSUSE collaboration summer camp!!!**  

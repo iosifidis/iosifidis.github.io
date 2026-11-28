@@ -7,11 +7,11 @@ categories:
   - "iPhone"
   - "iPad"
   - "tutorial"
-featured_image: "/images/blogger/iphone-linux.webp"
+featured_image: "/images/misc/iphone-linux.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Πώς να κάνετε Mirror την οθόνη του iPhone/iPad σε Linux](/images/blogger/iphone-linux.webp)
+![Πώς να κάνετε Mirror την οθόνη του iPhone/iPad σε Linux](/images/misc/iphone-linux.webp)
 
 Αυτός είναι ένας αναλυτικός οδηγός που δείχνει βήμα προς βήμα πώς να προβάλετε (mirror) την οθόνη της iOS ή iPadOS συσκευής σας στην επιφάνεια εργασίας ενός υπολογιστή με Linux, χρησιμοποιώντας το πρωτόκολλο AirPlay της Apple.
 
@@ -86,6 +86,6 @@ author: "Efstathios Iosifidis"
 1\. Αρχικά, εγκαταστήστε την εφαρμογή **Extension Manager** από το App Center του Ubuntu.  
 2\. Ανοίξτε το Extension Manager και στην καρτέλα "Browse", αναζητήστε και εγκαταστήστε την επέκταση **“[UXPlay Control](<https://extensions.gnome.org/extension/8243/uxplay-control/?rel=iosifidis.gr>)”**.
 
-![Πώς να κάνετε Mirror την οθόνη του iPhone/iPad σε Linux](/images/blogger/iphone-eiosifidis.png)
+![Πώς να κάνετε Mirror την οθόνη του iPhone/iPad σε Linux](/images/misc/iphone-eiosifidis.png)
 
 Με αυτή την επέκταση, η διαχείριση του UxPlay γίνεται παιχνιδάκι!

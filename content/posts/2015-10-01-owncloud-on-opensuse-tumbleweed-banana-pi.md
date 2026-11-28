@@ -9,11 +9,11 @@ categories:
   - "openSUSE"
   - "owncloud-en"
   - "banana pi"
-featured_image: "https://www.dropbox.com/s/h6sqwp8u5qae6jo/bananapi.jpg?raw=1"
+featured_image: "/images/nextcloud/logos/bananapi.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/h6sqwp8u5qae6jo/bananapi.jpg?raw=1)  
+![](/images/nextcloud/logos/bananapi.jpg)  
 There's a tutorial how to create an [openSUSE Tumbleweed SD card with MATE](</2015/09/openSUSE-banana-pi-m1-image-with-MATE.html>). You can follow this tutorial without installing MATE but keep it headless. You can download the image from [openSUSE-Tumbleweed-BananaPi-headless-20150927.tar.xz](<https://mega.nz/#!zNAxhIIb!Z9OCSMYdhx95eEA3s7CxpuMNBFkIHzuZHR3dP4SSoBY>) (username: root, password: linux) and continue this tutorial.  
   
 Here we'll see how to install [ownCloud](<https://owncloud.org/>) on [openSUSE](<https://opensuse.org/>) for [Banana Pi M1](<http://www.banana-pi.org/>).  

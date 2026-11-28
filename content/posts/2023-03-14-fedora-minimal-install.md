@@ -7,11 +7,11 @@ categories:
   - "fedora"
   - "minimal install"
   - "ελάχιστη εγκατάσταση"
-featured_image: "/images/blogger/Fedora_logo.png"
+featured_image: "/images/fedora/Fedora_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Fedora Logo](/images/blogger/Fedora_logo.png) Το [Fedora Workstation](<https://getfedora.org/en/>) έρχεται με τη γραφική διεπαφή GNOME που περιέχει πολλές εφαρμογές προεγκατεστημένες. Ορισμένες εφαρμογές μπορεί να μην χρειάζονται.  
+![Fedora Logo](/images/fedora/Fedora_logo.png) Το [Fedora Workstation](<https://getfedora.org/en/>) έρχεται με τη γραφική διεπαφή GNOME που περιέχει πολλές εφαρμογές προεγκατεστημένες. Ορισμένες εφαρμογές μπορεί να μην χρειάζονται.  
   
 Μια πολύ καλή εναλλακτική λύση είναι να χρησιμοποιήσετε το [ISO σχετικά με το network installer](<https://alt.fedoraproject.org/>) (εδώ το αναφέρει και ως Server).   
   

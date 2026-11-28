@@ -10,11 +10,11 @@ categories:
   - "leap"
   - "Gnome"
   - "tumbleweed"
-featured_image: "/images/blogger/opensuse-flatpak.png"
+featured_image: "/images/opensuse/opensuse-flatpak.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE and flatpak](/images/blogger/opensuse-flatpak.png)  
+![openSUSE and flatpak](/images/opensuse/opensuse-flatpak.png)  
 Τελευταία εμφανίστηκαν πακέτα flatpak, snap, appimage. Πιστεύω ότι και τα τρία επιτελούν ένα καλό σκοπό. Εδώ θα δούμε πως μπορείτε να εγκαταστήσετε και να χρησιμοποιήσετε flatpak. Επειδή οι εντολές τερματικού ισχύουν για όλες τις διανομές, μπορείτε να τις χρησιμοποιήσετε και εσείς. Στην αρχή γίνεται εγκατάσταση για openSUSE.  
   
 

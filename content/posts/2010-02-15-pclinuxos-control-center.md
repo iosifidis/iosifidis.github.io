@@ -6,7 +6,7 @@ slug: "pclinuxos-control-center"
 categories:
   - "Control Center"
   - "pclinuxos"
-featured_image: "/images/000webhost/pclinuxos2009/pcc/1%20sharing.png"
+featured_image: "/images/pclinuxos/pclinuxos2009/pcc/1%20sharing.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -16,7 +16,7 @@ author: "Efstathios Iosifidis"
   
 Διαμοιρασμός  
   
-![](/images/000webhost/pclinuxos2009/pcc/1%20sharing.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/1%20sharing.png)  
   
 Για το διαμοιρασμό καταλόγων με άλλους υπολογιστές, θα πρέπει να εγκαταστήσετε Samba. Εδώ λοιπόν μπορείτε να το παραμετροποιήσετε.  
   
@@ -28,20 +28,20 @@ author: "Efstathios Iosifidis"
   
 Υπηρεσίες δικτύου  
   
-![](/images/000webhost/pclinuxos2009/pcc/2%20network%20services.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/2%20network%20services.png)  
   
   
 Στο σημείο αυτό μπορείτε να παραμετροποιήσετε τις συνδέσεις σας στο δίκτυο, καθώς και την συνδεσιμότητα με SSH.  
   
 Διαχείριση υπολογιστή εξ αποστάσεως  
   
-![](/images/000webhost/pclinuxos2009/pcc/3%20online%20admin.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/3%20online%20admin.png)  
   
 Για προχωρημένους χρήστες που μπορούν να κάνουν διαχείριση υπολογιστών εξ αποστάσεως.  
   
 Hardware  
   
-![](/images/000webhost/pclinuxos2009/pcc/4%20hardware.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/4%20hardware.png)  
   
 Τα περισσότερα εδώ εξηγούνται από μόνα τους. Μπορείτε να ανοίξετε στο σημείο αυτό και μέσω τερματικού με την εντολή harddrake2.  
   
@@ -73,7 +73,7 @@ Hardware
   
 Δίκτυο & Internet  
   
-![](/images/000webhost/pclinuxos2009/pcc/5%20network%20and%20internet.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/5%20network%20and%20internet.png)  
   
 Διαχείριση συσκευών δικτύου  
   
@@ -94,7 +94,7 @@ Hardware
   
 Σύστημα  
   
-![](/images/000webhost/pclinuxos2009/pcc/6%20system.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/6%20system.png)  
   
 Διαχείριση υπηρεσιών συστήματος  
   
@@ -121,7 +121,7 @@ Hardware
   
 Διαμοιρασμός δικτύου  
   
-![](/images/000webhost/pclinuxos2009/pcc/7%20netwrok%20sharing.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/7%20netwrok%20sharing.png)  
   
 Παραμετροποίηση διαμοιρασμών Windows®  
   
@@ -141,7 +141,7 @@ Hardware
   
 Τοπικοί δίσκοι  
   
-![](/images/000webhost/pclinuxos2009/pcc/8%20local%20disks.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/8%20local%20disks.png)  
   
 * Διαχείριση κατατμήσεων δίσκου (partitions) - Εαν θέλετε να αλλάξετε τις κατατμήσεις, μπορείτε να το κάνετε εδώ αλλά να γνωρίζετε ότι πρέπει να κρατήσετε αντίγραφο ασφαλείας μην τυχόν χάσετε κάποια δεδομένα.  
 * CD/DVD αντιγραφικόv  
@@ -150,7 +150,7 @@ Hardware
   
 Ασφάλεια  
   
-![](/images/000webhost/pclinuxos2009/pcc/9%20security.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/9%20security.png)  
   
 * Παραμετροποίηση επιπέδου ασφάλειας συστήματος - Μπορείτε να ορίσετε διάφορα επίπεδα. Φτωχό, μεσαίο, υψηλό και παρανοικό. Να ορίσετε περιοδικούς ελέγχους συστήματος, επίπεδο δικαιωμάτων κλπ.  
 * Δικαιώματα στο σύστημά σας - Ορίζετε τα δικαιώματα των αρχείων  
@@ -159,7 +159,7 @@ Hardware
   
 Εκκίνηση  
   
-![](/images/000webhost/pclinuxos2009/pcc/10%20boot.png)  
+![](/images/pclinuxos/pclinuxos2009/pcc/10%20boot.png)  
   
 Παραμετροποίηση βημάτων εκκίνησης  
   

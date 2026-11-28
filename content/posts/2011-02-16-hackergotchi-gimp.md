@@ -6,7 +6,7 @@ slug: "hackergotchi-gimp"
 categories:
   - "hackergotchi"
   - "gimp"
-featured_image: "http://dl.dropbox.com/u/20413076/hackergotchi/afro.jpg"
+featured_image: "/images/misc/hackergotchi/afro.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,37 +21,37 @@ author: "Efstathios Iosifidis"
   
 Η αρχική φωτογραφία ήταν:  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/afro.jpg)  
+![](/images/misc/hackergotchi/afro.jpg)  
   
 1\. Εργαλείο ασαφής επιλογής.  
   
 Η μέθοδος αυτή είναι χρήσιμη όταν το φόντο περιέχει μεγάλη περιοχή με ίδια χρώματα, με μεγάλη αντίθεση με το αντικείμενο. Χρησιμοποιήστε τιμή Κατώφλι, ότι χρειάζεστε.  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/1.jpg)  
+![](/images/misc/hackergotchi/1.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/1_1.jpg)  
+![](/images/misc/hackergotchi/1_1.jpg)  
   
 2\. Εργαλείο μονοπατιών  
   
 Χρησιμοποιείστε τις γωνίες που θέλετε στην εικόνα. Δουλέψτε με μεγάλη μεγέθυνση και προσθέστε μικρά τμήματα. Το αποτέλεσμα είναι καλό όταν η αντίθεση μεταξύ αντικειμένου και φόντου είναι μεγάλη.  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/2.jpg)  
+![](/images/misc/hackergotchi/2.jpg)  
   
 3\. Σύντομη μάσκα  
   
 Αυτό είναι ένα πολύ δυνατό εργαλείο που μπορεί να απλοποιήσει την δημιουργία του hackergotchi. Ενεργοποιήστε την λειτουργία σύντομης μάσκας  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/3.jpg)  
+![](/images/misc/hackergotchi/3.jpg)  
   
 Με τη το εργαλείο της σβήστρας, σβήστε το πρόσωπο  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/4.jpg)  
+![](/images/misc/hackergotchi/4.jpg)  
   
 Απενεργοποιήστε τη σύντομη μάσκα.   
   
 Επιλέξτε Επιλογή>Αντιστροφή (Control+I)  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/5.jpg)  
+![](/images/misc/hackergotchi/5.jpg)  
   
 Και σβήστε τα γύρω γύρω.  
   
@@ -59,35 +59,35 @@ author: "Efstathios Iosifidis"
   
 Αυτό το εργαλείο είναι το πιο χρήσιμο. Επιλέξτε περιοχές και ξεκινάτε στο σβήσιμο. Μετά μεγενθύνετε και σβήνετε λεπτομέρειες.  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/6.jpg)  
+![](/images/misc/hackergotchi/6.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/7.jpg)  
+![](/images/misc/hackergotchi/7.jpg)  
   
 Με όλα τα παραπάνω το αποτέλεσμα πρέπει να είναι το ίδιο:  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/8.jpg)  
+![](/images/misc/hackergotchi/8.jpg)  
   
 2\. ΤΕΛΕΙΩΜΑ  
   
 Μικρύνετε την ανάλυση σε 80Χ80px. Μετά από αυτό η φωτογραφία θα θολώσει, οπότε θα χρειαστείτε διόρθωση από ΦΙΛΤΡΑ>Βελτιστοποίηση>Sharpen   
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/9.jpg)  
+![](/images/misc/hackergotchi/9.jpg)  
   
 Τώρα θα χρειαστεί να προσθέσετε μια μικρή σκιά στο φόντο.  
   
 Προσθέστε νέο layer και δουλέψτε με το εργαλείο του γεμίσματος με μαύρο χρώμα.  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/10.jpg)  
+![](/images/misc/hackergotchi/10.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/11.jpg)  
+![](/images/misc/hackergotchi/11.jpg)  
   
 Και τελειώνουμε με την μετακίνηση του πίσω φόντου ώστε να μοιάζει με σκιά.  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/12.jpg)  
+![](/images/misc/hackergotchi/12.jpg)  
   
 Και το αποτέλεσμα:  
   
-![](http://dl.dropbox.com/u/20413076/hackergotchi/afro.png)  
+![](/images/misc/hackergotchi/afro.png)  
   
 Δείτε μια τεχνική στο παρακάτω βίντεο:  
   

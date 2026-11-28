@@ -9,11 +9,11 @@ categories:
   - "opensuse-gr"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/openSUSE-round.png"
+featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/openSUSE-round.png)  
+![openSUSE](/images/opensuse/openSUSE-round.png)  
 Το πρόγραμμα εγκατάστασης του [YaST](<https://yast.github.io/>) του openSUSE δημιουργεί μια λεπτομερή ρύθμιση παραμέτρων του συστήματος αρχείων btrfs root που έχει σχεδιαστεί για να είναι ευέλικτη και ασφαλής, ενώ εξακολουθεί να είναι αποτελεσματική όταν χρησιμοποιείται με εργαλεία όπως το [Snapper](<https://snapper.io/>).  
   
 Μια από τις επιτακτικές απαιτήσεις είναι να παράσχει ένα σαφώς καθορισμένο «σύστημα αρχείων root» που περιέχει ότι μας νοιάζει για «πλήρη επαναφορά συστήματος» (διευκολύνεται από το snapper), ενώ χρησιμοποιεί υποτόμους (subvolumes) για να αποκλείσει όλα όσα _δεν θέλουμε_ στο 'σύστημα αρχείων root', έτσι το snapper δεν καταστρέφει κατά λάθος τα δεδομένα χρήστη κατά την επαναφορά του συστήματος και των εφαρμογών του. Λεπτομέρειες σχετικά με την προεπιλεγμένη διάταξη υποτόμων (subvolumes) μπορούν να βρεθούν στο [wiki του openSUSE](<https://en.opensuse.org/SDB:BTRFS>).  

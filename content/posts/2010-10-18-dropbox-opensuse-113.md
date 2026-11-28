@@ -7,7 +7,7 @@ categories:
   - "opensuse-gr"
   - "11.3"
   - "dropbox"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/dropbox/drop1.png"
+featured_image: "/images/opensuse/dropbox/drop1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -40,22 +40,22 @@ dropbox start -i
   
 4\. Θα σας ανοίξει η παρακάτω εικόνα:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/dropbox/drop1.png)  
+![](/images/opensuse/dropbox/drop1.png)  
   
 Πατήστε ΟΚ.  
   
 5\. Περιμένετε να το εγκαταστήσει:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/dropbox/drop2.png)  
+![](/images/opensuse/dropbox/drop2.png)  
   
 6\. Επιλέξτε εαν θέλετε να δημιουργήσετε ενα λογαριασμό ή αν έχετε ήδη:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/dropbox/drop3.png)  
+![](/images/opensuse/dropbox/drop3.png)  
   
   
 7\. Δώστε τα στοιχεία που ζητάει:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/dropbox/drop4.png)  
+![](/images/opensuse/dropbox/drop4.png)  
   
 8\. Βγείτε από το γραφικό και ξαναμπείτε (για να συγχρονιστεί με τον nautilus.  
   

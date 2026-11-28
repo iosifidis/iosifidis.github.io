@@ -9,20 +9,20 @@ categories:
   - "GNU Health"
   - "GNU Solidario"
   - "Cirugía Solidaria"
-featured_image: "/images/blogger/gnuhealth_horizontal_dna_superposed-1-300x200.jpg"
+featured_image: "/images/gnu-health/gnuhealth_horizontal_dna_superposed-1-300x200.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![GNU Health](/images/blogger/gnuhealth_horizontal_dna_superposed-1-300x200.jpg)](<https://www.gnuhealth.org/>) **Η Ισπανική ΜΚΟ, Cirugía Solidaria, επιλέγει το[GNU Health](<https://www.gnuhealth.org/>) ως Σύστημα Διαχείρισης Νοσοκομείων και Εργαστηρίων.**   
+[![GNU Health](/images/gnu-health/gnuhealth_horizontal_dna_superposed-1-300x200.jpg)](<https://www.gnuhealth.org/>) **Η Ισπανική ΜΚΟ, Cirugía Solidaria, επιλέγει το[GNU Health](<https://www.gnuhealth.org/>) ως Σύστημα Διαχείρισης Νοσοκομείων και Εργαστηρίων.**   
   
 Η κοινότητα του GNU Health συνεχίζει να αυξάνεται και αυτό μας κάνει πολύ περήφανους! Αυτή τη φορά, ο Iσπανικός μη κερδοσκοπικός οργανισμός **Cirugía Solidaria** επέλεξε το **GNU Health** ως σύστημα διαχείρισης νοσοκομείων και εργαστηρίων.  
   
 Η [Cirugía Solidaria](<https://www.cirugiasolidaria.es/>) δημιουργήθηκε το 2000 από μια ομάδα χειρουργών, αναισθησιολόγων και νοσοκόμων από το **«Virgen de la Arrixaca Hospital»** , στη Μούρθια της Ισπανίας, με στόχο την παροχή ιατρικής βοήθειας και τη διενέργεια χειρουργικών επεμβάσεων σε _μη προνομιούχους πληθυσμούς_ και σε άτομα που κινδυνεύουν από κοινωνικό αποκλεισμό. Επί του παρόντος, η Cirugía Solidaria έχει μια διεπιστημονική ομάδα επαγγελματιών υγείας σε όλη την Ισπανία που μόλις συμπλήρωσε την 20η επέτειο συνεργασίας της.  
-![Cirugia Solidaria Login](/images/blogger/cirugia-login.png)   
+![Cirugia Solidaria Login](/images/gnu-health/cirugia-login.png)   
 O Δρ Σερεζουέλα και Δρ Γκιλ, εξέφραζαν την προθυμία τους να είναι μέρος της κοινότητας GNU Health. Οι κύριες αποστολές τους επί του παρόντος επικεντρώνονται, αλλά δεν περιορίζονται, στην Aφρικανική ήπειρο.  
-![Πηγή: Cirugía Solidaria](/images/blogger/cirugia-3.png)   
+![Πηγή: Cirugía Solidaria](/images/gnu-health/cirugia-3.png)   
 Μετά από πολλά συνέδρια και συναντήσεις, την 1η Αυγούστου 2022, η Cirugía Solidaria και το GNU Solidario υπέγραψαν συμφωνία συνεργασίας για την υλοποίηση, την εκπαίδευση και τη συντήρηση του Πληροφοριακού Συστήματος GNU Health για τη Διαχείριση Νοσοκομείων και Εργαστηρίων σε εκείνες τις χώρες και ιδρύματα υγείας όπου θα είναι παρούσα η Cirugía Solidaria.  
-![Πηγή: Cirugía Solidaria](/images/blogger/cirugia-4.png)   
+![Πηγή: Cirugía Solidaria](/images/gnu-health/cirugia-4.png)   
 Το GNU Health έχει πολλά έργα σε διαφορετικές χώρες από την Αφρική και η συνεργασία με την Cirugía Solidaria θα βοηθήσει στη δημιουργία περισσότερων τοπικών δυνατοτήτων, για την κάλυψη των αναγκών αυτών των επαγγελματιών υγείας και του πληθυσμού τους.   
   
 Δεν πρόκειται μόνο για χειρουργεία ή πληροφορική υγείας. Το GNU Health θα επιτρέψει στην Cirugía Solidaria να δημιουργήσει βιώσιμα έργα. Θα έχουν ενιαίο κλινικό και χειρουργικό ιστορικό, τηλεϊατρική, εκτίμηση της διατροφικής και εκπαιδευτικής κατάστασης του πληθυσμού και πολλούς άλλους κοινωνικοοικονομικούς καθοριστικούς παράγοντες της υγείας και των ασθενειών.   

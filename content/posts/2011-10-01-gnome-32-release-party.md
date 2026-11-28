@@ -7,18 +7,18 @@ categories:
   - "opensuse-gr"
   - "release party"
   - "Gnome"
-featured_image: "/images/blogger/DSCN1898.JPG"
+featured_image: "/images/opensuse/DSCN1898.JPG"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/DSCN1898.JPG)  
+![](/images/opensuse/DSCN1898.JPG)  
   
 Στις 28 Σεπτεμβρίου βγήκε η αναμενόμενη έκδοση Gnome 3.2.   
 [Λόγος για party](<https://live.gnome.org/ThessalonikiRelease/Version3.2>).   
   
 Στις 30 Σεπτεμβρίου, κατά τις 7μμ, μαζευτήκαμε στους χώρους του [TheHackerspace.org](<http://the-hackerspace.org/>) για χαλαρή κουβεντούλα, ποτό και την καθιερωμένη τούρτα.  
   
-![](/images/blogger/DSCN1908.JPG)  
+![](/images/opensuse/DSCN1908.JPG)  
   
 Για όσους δεν μπορέσατε να έρθετε, βγήκαμε ζωντανά από τους φίλους από το [OSArena](<http://www.ustream.tv/recorded/17597313>).  
   

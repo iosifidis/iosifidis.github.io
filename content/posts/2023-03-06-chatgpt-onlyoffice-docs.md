@@ -10,11 +10,11 @@ categories:
   - "πρόσθετα"
   - "ONLYOFFICE Docs"
   - "onlyoffice"
-featured_image: "/images/blogger/ONLYOFFICE-chatGPT-plugin.jpg"
+featured_image: "/images/onlyoffice/ONLYOFFICE-chatGPT-plugin.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![ChatGPT plugin στο ONLYOFFICE Docs](/images/blogger/ONLYOFFICE-chatGPT-plugin.jpg) Τώρα μπορείτε να λάβετε απαντήσεις στις ερωτήσεις σας, να βρείτε γρήγορα πληροφορίες, να δημιουργήσετε κείμενα και ακόμη και να δημιουργήσετε τον κώδικά σας με τη βοήθεια του διάσημου βοηθού τεχνητής νοημοσύνης, απευθείας στο ONLYOFFICE Docs. Εδώ είναι όλα όσα θέλετε να μάθετε για το νέο πρόσθετο ChatGPT.  
+![ChatGPT plugin στο ONLYOFFICE Docs](/images/onlyoffice/ONLYOFFICE-chatGPT-plugin.jpg) Τώρα μπορείτε να λάβετε απαντήσεις στις ερωτήσεις σας, να βρείτε γρήγορα πληροφορίες, να δημιουργήσετε κείμενα και ακόμη και να δημιουργήσετε τον κώδικά σας με τη βοήθεια του διάσημου βοηθού τεχνητής νοημοσύνης, απευθείας στο ONLYOFFICE Docs. Εδώ είναι όλα όσα θέλετε να μάθετε για το νέο πρόσθετο ChatGPT.  
   
 
 # Τι είναι το ChatGPT
@@ -45,7 +45,7 @@ ChatGPT is an AI language model developed by OpenAI. It uses deep learning techn
 Ωστόσο, δεν περιορίζεται μόνο στη συνομιλία και την απάντηση σε ερωτήσεις. Τα πιθανά σενάρια φτάνουν μέχρι τη δημιουργία ακαδημαϊκών κειμένων, τη σύνθεση μουσικής, την συγγραφή κώδικα, τη μετάφραση περιεχομένου, τη συγγραφή φανταστικών ιστοριών και πολλά άλλα.   
   
 Ακολουθούν μερικά παραδείγματα των απαντήσεων του ChatGPT που δημιουργούνται στο ONLYOFFICE Docs:  
-![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/1-2-768x423.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/2-4-768x423.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/3-3-768x423.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/4-1-768x422.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/5-1-768x422.jpg)   
+![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/1-2-768x423.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/2-4-768x423.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/3-3-768x423.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/4-1-768x422.jpg) ![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/5-1-768x422.jpg)   
 
 ## Χρήση ChatGPT στo ONLYOFFICE Docs
 
@@ -59,10 +59,10 @@ ChatGPT is an AI language model developed by OpenAI. It uses deep learning techn
 ### Τρόπος χρήσης
 
 Ανοίξτε το πρόσθετο, βρείτε το στην καρτέλα Πρόσθετα και ξεκινήστε. Η διεπαφή ChatGPT θα εμφανιστεί στον αριστερό πίνακα:  
-![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/6-768x423.jpg) Για να το ενεργοποιήσετε, πρέπει να υποβάλετε ένα κλειδί API το οποίο μπορείτε να αποκτήσετε από το OpenAI. Λάβετε υπόψη ότι το ChatGPT API είναι μια δυνατότητα **επί πληρωμή**.   
+![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/6-768x423.jpg) Για να το ενεργοποιήσετε, πρέπει να υποβάλετε ένα κλειδί API το οποίο μπορείτε να αποκτήσετε από το OpenAI. Λάβετε υπόψη ότι το ChatGPT API είναι μια δυνατότητα **επί πληρωμή**.   
   
 Μόλις ρυθμιστεί το πρόσθετο, μπορείτε να αρχίσετε να τη χρησιμοποιείτε. Για να στείλετε ένα ερώτημα, γράψτε το μήνυμά σας σε ελεύθερη μορφή στο πεδίο κειμένου και κάντε κλικ στην Υποβολή. Το ChatGPT θα επεξεργαστεί το αίτημα και θα εισαγάγει την απάντηση στο έγγραφό σας σε απλό κείμενο:  
-![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/7-768x423.jpg)
+![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/7-768x423.jpg)
 
 ### Επιπρόσθετες ρυθμίσεις
 
@@ -84,7 +84,7 @@ ChatGPT is an AI language model developed by OpenAI. It uses deep learning techn
 ### Αποκτήστε το πρόσθετο ChatGPT στον ενημερωμένο Διαχειριστή προσθέτων
 
 Μπορείτε να χρησιμοποιήσετε το ChatGPT σε όλες τις εκδόσεις των ONLYOFFICE Docs και στους ONLYOFFICE Desktop Editors. Το πρόσθετο είναι ήδη διαθέσιμο στο Διαχειριστή προσθέτων των λύσεων cloud που βρίσκεται στην καρτέλα Πρόσθετα των επεξεργαστών.  
-![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/blogger/6-2-768x437.jpg) Βελτιώσαμε επίσης τη διεπαφή και τη διεπαφή του του Διαχειριστή προσθέτων, καθιστώντας το ακόμα πιο βολικό στη χρήση. Δείτε τι νέο υπάρχει:  
+![Νέο πρόσθετο για το ChatGPT στο ONLYOFFICE Docs](/images/onlyoffice/6-2-768x437.jpg) Βελτιώσαμε επίσης τη διεπαφή και τη διεπαφή του του Διαχειριστή προσθέτων, καθιστώντας το ακόμα πιο βολικό στη χρήση. Δείτε τι νέο υπάρχει:  
 
   * Αναζήτηση εφαρμογών
   * Κατηγορίες για εύκολη πλοήγηση

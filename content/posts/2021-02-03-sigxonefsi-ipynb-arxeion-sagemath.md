@@ -13,11 +13,11 @@ categories:
   - "ipynb"
   - "Sage"
   - "σημειωματάριο"
-featured_image: "/images/blogger/sagemath_logo.png"
+featured_image: "/images/opensuse/sagemath_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![SageMath Logo](/images/blogger/sagemath_logo.png) Σε συνέχεια της ανάρτησης περί [Εγκατάστασης Μαθηματικού Λογισμικού SageMath σε διανομές GNU/Linux](</2020/10/sagemath-linux.html>), δημιουργήθηκε η ανάγκη για να γραφτεί η παρούσα ανάρτηση.  
+![SageMath Logo](/images/opensuse/sagemath_logo.png) Σε συνέχεια της ανάρτησης περί [Εγκατάστασης Μαθηματικού Λογισμικού SageMath σε διανομές GNU/Linux](</2020/10/sagemath-linux.html>), δημιουργήθηκε η ανάγκη για να γραφτεί η παρούσα ανάρτηση.  
   
 
 ## **ΤΟ ΠΡΟΒΛΗΜΑ**

@@ -9,11 +9,11 @@ categories:
   - "opensuse-gr"
   - "leap"
   - "Spotify"
-featured_image: "https://www.dropbox.com/s/ycx0ub2cb5i4ifj/spotify-opensuse.jpg?raw=1"
+featured_image: "/images/opensuse/spotify/spotify-opensuse.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Spotify and openSUSE](https://www.dropbox.com/s/ycx0ub2cb5i4ifj/spotify-opensuse.jpg?raw=1)  
+![Spotify and openSUSE](/images/opensuse/spotify/spotify-opensuse.jpg)  
 Κάποτε είχα ακούσει ένα ρητό από κάποιον στην κοινότητα openSUSE:  
   
 Εάν ένα πρόγραμμα δεν υπάρχει στο openSUSE, προφανώς δεν υπήρχε ανάγκη να πακεταριστεί από κάποιον. Προφανώς και δεν είναι κάτι σημαντικό.  
@@ -45,5 +45,5 @@ install-spotify
   
 Θα κατεβάσει κάποια αρχεία από το Internet. Η διαδικασία θα πάρει κάποια ώρα. Να είστε σίγουρος ότι είστε συνδεδεμένος στο Internet. Μόλις τελειώσει, είστε έτοιμος για να ακούσετε μουσική...  
   
-![Spotify space](https://www.dropbox.com/s/bfhgo2cu9h12mir/spotify-space.jpg?raw=1)  
+![Spotify space](/images/opensuse/spotify/spotify-space.jpg)  
 Για περισσότερες πληροφορίες, μπορείτε να [ανατρέξετε στο github](<https://github.com/aspiers/opensuse-spotify-installer>).

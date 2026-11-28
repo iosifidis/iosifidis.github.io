@@ -7,11 +7,11 @@ categories:
   - "opensuse-gr"
   - "openSUSE"
   - "patterns"
-featured_image: "https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1"
+featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1)  
+![](/images/opensuse/logos/geeko-head-black.png)  
 Οι περισσότερες διανομές έχουν απλοποιήσει τις λειτουργίες τους και έχουν γίνει πολύ φιλικές τόσο στον τελικό χρήστη όσο και στο διαχειριστή συστήματος. Στην διανομή openSUSE υπάρχει το YaST, τόσο σε γραφικό περιβάλλον όσο και σε περιβάλλον τερματικού. Όμως δεν σταματάει εκεί, υπάρχει η δυνατότητα εγκατάστασης προγραμμάτων με _patterns_ μέσω τερματικού.  
   
 Ένα παράδειγμα για να εξηγήσουμε την έννοια του pattern είναι η εγκατάσταση του LAMP server. Στο Ubuntu η εγκατάσταση γίνεται με την εντολή:  
@@ -45,7 +45,7 @@ zypper search -t pattern
   
 Η λίστα που θα δώσει είναι μεγάλη:  
   
-![](https://www.dropbox.com/s/k36jei7nspsjg31/opensuse_pattern.png?raw=1)  
+![](/images/opensuse/opensuse_pattern.png)  
 Με μια σύντομη εντολή, μπορείτε να εγκαταστήσετε οποιοδήποτε από τα παραπάνω patterns. Να μερικά παραδείγματα:  
   
 ​zypper in -t pattern gateway_server  

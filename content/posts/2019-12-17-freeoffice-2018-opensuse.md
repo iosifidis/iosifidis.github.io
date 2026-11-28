@@ -10,11 +10,11 @@ categories:
   - "office"
   - "FreeOffice"
   - "tumbleweed"
-featured_image: "/images/blogger/openSUSE-round.png"
+featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/openSUSE-round.png)  
+![openSUSE](/images/opensuse/openSUSE-round.png)  
 Το [FreeOffice](<https://www.freeoffice.com/en/>) είναι μια εντελώς δωρεάν και πλήρως εξοπλισμένη σουίτα γραφείου με επεξεργαστή κειμένου, υπολογιστικό φύλλο και λογισμικό παρουσίασης τόσο για προσωπική όσο και για εμπορική χρήση και μια εξαιρετική εναλλακτική λύση του Microsoft Office, επεξεργάζεται όλες τις μορφές αρχείων όπως DOCX, PPTX, XLS, PPT , DOC. Υποστηρίζει επίσης μορφή LibreOffice OpenDocument (ODT) και διατίθεται για Linux, Windows και Mac.  
   
 Εδώ θα δούμε πώς να εγκαταστήσετε την πιο πρόσφατη έκδοση του FreeOffice 2018 στο openSUSE Linux (ισχύει και για [Fedora](</categories/fedora/>)).  

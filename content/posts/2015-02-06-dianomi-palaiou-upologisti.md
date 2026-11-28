@@ -10,7 +10,7 @@ categories:
   - "MATE"
   - "opensuse-gr"
   - "Gnome"
-featured_image: "https://www.dropbox.com/s/d2ltrlxbw53ywb3/cmp-all4.png?raw=1"
+featured_image: "/images/opensuse/articles/dianomi-dead/cmp-all4.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -53,15 +53,15 @@ author: "Efstathios Iosifidis"
   
 Δείτε τα αποτελέσματα άλλης έρευνας, σχετικά με την κατανάλωση μνήμης των GUI και με φωτογραφίες... (άρθρο [μέρος 1](<https://l3net.wordpress.com/2013/03/17/a-memory-comparison-of-light-linux-desktops/>), [μέρος 2](<https://l3net.wordpress.com/2013/04/09/a-memory-comparison-of-light-linux-desktops-part-2/>), [μέρος 3](<https://l3net.wordpress.com/2014/02/15/a-memory-comparison-of-light-linux-desktops-part-3/>)).  
   
-![](https://www.dropbox.com/s/d2ltrlxbw53ywb3/cmp-all4.png?raw=1)  
+![](/images/opensuse/articles/dianomi-dead/cmp-all4.png)  
   
 Προσωπικά προτιμώ την λύση Arch με γραφικό MATE. Όπως βλέπετε και στην εικόνα, μετά την εκκίνηση, καταναλώνει μόνο 97ΜΒ από τα 512ΜΒ. Υπάρχει και αρκετός χώρος και για Firefox εδώ, αλλά προτίμησα τον Midori.  
   
-![](https://www.dropbox.com/s/5s4pgyukdpxxihi/97.png?raw=1)  
+![](/images/opensuse/articles/dianomi-dead/97.png)  
   
 Επίσης, σε λίγο πιο δυνατά μηχανάκια, και ειδικότερα σε φίλους, προτιμώ openSUSE λόγω-επειδή υπάρχει το YaST και διευκολύνει τις ρυθμίσεις. Εδώ είμαστε λίγο πιο βαριά.  
   
-![](https://www.dropbox.com/s/f8nbqktjoj4z8v6/opensuse-131.png?raw=1)  
+![](/images/opensuse/articles/dianomi-dead/opensuse-131.png)  
   
 Αυτό αποδεικνύει τα λεγόμενά μου παραπάνω. Εάν επιλέξετε μια διανομή που εφαρμόζει το γραφικό περιβάλλον, θα σας εγκαταστήσει πολλά πρόσθετα που θα καταναλώνει μνήμη, χωρίς να χρειάζονται.  
   

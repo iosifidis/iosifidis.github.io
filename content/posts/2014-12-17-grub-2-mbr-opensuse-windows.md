@@ -8,11 +8,11 @@ categories:
   - "grub"
   - "openSUSE"
   - "MBR"
-featured_image: "https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1"
+featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1)  
+![](/images/opensuse/logos/geeko-head-black.png)  
 Σε όλους τους χρήστες συνιστώ, να εγκαταστήσουν πρώτα τα Windows και μετά την διανομή τους, ώστε η διανομή Linux να "δει" την εγκατάσταση Windows και να την εισάγει στο Grub. Όμως υπάρχουν περιπτώσεις που η εγκατάσταση Windows γίνεται ακατάσταση και χρειάζεται να εγκαταστήσετε ξανά τα windows. Αυτό θα έχει συνέπεια να εξαφανιστεί η εγκατάσταση Linux που έχετε.  
   
 Όσον αφορά το openSUSE, για εκδόσεις από 13.1 και άνω (δεν έχω δοκιμάσει στην 12.3 αλλά πιστεύω θα ισχύει το ίδιο), μπορείτε να επαναφέρετε το Grub είτε με ένα LiveDVD (αυτό δοκίμασα εγώ) είτε με το δισκάκι Repair.  

@@ -27,7 +27,7 @@ author: "Efstathios Iosifidis"
 
   
   
-Μπορείτε να το κατεβάσετε από [εδώ](<http://sourceforge.net/projects/easylife-linux/files/easyLife/2.0%20for%20Fedora%2013/easylife-2.0-1.noarch.rpm/download>) ή από [εδώ](</images/000webhost/fedora13/easylife-2.0-1.noarch.rpm>).  
+Μπορείτε να το κατεβάσετε από [εδώ](<http://sourceforge.net/projects/easylife-linux/files/easyLife/2.0%20for%20Fedora%2013/easylife-2.0-1.noarch.rpm/download>) ή από [εδώ](</files/fedora13/easylife-2.0-1.noarch.rpm>).  
   
 Για εγκατάστασή του  
   

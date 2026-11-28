@@ -7,7 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "gnome 3"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/gnome3/yast.png"
+featured_image: "/images/opensuse/gnome3/yast.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -70,4 +70,4 @@ author: "Efstathios Iosifidis"
   
 Θα φαίνεται έτσι:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/yast.png)
+![](/images/opensuse/gnome3/yast.png)

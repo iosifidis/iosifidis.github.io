@@ -29,5 +29,5 @@ author: "Efstathios Iosifidis"
   
 Τα 2 και 3, εμφανίζονται κάπως έτσι:  
   
-![](https://www.dropbox.com/s/08cu7hdjxbys2ma/extesions.png?raw=1)  
+![](/images/opensuse/gnome3/extesions.png)  
 Θεωρητικά αυτό βολεύει όταν έχετε μικρό laptop. Αυτό όμως είναι μια "ανάγκη" των Unitάδων. Τόσα χρόνια ζούσαμε χωρίς αυτό και τώρα προέκυψε στα καλά καθούμενα.

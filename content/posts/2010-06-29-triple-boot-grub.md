@@ -7,7 +7,7 @@ categories:
   - "grub"
   - "triple boot"
   - "pclinuxos"
-featured_image: "/images/000webhost/pclinuxos2010/grub/1.png"
+featured_image: "/images/pclinuxos/pclinuxos2010/grub/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -23,15 +23,15 @@ Error 13: Invalid or unsupported executable format
 2\. Στο Συστημα>Διαχείριση Συστήματος υπάρχει ενα εργαλείο που λέγεται επαναφορά MBR (Restore MBR). Πατώντας αυτό, θα σας ζητήσει να βάλετε τον κωδικό του root (ο κωδικός είναι root).  
 3\. Στην οθόνη που εμφανίζεται, πατήστε OK.  
   
-![](/images/000webhost/pclinuxos2010/grub/1.png)  
+![](/images/pclinuxos/pclinuxos2010/grub/1.png)  
   
 4\. Στην επόμενη οθόνη, βρίσκει ότι έχετε και άλλα συστήματα εγκατεστημένα, πατήστε Yes.  
   
-![](/images/000webhost/pclinuxos2010/grub/2.png)  
+![](/images/pclinuxos/pclinuxos2010/grub/2.png)  
   
 5\. Στην οθόνη αυτή, μας εμφανίζει το grub στο οποίο μπορούμε να επέμβουμε αν θέλουμε.  
   
-![](/images/000webhost/pclinuxos2010/grub/3.png)  
+![](/images/pclinuxos/pclinuxos2010/grub/3.png)  
   
 Πιθανό να μην σας αναγνωρίσει τα windows. Για καλό και για κακό, προσθέστε μια γραμμή:  
 title Windows  
@@ -45,6 +45,6 @@ chainloader +1
   
 6\. Στο τέλος πατήστε Yes.  
   
-![](/images/000webhost/pclinuxos2010/grub/4.png)  
+![](/images/pclinuxos/pclinuxos2010/grub/4.png)  
   
 Επανεκκινήστε και είστε έτοιμοι.

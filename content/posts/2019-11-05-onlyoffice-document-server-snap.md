@@ -7,11 +7,11 @@ categories:
   - "document server"
   - "onlyoffice"
   - "snap"
-featured_image: "/images/blogger/onlyoffice-snap-document-server.jpg"
+featured_image: "/images/onlyoffice/onlyoffice-snap-document-server.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![ONLYOFFICE Document Server as snap](/images/blogger/onlyoffice-snap-document-server.jpg)  
+![ONLYOFFICE Document Server as snap](/images/onlyoffice/onlyoffice-snap-document-server.jpg)  
 ΠΟΛΥ ΚΑΛΑ ΝΕΑ!  
   
 Από εδώ και πέρα ​​μπορείτε να εγκαταστήσετε εύκολα το ONLYOFFICE Document Server ως ένα πακέτο snap.   

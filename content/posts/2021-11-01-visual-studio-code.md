@@ -16,11 +16,11 @@ categories:
   - "Linux Mint"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/Visual_Studio_Code.png"
+featured_image: "/images/opensuse/Visual_Studio_Code.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Visual Studio Code](/images/blogger/Visual_Studio_Code.png)
+![Visual Studio Code](/images/opensuse/Visual_Studio_Code.png)
 
 # ΠΡΟΛΟΓΟΣ
 
@@ -186,7 +186,7 @@ ext install ms-python.vscode-pylance
 ext install ms-vscode.cpptools   
 Εναλλακτικά ανοίξτε την μηχανή αναζήτησης των extensions και αναζητήστε C/C++. Θα σας εμφανίσει πολλά. Εσείς επιλέξτε εκδότη την Microsoft (μπορείτε να επιλέξετε ότι άλλο θέλετε αλλά αυτό εφαρμόζει καλύτερα στο πρόγραμμα Visual Studio Code).  
   
-[![C/C++](/images/blogger/search-cpp-extension.png)](<https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools>)   
+[![C/C++](/images/arch/search-cpp-extension.png)](<https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools>)   
   
 Δείτε περισσότερα στην [τεκμηρίωση στην σελίδα του Visual Studio Code](<https://code.visualstudio.com/docs/languages/cpp>).   
   
@@ -242,12 +242,12 @@ cat vscode-extensions.list | xargs -L 1 code --install-extension
 ### Διάφορες ρυθμίσεις
 
 Μια ρύθμιση που την είχα κάνει στην εγκατάσταση με flatpak και δεν θυμόμουν ήταν αυτή με την οποία όταν εκτελούσα ένα πρόγραμμα σε C, άνοιγε το ενσωματωμένο τερματικό και εκεί έβλεπα τα αποτελέσματα. Βρήκα το [How to run a C program in Visual Studio Code?](<https://www.javatpoint.com/how-to-run-a-c-program-in-visual-studio-code>) όπου μας λέει όλα αυτά που ανέφερα παραπάνω (με την προσθήκη πως γίνεται και σε Windows). Σε ένα σημείο λέει ότι όταν εκτελείται ο κώδικας, τότε έχουμε ως έξοδο ένα Read-Only αποτέλεσμα χωρίς τη δυνατότητα να εισάγει ο χρήστης δεδομένα.  
-![Read-Only Output](/images/blogger/how-to-run-a-c-program-in-visual-studio-code33.png) Οπότε λέει να προβούμε στην παρακάτω ρύθμιση.  
+![Read-Only Output](/images/opensuse/how-to-run-a-c-program-in-visual-studio-code33.png) Οπότε λέει να προβούμε στην παρακάτω ρύθμιση.  
   
-* Ανοίγουμε **Αρχείο >Επιλογές>Ρυθμίσεις (File>Preferences>Settings)** ![](/images/blogger/how-to-run-a-c-program-in-visual-studio-code34.png) * Και αφού ανοίξει, κάντε κλικ στο **Extensions** για να καθορίσουμε τις ρυθμίσεις για τον C Compiler.  
-![Extensions](/images/blogger/how-to-run-a-c-program-in-visual-studio-code35.png) * Μετακινηθείτε προς τα κάτω μέχρι να βρείτε το **Run Code Configuration**.  
-![Run Code Configuration](/images/blogger/how-to-run-a-c-program-in-visual-studio-code36.png) * Μετακινηθείτε προς τα κάτω και κάντε κλικ στην επιλογή **Run In Terminal**.  
-![Run In Terminal](/images/blogger/how-to-run-a-c-program-in-visual-studio-code37.png) Κλείστε και ανοίξτε ξανά το πρόγραμμα για να πάρει τις ρυθμίσεις. Τώρα όταν εκτελείτε ένα πρόγραμμα C, θα υπάρχει αλληλεπόδραση χρήστη με τον υπολογιστή.   
+* Ανοίγουμε **Αρχείο >Επιλογές>Ρυθμίσεις (File>Preferences>Settings)** ![](/images/opensuse/how-to-run-a-c-program-in-visual-studio-code34.png) * Και αφού ανοίξει, κάντε κλικ στο **Extensions** για να καθορίσουμε τις ρυθμίσεις για τον C Compiler.  
+![Extensions](/images/opensuse/how-to-run-a-c-program-in-visual-studio-code35.png) * Μετακινηθείτε προς τα κάτω μέχρι να βρείτε το **Run Code Configuration**.  
+![Run Code Configuration](/images/opensuse/how-to-run-a-c-program-in-visual-studio-code36.png) * Μετακινηθείτε προς τα κάτω και κάντε κλικ στην επιλογή **Run In Terminal**.  
+![Run In Terminal](/images/opensuse/how-to-run-a-c-program-in-visual-studio-code37.png) Κλείστε και ανοίξτε ξανά το πρόγραμμα για να πάρει τις ρυθμίσεις. Τώρα όταν εκτελείτε ένα πρόγραμμα C, θα υπάρχει αλληλεπόδραση χρήστη με τον υπολογιστή.   
   
 Ελπίζω να ήταν πολύ βοηθητικές οι οδηγίες. Μοιραστείτε με τους φίλους σας που αντιμετωπίζουν πρόβλημα εγκατάστασης ή ρυθμίσεων.   
   

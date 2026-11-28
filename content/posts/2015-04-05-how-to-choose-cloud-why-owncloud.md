@@ -8,11 +8,11 @@ categories:
   - "owncloud"
   - "owncloud-en"
   - "GREEKLUG"
-featured_image: "/images/blogger/2015-04-05%2013.28.03.jpg"
+featured_image: "/images/nextcloud/2015-04-05%2013.28.03.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/2015-04-05%2013.28.03.jpg)  
+![](/images/nextcloud/2015-04-05%2013.28.03.jpg)  
 On Sunday, March 5th, 2015, I had the chance to present an awesome subject about cloud service/technology and [ownCloud](<http://www.owncloud.org>).  
   
 First of all, I made the promotion of the presentation by creating events at social media:  
@@ -42,4 +42,4 @@ You can check pictures at events (Google Plus has the most of them).
   
 Here is the poster:  
   
-![](/images/blogger/poster_final.jpg)
+![](/images/nextcloud/poster_final.jpg)

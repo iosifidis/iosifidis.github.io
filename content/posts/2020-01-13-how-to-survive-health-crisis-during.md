@@ -14,11 +14,11 @@ categories:
   - "opensuse-en"
   - "Gnome"
   - "onlyoffice"
-featured_image: "/images/blogger/ambulance.jpg"
+featured_image: "/images/onlyoffice/ambulance.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![How to survive a health crisis during a FOSS conference](/images/blogger/ambulance.jpg)  
+![How to survive a health crisis during a FOSS conference](/images/onlyoffice/ambulance.jpg)  
 The title describes everything. This is not only for FOSS conferences but events in general. Attending a conference means to meeting friends (usually you meet once a year) and have fun in general.   
   
 The organizers are responsible for everything that happens during the conference hours. We are grown people, so we have to be responsible for the rest of the day. Sometimes bad things might happen (bad: the critical meaning is health issues). Although the organizers aren't responsible for that, they are the key people, who know the system in their country and it's a good and human thing to help the person with the problem. Everyone wants to have fun and be happy at the end of the conference.   

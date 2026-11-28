@@ -10,11 +10,11 @@ categories:
   - "raspbian"
   - "εγκατάσταση"
   - "raspberry pi"
-featured_image: "/images/blogger/GNUHealthISO.png"
+featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GNU Health logo](/images/blogger/GNUHealthISO.png)  
+![GNU Health logo](/images/gnu-health/GNUHealthISO.png)  
 Το [Raspberry Pi](<https://www.raspberrypi.org/>), καθώς και παρόμοιες πλακέτες, αποτελούν μια πολύ καλή εναλλακτική για τη χρήση του [GNU Health](<http://health.gnu.org/>). Σαν project έχει βοηθήσει στην βελτίωση της δημόσιας υγείας κυρίως αγροτικών περιοχών αλλά και χωρών όχι τόσο ανεπτυγμένων τόσο ιατρικά όσο και τεχνολογικά. Οπότε πλακέτες σαν το Raspberry Pi, βοηθούν την οργάνωση ενός νοσοκομείου με ελάχιστο κόστος εγκατάστασης και συντήρησης. Μάλιστα το υπάρχει και σχετικό φυλλάδιο, το [gnu-health-in-a-box](<http://health.gnu.org/media/gnu-health-in-a-box.pdf>). Δείτε μια πιο [γενική παρουσίαση του GNU Health](</2018/07/gnu-health.html>).  
   
 Εδώ θα δούμε τις εντολές εγκατάστασης σε Raspberry Pi. Θα χρειαστεί να γίνουν κάποιες ρυθμίσεις, που θα τις δούμε ίσως σε άλλη ανάρτηση.  

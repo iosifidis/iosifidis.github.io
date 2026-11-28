@@ -13,11 +13,11 @@ categories:
   - "Linux Mint"
   - "VNC"
   - "Gnome"
-featured_image: "/images/blogger/TigerVNC_logo.png"
+featured_image: "/images/ubuntu/TigerVNC_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![TigerVNC logo](/images/blogger/TigerVNC_logo.png)
+![TigerVNC logo](/images/ubuntu/TigerVNC_logo.png)
 
 # ΠΡΟΒΛΗΜΑ
 
@@ -102,8 +102,8 @@ gvncviewer 192.168.1.100:5901
   
 Εναλλακτικά μπορείτε να ανοίξετε το πρόγραμμα GNOME-BOXES και να δημιουργήσετε **νέα σύνδεση σε απομακρυσμένο υπολογιστή** , όπου θα εισάγετε την διεύθυνση:  
 vnc://192.168.1.100:5901   
-![GNOME Boxes σύνδεση με VNC](/images/blogger/vnc-gnome-boxes.jpg) Τέλος, ένα καλό πρόγραμμα να συνδεθείτε είναι το [Remina](<https://remmina.org/>). Μπορείτε είτε να δημιουργήσετε μια σύνδεση ή να συνδεθείτε εισάγοντας την διεύθυνση στο πλαίσιο όπως βλέπετε στην εικόνα:  
-![Σύνδεση με VNC με το Remmina](/images/blogger/vnc-remmina.png)   
+![GNOME Boxes σύνδεση με VNC](/images/gnome/vnc-gnome-boxes.jpg) Τέλος, ένα καλό πρόγραμμα να συνδεθείτε είναι το [Remina](<https://remmina.org/>). Μπορείτε είτε να δημιουργήσετε μια σύνδεση ή να συνδεθείτε εισάγοντας την διεύθυνση στο πλαίσιο όπως βλέπετε στην εικόνα:  
+![Σύνδεση με VNC με το Remmina](/images/ubuntu/vnc-remmina.png)   
   
 
 # Συμπέρασμα

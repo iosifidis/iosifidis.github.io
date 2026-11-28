@@ -8,11 +8,11 @@ categories:
   - "Gnome"
   - "collaboration"
   - "Greek openSUSE community"
-featured_image: "/images/blogger/DSCN1489.JPG"
+featured_image: "/images/opensuse/DSCN1489.JPG"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/collaboration_camp.jpg)  
+![](/images/opensuse/collaboration_camp.jpg)  
   
 Ζέστη αυτό το καλοκαίρι. Ευχάριστη και δροσερή αλλαγή η συμμετοχή μου στο 1ου openSUSE Collaboration Weekend Camp που έγινε στην Ολυμπιακή Ακτή Κατερίνης στις 15-17 Ιουλίου.  
   
@@ -25,7 +25,7 @@ TIP: Παίχτηκε πολύ μπύρα (όχι από μισή) αλλά εγ
   
 Γενικά όλα τα θέματα ήταν πολύ ενδιαφέροντα. Δεν ήταν αποκλειστικά openSUSE (όπως μαρτυρά ο τίτλος της εκδήλωσης και πιθανό να "φόβισε" μερικούς να συμμετάσχουν). Όλοι οι συμμετέχοντες περιμένουν το επόμενο καλοκαιρινό event.  
   
-![](/images/blogger/DSCN1489.JPG)  
+![](/images/opensuse/DSCN1489.JPG)  
 ΜΕΡΙΚΟΙ ΑΠΟ ΤΟΥΣ ΣΥΜΜΕΤΕΧΟΝΤΕΣ  
   
 Για περισσότερες φωτογραφίες δείτε το [album](<http://bit.ly/pXSCxg>).

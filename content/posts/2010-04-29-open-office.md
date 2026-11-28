@@ -6,7 +6,7 @@ slug: "open-office"
 categories:
   - "open office"
   - "pclinuxos"
-featured_image: "/images/000webhost/pclinuxos2010/openoffice/1.png"
+featured_image: "/images/pclinuxos/pclinuxos2010/openoffice/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -16,24 +16,24 @@ author: "Efstathios Iosifidis"
   
 1\. Στην αρχή θα εμφανιστεί η οθόνη που θα επιλέξουμε ότι θέλουμε την ελληνική έκδοση.  
   
-![](/images/000webhost/pclinuxos2010/openoffice/1.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/1.png)  
   
 2\. Ο υπολογιστής μας θα αρχίσει να κατεβάζει και να εγκαθιστά τα προγράμματα του Open Office. Απλά περιμένουμε.  
   
-![](/images/000webhost/pclinuxos2010/openoffice/2.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/2.png)  
   
-![](/images/000webhost/pclinuxos2010/openoffice/3.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/3.png)  
   
-![](/images/000webhost/pclinuxos2010/openoffice/4.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/4.png)  
   
-![](/images/000webhost/pclinuxos2010/openoffice/5.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/5.png)  
   
 3\. Αφού τελειώσει η εγκατάσταση, μας πληροφορεί για το λεξικό. Πατήστε Εντάξει.  
   
-![](/images/000webhost/pclinuxos2010/openoffice/6.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/6.png)  
   
 4\. Μας πληροφορεί να προσθέσουμε ή να αλλάξουμε την γλώσσα από το μενού Εργαλεία>Επιλογές>Γλώσσα.  
   
-![](/images/000webhost/pclinuxos2010/openoffice/7.png)  
+![](/images/pclinuxos/pclinuxos2010/openoffice/7.png)  
   
 Είμαστε έτοιμοι!!!

@@ -10,7 +10,7 @@ categories:
   - "dconf"
   - "gnome-en"
   - "Gnome"
-featured_image: "https://www.dropbox.com/s/hcco40m8tfu5hkp/dconf-left.png?raw=1"
+featured_image: "/images/gnome/dconf-left.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -22,4 +22,4 @@ Personally, I don't have problem if they're on the left. I use MAC already (not 
   
 2\. Go to **gnome >shell>overrides** and change the default value of _button-layout_ from **:close** to **close,maximize,minimize:menu** and the buttons will move.  
   
-![](https://www.dropbox.com/s/hcco40m8tfu5hkp/dconf-left.png?raw=1)
+![](/images/gnome/dconf-left.png)

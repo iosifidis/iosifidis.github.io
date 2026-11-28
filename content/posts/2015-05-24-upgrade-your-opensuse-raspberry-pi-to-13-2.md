@@ -11,11 +11,11 @@ categories:
   - "openSUSE"
   - "opensuse-en"
   - "raspberry pi"
-featured_image: "https://www.dropbox.com/s/qtrrjl3oqg6c9vi/openSUSE-funky.png?raw=1"
+featured_image: "/images/opensuse/happy_logos/openSUSE-funky.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/qtrrjl3oqg6c9vi/openSUSE-funky.png?raw=1)  
+![](/images/opensuse/happy_logos/openSUSE-funky.png)  
 We've seen [how to create an SD card](</2015/05/sd-card-opensuse.html>). I used the [13.1 version](<http://download.opensuse.org/repositories/devel:/ARM:/13.1:/Contrib:/RaspberryPi/images/>). The wiki page <https://en.opensuse.org/HCL:Raspberry_Pi> is not very clear (to me) about resize partitions. So I tried to upgrade the version 13.1. Here what I did.  
   
 1\. Check if the update repository already exists and is enabled.  

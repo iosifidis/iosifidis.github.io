@@ -6,11 +6,11 @@ slug: "MATE-pclinuxos"
 categories:
   - "MATE"
   - "pclinuxos"
-featured_image: "https://www.dropbox.com/s/9v66b4xbc8jl9dj/pclos_c.jpg?raw=1"
+featured_image: "/images/pclinuxos/logos/pclos_c.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![PCLinuxOS.gr](https://www.dropbox.com/s/9v66b4xbc8jl9dj/pclos_c.jpg?raw=1)  
+![PCLinuxOS.gr](/images/pclinuxos/logos/pclos_c.jpg)  
   
 As you probably know, PCLinuxOS is a KDE based distro. Although there is a GNOME site (sub-community) called [Linux Gator](<http://linuxgator.org/>), it seems that GNOME is still using version GNOME 2.32. You can download [GNOME ZEN Mini](<http://ge.tt/93lE3L8?c>) to test GNOME, but as you can see, the ISO is more than a year old (January 2012). So if you want to download and install it, change your [repositories from the list](<http://pclinuxoshelp.com/index.php/Choosing_the_Right_Repository>). On the other hand, MATE desktop has a lot of bugfixes and new features. So you better install and use it.  
   
@@ -25,11 +25,11 @@ rpm http://repo.pclinuxos.su/rulinuxos/apt/ etc/i586 mate
   
 How to do that? The easiest way is to open **Synaptic** and add it there, as the picture shows:  
   
-![Add MATE repository PCLOS](https://www.dropbox.com/s/mr14aytcz4rw5sh/pclos_repo_MATE.jpg?raw=1)  
+![Add MATE repository PCLOS](/images/pclinuxos/mate/pclos_repo_MATE.jpg)  
   
 Reload the repositories, and search for **mate** (or **task-mate**). Mark it for install and hit the apply button. After installation, log out and then back in, choosing MATE as your session. From now on you can see:  
   
-![PCLinuxOS MATE](https://www.dropbox.com/s/1gzztjsm6cdcjmy/pclos_MATE.jpg?raw=1)  
+![PCLinuxOS MATE](/images/pclinuxos/mate/pclos_MATE.jpg)  
   
 **Alternative:**  
 There are also some rpm packages:  

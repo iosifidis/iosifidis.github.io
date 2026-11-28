@@ -13,7 +13,7 @@ author: "Efstathios Iosifidis"
 ![](https://www.dropbox.com/s/j96y78xqqb7hljh/ownCloud-logo.jpg?raw=1)  
 Πριν ξεκινήσετε την ανάγνωση του παρόντος, θα ήθελα να ενημερωθείτε ότι στην τελευταία έκδοση του ownCloud έχει ενσωματωθεί και Antivirus. Αυτό σημαίνει ότι αν έχετε ένα μολυσμένο αρχείο (ας πούμε διαμοιράζεστε το αρχείο στην εταιρία), αυτό είτε σβήνεται, είτε δεν ανεβαίνει στον server ώστε να μολύνει και τα υπόλοιπα αρχεία.  
   
-![Antivirus](https://www.dropbox.com/s/jaosr5z1yziaieu/antivirus.png?raw=1)  
+![Antivirus](/images/nextcloud/owncloud/version5/antivirus.png)  
   
 
 <!--more-->
@@ -24,13 +24,13 @@ author: "Efstathios Iosifidis"
   
 Οι περισσότεροι θα χρησιμοποιείτε υπηρεσίες όπως το [Dropbox](<http://db.tt/qtDTu2p>) ή το [Ubuntu One](<https://one.ubuntu.com/referrals/referee/1361236/>). Αυτές οι υπηρεσίες σας δίνουν ένα client να χρησιμοποιήσετε είτε στον υπολογιστή, είτε στο κινητό σας. Έτσι και εδώ, όσον αφορά τον υπολογιστή σας μπορείτε να εγκαταστήσετε τους clients από την [ιστοσελίδα](<http://owncloud.org/sync-clients/>). Να σημειωθεί ότι το πρόγραμμα αυτό συγχρονίζει τον τοπικό σας φάκελο με τον φάκελο στον server. Αν δηλαδή σβήσετε κάποιο αρχείο (έστω και κατά λάθος) από τον υπολογιστή σας, θα σβηστεί και από τον server. Υπάρχουν βέβαια δυνατότητες ανάκτησης δεδομένων. Θα το δούμε σε λίγο. Αφού ρυθμίσετε τον client θα είναι κάπως έτσι:  
   
-![MAC Client](https://www.dropbox.com/s/e0y1r1qv5e80zcj/client.png?raw=1)  
+![MAC Client](/images/nextcloud/owncloud/version5/client.png)  
   
 Όσον αφορά το Android, μπορείτε να το αγοράσετε 0,79E από το [Google Play](<https://play.google.com/store/apps/details?id=com.owncloud.android&hl=el>). Εάν είστε γνώστες του αντικειμένου, μπορείτε να κατεβάσετε από το git την δοκιμαστική έκδοση και να την εγκαταστήσετε στο κινητό σας δωρεάν. Θα συνεισφέρετε στην κοινότητα αλλά θα έχετε την εφαρμογή δωρεάν.  
   
-![Android Client](https://www.dropbox.com/s/pt0lpxhu7zfb5qb/android_files.jpeg?raw=1)  
+![Android Client](/images/nextcloud/owncloud/version5/android_files.jpeg)  
   
-![Android File](https://www.dropbox.com/s/tym0tzi5t98wkm7/android_file.jpeg?raw=1)  
+![Android File](/images/nextcloud/owncloud/version5/android_file.jpeg)  
   
 Ενώ υπάρχει για αγορά και στο [APP STORE](<https://itunes.apple.com/us/app/owncloud/id543672169?mt=8>) προς 0,99$.  
   
@@ -40,31 +40,31 @@ author: "Efstathios Iosifidis"
   
 Από το πλήκτρο ΝΕΟ, μπορείτε να δημιουργήσετε νέο αρχείο κειμένου (και να το επεξεργαστείτε κιόλας), νέο φάκελο αλλά και να προσθέσετε ένα αρχείο που βρίσκεται σε κάποιον σύνδεσμο:  
   
-![Νέος Φάκελος-Αρχείο](https://www.dropbox.com/s/1yuqj2uujrohn8x/new.png?raw=1)  
+![Νέος Φάκελος-Αρχείο](/images/nextcloud/owncloud/version5/new.png)  
   
 Δημιουργείστε φακέλους και ταξινομείστε τα αρχεία σας σε φακέλους για να μην χαθείτε.  
   
-![Νέος Φάκελος](https://www.dropbox.com/s/7iyc3u2fmfsojl7/newfolder.png?raw=1)  
+![Νέος Φάκελος](/images/nextcloud/owncloud/version5/newfolder.png)  
   
 **ΔΙΑΜΟΙΡΑΣΜΟΣ ΑΡΧΕΙΩΝ:**  
   
 Αφού βλέπετε όλα τα αρχεία που έχετε στον server, εάν μετακινήσετε τον δείκτη του ποντικιού σας επάνω στο αρχείο, εμφανίζονται οι επιλογές ΜΕΤΟΝΟΜΑΣΙΑ, ΛΗΨΗ, ΕΚΔΟΣΕΙΣ (θα δούμε τι είναι αυτό), ΔΙΑΜΟΙΡΑΣΜΟΣ:  
   
-![Επιλογές αρχείου](https://www.dropbox.com/s/63q6673ot9rbz8d/file_options.png?raw=1)  
+![Επιλογές αρχείου](/images/nextcloud/owncloud/version5/file_options.png)  
   
 Πατώντας επάνω στο ΔΙΑΜΟΙΡΑΣΜΟΣ, θα δείτε τις επιλογές που έχετε. Μπορείτε να διαμοιραστείτε το αρχείο με κάποιον άλλο χρήστη του ownCloud, να στείλετε σε κάποιον χρήστη εκτός ownCloud την διεύθυνση που δημιουργείται για το συγκεκριμένο αρχείο, να βάλετε κωδικό για μεγαλύτερη ασφάλεια και να θέσετε μια ημερομηνία λήξης ώστε να κατεβάσει το αρχείο το άτομο που το διαμοιραστήκατε.  
   
-![Διαμοιρασμός](https://www.dropbox.com/s/535q2zzr6lnsmk9/share.png?raw=1)  
+![Διαμοιρασμός](/images/nextcloud/owncloud/version5/share.png)  
   
 **ΕΚΔΟΣΕΙΣ ΑΡΧΕΙΩΝ:**  
   
 Σε περίπτωση που έχετε κάνει κάποια αλλαγή σε ένα αρχείο και θέλετε να γυρίσετε σε κάποιες εκδόσεις πίσω, υπάρχει το χαρακτηριστικό του versioning. Πως θα το δείτε; Εφόσον πατήσετε επάνω στο versioning, θα σας εμφανιστεί ένα μενού. Εκεί μπορείτε να γυρίσετε σε όποια ημερομηνία επιθυμείτε:  
   
-![Εκδόσεις αρχείου](https://www.dropbox.com/s/g2djzui776trwd6/versioning.png?raw=1)  
+![Εκδόσεις αρχείου](/images/nextcloud/owncloud/version5/versioning.png)  
   
 Αν θέλετε να δείτε όλες τις ημερομηνίες-εκδόσεις του αρχείου, κανένα πρόβλημα. Μπορείτε να δείτε μια λίστα αυτών.  
   
-![Όλες οι εκδόσεις του αρχείου](https://www.dropbox.com/s/cdu9ph0a8refgf9/all_versions.png?raw=1)  
+![Όλες οι εκδόσεις του αρχείου](/images/nextcloud/owncloud/version5/all_versions.png)  
   
 **ΕΠΑΝΑΦΟΡΑ ΔΙΑΓΕΓΡΑΜΜΕΝΟΥ ΑΡΧΕΙΟΥ:**  
   
@@ -74,13 +74,13 @@ author: "Efstathios Iosifidis"
   
 Θα σας εμφανιστεί μια λίστα αρχείων που έχετε διαγράψει και θα θέλατε να επαναφέρετε.  
   
-![Διαγεγραμμένα](https://www.dropbox.com/s/y9wzu4hdm5pkotu/deleted.png?raw=1)  
+![Διαγεγραμμένα](/images/nextcloud/owncloud/version5/deleted.png)  
   
 **ΠΡΟΒΟΛΗ ΑΡΧΕΙΩΝ:**  
   
 Μέσα από το ownCloud σας μπορείτε να ανοίξετε αρχεία odp αλλά και pdf. Στην περίπτωσή μου το odp δεν ήταν και πολύ πετυχημένο. Φταίνε τα γράμματα, φταίει η αποθήκευση στον υπολογιστή μου; Πάντως μπορούσα να έχω μια γενική εικόνα:  
   
-![Ανάγνωση αρχείου odp](https://www.dropbox.com/s/ic03ti90qhhl8pl/odp.png?raw=1)  
+![Ανάγνωση αρχείου odp](/images/nextcloud/owncloud/version5/odp.png)  
   
 ![Ανάγνωση αρχείου pdf](https://www.dropbox.com/s/1gbtc57w3sfvmds/pdf.png?raw=1)  
   

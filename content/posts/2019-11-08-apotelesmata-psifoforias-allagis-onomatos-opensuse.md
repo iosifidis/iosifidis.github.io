@@ -8,11 +8,11 @@ categories:
   - "opensuse-gr"
   - "αλλαγή ονόματος"
   - "ψηφοφορία"
-featured_image: "/images/blogger/openSUSE-round.png"
+featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/openSUSE-round.png)  
+![openSUSE](/images/opensuse/openSUSE-round.png)  
 Σε [προηγούμενο άρθρο](</2019/06/opensuse-organization.html>) είδαμε την συζήτηση που έχει ανοίξει στην κοινότητα σχετικά με την δημιουργία Foundation ή ενός αντίστοιχου οργανισμού.  
   
 Υπήρξαν συζητήσεις με πολλές απόψεις σχετικά με την αλλαγή ονόματος ή διατήρηση του ήδη υπάρχοντος. Επειδή η κοινότητα είναι δημοκρατική, το θέσαμε σε ψηφοφορία. Για να κατανοήσουμε τι σημαίνει αυτή η ψηφοφορία, το Board, ετοίμασε μια [σελίδα στο wiki](<https://en.opensuse.org/openSUSE:Project_name_change_vote>).  

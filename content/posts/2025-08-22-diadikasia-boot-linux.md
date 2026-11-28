@@ -8,11 +8,11 @@ categories:
   - "εκκίνηση"
   - "Linux"
   - "tutorial"
-featured_image: "/images/blogger/tux.png"
+featured_image: "/images/misc/tux.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Η διαδικασία εκκίνησης του Linux](/images/blogger/tux.png)
+![Η διαδικασία εκκίνησης του Linux](/images/misc/tux.png)
 
 # Η διαδικασία εκκίνησης (Boot) του Linux
 

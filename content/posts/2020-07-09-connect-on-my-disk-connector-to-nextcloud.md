@@ -10,11 +10,11 @@ categories:
   - "nextcloud-en"
   - "en"
   - "connect"
-featured_image: "/images/blogger/on-my-disk.jpg"
+featured_image: "/images/nextcloud/on-my-disk.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![onMyDisk connector](/images/blogger/on-my-disk.jpg)  
+![onMyDisk connector](/images/nextcloud/on-my-disk.jpg)  
   
 After the [unboxing](</2020/06/onmydisk-unboxing.html>), next step to connect the box on the internet and the service.  
   

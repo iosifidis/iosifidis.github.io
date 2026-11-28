@@ -7,7 +7,7 @@ categories:
   - "euro-office"
   - "onlyoffice"
   - "nextcloud"
-featured_image: "/images/blogger/Euro-Office.jpg"
+featured_image: "/images/onlyoffice/Euro-Office.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -15,7 +15,7 @@ author: "Efstathios Iosifidis"
 
 Πρόκειται για μια ολοκληρωμένη, cloud-first σουίτα γραφείου, ανοιχτού κώδικα (open-source), η οποία έρχεται να αμφισβητήσει την κυριαρχία του Microsoft 365 και του Google Workspace, προσφέροντας απόλυτο έλεγχο, ασφάλεια και ψηφιακή κυριαρχία.
 
-![Euro-Office 1.0 open source σουίτα γραφείου cloud](/images/blogger/Euro-Office.jpg)
+![Euro-Office 1.0 open source σουίτα γραφείου cloud](/images/onlyoffice/Euro-Office.jpg)
 
 ## Τι είναι το Euro-Office;
 

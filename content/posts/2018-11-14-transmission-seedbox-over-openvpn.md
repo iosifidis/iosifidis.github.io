@@ -8,11 +8,11 @@ categories:
   - "vpn"
   - "seedbox"
   - "openvpn"
-featured_image: "/images/blogger/openvpn.jpg"
+featured_image: "/images/misc/openvpn.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Transmission \(seedbox\) over VPN using OpenVPN](/images/blogger/openvpn.jpg)  
+![Transmission \(seedbox\) over VPN using OpenVPN](/images/misc/openvpn.jpg)  
 We have seen how to make Raspberry Pi a seedbox using Transmission using [debian based](</2013/03/use-raspberry-pi-as-torrent-download.html>) distro, [openSUSE](</2015/05/make-your-opensuse-raspberry-pi-seedbox.html>) and [arch linux](<https://iosifidis.github.io/raspberry-pi-seedbox-ircbouncer/>). Of course there are alternatives such as [Deluge](</2017/01/banana-pi-m3-installation.html>) or [rTorrent](</2014/02/seedbox-raspberry-pi-lighttpd-rtorrent-rutorrent.html>).  
   
 All of your network traffic should use your VPN connection, if it is active, so by default Transmission should tunnel all of your torrent traffic over the VPN. That's fine until your VPN connection drops and all of your torrent traffic starts using your regular internet connection, which is kind of what we were trying to avoid with the VPN in the first place.  

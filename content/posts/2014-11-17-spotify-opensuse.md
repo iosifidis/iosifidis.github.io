@@ -6,7 +6,7 @@ slug: "spotify-opensuse"
 categories:
   - "Spotify"
   - "opensuse-gr"
-featured_image: "https://www.dropbox.com/s/lr1t3lutgtfa2e8/spotify13-2.png?raw=1"
+featured_image: "/images/opensuse/spotify/spotify13-2.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -31,7 +31,7 @@ install-spotify
   
 και περιμένετε μέχρι να ολοκληρωθεί η εγκατάσταση.  
   
-![](https://www.dropbox.com/s/lr1t3lutgtfa2e8/spotify13-2.png?raw=1)
+![](/images/opensuse/spotify/spotify13-2.png)
 
 <!--more-->
 
@@ -43,10 +43,10 @@ install-spotify
 2\. Κατεβάστε το deb αρχείο.  
   
 Για 64bit  
-[spotify-client_0.9.11.27.g2b1a638.81-1_amd64.deb](<https://www.dropbox.com/s/hlf4gnq2zu6l0pz/spotify-client_0.9.11.27.g2b1a638.81-1_amd64.deb?raw=1>)  
+[spotify-client_0.9.11.27.g2b1a638.81-1_amd64.deb](</files/opensuse/spotify/spotify-client_0.9.11.27.g2b1a638.81-1_amd64.deb>)  
   
 Για 32bit  
-[spotify-client_0.9.4.183.g644e24e.428-1_i386.deb](<https://www.dropbox.com/s/nopk0ryag2fi968/spotify-installer-0.9.11.27.g2b1a638.81-3.1.x86_64.rpm?raw=1>)  
+[spotify-client_0.9.4.183.g644e24e.428-1_i386.deb](</files/opensuse/spotify/spotify-installer-0.9.11.27.g2b1a638.81-3.1.x86_64.rpm>)  
   
 Εδώ θα αναφερθώ στην 64bit. Για την 32bit απλά αλλάζουν τα ονόματα αρχείων. Κατά τα άλλα, είναι ίδιος τρόπος.  
   

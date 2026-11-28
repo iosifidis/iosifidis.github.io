@@ -6,7 +6,7 @@ slug: "evolution"
 categories:
   - "Evolution"
   - "Mail clients"
-featured_image: "/images/000webhost/evolution/evolution1.jpg"
+featured_image: "/images/misc/evolution/evolution1.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -14,45 +14,45 @@ author: "Efstathios Iosifidis"
   
 1\. Η πρώτη οθόνη είναι η οθόνη του καλοσωρίσματος. Πατήστε Μπροστά.  
   
-![Μπροστά](/images/000webhost/evolution/evolution1.jpg)  
+![Μπροστά](/images/misc/evolution/evolution1.jpg)  
   
 2\. Σ'αυτή την οθόνη μας ζητά να επαναφέρουμε προηγούμενο αρχείο (αν δηλαδή έχουμε κάνει νέα εγκατάσταση και χρειαστεί να μεταφέρουμε το αρχείο μας από άλλο υπολογιστή). Πατήστε Μπροστά.  
   
-![Μπροστά](/images/000webhost/evolution/evolution2.jpg)  
+![Μπροστά](/images/misc/evolution/evolution2.jpg)  
   
 3\. Στην οθόνη αυτή θα βάλετε το όνομα που θέλετε να φαίνεται όταν αποστέλετε το e-mail και την διεύθυνση μαιλ που έχετε. Αν δεν γνωρίζετε ποιο είναι το μαιλ σας, ρωτήστε τον πάροχό σας. Αφού τα συμπληρώσετε πατήστε Μπροστά.  
   
-![Μπροστά](/images/000webhost/evolution/evolution3.jpg)  
+![Μπροστά](/images/misc/evolution/evolution3.jpg)  
   
 4\. Στην οθόνη αυτή θα πρέπει να επιλέξετε ως τύπο διακομιστή το POP και για ΔΙΑΚΟΜΙΣΤΗ/ΟΝΟΜΑ ΧΡΗΣΤΗ πρέπει να ρωτήσετε τον πάροχό σας. Επιλέξτε και απομνημόνευση κωδικού.  
   
-![POP](/images/000webhost/evolution/evolution4.jpg)  
+![POP](/images/misc/evolution/evolution4.jpg)  
   
 Επίσης πρέπει να γνωρίζετε αν πρέπει να βάλετε χρήση ασφαλούς σύνδεσης ΧΩΡΙΣ ΚΡΥΠΤΟΓΡΑΦΗΣΗ/ΚΡΥΠΤΟΓΡΑΦΗΣΗ SSL. Αυτό πρέπει να το ρωτήσετε στον πάροχό σας.  
   
-![SSL](/images/000webhost/evolution/evolution4_1.jpg)  
+![SSL](/images/misc/evolution/evolution4_1.jpg)  
   
 Πατήστε Μπροστά.  
   
 5\. Στην οθόνη αυτή θα επιλέξετε αν θέλετε να κρατάει αντίγραφο στον server. Υπάρχουν περιπτώσεις που θέλετε να λαμβάνετε τα μαιλς σας στο γραφειο και στο σπίτι. Στην περίπτωση αυτή μπορείτε να επιλέξετε στον ένα υπολογιστή να κρατάει αντίγραφο στον εξυπηρετητή και στον άλλο να τα κατεβάζει.   
 Πατήστε Μπροστά.  
   
-![Αντίγραφο στον Server](/images/000webhost/evolution/evolution5.jpg)  
+![Αντίγραφο στον Server](/images/misc/evolution/evolution5.jpg)  
   
 6\. Στην οθόνη αυτή επιλέξτε SMTP και γράψτε τα στοιχεία που θα πάρετε από τον πάροχό σας. Πατήστε Μπροστά.  
   
-![SMTP](/images/000webhost/evolution/evolution6.jpg)  
+![SMTP](/images/misc/evolution/evolution6.jpg)  
   
 Αν έχετε λογαρισμό πχ gmail, χρησιμοποιήστε ως SMTP server αυτόν του παρόχου σας. Με αυτό τον τρόπο τα mail στέλνονται πιο γρήγορα.  
   
 7\. Στην οθόνη αυτή θα δώσετε ενα αναγνωριστικό όνομα του λογαριασμού (υπάρχουν περιπτώσεις που έχουν παραπάνω από ενα μαιλ, οπότε δίνοντας το όνομα στην οθόνη αυτή, θα σώζει όλα τα μαιλς από αυτόν τον λογαριασμό στο συγκεκριμένο φάκελο. Πατήστε Μπροστά.  
   
-![Όνομα λογαριασμού](/images/000webhost/evolution/evolution7.jpg)  
+![Όνομα λογαριασμού](/images/misc/evolution/evolution7.jpg)  
   
 8\. Στην οθόνη αυτή δώστε την ζώνη ώρα σας. Πατήστε Μπροστά.  
   
-![Ζώνη ώρας](/images/000webhost/evolution/evolution8.jpg)  
+![Ζώνη ώρας](/images/misc/evolution/evolution8.jpg)  
   
 9\. Στην οθόνη αυτή έχετε τελειώσει (σαν την Πετρούλα) και πατώντας το Εφαρμογή είστε έτοιμοι να χρησιμοποιήσετε το EVOLUTION.  
   
-![Τέλος](/images/000webhost/evolution/evolution9.jpg)
+![Τέλος](/images/misc/evolution/evolution9.jpg)

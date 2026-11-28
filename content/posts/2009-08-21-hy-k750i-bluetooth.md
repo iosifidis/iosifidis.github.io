@@ -6,7 +6,7 @@ slug: "hy-k750i-bluetooth"
 categories:
   - "Bluetooth remote control"
   - "k750i"
-featured_image: "/images/000webhost/bluetooth/Rhythmbox.jpg"
+featured_image: "/images/misc/bluetooth/Rhythmbox.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -32,11 +32,11 @@ author: "Efstathios Iosifidis"
 3\. Αφού κατεβάσετε τα .hid αρχεία, πατήστε δεξί πλήκτρο και επιλέξτε ΑΠΟΣΤΟΛΗ ΠΡΟΣ, επικέξτε Bluetooth (OBEX Push) και επιλέξτε το τηλέφωνό σας από τις συσκευές Bluetooth που έχει βρεί. Το τηλέφωνό σας θα σας ρωτήσει να χρησιμοποιήσει το αρχείο για remote control και θα σας ζητήσει με ποιον υπολογιστή θα συνδεθεί. Μόλις το συνδέσετε, έχετε τελειώσει (όπως και η Πετρούλα).  
   
 Στην οθόνη σας πρέπει να βλέπετε κάτι σαν:  
-![Rhythmbox](/images/000webhost/bluetooth/Rhythmbox.jpg)  
-![Amarok](/images/000webhost/bluetooth/Amarok.png)  
+![Rhythmbox](/images/misc/bluetooth/Rhythmbox.jpg)  
+![Amarok](/images/misc/bluetooth/Amarok.png)  
   
 Πηγή:  
 [Bluetooth Remote Control](<https://help.ubuntu.com/community/BluetoothRemoteControl>)  
   
 Φωτογραφίες προϊόντων:  
-![Bluetooth](/images/000webhost/bluetooth/bluetooth.jpg) ![K750i](/images/000webhost/bluetooth/k750i.jpg)
+![Bluetooth](/images/misc/bluetooth/bluetooth.jpg) ![K750i](/images/misc/bluetooth/k750i.jpg)

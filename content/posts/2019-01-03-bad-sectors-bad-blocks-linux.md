@@ -9,11 +9,11 @@ categories:
   - "smartmontools"
   - "Bad Blocks"
   - "badblocks"
-featured_image: "/images/blogger/hard-30576_640.png"
+featured_image: "/images/misc/hard-30576_640.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Bad sectors / Bad blocks on disk](/images/blogger/hard-30576_640.png)  
+![Bad sectors / Bad blocks on disk](/images/misc/hard-30576_640.png)  
 
 ## Εισαγωγή
 

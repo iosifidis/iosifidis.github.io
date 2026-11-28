@@ -11,11 +11,11 @@ categories:
   - "en"
   - "Gnome"
   - "aftermath"
-featured_image: "/images/blogger/Nextcloud-conference-2019-grouppic.jpg"
+featured_image: "/images/nextcloud/Nextcloud-conference-2019-grouppic.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud Conference 2019 group picture](/images/blogger/Nextcloud-conference-2019-grouppic.jpg)  
+![Nextcloud Conference 2019 group picture](/images/nextcloud/Nextcloud-conference-2019-grouppic.jpg)  
 ---  
 Nextcloud Conference 2019  
   
@@ -45,12 +45,12 @@ There were more interesting talks, you can watch them all here:
   
 During the conference, there were booths from companies and open source projects. I was representing [GNOME](<https://www.gnome.org/>). I had some T-Shirts from [GUADEC](</categories/guadec-2019/>).  
   
-![Nextcloud Conference 2019 GNOME booth](/images/blogger/Nextcloud-conference-2019-gnome.jpg)  
+![Nextcloud Conference 2019 GNOME booth](/images/nextcloud/Nextcloud-conference-2019-gnome.jpg)  
 Regarding Berlin, I've been many times already. This year I managed to see 4 new sights ([Stasi museum](<https://www.stasimuseum.de/en/enindex.htm>), [Teufelsberg](<https://en.wikipedia.org/wiki/Teufelsberg>), [Olympiastadion](<https://en.wikipedia.org/wiki/Olympiastadion_\(Berlin\)>) and [Bundestag Dome](<https://www.bundestag.de/en/visittheBundestag/dome/registration-245686>)). The standard was [C-Base](<https://c-base.org/>). I do it every year. This time we had an official tour by our friend Marie.  
   
 I would like to thank Nextcloud for sponsoring me to join the conference.  
   
   
-![Nextcloud Conference 2019 closing](/images/blogger/Nextcloud-conference-2019-closing.jpg)  
+![Nextcloud Conference 2019 closing](/images/nextcloud/Nextcloud-conference-2019-closing.jpg)  
 ---  
 Nextcloud Conference closing

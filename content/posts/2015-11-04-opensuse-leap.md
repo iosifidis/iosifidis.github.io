@@ -16,7 +16,7 @@ categories:
   - "Gnome"
   - "NET install ISO"
   - "tumbleweed"
-featured_image: "/images/blogger/leap_gecko.JPG"
+featured_image: "/images/opensuse/leap_gecko.JPG"
 author: "Efstathios Iosifidis"
 ---
 
@@ -191,4 +191,4 @@ alias my-ip="curl ipinfo.io/ip"
   
 * [Activities Configurator](<https://extensions.gnome.org/extension/358/activities-configurator/>): με αυτό το πρόσθετο, μπορείτε να αλλάξετε την λέξη Δραστηριότητες επάνω αριστερά με αυτήν της αρεσκείας σας ή ακόμα και με εικονίδιο (πχ της διανομής σας). Επίσης μπορείτε να κάνετε διαφανή την μπάρα (όπως το παραπάνω πρόσθετο που κάνει μόνο αυτό).  
   
-![](/images/blogger/leap_gecko.JPG)
+![](/images/opensuse/leap_gecko.JPG)

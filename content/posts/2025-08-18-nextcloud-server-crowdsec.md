@@ -7,11 +7,11 @@ categories:
   - "nextcloud"
   - "crowdsec"
   - "tutorial"
-featured_image: "/images/blogger/crowdsec-nextcloud.png"
+featured_image: "/images/nextcloud/crowdsec-nextcloud.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/crowdsec-nextcloud.png)
+![](/images/nextcloud/crowdsec-nextcloud.png)
 
 # Οδηγός εγκατάστασης: Ασφαλίστε τον Nextcloud Server σας με το CrowdSec
 
@@ -27,7 +27,7 @@ author: "Efstathios Iosifidis"
 
 Όπως φαίνεται και στο διάγραμμα του οδηγού, η αρχιτεκτονική μας χρησιμοποιεί Docker για να απομονώσει τις υπηρεσίες:
 
-![Εγκατάσταση και ασφάλεια του Nextcloud server με το CrowdSec](/images/blogger/629481df6c5a0b48aaac1ba6_codimd.s3.shivering-isles.png)
+![Εγκατάσταση και ασφάλεια του Nextcloud server με το CrowdSec](/images/nextcloud/629481df6c5a0b48aaac1ba6_codimd.s3.shivering-isles.png)
 
   * **User:** Ο χρήστης συνδέεται στον server. Η κίνησή του φτάνει πρώτα στον reverse proxy.
   * **Openresty + Bouncer:** Είναι ο reverse proxy (βασισμένος σε Nginx) που δέχεται τα αιτήματα. Ενσωματώνει τον "bouncer" του CrowdSec. Είναι υπεύθυνος για την προώθηση της κίνησης στο Nextcloud και για το μπλοκάρισμα των κακόβουλων IPs.

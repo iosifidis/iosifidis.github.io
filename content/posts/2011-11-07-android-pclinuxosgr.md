@@ -6,7 +6,7 @@ slug: "android-pclinuxosgr"
 categories:
   - "pclinuxos"
   - "android"
-featured_image: "http://dl.dropbox.com/u/20413076/pclos/android/1.png"
+featured_image: "/images/pclinuxos/android/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -17,13 +17,13 @@ author: "Efstathios Iosifidis"
 Τα λόγια νομίζω περιττεύουν.  
 Δείτε μερικές φωτογραφίες για το πως φαίνεται η εφαρμογή.  
   
-![](http://dl.dropbox.com/u/20413076/pclos/android/1.png)  
+![](/images/pclinuxos/android/1.png)  
   
-![](http://dl.dropbox.com/u/20413076/pclos/android/2.png)  
+![](/images/pclinuxos/android/2.png)  
   
-![](http://dl.dropbox.com/u/20413076/pclos/android/3.png)  
+![](/images/pclinuxos/android/3.png)  
   
 Πως όμως θα την εγκαταστήσετε;  
 Μπορείτε να την εγκαταστήσετε από το market (είτε σαν qr είτε σαν link)  
   
-[![](http://dl.dropbox.com/u/20413076/pclos/android/pclinuxosqr.png)](<https://market.android.com/details?id=com.pclinuxos.gr>)
+[![](/images/pclinuxos/android/pclinuxosqr.png)](<https://market.android.com/details?id=com.pclinuxos.gr>)

@@ -16,11 +16,11 @@ categories:
   - "events"
   - "booth"
   - "onlyoffice"
-featured_image: "/images/blogger/tips-to-survive-duty-conference.jpg"
+featured_image: "/images/onlyoffice/tips-to-survive-duty-conference.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Tips to survive booth duty at a conference-events](/images/blogger/tips-to-survive-duty-conference.jpg)  
+![Tips to survive booth duty at a conference-events](/images/onlyoffice/tips-to-survive-duty-conference.jpg)  
 If you contribute to an open-source community, there will be an "opportunity" that you will represent the community at a conference. You're expected to staff the booth and talk to people about the software.   
   
 For some people, it looks like you are traveling and having fun. I have news for you. It's not like that.  

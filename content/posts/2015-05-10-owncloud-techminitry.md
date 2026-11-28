@@ -43,6 +43,6 @@ Well, first of all, you can use the files I used for [my presentation](<https://
 Here are some pictures (for more, go to Google plus event):  
   
 Me presenting  
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/techministry_may_10_2015/presenting.jpg)  
+![](/images/nextcloud/owncloud/techministry_may_10_2015/presenting.jpg)  
 All participants  
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/techministry_may_10_2015/participants.jpg)
+![](/images/nextcloud/owncloud/techministry_may_10_2015/participants.jpg)

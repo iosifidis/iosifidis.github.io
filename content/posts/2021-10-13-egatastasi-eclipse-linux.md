@@ -17,11 +17,11 @@ categories:
   - "opensuse-gr"
   - "Linux Mint"
   - "γλώσσα προγραμματισμού"
-featured_image: "/images/blogger/eclipse-logo.png"
+featured_image: "/images/opensuse/eclipse-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Eclipse Logo](/images/blogger/eclipse-logo.png)
+![Eclipse Logo](/images/opensuse/eclipse-logo.png)
 
 # ΠΡΟΛΟΓΟΣ
 
@@ -73,7 +73,7 @@ java -version
 Εάν έχετε εγκατεστημένη την java, τότε σε ένα σύστημα Ubuntu θα δείτε τα παρακάτω: openjdk version "11.0.11" 2021-04-20  
 OpenJDK Runtime Environment (build 11.0.11+9-Ubuntu-0ubuntu2.20.04)  
 OpenJDK 64-Bit Server VM (build 11.0.11+9-Ubuntu-0ubuntu2.20.04, mixed mode, sharing)   
-![Έκδοση java σε openSUSE](/images/blogger/eclipse-javaversion.jpg) Ενώ σε ένα σύστημα που δεν έχει εγκατεστημένη την java, θα δείτε ένα αποτέλεσμα του τύπου:  
+![Έκδοση java σε openSUSE](/images/opensuse/eclipse-javaversion.jpg) Ενώ σε ένα σύστημα που δεν έχει εγκατεστημένη την java, θα δείτε ένα αποτέλεσμα του τύπου:  
 The program ‘java’ can be found in the following packages:  
 * default-jre  
 * gcj-4.6-jre-headless  
@@ -117,23 +117,23 @@ sudo apt install oracle-java16-set-default
 Η εγκατάσταση του Eclipse ακολουθεί. Μετακινηθείτε στην [ιστοσελίδα των λήψεων](<https://www.eclipse.org/downloads/>). Πατήστε το **Download x86_64** και θα κατέβει ένα αρχείο με το όνομα **eclipse-inst-jre-linux64.tar.gz**.  
   
 Αποσυμπιέστε το και μετακινηθείτε στον φάκελο. Εκεί πατήστε διπλό κλικ στο **eclipse-inst**.  
-![](/images/blogger/eclipse-nautilus.png)   
+![](/images/opensuse/eclipse-nautilus.png)   
 Στο παράθυρο που θα ανοίξει, επιλέξτε **Eclipse IDE for Java Developers**.  
-![Eclipse IDE for Java Developers](/images/blogger/eclipse-forjavadevelopers.jpg)   
+![Eclipse IDE for Java Developers](/images/opensuse/eclipse-forjavadevelopers.jpg)   
 Στο παράθυρο αυτό, δεν φαινόταν τα γράμματα στο πεδίο _Java 11+ VM_. Μπορεί να φταίει το θέμα από το γραφικό περιβάλλον. Όπως και να έχει, πατήστε στο βελάκι και θα εμφανιστεί η διαδρομή της Java. Αν δεν βλέπετε τίποτα, τότε μάλλον πρέπει να τσεκάρετε πάλι εάν είναι εγκατεστημένη η Java.  
-![Διαδρομή Java 11+ VM](/images/blogger/eclipse-openjdk.jpg)   
+![Διαδρομή Java 11+ VM](/images/opensuse/eclipse-openjdk.jpg)   
 Επιλέξτε και εάν θέλετε να προστεθεί εκκινητής στο μενού αλλά και στην επιφάνεια εργασίας. Πατήστε **Install** και περιμένετε.  
-![Το Eclipse είναι έτοιμο για εγκατάσταση](/images/blogger/eclipse-ready2install.jpg)   
+![Το Eclipse είναι έτοιμο για εγκατάσταση](/images/opensuse/eclipse-ready2install.jpg)   
 Αναμένετε να ολοκληρωθεί η εγκατάσταση.  
-![Εγκατάσταση Eclipse](/images/blogger/eclipse-installing.jpg)   
+![Εγκατάσταση Eclipse](/images/opensuse/eclipse-installing.jpg)   
 Αφού ολοκληρωθεί η εγκατάσταση, πατήστε στο **Launch** για να εκκινήσει το πρόγραμμα.  
-![Εκκίνηση του Eclipse](/images/blogger/eclipse-launch.jpg)   
+![Εκκίνηση του Eclipse](/images/opensuse/eclipse-launch.jpg)   
 Θα σας ρωτήσει ποιον φάκελο θέλετε να χρησιμοποιήσετε ως φάκελο για να αποθηκεύετε τα αρχεία που θα φτάχνετε. Μπορείτε να αφήσετε τον φάκελο ως έχει. Πατήστε **Launch** και περιμένετε.  
-![Eclipse workspace](/images/blogger/eclipse-workspace.jpg)   
+![Eclipse workspace](/images/opensuse/eclipse-workspace.jpg)   
 Αναμένετε μέχρι να τελειώσει το άνοιγμα του Eclipse.  
-![Άνοιγμα Eclipse](/images/blogger/eclipse-opening.jpg)   
+![Άνοιγμα Eclipse](/images/opensuse/eclipse-opening.jpg)   
 Αφού ανοίξει, μπορούμε να γράψουμε και το πρώτο πρόγραμμα [Hello world](<https://www.programiz.com/java-programming/hello-world>) για να δούμε εάν δουλεύει.  
-![](/images/blogger/eclipse-helloworld.png)   
+![](/images/opensuse/eclipse-helloworld.png)   
 Και πλέον είμαστε έτοιμοι για να γράψουμε τα προγράμματά μας στην γλώσσα Java.  
   
 Περισσότερες πληροφορίες δείτε στην σελίδα <https://wiki.eclipse.org/Eclipse/Installation>

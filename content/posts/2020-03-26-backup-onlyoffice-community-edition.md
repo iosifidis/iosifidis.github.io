@@ -7,11 +7,11 @@ categories:
   - "backup"
   - "community edition"
   - "onlyoffice"
-featured_image: "/images/blogger/onlyoffice-logo.png"
+featured_image: "/images/onlyoffice/onlyoffice-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![ONLYOFFICE](/images/blogger/onlyoffice-logo.png)](</categories/onlyoffice/>)  
+[![ONLYOFFICE](/images/onlyoffice/onlyoffice-logo.png)](</categories/onlyoffice/>)  
 Σε προηγούμενο άρθρο είδαμε πως να κάνουμε [εγκατάσταση το την Community Edition του ONLYOFFICE](</2020/03/egatastasi-onlyoffice-community-edition-se-ubuntu-centos.html>). Εδώ θα δούμε πως να κανουμε αντίγραφο ασφαλείας.  
   
 

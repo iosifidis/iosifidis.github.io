@@ -22,11 +22,11 @@ categories:
   - "Sway"
   - "Gnome"
   - "sugar"
-featured_image: "/images/blogger/Fedora_logo.png"
+featured_image: "/images/fedora/Fedora_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Fedora Logo](/images/blogger/Fedora_logo.png) Μαζί με το openSUSE, το Arch και το Debian, το Fedora είναι μία από τις «τέσσερεις μεγάλες» διανομές Linux. Ανάγεται η καταγωγή του στο Red Hat Linux, την αρχική διανομή που βασίζεται σε RPM.  
+![Fedora Logo](/images/fedora/Fedora_logo.png) Μαζί με το openSUSE, το Arch και το Debian, το Fedora είναι μία από τις «τέσσερεις μεγάλες» διανομές Linux. Ανάγεται η καταγωγή του στο Red Hat Linux, την αρχική διανομή που βασίζεται σε RPM.  
   
 Το Fedora είναι γνωστό για τις τεχνολογίες αιχμής, το πιο πρόσφατο λογισμικό και τις συχνές ενημερώσεις. Είναι επίσης μια από τις λίγες μεγάλες διανομές που αγκαλιάζουν το GNOME vanilla. Τον τελευταίο καιρό, η διανομή έχει γίνει πιο φιλική προς το χρήστη, με οθόνη καλωσορίσματος, υποστήριξη Flatpak και δυνατότητα ενεργοποίησης αποθετηρίων τρίτων κατά τη ρύθμιση.  
   
@@ -84,7 +84,7 @@ author: "Efstathios Iosifidis"
 
 ### 1\. Workstation
 
-![Fedora Workstation](/images/blogger/Fedora-GNOME.png) Το Fedora Workstation είναι η κορυφαία έκδοση του έργου. Διαθέτει την τελευταία τρέχουσα σταθερή έκδοση GNOME και υποστήριξη Flatpak out-of-the-box.  
+![Fedora Workstation](/images/fedora/Fedora-GNOME.png) Το Fedora Workstation είναι η κορυφαία έκδοση του έργου. Διαθέτει την τελευταία τρέχουσα σταθερή έκδοση GNOME και υποστήριξη Flatpak out-of-the-box.  
   
 Λήψη: [Workstation Fedora](<https://fedoraproject.org/en/workstation/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
@@ -117,21 +117,21 @@ author: "Efstathios Iosifidis"
 
 ### 1\. KDE Plasma Desktop
 
-![Fedora KDE Plasma](/images/blogger/Fedora-KDE.png) Το [KDE Plasma Spin](<https://fedoraproject.org/spins/kde/?rel=iosifidis.gr>) του Fedora αφήνει ανέπαφες τις περισσότερες προεπιλογές του KDE, αλλάζοντας μόνο την ταπετσαρία και το εικονίδιο εκκίνησης εφαρμογών και επιτρέποντας το διπλό κλικ για άνοιγμα/εκκίνηση.  
+![Fedora KDE Plasma](/images/fedora/Fedora-KDE.png) Το [KDE Plasma Spin](<https://fedoraproject.org/spins/kde/?rel=iosifidis.gr>) του Fedora αφήνει ανέπαφες τις περισσότερες προεπιλογές του KDE, αλλάζοντας μόνο την ταπετσαρία και το εικονίδιο εκκίνησης εφαρμογών και επιτρέποντας το διπλό κλικ για άνοιγμα/εκκίνηση.  
   
 Λήψη: [Fedora KDE Plasma Desktop Spin](<https://fedoraproject.org/spins/kde/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 2\. XFCE Desktop
 
-![Fedora XFCE](/images/blogger/Fedora-XFCE.png) Το [Fedora XFCE Spin](<https://fedoraproject.org/spins/xfce/?rel=iosifidis.gr>) χρησιμοποιεί την παραδοσιακή διάταξη διεπαφής τύπου BSD/Mac. Φαίνεται πολύ ωραίο για ένα ελαφρύ περιβάλλον επιφάνειας εργασίας.  
+![Fedora XFCE](/images/fedora/Fedora-XFCE.png) Το [Fedora XFCE Spin](<https://fedoraproject.org/spins/xfce/?rel=iosifidis.gr>) χρησιμοποιεί την παραδοσιακή διάταξη διεπαφής τύπου BSD/Mac. Φαίνεται πολύ ωραίο για ένα ελαφρύ περιβάλλον επιφάνειας εργασίας.  
   
 Λήψη: [Fedora XFCE Desktop Spin](<https://fedoraproject.org/spins/xfce/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 3\. Cinnamon Desktop
 
-![Fedora Cinnamon](/images/blogger/Fedora-Cinnamon.png) Παραδόξως, το Fedora προσφέρει το [Cinnamon](<https://fedoraproject.org/spins/cinnamon/?rel=iosifidis.gr>), ένα προϊόν του Linux Mint.  
+![Fedora Cinnamon](/images/fedora/Fedora-Cinnamon.png) Παραδόξως, το Fedora προσφέρει το [Cinnamon](<https://fedoraproject.org/spins/cinnamon/?rel=iosifidis.gr>), ένα προϊόν του Linux Mint.  
   
 Εδώ το Cinnamon διαθέτει την επωνυμία Fedora, μπλε χρώμα με έμφαση, λεπτή γραμμή εργασιών και λείπει κυρίως τα XApps του Mint. Παρά αυτές τις αλλαγές, είναι αναζωογονητικό να βλέπεις το Cinnamon να χρησιμοποιείται διαφορετικά από ό,τι στο Linux Mint.  
   
@@ -140,14 +140,14 @@ author: "Efstathios Iosifidis"
 
 ### 4\. MATE-Compiz Desktop
 
-![Fedora MATE-Compiz](/images/blogger/Fedora-MATE.png) Κολλημένοι στο χρόνο; Το [Fedora MATE-Compiz Spin](<https://fedoraproject.org/spins/mate/?rel=iosifidis.gr>) είναι τέλειο για όσους λαχταρούν τις μέρες δόξας του GNOME 2 Ubuntu και τα εντυπωσιακά εφέ επιφάνειας εργασίας.  
+![Fedora MATE-Compiz](/images/fedora/Fedora-MATE.png) Κολλημένοι στο χρόνο; Το [Fedora MATE-Compiz Spin](<https://fedoraproject.org/spins/mate/?rel=iosifidis.gr>) είναι τέλειο για όσους λαχταρούν τις μέρες δόξας του GNOME 2 Ubuntu και τα εντυπωσιακά εφέ επιφάνειας εργασίας.  
   
 Λήψη: [Fedora MATE-Compiz Desktop Spin](<https://fedoraproject.org/spins/mate/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 5\. i3 Tiling Window Manager
 
-![Fedora i3 Tiling Window Manager](/images/blogger/Fedora-i3-WM.png) Ναι, το Fedora έχει ακόμη και ένα [tiling window manager spin](<https://fedoraproject.org/spins/i3/?rel=iosifidis.gr>), οπότε τώρα μπορείτε και εσείς να δημοσιεύετε στο [r/unixporn](<https://www.reddit.com/r/unixporn/?rel=iosifidis.gr>). Πέρα από την πλάκα, το i3 είναι ένα από τα πιο δημοφιλή WM για πλακάκια και ένα τέλειο σημείο εκκίνησης για να μπείτε στον κόσμο των tiling WM που βασίζονται σε πληκτρολόγιο.  
+![Fedora i3 Tiling Window Manager](/images/fedora/Fedora-i3-WM.png) Ναι, το Fedora έχει ακόμη και ένα [tiling window manager spin](<https://fedoraproject.org/spins/i3/?rel=iosifidis.gr>), οπότε τώρα μπορείτε και εσείς να δημοσιεύετε στο [r/unixporn](<https://www.reddit.com/r/unixporn/?rel=iosifidis.gr>). Πέρα από την πλάκα, το i3 είναι ένα από τα πιο δημοφιλή WM για πλακάκια και ένα τέλειο σημείο εκκίνησης για να μπείτε στον κόσμο των tiling WM που βασίζονται σε πληκτρολόγιο.  
   
 Αυτή η κατηγορία υπολογιστών προσφέρει ανώτερη απόδοση οθόνης, χαμηλότερο κόστος συστήματος και αυξημένη ταχύτητα αλληλεπίδρασης με τον χρήστη μέσω συντομεύσεων που βασίζονται στο πληκτρολόγιο.  
   
@@ -156,35 +156,35 @@ author: "Efstathios Iosifidis"
 
 ### 6\. Sway Tiling Window Manager
 
-![Fedora Sway Tiling Window Manager](/images/blogger/Fedora-sway.jpg) Το [Fedora Sway Spin](<https://fedoraproject.org/spins/sway/?rel=iosifidis.gr>) παρέχει τον δημοφιλές διαχειριστή παραθύρου πλακιδίων Sway. Κάνει το Sway προσβάσιμο και ελκυστικό τόσο για αρχάριους όσο και για προχωρημένους χρήστες που προτιμούν να μην χρησιμοποιούν το ποντίκι, την επιφάνεια αφής ή άλλη συσκευή κατάδειξης για να αλληλεπιδρούν με το περιβάλλον τους. Διαθέτει ελαφριές εφαρμογές για περιήγηση στον Ιστό, επεξεργασία κειμένου και αναπαραγωγή πολυμέσων, το Fedora Sway Spin προσφέρει μια ολοκληρωμένη εμπειρία με ένα μινιμαλιστικό περιβάλλον χρήστη.  
+![Fedora Sway Tiling Window Manager](/images/fedora/Fedora-sway.jpg) Το [Fedora Sway Spin](<https://fedoraproject.org/spins/sway/?rel=iosifidis.gr>) παρέχει τον δημοφιλές διαχειριστή παραθύρου πλακιδίων Sway. Κάνει το Sway προσβάσιμο και ελκυστικό τόσο για αρχάριους όσο και για προχωρημένους χρήστες που προτιμούν να μην χρησιμοποιούν το ποντίκι, την επιφάνεια αφής ή άλλη συσκευή κατάδειξης για να αλληλεπιδρούν με το περιβάλλον τους. Διαθέτει ελαφριές εφαρμογές για περιήγηση στον Ιστό, επεξεργασία κειμένου και αναπαραγωγή πολυμέσων, το Fedora Sway Spin προσφέρει μια ολοκληρωμένη εμπειρία με ένα μινιμαλιστικό περιβάλλον χρήστη.  
   
 Λήψη: [Fedora Sway Tiling WM Spin](<https://fedoraproject.org/spins/sway/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 7\. LXQt Desktop
 
-![Fedora LXQt Spin](/images/blogger/Fedora-LXQT.png) Χωρίς να σταματά στα "μεγάλα τρία" περιβάλλοντα επιφάνειας εργασίας, το [Fedora προσφέρει επίσης το LXQt](<https://fedoraproject.org/spins/lxqt/?rel=iosifidis.gr>). Αυτή η εναλλακτική λύση του LXDE που βασίζεται σε Qt παρέχει μια απλή εμπειρία που μοιάζει με τα Windows XP.  
+![Fedora LXQt Spin](/images/fedora/Fedora-LXQT.png) Χωρίς να σταματά στα "μεγάλα τρία" περιβάλλοντα επιφάνειας εργασίας, το [Fedora προσφέρει επίσης το LXQt](<https://fedoraproject.org/spins/lxqt/?rel=iosifidis.gr>). Αυτή η εναλλακτική λύση του LXDE που βασίζεται σε Qt παρέχει μια απλή εμπειρία που μοιάζει με τα Windows XP.  
   
 Λήψη: [Fedora LXQt Desktop Spin](<https://fedoraproject.org/spins/lxqt/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 8\. Budgie Desktop
 
-![Fedora Budgie](/images/blogger/Fedora-Budgie.jpg) Το [Fedora Budgie Spin](<https://fedoraproject.org/spins/budgie/?rel=iosifidis.gr>) παρουσιάζει το Budgie Desktop, μια πλούσια σε χαρακτηριστικά, μοντέρνα επιφάνεια εργασίας. Αυτό το Spin έχει σχεδιαστεί για να ευθυγραμμίζεται στενά με το upstream Budgie Desktop, παρέχοντας μια εμπειρία σχεδόν βανίλια με ένα επιλεγμένο σύνολο προεπιλεγμένων εφαρμογών που ταιριάζουν καλύτερα με το Budgie.  
+![Fedora Budgie](/images/fedora/Fedora-Budgie.jpg) Το [Fedora Budgie Spin](<https://fedoraproject.org/spins/budgie/?rel=iosifidis.gr>) παρουσιάζει το Budgie Desktop, μια πλούσια σε χαρακτηριστικά, μοντέρνα επιφάνεια εργασίας. Αυτό το Spin έχει σχεδιαστεί για να ευθυγραμμίζεται στενά με το upstream Budgie Desktop, παρέχοντας μια εμπειρία σχεδόν βανίλια με ένα επιλεγμένο σύνολο προεπιλεγμένων εφαρμογών που ταιριάζουν καλύτερα με το Budgie.  
   
 Λήψη: [Fedora Budgie Desktop Spin](<https://fedoraproject.org/spins/budgie/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 9\. SOAS (Sugar on a Stick)
 
-![Fedora SOAS \(Sugar on a Stick\)](/images/blogger/Fedora-SOAS.jpg) Αφού εξαντλήθηκαν όλα τα περιβάλλοντα επιφάνειας εργασίας που έχετε ακούσει, το Fedora συνεχίζει να εντυπωσιάζει με το [Fedora spin SOAS](<https://fedoraproject.org/spins/soas/?rel=iosifidis.gr>). Ίσως το γνωρίζετε καλύτερα ως Sugar on a Stick, το οποίο όπως υποδηλώνει το όνομά του είναι Sugar on a bootable USB stick.  
+![Fedora SOAS \(Sugar on a Stick\)](/images/fedora/Fedora-SOAS.jpg) Αφού εξαντλήθηκαν όλα τα περιβάλλοντα επιφάνειας εργασίας που έχετε ακούσει, το Fedora συνεχίζει να εντυπωσιάζει με το [Fedora spin SOAS](<https://fedoraproject.org/spins/soas/?rel=iosifidis.gr>). Ίσως το γνωρίζετε καλύτερα ως Sugar on a Stick, το οποίο όπως υποδηλώνει το όνομά του είναι Sugar on a bootable USB stick.  
   
 Το περιβάλλον επιτραπέζιου υπολογιστή πρώιμης εκμάθησης έγινε ευρέως γνωστό όταν επιλέχθηκε ως το λειτουργικό σύστημα για το έργο [OLPC (Ένας φορητός υπολογιστής ανά παιδί)](<https://laptop.org/?rel=iosifidis.gr>). Λήψη: [Fedora SOAS Spin](<https://fedoraproject.org/spins/soas/download/?rel=iosifidis.gr>) (δωρεάν & ανοιχτού κώδικα)  
   
 
 ### 10\. Phosh
 
-![Fedora Phosh](/images/blogger/Fedora-phosh.jpg) Το [Phosh spin](<https://fedoraproject.org/spins/phosh/?rel=iosifidis.gr>) παρέχει μια φιλική διεπαφή προς κινητά, βασισμένη στην αφή της οθόνης. Είναι κατασκευασμένο για φορητές συσκευές όπως τηλέφωνα και tablet, αλλά και φορητούς υπολογιστές με οθόνες αφής.  
+![Fedora Phosh](/images/fedora/Fedora-phosh.jpg) Το [Phosh spin](<https://fedoraproject.org/spins/phosh/?rel=iosifidis.gr>) παρέχει μια φιλική διεπαφή προς κινητά, βασισμένη στην αφή της οθόνης. Είναι κατασκευασμένο για φορητές συσκευές όπως τηλέφωνα και tablet, αλλά και φορητούς υπολογιστές με οθόνες αφής.  
   
 Το Phosh σάς επιτρέπει να χρησιμοποιείτε μια συσκευή που βασίζεται στην αφή για γρήγορη εκκίνηση και εναλλαγή εφαρμογών, καθώς και εύχρηστες ρυθμίσεις όπως το επίπεδο της μπαταρίας και η ισχύς του σήματος χαμηλής τάσης.  
   

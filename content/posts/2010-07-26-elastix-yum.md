@@ -6,18 +6,18 @@ slug: "elastix-yum"
 categories:
   - "τηλεφωνικό κέντρο"
   - "elastix"
-featured_image: "https://www.dropbox.com/s/hfuuh90n81hx39o/Isotipo-elastix.png?raw=1"
+featured_image: "/images/misc/elastix/Isotipo-elastix.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/hfuuh90n81hx39o/Isotipo-elastix.png?raw=1)  
+![](/images/misc/elastix/Isotipo-elastix.png)  
 1\. Κάντε αναβάθμιση τις πηγές λογισμικού. Πάντε στο SYSTEM>UPDATES (θα αργήσει λίγο) και πατήστε το Repositories Update.  
   
-![](https://www.dropbox.com/s/o6tri75r40wug0j/repoupdate.jpg?raw=1)  
+![](/images/misc/elastix/first_login/repoupdate.jpg)  
   
 2\. Όταν τελειώσει, πατήστε το SYSTEM>SHUTDOWN και επιλέξτε το Reboot.  
   
-![](https://www.dropbox.com/s/q6b0q16fwjiw49d/reporeboot.jpg?raw=1)  
+![](/images/misc/elastix/first_login/reporeboot.jpg)  
   
 3\. Μπείτε ως root, είτε φυσικά, είτε μέσω SSH.  
   

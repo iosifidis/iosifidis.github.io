@@ -9,11 +9,11 @@ categories:
   - "opensuse-en"
   - "Gnome"
   - "Prague"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/conference/going2prague.jpg"
+featured_image: "/images/opensuse/conference/going2prague.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/conference/going2prague.jpg)   
+![](/images/opensuse/conference/going2prague.jpg)   
 Every year, openSUSE organize [openSUSE conference (oSC)](<http://conference.opensuse.org/>), presenting many interesting new technologies, community organization and many more.  
 Last two years, Nuremberg was the place (since SuSE offices are located there). The openSUSE Conference 2012 takes place next week from October 20th to 23rd at the Czech Technical University in Prague.  
 This year the community found great idea to have 4 conferences in one.  

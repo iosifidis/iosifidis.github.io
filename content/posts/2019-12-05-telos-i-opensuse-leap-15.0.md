@@ -5,11 +5,11 @@ lastmod: 2019-12-05T11:40:47.725Z
 slug: "telos-i-opensuse-leap-15.0"
 categories:
   - "Προγραμματισμένη διακοπή της λειτουργίας της openSUSE Leap 15.0"
-featured_image: "/images/blogger/openSUSE-round.png"
+featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/openSUSE-round.png)  
+![openSUSE](/images/opensuse/openSUSE-round.png)  
 Όπως ανακοινώθηκε πριν καιρό ([δείτε το άρθρο](</2019/10/telos-i-opensuse-leap-15.0.html>)), με την κυκλοφορία των τελευταίων ενημερώσεων στις 3 Δεκεμβρίου 2019, η υποστηριζόμενη από την SUSE συντήρηση της openSUSE Leap 15, έληξε. Έτσι έχει επίσημα διακοπεί η υποστήριξη της SUSE για την openSUSE Leap 15.0.  
   
 Η τρέχουσα σταθερή έκδοση είναι η openSUSE Leap 15.1, η οποία θα διατηρηθεί μέχρι τα τέλη Νοεμβρίου του 2020.  

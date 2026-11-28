@@ -15,11 +15,11 @@ categories:
   - "openSUSE"
   - "Software Supply Chain"
   - "Trust-State Inversion"
-featured_image: "/images/blogger/opensource-clean-code-trust-collapses.webp"
+featured_image: "/images/opensuse/opensource-clean-code-trust-collapses.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Όταν ο κώδικας παραμένει καθαρός, αλλά η εμπιστοσύνη καταρρέει. Η νέα εποχή του open source](/images/blogger/opensource-clean-code-trust-collapses.webp)
+![Όταν ο κώδικας παραμένει καθαρός, αλλά η εμπιστοσύνη καταρρέει. Η νέα εποχή του open source](/images/opensuse/opensource-clean-code-trust-collapses.webp)
 
 **Το λογισμικό ανοιχτού κώδικα κέρδισε τη μάχη της διανομής. Τώρα, πρέπει να κερδίσει τη μάχη της διασφάλισης και της εμπιστοσύνης.** Με βάση την [κεντρική ομιλία του Hans de Raad στο **openSUSE Conference 2026**](<https://events.opensuse.org/conferences/oSC26/program/proposals/5218>), η ευρωπαϊκή ψηφιακή πολιτική και το τοπίο του Cybersecurity αλλάζουν ριζικά. Τι συμβαίνει όταν ένα εργαλείο δεν έχει μολυνθεί από κακόβουλο κώδικα, αλλά οι μηχανισμοί διακυβέρνησης και εμπιστοσύνης γύρω από αυτό καταρρέουν;
 

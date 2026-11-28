@@ -9,7 +9,7 @@ categories:
   - "διαχειριστής παραθύρων"
   - "opensuse-gr"
   - "i3"
-featured_image: "/images/blogger/keyboard-layer1.png"
+featured_image: "/images/opensuse/keyboard-layer1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -35,8 +35,8 @@ sudo zypper install i3 dmenu i3status
   
 Δείτε μια ολοκληρωμένη εικόνα χρήσης των πλήκτρων με το $mod (Alt):  
   
-![i3 συνδυασμοί πλήκτρων](/images/blogger/keyboard-layer1.png)   
-![i3 συνδυασμοί πλήκτρων](/images/blogger/keyboard-layer2.png)   
+![i3 συνδυασμοί πλήκτρων](/images/opensuse/keyboard-layer1.png)   
+![i3 συνδυασμοί πλήκτρων](/images/opensuse/keyboard-layer2.png)   
 _Γενική χρήση_  
   
 $mod+Enter --> ανοίγει το τερματικό  
@@ -64,7 +64,7 @@ $mod+shift+ \--> Μετακίνηση των παραθύρων στην κατ�
   
 Πως φαίνεται όταν εκκινεί;  
   
-![openSUSE i3](/images/blogger/i3.jpg) **ΤΙ ΠΡΕΠΕΙ ΝΑ ΓΝΩΡΙΖΕΤΕ:**  
+![openSUSE i3](/images/opensuse/i3.jpg) **ΤΙ ΠΡΕΠΕΙ ΝΑ ΓΝΩΡΙΖΕΤΕ:**  
   
 1\. _Γλώσσα._  
 Επειδή η γλώσσα δεν εμφανίζεται στην μπάρα και δεν μπορείτε να αλλάζετε την γλώσσα πληκτρολογίου με ένα κλικ, αναγκαστικά πρέπει να το κάνετε από το πληκτρολόγιό σας.  

@@ -211,20 +211,20 @@ Because I used that directory, I had some problems with WebDAV. I found a soluti
   
 $ chown -R 775 /media/data  
   
-![WebDAV issue](https://dl.dropboxusercontent.com/u/20413076/owncloud/nginx/3.jpg)  
+![WebDAV issue](/images/nextcloud/owncloud/nginx/3.jpg)  
 11\. Now open your browser to http://192.168.1.10 (my raspberry pi static IP, might be different for you). It'll ask you for SSL certificate, if you enabled the secure.  
   
-![ownCloud Install](https://dl.dropboxusercontent.com/u/20413076/owncloud/nginx/2.jpg)  
+![ownCloud Install](/images/nextcloud/owncloud/nginx/2.jpg)  
 Write your admin account and don't forget to hit advanced. As the message says, you better change the default data folder. I did it to **/media/data** as I set it up before.  
   
 12\. And now you're in. Enjoy your ownCloud.  
   
-![ownCloud Personal](https://dl.dropboxusercontent.com/u/20413076/owncloud/nginx/4.jpg)  
+![ownCloud Personal](/images/nextcloud/owncloud/nginx/4.jpg)  
   
 **EXTRA SETUP**  
 1\. My raspberry pi is at home. I have dynamic dns. So I tried to login from outside my house and got the following message:  
   
-![trusted domain](https://dl.dropboxusercontent.com/u/20413076/owncloud/nginx/5.png)  
+![trusted domain](/images/nextcloud/owncloud/nginx/5.png)  
 So I opened the config.php and changed it (I read it [at forums](<http://forum.owncloud.org/viewtopic.php?f=26&t=21236>)):  
   
 $ nano /var/www/owncloud/config/config.php  

@@ -9,11 +9,11 @@ categories:
   - "hamachi"
   - "mexmod"
   - "flash"
-featured_image: "https://www.dropbox.com/s/2savd2sdrnfhrq9/onetouch-fire.jpg?raw=1"
+featured_image: "/images/nextcloud/owncloud/7/firefox_os/onetouch-fire.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/2savd2sdrnfhrq9/onetouch-fire.jpg?raw=1)  
+![](/images/nextcloud/owncloud/7/firefox_os/onetouch-fire.jpg)  
 Το Alcate One Touch Fire είναι το πρώτο κινητό που κυκλοφόρησε στην Ελληνική. Είναι η μόνη εταιρία κινητών που διέθετε το κινητό με την επιλογή του λειτουργικού Firefox OS. Η άλλη εταιρία (που γνωρίζω) είναι η ZTE που όμως καμία εταιρία κινητής δεν διέθεσε την συγκεκριμένη συσκευή. Η έκδοση που είχε κυκλοφορήσει ήταν η 1.1. Από τότε μέχρι σήμερα, έχει αναβαθμιστεί υπερβολικά. Προς δοκιμή είναι η έκδοση 3 του λειτουργικού Firefox OS.  
   
 Για να αναβαθμίσετε το κινητό σας, θα χρειαστεί να αλλάξετε κάποιες ρυθμίσεις. Αυτές βρίσκονται στην ενότητα Προτιμήσεις. Συγκεκριμένα βρείτε εκεί που λέει:  
@@ -24,10 +24,10 @@ _Για προγραμματιστές_
   
 **Debugging via USB το αλλάζετε σε ADB Only**  
   
-![](https://www.dropbox.com/s/fky0de21abrf19n/adb_only.png?raw=1)  
+![](/images/nextcloud/firefox_os/flash/adb_only.png)  
 Και να έχετε ενεργοποιημένο το **Console enabled**  
   
-![](https://www.dropbox.com/s/qncu2nmn1286lo4/console_enabled.png?raw=1)  
+![](/images/nextcloud/firefox_os/flash/console_enabled.png)  
 Εάν δεν γνωρίζετε πως να φτιάχνετε δικιά σας ROM, οι προτεινόμενες είναι οι εξής:  
   
 [MexMod](<http://mexmod.com/>)  
@@ -38,9 +38,9 @@ _Για προγραμματιστές_
   
 Εάν δεν σας εμφανίζει την συσκευή σας, θα χρειαστεί να αποθηκεύσετε ένα αρχείο που θα βρείτε [εδώ](<http://mexmod.com/tutorial-udev-rule.html>), στον φάκελο **/etc/udev/rules.d**  
   
-![](https://www.dropbox.com/s/37b6q9ok4gj66pt/version3.png?raw=1)  
+![](/images/nextcloud/firefox_os/version3.png)  
 [Hamachi](<https://vegnuxmod.wordpress.com/alcatel-otf-hamachi/>)  
 Εδώ ακολουθείτε την ίδια διαδικασία. Κατεβάστε το αρχείο και αποσυμπιέστε το. Στη συνέχεια ανοίξτε τερματικό και μετακινηθείτε στον φάκελο. Δώστε την εντολή:  
   
 ./flash.sh  
-![](https://dl.dropboxusercontent.com/u/20413076/firefox_os/google_plus.png)
+![](/images/nextcloud/firefox_os/google_plus.png)

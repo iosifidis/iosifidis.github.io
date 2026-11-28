@@ -20,7 +20,7 @@ My final ownCloud instance (I hope) was the [openshift](<https://www.openshift.c
   
 The following image will come up. It'll inform you that it'll create a backup. You click on proceed.  
   
-![Updater openshift](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/openshift/1.png)
+![Updater openshift](/images/nextcloud/owncloud/7/openshift/1.png)
 
 <!--more-->
 
@@ -28,10 +28,10 @@ The following image will come up. It'll inform you that it'll create a backup. Y
   
 2\. Now it'll start the procedure of upgrade you instance. Click on **Start update**.  
   
-![Updater openshift](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/openshift/2.png)  
+![Updater openshift](/images/nextcloud/owncloud/7/openshift/2.png)  
 3\. Wait couple of minutes.  
   
-![Updater openshift](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/openshift/3.png)  
+![Updater openshift](/images/nextcloud/owncloud/7/openshift/3.png)  
 4\. If everything was OK, you'll see your files (as I told you I didn't start to use it).  
   
-![Updater openshift](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/openshift/4.png)
+![Updater openshift](/images/nextcloud/owncloud/7/openshift/4.png)

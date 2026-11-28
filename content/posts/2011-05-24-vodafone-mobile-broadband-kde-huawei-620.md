@@ -10,7 +10,7 @@ categories:
   - "KDE"
   - "vodafone"
   - "E620"
-featured_image: "http://dl.dropbox.com/u/20413076/vodafone/vodafone_thumb.jpg"
+featured_image: "/images/opensuse/vodafone/vodafone_thumb.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -22,16 +22,16 @@ author: "Efstathios Iosifidis"
 H lsusb δίνει αποτέλεσμα  
 Bus 001 Device 006: ID 12d1:1001 Huawei Technologies Co., Ltd. E620 USB Modem  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/vodafone_thumb.jpg)  
+![](/images/opensuse/vodafone/vodafone_thumb.jpg)  
   
 1\. Τοποθετήστε το USB σε μια θύρα. Ανοίξτε το Network Center και επιλέξτε Configure.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/kde/1_thumb.png)  
+![](/images/kde/vodafone/pclos/kde/1_thumb.png)  
   
   
 Θα σας ζητήσει να καταχωρήσετε το PIN.   
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/kde/2_thumb.png)  
+![](/images/kde/vodafone/pclos/kde/2_thumb.png)  
   
   
 2\. Επιλέξτε Ελλάδα (Greece) και επιλέξτε Vodafone.  
@@ -39,18 +39,18 @@ Bus 001 Device 006: ID 12d1:1001 Huawei Technologies Co., Ltd. E620 USB Modem
 Username: user  
 Password: pass  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/kde/3_thumb.png)  
+![](/images/kde/vodafone/pclos/kde/3_thumb.png)  
   
 και πατήστε ΟΚ.  
   
 4\. Πατήστε Connect.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/kde/4_thumb.png)  
+![](/images/kde/vodafone/pclos/kde/4_thumb.png)  
   
 5\. Ανοίξτε τον περιηγητή σας για να επισκεφθείτε τις σελίδες που θέλετε.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/kde/6_thumb.png)  
+![](/images/kde/vodafone/pclos/kde/6_thumb.png)  
   
 6\. Αν ανοίξετε το Network Center για να δείτε ότι είναι συνδεδεμένο με το Broadband.  
   
-![](http://dl.dropbox.com/u/20413076/vodafone/pclos/kde/7_thumb.png)
+![](/images/kde/vodafone/pclos/kde/7_thumb.png)

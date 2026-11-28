@@ -17,11 +17,11 @@ categories:
   - "Developers"
   - "Best Practices"
   - "community"
-featured_image: "/images/blogger/poios-sintiri-kodika.jpeg"
+featured_image: "/images/misc/poios-sintiri-kodika.jpeg"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/poios-sintiri-kodika.jpeg)
+![](/images/misc/poios-sintiri-kodika.jpeg)
 
 _Η τεχνητή νοημοσύνη, το ελεύθερο λογισμικό και οι άνθρωποι πίσω από αυτό._
 

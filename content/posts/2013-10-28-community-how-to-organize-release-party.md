@@ -14,7 +14,7 @@ categories:
   - "community"
   - "release party"
   - "party"
-featured_image: "/images/blogger/date.jpeg"
+featured_image: "/images/nextcloud/date.jpeg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,7 +25,7 @@ Part of _marketing_ and organizing a community is the **party** of the local com
 **1\. Find a date.**  
 The date of your party should be during the weekend (because it's easier for people to join since most people work during the week). Prefer to have your party in the morning. People from outside your city want to join the party and they have to travel to your city and back home. If you discuss with the members of your community about the date, you have to find 2 alternative dates for the party since you have to find the place for the party (see below), so if the owners of the place do not allow you your first date, then use the alternative. A good tool to find common dates is <http://www.doodle.com/>.  
   
-![Find date](/images/blogger/date.jpeg)
+![Find date](/images/nextcloud/date.jpeg)
 
 <!--more-->
 
@@ -35,7 +35,7 @@ If you have the 2 alternative dates, you have to find the cafe-bar, the place th
 **3\. Promotion**  
 * Your first task is to create a poster for the party. Be creative. Try to make the poster funny. The information you should have is **TITLE/DATE/TIME/LOCATION** _(address)_**/CONTACT** _(mail or phone number)_. Regarding the location, if it's easy for you, put a QR code, so they can see it on maps. Try to find a proper _hashtag_ to use for facebook, google plus and twitter.  
   
-![](/images/blogger/blue_black_letters.png)![](/images/blogger/poster_rock_final.png)  
+![](/images/nextcloud/blue_black_letters.png)![](/images/nextcloud/poster_rock_final.png)  
   
 * Write a blog post at the community's blog and ask members of your community to take the text and/or the pictures and write a post at their blogs (preferably different days). If those blogs are registered to planets, many people will read about your party.  
   
@@ -52,17 +52,17 @@ If you have the 2 alternative dates, you have to find the cafe-bar, the place th
 **4\. Cake**  
 Although it's not necessary to have a cake (because it costs), it's sweet to have one. Order it from your favorite patisserie. Ask-order them to print the logo of your project on the cake. Also, choose your favorite flavor of the cake. According to my experience, a 2kgr cake is OK for most parties. In my country costs about 30Euros. Since we're volunteers and we're doing our "hobby", we pay for the cake. If the team has more than one person, it's easier to cover the amount. If there's only one person it's normal if he/she doesn't have a cake. When you're going to get the cake, ask them if they have candles (if it's not similar to the version number of your project, 1 candle is OK). Also buy from a market, plastic plates and forks/spoons. You're going to use plastic plates to serve the cake.   
   
-![](/images/blogger/gnome-cake.JPG)![](/images/blogger/opensuse-cake.jpg)  
+![](/images/gnome/gnome-cake.JPG)![](/images/opensuse/opensuse-cake.jpg)  
   
 **5\. Camera**  
 Bring one or more cameras to take pictures or videos. Those pictures will be used for reports (blog posts), upload them to your facebook-google plus groups. Also, ask everyone that brought his/her own camera to upload the pictures to your groups or send them directly to you, so you upload them to a public place. Don't forget to take the family picture. Finally, remember to make people laugh. After the "serious" picture, ask them to give you their silly face. We're bored being serious.  
   
-![](/images/blogger/os_summercamp.jpg)![](/images/blogger/osc13.JPG)  
+![](/images/nextcloud/os_summercamp.jpg)![](/images/nextcloud/osc13.JPG)  
   
 **6\. Swag**  
 I mentioned above that you should gather the people to talk for social events and not presentation. It would be nice to give them swag. The only "promo material" that it's hard for you to have is PromoDVDs (if your distro still sends DVDs). For some countries, it's hard to have PromoDVDs after the release. Order them from the marketing channels, they produce the right amount of DVDs, send them to your country. It might take you 1-2 months after the official release to have the original PromoDVDs. Although everyone can download the new version from the Internet, people like to have an original version of the DVD. Regarding Live Media, you can have some empty DVDs and the ISO files. If someone asks for a DVD, you can burn one. If someone asks for a live USB, you can also make his.   
   
-![](/images/blogger/oS-usb.jpg)  
+![](/images/nextcloud/oS-usb.jpg)  
   
 **7\. Social Media during the party.**  
 It sounds nasty, I know. There are people that didn't make it to your party. They're interested to know what's happening. You can have ONLY one laptop (the same laptop can create the live DVD/USB). The person in charge updates your twitter, facebook, google plus with short messages (don't forget _hashtags_) and also with pictures. Ask members of the community from outside your city to repost those messages (with the right _hashtags_). Try to keep the IRC informed as well.  

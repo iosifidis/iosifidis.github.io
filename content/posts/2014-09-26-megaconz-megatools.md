@@ -9,11 +9,11 @@ categories:
   - "MAC OSX"
   - "homebrew"
   - "MEGA cloud"
-featured_image: "https://www.dropbox.com/s/qxzz1le6vw438t6/mega.png?raw=1"
+featured_image: "/images/opensuse/logos/mega.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![](https://www.dropbox.com/s/qxzz1le6vw438t6/mega.png?raw=1)](<https://mega.nz>)  
+[![](/images/opensuse/logos/mega.png)](<https://mega.nz>)  
 Πολλοί έχετε το dropbox ως κύρια υπηρεσία cloud. Θα έχετε δει στο blog μου πολλά άρθρα σχετικά με το [ownCloud](</categories/owncloud/>). Υπάρχουν βέβαια πολλοί περισσότεροι πάροχοι που σας δίνουν δωρεάν χώρο (δείτε μερικούς στην δεξιά μπάρα).   
   
 Προτού αρχίσω, θα ήθελα να σας ενημερώσω για την ασφάλεια. Πόσο ασφαλή είναι τα δεδομένα σας; ΚΑΘΟΛΟΥ. Σε όποια υπηρεσία cloud και να έχετε αποθηκεύσει δεδομένα, εάν υπάρχει πρόσβαση στο Internet, τότε δεν είναι ασφαλή.  

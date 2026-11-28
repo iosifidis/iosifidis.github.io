@@ -25,14 +25,14 @@ author: "Efstathios Iosifidis"
 1\. Κατεβάστε και αποσυμπιέστε το script [faii-1.0.0.tar.gz](<http://files.velocix.com/c1410/fedora/installer/source/faii-1.0.0.tar.gz>)  
 2\. Μπείτε μέσα στον φάκελο χρησιμοποιώντας τερματικό και γίνετε root.  
 3\. Δώστε στο τερματικό την εντολή **./fedora-arm-installer**. Θα εμφανιστεί η εικόνα:  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/1.png)  
+![](/images/raspberry-pi/raspberry/fedora/1.png)  
 4\. Μπορείτε να κατεβάσετε το αρχείο είτε από [εδώ (πρέπει να κατεβάσετε τα αρχεία ARMv5tel)](<http://fedoraproject.org/wiki/Architectures/ARM/Archive/Releases>), είτε εάν θέλετε την έκδοση 17 (όπως λέει στο [wiki](<https://fedoraproject.org/wiki/Architectures/ARM/Fedora_17_GA>)), θα πρέπει να την αποκτήσετε από [εδώ](<http://scotland.proximity.on.ca/arm-nightlies/>) (συγκεκριμένα το αρχείο που θέλουμε είναι [αυτό](<http://scotland.proximity.on.ca/raspberrypi/test-releases/raspberrypi-fedora-remix-17/latest/>)). Τέλος, απλά μπορούμε να πατήσουμε τα 2 βελάκια και να μας βρει το αρχείο από τον server, να το κατεβάσει και να το εγκαταστήσει.  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/2.png)  
+![](/images/raspberry-pi/raspberry/fedora/2.png)  
 5\. Αφού επιλέξουμε τον προορισμό (Destination) και πατήσουμε Install, θα μας ρωτήσει αν είμαστε σίγουροι, γιατί θα διαγράψει την κάρτα και θα γράψει όλα τα δεδομένα του αρχείου που κατεβάζει. Θα εκκινήσει η εγκατάσταση.  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/3.png)  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/4.png)  
+![](/images/raspberry-pi/raspberry/fedora/3.png)  
+![](/images/raspberry-pi/raspberry/fedora/4.png)  
 6\. Και κάποια στιγμή θα τελειώσει. Είστε έτοιμοι.  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/5.png)  
+![](/images/raspberry-pi/raspberry/fedora/5.png)  
   
 **ΤΕΡΜΑΤΙΚΟ**  
 1\. Κατεβάστε το αρχείο (όπως περιγράφηκε παραπάνω).  
@@ -56,10 +56,10 @@ author: "Efstathios Iosifidis"
   
 Με την πρώτη εκκίνηση, θα πρέπει να διαμορφώσετε το σύστημά σας:  
 Στην αρχή αποδέχεστε την άδεια χρήστης.  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/licence.jpg)  
+![](/images/raspberry-pi/raspberry/fedora/licence.jpg)  
   
 Ρυθμίστε την ώρα.  
-![](http://dl.dropbox.com/u/20413076/raspberry/fedora/time_zone.jpg)  
+![](/images/raspberry-pi/raspberry/fedora/time_zone.jpg)  
   
 και συνεχίστε τις ρυθμίσεις. Δυστυχώς επειδή χρησιμοποιούσα την παλιά μου τηλεόραση, δεν έφτανε να πατήσω τα κουμπιά και δεν μπόρεσα να ρυθμίσω τα πάντα.  
   

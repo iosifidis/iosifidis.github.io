@@ -9,11 +9,11 @@ categories:
   - "3.7"
   - "Parrot sec"
   - "Parrot"
-featured_image: "https://www.dropbox.com/s/qhe90qn78z3akoa/parrot-logo-black.png?raw=1"
+featured_image: "/images/misc/parrotsec/logo/parrot-logo-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/qhe90qn78z3akoa/parrot-logo-black.png?raw=1)  
+![](/images/misc/parrotsec/logo/parrot-logo-black.png)  
 Εγκαταστήστε το Debian core και ρυθμίστε το ώστε να έχει ένα ελαφρύ κλασικό αλλά πλήρες περιβάλλον εργασίας. Χρησιμοποιήστε ένα σκοτεινό όμορφο θέμα και τροποποιήστε το ώστε να έχετε όμορφα χρώματα που δεν θα κουράζουν τα μάτια σας μετά από ώρες εργασίας.  
 Επόμενο βήμα; Ενσωματώστε εργαλεία που θα βοηθήσουν στις εργασίες τους pentesters, sysadmins και developers.  
 Ως τελευταία πινελιά, εγκαταστήστε εφαρμογές που θα χρησιμοποιούσατε καθημερινά.  

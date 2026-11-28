@@ -6,31 +6,31 @@ slug: "o-opensuse-113-kde"
 categories:
   - "opensuse-gr"
   - "ελληνικά"
-featured_image: "/images/000webhost/suse/11.3/42.jpg"
+featured_image: "/images/opensuse/suse/11.3/42.jpg"
 author: "Efstathios Iosifidis"
 ---
 
 1\. Ανοίξτε το YaST. Θα σας ζητήσει κωδικό root.  
   
-![](/images/000webhost/suse/11.3/42.jpg)  
+![](/images/opensuse/suse/11.3/42.jpg)  
 
 <!--more-->
 
   
 2\. Επιλέξτε το Language.  
   
-![](/images/000webhost/suse/11.3/43.jpg)  
+![](/images/opensuse/suse/11.3/43.jpg)  
   
 3\. Στην οθόνη που θα ανοίξει, βαιβεωθείτε ότι είναι κλικαρισμένα όλα τα Greek/Ελληνικά.  
   
-![](/images/000webhost/suse/11.3/44.jpg)  
+![](/images/opensuse/suse/11.3/44.jpg)  
   
 Πατήστε ΟΚ και στην οθόνη που θα εμφανιστεί, πατήστε Continue.  
   
-![](/images/000webhost/suse/11.3/45.jpg)  
+![](/images/opensuse/suse/11.3/45.jpg)  
   
 Περιμένετε να κατεβάσει και να εγκαταστήσει τα αρχεία.  
   
-![](/images/000webhost/suse/11.3/46.jpg)  
+![](/images/opensuse/suse/11.3/46.jpg)  
   
 4\. Κάντε μια επανεκκίνηση για να πάρει τις ρυθμίσεις.

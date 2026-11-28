@@ -10,11 +10,11 @@ categories:
   - "MySQL"
   - "Workbench"
   - "MySQL Workbench"
-featured_image: "/images/blogger/workbench-logo.png"
+featured_image: "/images/misc/workbench-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![MySQL Workbench logo](/images/blogger/workbench-logo.png)
+![MySQL Workbench logo](/images/misc/workbench-logo.png)
 
 # ΒΑΣΕΙΣ ΔΕΔΟΜΕΝΩΝ
 
@@ -71,7 +71,7 @@ sudo zypper in mysql-workbench
 **Για Arch Linux:**  
 sudo pacman -S mysql-workbench   
 Ανοίγοντας το Workbench θα εμφανιστεί αυτή η οθόνη.  
-![MySQL Workbench](/images/blogger/workbench.png)   
+![MySQL Workbench](/images/misc/workbench.png)   
   
 
 ## ΕΓΚΑΤΑΣΤΑΣΗ MySQL
@@ -99,7 +99,7 @@ docker run -p 127.0.0.1:3306:3306 --name some-mariadb -e MARIADB_ROOT_PASSWORD=m
 Εδώ θα δώσω το όνομα **susemaria** και ως κωδικό **opensuse**.  
 docker run -p 127.0.0.1:3306:3306 --name susemaria -e MYSQL_ROOT_PASSWORD=opensuse -d mariadb:latest   
 Τώρα αν ανοίξετε το MySQL Workbench θα αναγνωρίσει ότι εκτελείται ένας διακομιστής και θα σας προτρέψει να συνδεθείτε. Αν δεν το δείτε, θα πατήσετε το **+** και θα το κάνετε χειροκίνητα. Αφού συνδεθείτε, θα πληκτρολογήσετε τον κωδικό του root (εδώ είναι opensuse) και θα μπείτε στο περιβάλλον εργασίας του MySQL Workbench ([δείτε την τεκμηρίωση για το πως χρησιμοποιείται](<https://dev.mysql.com/doc/workbench/en/>)).   
-![MySQL Workbench environment](/images/blogger/workbench-select.png)   
+![MySQL Workbench environment](/images/misc/workbench-select.png)   
   
 
 ## ΤΕΡΜΑΤΙΣΜΟΣ MARIADB

@@ -8,7 +8,7 @@ categories:
   - "archlinux"
   - "εγκατάσταση"
   - "Gnome"
-featured_image: "/images/blogger/arch-linux-EFI-system.png"
+featured_image: "/images/arch/arch-linux-EFI-system.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -38,9 +38,9 @@ author: "Efstathios Iosifidis"
   
 **\- Εαν έχετε UEFI με[GPT](<https://wiki.archlinux.org/index.php/GPT>) τότε:**  
 * **/boot/efi** : η κατάτμηση αυτή θα έχει μέγεθος 512ΜΒ και ουσιαστικά δεν χρειάζετε να θέσετε εσείς το σημείο προσάρτησης.  
-![Arch Linux EFI partiton](/images/blogger/arch-linux-EFI-system.png) * **/** : το οποίο θα είναι περίπου 40GB  
+![Arch Linux EFI partiton](/images/arch/arch-linux-EFI-system.png) * **/** : το οποίο θα είναι περίπου 40GB  
 * **swap** : το οποίο πρέπει να είναι διπλάσιο της φυσικής μνήμης (εάν έχετε από 16GB και πάνω, τότε 8GB swap είναι μια χαρά)  
-* **/home** : ο υπόλοιπος χώρος ![Arch Linux Partitions](/images/blogger/arch-linux-write.png) **cfdisk:** Αφού δημιουργήσετε τις κατατμήσεις και ορίσετε τον τύπο των κατατμήσεων, πατήστε στο **Write** για να αποθηκευτούν οι αλλαγές Ο δίσκος προφανώς θα είναι ο **/dev/sda** (εκτός και εάν εγκαταστείτε dual boot). Αφού δημιουργήθηκαν οι κατατμήσεις, πρέπει να τις διαμορφώσουμε και να κάνουμε προσάρτηση για εγκατάσταση. Θα ακολουθήσουμε την εγκατάσταση με **UEFI**. Εάν έχετε BIOS, απλά αγνοήστε την εντολή. Αν είναι κάτι διαφορετικό, τότε θα αναφερθεί.  
+* **/home** : ο υπόλοιπος χώρος ![Arch Linux Partitions](/images/arch/arch-linux-write.png) **cfdisk:** Αφού δημιουργήσετε τις κατατμήσεις και ορίσετε τον τύπο των κατατμήσεων, πατήστε στο **Write** για να αποθηκευτούν οι αλλαγές Ο δίσκος προφανώς θα είναι ο **/dev/sda** (εκτός και εάν εγκαταστείτε dual boot). Αφού δημιουργήθηκαν οι κατατμήσεις, πρέπει να τις διαμορφώσουμε και να κάνουμε προσάρτηση για εγκατάσταση. Θα ακολουθήσουμε την εγκατάσταση με **UEFI**. Εάν έχετε BIOS, απλά αγνοήστε την εντολή. Αν είναι κάτι διαφορετικό, τότε θα αναφερθεί.  
   
 mkfs.fat -F32 /dev/sda1 _(είναι το /boot/efi)_  
 mkfs.ext4 /dev/sda2 _(είναι το /)_  

@@ -12,11 +12,11 @@ categories:
   - "Gnome"
   - "guadec"
   - "aftermath"
-featured_image: "/images/blogger/guadec.jpg"
+featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![GUADEC 2019, Thessaloniki](/images/blogger/guadec.jpg)](<https://2019.guadec.org/>)  
+[![GUADEC 2019, Thessaloniki](/images/events/guadec.jpg)](<https://2019.guadec.org/>)  
 Όπως πιθανό να έχετε [διαβάσει στο blog μου](</categories/guadec-2019/>), τις ημερομηνίες 23-28 Αυγούστου 2019 έλαβε χώρα το συνέδριο [GUADEC](<https://2019.guadec.org/>) στο [Πανεπιστήμιο Μακεδονίας](<https://www.uom.gr/>) στην πόλη μας.  
   
 Το συνέδριο για εμάς είχε ξεκινήσει ένα χρόνο πριν, όταν υποβάλαμε την [αίτησή](<https://wiki.gnome.org/GUADEC/2019/Bids/Thessaloniki?action=AttachFile&do=view&target=Bid+GUADEC+2019+Thessaloniki.pdf>) μας. Από τότε έως τον Αύγουστο, κάναμε πολλές συναντήσεις, τόσο μεταξύ μας, όσο και με τους ανθρώπους του Πανεπιστημίου. Υπήρξαν δυσκολίες, απογοητεύσεις αλλά όλοι ανυπομονούσαμε να ξεκινήσει το συνέδριο.  
@@ -25,14 +25,14 @@ author: "Efstathios Iosifidis"
   
 Επίσημα, όλα άρχισαν την Πέμπτη 22 Αυγούστου, στο pre-registration party, όπου πήραμε τα lanyards με το όνομά μας. Εκεί έγινε η πρώτη γνωριμία για πολλούς που δεν γνωριζόμασταν.   
   
-![Pre-registration party: Εύα, Δημήτρης, Στάθης, Θάνος](/images/blogger/pre-registration.jpg)  
+![Pre-registration party: Εύα, Δημήτρης, Στάθης, Θάνος](/images/events/pre-registration.jpg)  
 Pre-registration party: Εύα, Δημήτρης, Στάθης, Θάνος  
   
 Την επομένη το πρωί, μαζευτήκαμε οι εθελοντές νωρίτερα για να τελειώσουμε τα του στησίματος και αναμέναμε τους περισσοτέρους για να παραλάβουν τα lanyards με το όνομά τους. Επίσημη έναρξη και ξεκίνησαν ομιλίες σε δυο αίθουσες. Αν και ήμουν στο τρέξιμο, την πρώτη ημέρα με τράβηξε η ομιλία του _Sriram Ramkrishna_ σχετικά με το Gitlab ([Gitlab - A year in review and what should come next](<https://youtu.be/4ue5GS4qhUg>)). Την οργάνωση του συνεδρίου την κάναμε μέσα στο Gitlab. Προσωπικά δεν είμαι και πολύ fan αυτού του τρόπου αλλά δούλεψε μια χαρά.  
   
 Η πρώτη ημέρα για εμένα έκλεισε με την ομιλία του keynote speaker, _Luis Falcon, MD_ , με τίτλο [GNU Health: The fight for our rights in the Public Health System](<https://youtu.be/dTZI0dcBagg>). Αναλύθηκε γιατί η υγεία πρέπει να παραμείνει ΜΗ διαπραγματεύσιμο ανθρώπινο δικαίωμα. Η χρήση του Ελεύθερου Λογισμικού στην υγεία μπορεί να παρέχει ελευθερία και ισότητα στην υγειονομική περίθαλψη. Μας ανέλυσε το παράδειγμα του GNU Health που εφαρμόστηκε σε αρκετές χώρες.  
   
-![Luis Falcon MD, Στάθης, Federico Mena-Quintero](/images/blogger/luis-federico.jpg)  
+![Luis Falcon MD, Στάθης, Federico Mena-Quintero](/images/nextcloud/luis-federico.jpg)  
 Luis Falcon MD, Στάθης, Federico Mena-Quintero  
 Η πρώτη μέρα έκλεισε με το καθιερωμένο party. Φροντίσαμε να στολίσουμε τον χώρο με μπαλόνια με το σήμα GNOME. Κρασί, μπύρα, φαγητό και μουσική. Νομίζω όλοι διασκέδασαν. Μερικοί συνέχισαν και αλλού. Βλέπετε Παρασκευή, ο κόσμος γενικά βγαίνει.  
   
@@ -40,7 +40,7 @@ Luis Falcon MD, Στάθης, Federico Mena-Quintero
   
 Καταλήξαμε με την ομαδική φωτογραφία   
   
-![GUADEC Group Photo](/images/blogger/GUADEC-group-small.jpg)  
+![GUADEC Group Photo](/images/events/GUADEC-group-small.jpg)  
 και ακολούθησε το καθιερωμένο πικνικ σε χώρο κοντά στην πόλη. Μετακινηθήκαμε με λεωφορεία. Εκεί μας περίμενε φαγητό ενώ αρκετοί είχαν φέρει ποτά από τους τόπους τους.  
   
 Την τρίτη και τελευταία μέρα των ομιλιών, είδα την ομιλία του _Robert McQueen_ με τίτλο [Is the Linux Desktop Really Dead?](<https://youtu.be/JIqDOHwJnyY>) Κάθε χρόνο ακούμε φέτος θα είναι η χρονιά του Linux Desktop. Ήμουν νιος και γέρασα. Μήπως φταίμε και εμείς που δεν έχουμε φτιάξει ένα ελκυστικό desktop για τους αμετανόητους χρήστες; Ακόμη μια ομιλία που παρακολούθησα ήταν του φίλου _Γιάννη Κωνσταντινίδη_ με τίτλο **GDPR and ePrivacy: Compliance Nightmares for GNOME and Open-Source Projects?** Αρκετά σημεία γνωστά. Όμως από αυτά που ανέλυσε ο Γιάννης, βλέπω ότι ακόμα και μετά από τον χρόνο προσαρμογής, καταστήματα αλλά ίσως και εμείς δεν τηρούμε ότι προβλέπεται. Η επόμενη ομιλία αφορούσε αποκλειστικά το GNOME και συγκεκριμένα έγινε από τον Executive Director του GNOME, _Neil McGovern_ με τίτλο [The Growth of GNOME](<https://youtu.be/n5FwESSTNRw>). Αναφέρθηκε στην παρούσα κατάσταση του Foundation και του project αλλά και για το μέλλον τους και επισήμανε το πλάνο για το μέλλον.  
@@ -52,7 +52,7 @@ Luis Falcon MD, Στάθης, Federico Mena-Quintero
   
 Την τελευταία ημέρα, μια [ομάδα πήγε στην παραλία](<https://wiki.gnome.org/GUADEC/2019/DayTrip>) ενώ εγώ συμμετείχα στην [επίσκεψη στα μουσεία](<https://wiki.gnome.org/GUADEC/2019/MuseumBoF>).   
   
-![GUADEC 2019 Επίσκεψη στα μουσεία](/images/blogger/white-tower-museum-bof.jpg)  
+![GUADEC 2019 Επίσκεψη στα μουσεία](/images/events/white-tower-museum-bof.jpg)  
 GUADEC Επίσκεψη στα μουσεία  
 Θέλω να ευχαριστήσω την Μαριέτ, την Πάτυ και την Τάνια και τον Μιχάλη από το Πανεπιστήμιο Μακεδονίας που μας βοήθησαν τόσο πριν όσο και κατά την διάρκεια του συνεδρίου. Υπάρχουν βέβαια και άλλοι του Πανεπιστημίου που κάνανε αθόρυβη δουλειά και δεν γνωρίζω ονόματα, οπότε θέλω να ευχαριστήσω και αυτούς. Επίσης θέλω να ευχαριστήσω όλους τους εθελοντές που χωρίς την βοήθειά τους δεν θα είχαμε ένα τόσο πετυχημένο συνέδριο. Τέλος θέλω να ευχαριστήσω και τους συμμετέχοντες διότι δεν αντιμετωπίσαμε κάποιο ιδιαίτερο πρόβλημα. Θα σας συναντήσω και στο μέλλον.  
   

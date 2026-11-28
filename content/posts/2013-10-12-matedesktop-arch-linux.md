@@ -7,11 +7,11 @@ categories:
   - "arch linux"
   - "εγκατάσταση"
   - "MATE"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/logos/MATE_trasparent.png"
+featured_image: "/images/arch/logos/MATE_trasparent.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://dl.dropboxusercontent.com/u/20413076/logos/MATE_trasparent.png)  
+![](/images/arch/logos/MATE_trasparent.png)  
   
 Έχουμε δει έναν εκτενή [οδηγό εγκατάστασης του Arch Linux](</2013/09/arch-linux-2013-09-01.html>) με το GNOME. Όμως μερικοί χρήστες είναι ευχαριστημένοι με το παλιό καλό GNOME 2.x που πλέον ονομάζεται [MATE Desktop](<http://mate-desktop.org/>). Πως λοιπόν μπορούμε να το εγκαταστήσουμε στο Arch Linux; Υπάρχουν αναλυτικές οδηγίες στο [wiki](<https://wiki.archlinux.org/index.php/MATE>).  
   
@@ -31,7 +31,7 @@ yaourt -S network-manager-applet-gtk2
 Κατά την εγκατάσταση πρέπει να κάνετε τροποποίηση PKGBUILD ώστε να εξαρτάται από το mate-bluetooth αντί του gnome-bluetooth για να μην εξαρτάται από το gnome-desktop.  
   
 Δείτε μια φωτογραφία:  
-![](https://dl.dropboxusercontent.com/u/20413076/arch/mate-arch.png)  
+![](/images/arch/mate-arch.png)  
   
   
 Επίσης μπορείτε να δείτε την παρουσίαση του **Stefano Karapetsas** στο **openSUSE Conference 2013**  

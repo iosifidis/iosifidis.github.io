@@ -23,7 +23,7 @@ enableRobotsTXT = true
 [params]
   description = "Efstathios Iosifidis' personal blog. Here you can find tutorials about openSUSE, GNU Health, GNOME, Nextcloud, ownCloud and reviews from events."
   author = "Efstathios Iosifidis"
-  logo = "/images/blogger/opensuse200.png"
+  logo = "/images/opensuse/opensuse200.png"
   youtubeEmbed = "https://www.youtube.com/embed/qk5bd7lHwj8"
   licenseText = "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
   licenseUrl = "https://creativecommons.org/licenses/by-nc-sa/4.0/"

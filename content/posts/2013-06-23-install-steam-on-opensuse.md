@@ -9,11 +9,11 @@ categories:
   - "steam"
   - "valve"
   - "MATE"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/Steam.png"
+featured_image: "/images/opensuse/steam/Steam.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Steam](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/Steam.png)   
+![Steam](/images/opensuse/steam/Steam.png)   
   
 Many of you, know about [STEAM](<http://store.steampowered.com/>). If you play games, I'm sure you know it!!! ;-)  
 You probably know that the first distro that ported STEAM was Ubuntu. What about openSUSE?  
@@ -27,83 +27,83 @@ Let's start the installation.
 
 1\. First of all, go to <http://software.opensuse.org/find> and search the word **steam**. Choose the first box (Steam) and choose the version of openSUSE you use. Press _Show Unstable Packages_ and press CONTINUE.  
   
-![Warning, Unstable packages](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/1.jpg)   
+![Warning, Unstable packages](/images/opensuse/steam/1.jpg)   
   
 2\. Here you'll see the repositories for the version of openSUSE eg 12.3. Choose the first (games). The rest repositories are from users that they like steam. You can also download the 32bit or 64but of the rpm file, or easier you can click [**1-click-install**](<http://software.opensuse.org/ymp/games/openSUSE_12.3/steam.ymp>). It'll add all needed repositores and dependencies.  
   
-![1-click-install](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/2.jpg)   
+![1-click-install](/images/opensuse/steam/2.jpg)   
   
 3\. Download the ymp file and choose to open with yast.  
   
-![1-click-install open with yast](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/3.jpg)   
+![1-click-install open with yast](/images/opensuse/steam/3.jpg)   
   
 4\. Next, you'll be informed about the repositories that it'll add. Press next.  
   
-![Add repositories](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/4.jpg)   
+![Add repositories](/images/opensuse/steam/4.jpg)   
   
 5\. It'll also inform you about the package it'll install (Steam). Press next.  
   
-![Install Steam](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/5.jpg)   
+![Install Steam](/images/opensuse/steam/5.jpg)   
   
 6\. Next, you can see the summary of what changes of what it will be installed on your system.  
   
-![Install Summary](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/6.jpg)   
+![Install Summary](/images/opensuse/steam/6.jpg)   
   
 And it'll warn you but you continue. Press next.  
   
-![Install Warning](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/7.jpg)   
+![Install Warning](/images/opensuse/steam/7.jpg)   
   
 7\. Give your root password and just wait.  
   
-![Give root password](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/8.jpg)   
+![Give root password](/images/opensuse/steam/8.jpg)   
   
 After it'll add the repositories  
   
-![Give root password](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/9.jpg)   
+![Give root password](/images/opensuse/steam/9.jpg)   
   
 it'll ask you if you trust the repository  
   
-![Trust repository](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/10.jpg)   
+![Trust repository](/images/opensuse/steam/10.jpg)   
   
 it'll start the procedure  
   
-![Loading package manager](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/11.jpg)   
+![Loading package manager](/images/opensuse/steam/11.jpg)   
   
 download  
   
-![Download](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/12.jpg)   
+![Download](/images/opensuse/steam/12.jpg)   
   
 and install  
   
-![Install](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/13.jpg)   
+![Install](/images/opensuse/steam/13.jpg)   
   
 and after it ends, press finish.  
   
-![Finish installation](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/14.jpg)   
+![Finish installation](/images/opensuse/steam/14.jpg)   
   
 8\. Search Steam. Go to Applications > Games.  
   
-![Application-Games-Steam](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/15.jpg)   
+![Application-Games-Steam](/images/opensuse/steam/15.jpg)   
   
 Accept the licence  
   
-![Accept the licence](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/16.jpg)   
+![Accept the licence](/images/opensuse/steam/16.jpg)   
   
 Steam will download some new packages  
   
-![Download new packages](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/17.jpg)   
+![Download new packages](/images/opensuse/steam/17.jpg)   
   
 and will install them  
   
-![Steam installs packages](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/18.jpg)   
+![Steam installs packages](/images/opensuse/steam/18.jpg)   
   
 but you should wait a little longer  
   
-![Wait to finish steam installation](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/19.jpg)   
+![Wait to finish steam installation](/images/opensuse/steam/19.jpg)   
   
 9\. And you're all set...  
   
-![Steam on openSUSE](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/20.jpg)   
+![Steam on openSUSE](/images/opensuse/steam/20.jpg)   
   
 Unfortunately (for you) I don't play games. I cannot try it. You can test it and write your oppinion here or better use the [forum](<https://forums.opensuse.org>).  
   

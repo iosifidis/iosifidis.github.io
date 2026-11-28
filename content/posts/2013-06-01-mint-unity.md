@@ -9,7 +9,7 @@ categories:
   - "ευαισθησία"
   - "sensitivity"
   - "launcher"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/linuxmint/unity_launcher_autohide/system_settings.jpg"
+featured_image: "/images/ubuntu/linuxmint/unity_launcher_autohide/system_settings.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,7 +21,7 @@ author: "Efstathios Iosifidis"
   
 Πάμε λοιπόν να τα κάνουμε όλα. Καταρχήν ανοίξτε τις ρυθμίσεις συστήματος και επιλέξτε **ΕΜΦΑΝΙΣΗ** όπου θα μικρύνετε το μέγεθος της μπάρας (εγώ το έχω στο 32) και μετά **ΣΥΜΠΕΡΙΦΟΡΑ** όπου θα ενεργοποιήσετε την αυτόματη απόκρυψη.  
   
-![System Settings](https://dl.dropboxusercontent.com/u/20413076/linuxmint/unity_launcher_autohide/system_settings.jpg)   
+![System Settings](/images/ubuntu/linuxmint/unity_launcher_autohide/system_settings.jpg)   
   
 
 <!--more-->
@@ -34,16 +34,16 @@ sudo apt-get install compizconfig-settings-manager python-compizconfig compiz-fu
   
 Ωραία, τώρα πάμε να ανοίξουμε το CCSM γράφοντας ένα απλό compiz. Θα βγει ένα μπλε εικονίδιο με άσπρο βελάκι προς τα πάνω αριστερά. Αφού το πατήσετε, θα βγει η παρακάτω εικόνα:  
   
-![Compiz Config](https://dl.dropboxusercontent.com/u/20413076/linuxmint/unity_launcher_autohide/compizconfig_1.jpg)   
+![Compiz Config](/images/ubuntu/linuxmint/unity_launcher_autohide/compizconfig_1.jpg)   
   
 Αφού πατήσετε Εντάξει, ψάξτε για **Ubuntu Unity Plugin** που βρίσκεται στην κατηγορία "Επιφάνεια Εργασίας".  
   
-![Compiz Config](https://dl.dropboxusercontent.com/u/20413076/linuxmint/unity_launcher_autohide/compizconfig_2.jpg)   
+![Compiz Config](/images/ubuntu/linuxmint/unity_launcher_autohide/compizconfig_2.jpg)   
   
 Αφού ανοίξει, επιλέξτε **"Experimental"**. Βρείτε την τιμή **"Launcher Reveal Pressure"**.  
   
-![Compiz Config](https://dl.dropboxusercontent.com/u/20413076/linuxmint/unity_launcher_autohide/compizconfig_3.jpg)   
+![Compiz Config](/images/ubuntu/linuxmint/unity_launcher_autohide/compizconfig_3.jpg)   
   
 Βλέπουμε ότι η προεπιλογή είναι 20. Όσο πιο μικρό το κάνετε, τόσο πιο ευαίσθητη γίνεται και εμφανίζεται γρηγορότερα.  
   
-![Compiz Config](https://dl.dropboxusercontent.com/u/20413076/linuxmint/unity_launcher_autohide/compizconfig_4.jpg)
+![Compiz Config](/images/ubuntu/linuxmint/unity_launcher_autohide/compizconfig_4.jpg)

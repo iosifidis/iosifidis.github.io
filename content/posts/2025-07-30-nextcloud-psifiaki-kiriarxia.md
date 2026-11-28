@@ -6,11 +6,11 @@ slug: "nextcloud-psifiaki-kiriarxia"
 categories:
   - "nextcloud"
   - "nextcloud hub"
-featured_image: "/images/blogger/nextcloud-hub-2025.png"
+featured_image: "/images/nextcloud/nextcloud-hub-2025.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud: Η ολοκληρωμένη πλατφόρμα για την ψηφιακή σας κυριαρχία](/images/blogger/nextcloud-hub-2025.png)
+![Nextcloud: Η ολοκληρωμένη πλατφόρμα για την ψηφιακή σας κυριαρχία](/images/nextcloud/nextcloud-hub-2025.png)
 
 Καθώς ο ψηφιακός μετασχηματισμός επιταχύνεται και η τεχνητή νοημοσύνη γίνεται μέρος της καθημερινότητάς μας, η ανάγκη για έλεγχο, ασφάλεια και ιδιωτικότητα δεν ήταν ποτέ πιο επιτακτική. Το Nextcloud δεν είναι απλά ένα εργαλείο, αλλά ο θεμέλιος λίθος της ψηφιακής στρατηγικής για οργανισμούς που αρνούνται να είναι το προϊόν. 
 

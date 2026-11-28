@@ -6,30 +6,30 @@ slug: "truetype-fonts"
 categories:
   - "opensuse-gr"
   - "true type fonts"
-featured_image: "/images/000webhost/suse/fonts/1.png"
+featured_image: "/images/opensuse/suse/fonts/1.png"
 author: "Efstathios Iosifidis"
 ---
 
 1\. Ανοίξτε τον Firefox στην διεύθυνση <http://diamond.comlu.com/suse/fonts/MicrosoftFonts-1-jen15.noarch.rpm>.   
 Επιλέξτε να εγκαταστήσετε το πακέτο:  
   
-![](/images/000webhost/suse/fonts/1.png)  
+![](/images/opensuse/suse/fonts/1.png)  
 
 <!--more-->
 
   
 2\. Πατήστε εγκατάσταση:  
   
-![](/images/000webhost/suse/fonts/2.png)  
+![](/images/opensuse/suse/fonts/2.png)  
   
 3\. Δώστε τον κωδικό σας:  
   
-![](/images/000webhost/suse/fonts/3.png)  
+![](/images/opensuse/suse/fonts/3.png)  
   
 4\. Περιμένετε μέχρι να εγκατασταθεί:  
   
-![](/images/000webhost/suse/fonts/4.png)  
+![](/images/opensuse/suse/fonts/4.png)  
   
 5\. Ελέξτε στο openoffice αν έχουν εγκατασταθεί οι γραμματοσειρές όπως Arial, Verdana, κα  
   
-![](/images/000webhost/suse/fonts/5.png)
+![](/images/opensuse/suse/fonts/5.png)

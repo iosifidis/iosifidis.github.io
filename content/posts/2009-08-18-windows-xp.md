@@ -7,7 +7,7 @@ categories:
   - "XP"
   - "windows"
   - "Οδηγός"
-featured_image: "/images/000webhost/windows/1.png"
+featured_image: "/images/misc/windows/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -24,63 +24,63 @@ author: "Efstathios Iosifidis"
 3\. Μας βγάζει αργότερα μια μαύρη οθόνη που θα πρέπει να πατήσουμε ένα (οποιοδήποτε) πλήκτρο. Για να κάνει boot από το cd.   
   
 
-![Οθόνη Boot](/images/000webhost/windows/1.png)
+![Οθόνη Boot](/images/misc/windows/1.png)
 
   
   
 4\. Στη συνέχεια ο υπολογιστής θα φορτώσει τα αρχεία εγκατάστασης. Αυτό θα πάρει μερικά λεπτά.  
   
 
-![Οθόνη φόρτωσης αρχείων εγκατάστασης](/images/000webhost/windows/2.png)
+![Οθόνη φόρτωσης αρχείων εγκατάστασης](/images/misc/windows/2.png)
 
   
   
 5\. Αφού ολοκληρωθεί η διαδικασία μας βγάζει σε ένα menu και μας καλώς ορίζει στην εγκατάσταση των Windows xp. Πατάμε Enter και συνεχίζουμε.  
   
 
-![Οθόνη Καλως Ορίσατε. Πατήστε Enter](/images/000webhost/windows/3.png)
+![Οθόνη Καλως Ορίσατε. Πατήστε Enter](/images/misc/windows/3.png)
 
   
   
 6\. Στην επόμενη οθόνη θα συναντήσουμε το **Windows Xp Lincensing Agreement** , το διαβάζουμε προσεχτικά και Αφού συμφωνήσουμε με τους όρους πατάμε **F8**.  
   
 
-![Οθόνη άδειας χρήσης \(πατήστε F8\)](/images/000webhost/windows/4.png)
+![Οθόνη άδειας χρήσης \(πατήστε F8\)](/images/misc/windows/4.png)
 
   
   
 7\. Στην συνέχεια θα προετοιμάσουμε τον σκληρό μας δίσκο για να κάνουμε την εγκατάσταση των Windows Xp. Εδώ βλέπουμε μια λίστα με τους σκληρούς δίσκους και τα partitions που έχουμε κάνει.  
   
 
-![Οθόνη με partitions](/images/000webhost/windows/5.png)
+![Οθόνη με partitions](/images/misc/windows/5.png)
 
   
   
 8\. Τώρα πατάμε το πλήκτρο D για να διαγράψουμε το partition (έτσι θα διαγράφουν και όλα τα δεδομένα που είχαμε προηγουμένως, για αυτό καλό είναι να έχουμε κάνει από πριν ένα back-up, να έχουμε δηλαδή αποθήκευσει τα δεδομένα μας σε cd ή dvd). Tο Windows Setup θα μας προειδοποιήσει για το ενδεχόμενο διαγραφής του partition και αφού συμφωνήσουμε πατάμε Enter.  
   
 
-![Οθόνη δημιουργίας partition D](/images/000webhost/windows/6.png)
+![Οθόνη δημιουργίας partition D](/images/misc/windows/6.png)
 
   
   
 9\. Για να ολοκληρώσουμε την διαγραφή πατάμε L. Αφού μας βγάλει την παρακάτω οθόνη:  
   
 
-![Οθόνη δημιουργίας partition L](/images/000webhost/windows/7.png)
+![Οθόνη δημιουργίας partition L](/images/misc/windows/7.png)
 
   
   
 10\. Θα επιστρέψουμε στην προηγούμενη οθόνη (στην λίστα με τα partitions και τον σκληρό δίσκο). Θα δούμε στην λίστα ένα Unpartitioned space το οποίο εμείς θα το επιλέξουμε και θα πατήσουμε το πλήκτρο C για να δημιουργηθεί ένα νέο partition.  
   
 
-![Οθόνη δημιουργίας partition C](/images/000webhost/windows/8.png)
+![Οθόνη δημιουργίας partition C](/images/misc/windows/8.png)
 
   
   
 11\. To windows setup θα μας ρωτήσει για το μέγεθος του partition, πατάμε Enter και συνεχίζουμε...  
   
 
-![Οθόνη δημιουργίας partition μέγεθος](/images/000webhost/windows/9.png)
+![Οθόνη δημιουργίας partition μέγεθος](/images/misc/windows/9.png)
 
   
   
@@ -91,42 +91,42 @@ author: "Efstathios Iosifidis"
 12\. Για μια ακόμη φορά θα επιστρέψουμε στην λίστα με τα partitions (εδώ C:). Αφού επιλέξουμε το partition που θέλουμε να εγκαταστήσουμε τα Windows xp πατάμε Enter.  
   
 
-![Οθόνη δημιουργίας partition](/images/000webhost/windows/10.png)
+![Οθόνη δημιουργίας partition](/images/misc/windows/10.png)
 
   
   
 13\. Τώρα θα επιλέξουμε ποιο File system επιθυμούμε. Θα επιλέξουμε NTFS file system (διαφορετικά quick). Πατάμε Enter και συνεχίζουμε.  
   
 
-![Οθόνη format σε NTFS](/images/000webhost/windows/11.png)
+![Οθόνη format σε NTFS](/images/misc/windows/11.png)
 
   
   
 14\. Το Windows setup θα πραγματοποιήσει ένα format στο partition , μετά από αυτό το στάδιο ο σκληρός δίσκος θα είναι ολοκληρωτικά άδειος.  
   
 
-![Οθόνη format](/images/000webhost/windows/12.png)
+![Οθόνη format](/images/misc/windows/12.png)
 
   
   
 15\. Τώρα το windows setup θα αντιγράψει κάποιους φακέλους και αρχεία από το cd που είναι απαραίτητα για να αρχίσει η εγκατάσταση των Windows xp. Αυτό θα πάρει μερικά λεπτά.  
   
 
-![Οθόνη αντιγραφής αρχείων](/images/000webhost/windows/13.png)
+![Οθόνη αντιγραφής αρχείων](/images/misc/windows/13.png)
 
   
   
 16\. Όταν τελειώσει και αυτή η διαδικασία το Windows setup θα κάνει restart στον υπολογιστή. Μην πατήσετε τίποτα. Περιμένετε 10 δευτερόλεπτα για να κάνει το restart από μόνο του.  
   
 
-![Οθόνη restart](/images/000webhost/windows/14.png)
+![Οθόνη restart](/images/misc/windows/14.png)
 
   
   
 17\. Μετά από όλα αυτά θα αρχίσει η εγκατάσταση των Windows Xp. Ο χρόνος που θα απαιτηθεί για να εγκατασταθούν θα είναι 40-60 λεπτά. Θα χρειαστεί να κάνετε μόνο μερικές επιλογές. Όπως να βάλετε **ημερομηνίες και το serial number**.  
   
 
-![Οθόνη εγκατάστασης](/images/000webhost/windows/15.png)
+![Οθόνη εγκατάστασης](/images/misc/windows/15.png)
 
   
   

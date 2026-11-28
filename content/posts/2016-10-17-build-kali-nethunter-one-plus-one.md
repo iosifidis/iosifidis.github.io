@@ -10,11 +10,11 @@ categories:
   - "1+1"
   - "one plus one"
   - "one+one"
-featured_image: "https://www.dropbox.com/s/5kufvp27pa635kl/1plus1-nethunter.png?raw=1"
+featured_image: "/images/misc/kali/1plus1-nethunter.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/5kufvp27pa635kl/1plus1-nethunter.png?raw=1)  
+![](/images/misc/kali/1plus1-nethunter.png)  
 Εδώ και καιρό, φίλος με το κινητό One Plus One και γνώστης-κολλημένος με το Kali Linux, έψαχνε να περάσει το Kali Nethunter στο κινητό του. Μετά από πολλές προσπάθειες από οδηγούς που έβρισκε στο Internet αποφασίσαμε να χτίσουμε, σύμφωνα με οδηγίες, το Nethunter για το τηλέφωνό του. Τα αρχεία που χρησιμοποιούσαμε ως τώρα ήταν generic και ίσως γι'αυτό να μην δουλεύανε στο κινητό του. Άλλοτε δεν έκανε αναβαθμίσεις, άλλοτε έβγαζε failed κατά την εγκατάσταση.  
   
 Ακολουθήσαμε τις οδηγίες που βρήκαμε στο [wiki](<https://github.com/offensive-security/kali-nethunter/wiki>). Χρησιμοποιήσαμε τον υπολογιστή του που έχει εγκατεστημένο το kali linux.  

@@ -13,16 +13,16 @@ categories:
   - "owncloud 7"
   - "PHP"
   - "raspberry pi"
-featured_image: "/images/blogger/owncloud-heart.png"
+featured_image: "/images/nextcloud/owncloud-heart.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![Install ownCloud 7 on Raspberry Pi \(Arch Linux\) using Lighttpd](/images/blogger/owncloud-heart.png)](<http://owncloud.org/>)   
+[![Install ownCloud 7 on Raspberry Pi \(Arch Linux\) using Lighttpd](/images/nextcloud/owncloud-heart.png)](<http://owncloud.org/>)   
 [ownCloud 7](<http://owncloud.org/seven/>) was out on July 23rd 2014. I spent couple of days to test it and then blog about it. You already saw [my previous posting](</2014/06/install-owncloud-on-raspberry-pi-arch.html>) about installing ownCloud on Arch Linux Rasbperry Pi. I'll use the same base and I'll correct/add some more info. So this post might be long but analytic with lot of pictures!!!  
   
 Here we'll see the basic installation. My next posts will be about securing the ownCloud instance. For my project, I used a Raspberry Pi (Model B), a 8GB SD card. It's connected with ethernet and the power plugs on my router (there's a USB that can be used as SAMBA server or Print Server).  
   
-![ownCloud Raspberry Pi box](http://dl.dropbox.com/u/20413076/raspberry/PiCloud_router.jpg)  
+![ownCloud Raspberry Pi box](/images/raspberry-pi/raspberry/PiCloud_router.jpg)  
 I used Arch Linux as distro, because I wanted to have the latest packages.   
   
 This tutorial has 3 sections:  
@@ -264,7 +264,7 @@ Check the [documentation](<http://doc.owncloud.org/server/6.0/admin_manual/insta
   
 If there's something wrong, there'll be a message like the following:  
   
-![ownCloud Error](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/1.png)  
+![ownCloud Error](/images/nextcloud/owncloud/7/1.png)  
 Usually there are some PHP modules missing (pacman -S php-gd).  
   
 Since locale wasn't set by default, I followed the Arch Linux tutorial how to do it (3 commands).  
@@ -276,19 +276,19 @@ echo -e "LANG=en_US.UTF-8\nLC_MESSAGES=C"\nLC_TIME="el_GR.UTF-8" >> /etc/locale.
 locale-gen  
   
 Refresh and here what you'll see.  
-![prompt to setup](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/2.png)  
+![prompt to setup](/images/nextcloud/owncloud/7/2.png)  
 Here you should point the data folder. Remember that we already created the disk space.  
   
-![Change Data Folder](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/3.png)  
+![Change Data Folder](/images/nextcloud/owncloud/7/3.png)  
 Remember that we have the disk space on the other partition.  
   
-![Change Data Folder](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/4.png)  
+![Change Data Folder](/images/nextcloud/owncloud/7/4.png)  
 If you didn't change the permissions, you'll see the message to do that.  
   
-![770 permission of data folder](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/5.png)  
+![770 permission of data folder](/images/nextcloud/owncloud/7/5.png)  
 Now everything is ready...  
   
-![Finally set up!!!](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/6.png)  
+![Finally set up!!!](/images/nextcloud/owncloud/7/6.png)  
 8\. You can change the php.ini file (**nano /etc/php/php.ini**) with the following information:  
   
 post_max_size = 50G  
@@ -304,13 +304,13 @@ Finally, you should port forward and dynamic dns (you should edit the file /conf
   
 10\. Now you're finished to enter.  
   
-![ownCloud username/password](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/7.png)  
+![ownCloud username/password](/images/nextcloud/owncloud/7/7.png)  
 The first thing you'll see is the welcome screen.  
   
-![Welcome Screen](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/8.png)  
+![Welcome Screen](/images/nextcloud/owncloud/7/8.png)  
 Here you can see the Version (and also some errors I get)...  
   
-![Server Errors](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/9.png)  
+![Server Errors](/images/nextcloud/owncloud/7/9.png)  
 Now you're ready to use ownCloud  
   
-![User Interface](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/10.png)
+![User Interface](/images/nextcloud/owncloud/7/10.png)

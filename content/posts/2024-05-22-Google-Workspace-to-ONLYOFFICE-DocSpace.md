@@ -11,11 +11,11 @@ categories:
   - "ONLYOFFICE DocSpace"
   - "onlyoffice"
   - "tutorial"
-featured_image: "/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-1.webp"
+featured_image: "/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-1.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-1.webp)
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-1.webp)
 
 ## Γιατί να γίνει μετεγκατάσταση από το Google Workspace;
 
@@ -41,7 +41,7 @@ author: "Efstathios Iosifidis"
 Τα δωμάτια του DocSpace διαθέτουν το **προκαθορισμένο επίπεδο πρόσβασης για τη διασφάλιση της γρήγορης κοινής χρήσης αρχείων** και την αποφυγή περιττών επαναλαμβανόμενων ενεργειών. Τα **δωμάτια συνεργασίας** προορίζονται για τη κοινή συγγραφή εγγράφων, την παρακολούθηση αλλαγών και την επικοινωνία σε πραγματικό χρόνο. Στα **δημόσια δωμάτια** , οι εξωτερικοί χρήστες μπορούν να προβάλλουν έγγραφα χωρίς εγγραφή. Τα **προσαρμοσμένα δωμάτια** έχουν σχεδιαστεί για οποιονδήποτε προσαρμοσμένο σκοπό, για παράδειγμα, για να ζητήσετε έλεγχο εγγράφων ή σχόλια ή να μοιραστείτε οποιοδήποτε περιεχόμενο μόνο για προβολή.  
   
 Οι έτοιμες ενσωματώσεις με _Zoom, Zapier, WordPress_ και _Drupal_ συμβάλλουν στη βελτιωμένη εμπειρία χρήστη.  
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-2.webp)   
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-2.webp)   
 Το ONLYOFFICE DocSpace είναι ένας ασφαλής τρόπος εργασίας τόσο με προσωπικά όσο και με εταιρικά έγγραφα. Είναι ανοιχτού κώδικα, πλήρως συμβατό με το **GDPR** και μπορεί να [φιλοξενηθεί στον δικό σας διακομιστή](<https://www.onlyoffice.com/download-docspace.aspx>).  
   
 
@@ -89,9 +89,9 @@ author: "Efstathios Iosifidis"
   * Κάντε κλικ στο Άνοιγμα στην Αρχική σελίδα.
   * Βρείτε Εργαλεία στη δεξιά πλαϊνή γραμμή και κάντε κλικ στην Εξαγωγή δεδομένων.
 
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-3.webp)   
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-3.webp)   
 Για να ξεκινήσετε τη διαδικασία, πρέπει απλώς να κάνετε κλικ στο κουμπί Έναρξη εξαγωγής. Μην ξεχνάτε ότι εάν ολοκληρώσετε την εξαγωγή δεδομένων, θα πρέπει να περιμένετε 30 ημέρες μέχρι να ξεκινήσετε μια άλλη.   
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-4.webp)   
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-4.webp)   
 Όταν ολοκληρωθεί η διαδικασία εξαγωγής δεδομένων, θα λάβετε ένα μήνυμα ηλεκτρονικού ταχυδρομείου με έναν ειδικό σύνδεσμο προς το Google Cloud Storage. Ανοίξτε τον σύνδεσμο και θα αποκτήσετε πρόσβαση στο φάκελο με τα δεδομένα των χρηστών σας. Κάντε λήψη του φακέλου και προχωρήστε στο επόμενο βήμα.  
   
 
@@ -100,15 +100,15 @@ author: "Efstathios Iosifidis"
 Ο ληφθέν φάκελος περιέχει υποφακέλους με τα δεδομένα των χρηστών σας. Κάθε υποφάκελος αντιστοιχεί σε έναν χρήστη. Επιλέξτε χρήστες των οποίων τα δεδομένα θέλετε να μεταφέρετε στο ONLYOFFICE DocSpace.   
   
 Είναι σημαντικό να γνωρίζετε ότι κάθε αρχείο αντιπροσωπεύει έναν χρήστη του Google Workspace. Η καλύτερη στρατηγική είναι να ανεβάσετε τα αρχεία πολλών χρηστών.  
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-5.webp)   
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-5.webp)   
   
 
 ## Βήμα 3. Εισαγάγετε δεδομένα στο ONLYOFFICE DocSpace
 
 Όταν τα δεδομένα των χρηστών σας είναι έτοιμα, ήρθε η ώρα να τα μεταφέρετε στο ONLYOFFICE DocSpace. Συνδεθείτε στο DocSpace σας και μεταβείτε στην ενότητα Data Import στις Ρυθμίσεις. Κάντε κλικ στον σύνδεσμο Εισαγωγή δίπλα στο Google Workspace.  
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-6.webp)   
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-6.webp)   
 Ανεβάστε το αρχείο αντιγράφου ασφαλείας. Περιμένετε λίγο, μέχρι να ολοκληρωθεί η μεταφόρτωση και η ανάλυση των δεδομένων.  
-![Google Workspace to ONLYOFFICE DocSpace migration](/images/blogger/Google-Workspace-to-ONLYOFFICE-DocSpace-7.webp)   
+![Google Workspace to ONLYOFFICE DocSpace migration](/images/onlyoffice/Google-Workspace-to-ONLYOFFICE-DocSpace-7.webp)   
 
   * Επιλέξτε τους χρήστες και τους τύπους τους (ρόλους) από τη λίστα και κάντε κλικ στο κουμπί Επόμενο βήμα.
   * Επιλέξτε μονάδες για εισαγωγή. Κάντε κλικ στο κουμπί **Έναρξη εισαγωγής δεδομένων** για να προχωρήσετε στο τελικό βήμα.

@@ -33,7 +33,7 @@ sudo zypper -n in cinnamon lightdm
   
 Στην επανεκκίνηση θα ανοίξει το lightdm όπου θα επιλέξετε το Cinnamon ως γραφικό περιβάλλον.  
   
-![openSUSE lightdm Cinnamon](https://www.dropbox.com/s/8kjsw6wt2f8pdcv/lightdm.jpg?raw=1)  
+![openSUSE lightdm Cinnamon](/images/opensuse/cinnamon/lightdm.jpg)  
 Μια καλή εναλλακτική λύση είναι να κατεβάσετε τις live εκδόσεις από την σελίδα:  
   
 [GeckoLinux](<https://geckolinux.github.io>)  

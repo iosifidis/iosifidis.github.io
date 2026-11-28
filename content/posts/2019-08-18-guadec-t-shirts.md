@@ -13,11 +13,11 @@ categories:
   - "Gnome"
   - "guadec"
   - "t-shirts"
-featured_image: "/images/blogger/Guadec%20t-shirts.jpg"
+featured_image: "/images/events/Guadec%20t-shirts.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![GUADEC T-shirts](/images/blogger/Guadec%20t-shirts.jpg)  
+![GUADEC T-shirts](/images/events/Guadec%20t-shirts.jpg)  
 Σχεδόν σε κάθε συνέδριο που συμμετέχω, τυπώνονται μπλουζάκια ως "αναμνηστικό". Η γκαρνταρόμπα μου αποτελείται κατά 90% από μπλουζάκια από συνέδρια ή γενικά από projects ανοικτού κώδικα.  
   
 Όπως κάθε χρόνο, έτσι και φέτος τυπωθηκαν μπλουζάκια. Προσωπικά τα θεωρώ πανέμορφα.  

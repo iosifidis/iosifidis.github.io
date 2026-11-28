@@ -13,11 +13,11 @@ categories:
   - "Gnome"
   - "rolling release"
   - "tumbleweed"
-featured_image: "/images/blogger/linux-rolling-release-model-featuredimage.png"
+featured_image: "/images/opensuse/linux-rolling-release-model-featuredimage.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/linux-rolling-release-model-featuredimage.png)  
+![](/images/opensuse/linux-rolling-release-model-featuredimage.png)  
   
 Το ερέθισμα της συγγραφής του παρόντος, ήταν οι απόψεις που εκφράζουν κατά καιρούς πολλοί, άλλοι σχετικοί άλλοι άσχετοι, σχετικά με τις rolling διανομές. Αυτή που έχω βαρεθεί να ακούω είναι **"ναι μεν θα έχεις την τελευταία έκδοση του προγράμματος/γραφικού περιβάλλοντος αλλά το σύστημά σου θα είναι ασταθές"**.  
   

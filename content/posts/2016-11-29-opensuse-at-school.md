@@ -22,11 +22,11 @@ I was asked to make an introduction to FLOSS in general and more specific about 
   
 I busted the myth that "Linux is hard because you have to be a hacker, it's terminal operated" I showed them how to install openSUSE Leap step by step (pictures) and also how to use GNOME (pictures). I mentioned our tools to make a very stable distro and finally I showed them that it's not only a distro but there are people (the communtity) that take care of the software.  
   
-![](https://www.dropbox.com/s/a8n4panlnvm1fkl/presentation.jpg?raw=1)  
+![](/images/opensuse/epal_24_nov/presentation.jpg)  
 There were plenty of questions about linux software alternatives, how to install, if they can replace Ubuntu/Windows with openSUSE and what is perfect suit for specific systems. Each student took a DVD with stikers and a card with Greek community information. Professors will organize an install fest for their lab and/or laptops of their students.  
   
 I would like to thank Douglas DeMaio for managing to send me DVDs and stickers and Alexandros Mouhtsis that managed with his professors to organize this presentation. Finally, I would like to thank [Dimitrios Katsikas](<https://www.flickr.com/photos/146573897@N06>) for taking pictures.  
   
-![](https://www.dropbox.com/s/qp4ssrr9k80dfuz/promo_material.jpg?raw=1)  
-![](https://www.dropbox.com/s/3zshrco3doov65f/promo_material_1.jpg?raw=1)  
+![](/images/opensuse/epal_24_nov/promo_material.jpg)  
+![](/images/opensuse/epal_24_nov/promo_material_1.jpg)  
 There's same post at [lizards](<https://lizards.opensuse.org/2016/11/29/opensuse-project-presentation-at-school-nov-24th-2016/>).

@@ -7,11 +7,11 @@ categories:
   - "nextcloud"
   - "nextcloudhub"
   - "onlyoffice"
-featured_image: "/images/blogger/Univention-appliances-Nextcloud-ONLYOFFICE.jpg"
+featured_image: "/images/onlyoffice/Univention-appliances-Nextcloud-ONLYOFFICE.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud και ONLYOFFICE](/images/blogger/Univention-appliances-Nextcloud-ONLYOFFICE.jpg)  
+![Nextcloud και ONLYOFFICE](/images/onlyoffice/Univention-appliances-Nextcloud-ONLYOFFICE.jpg)  
 Μια μεγάλη έκπληξη που παρουσιάστηκε με το Nextcloud Hub ήταν η σουίτα γραφείου [ONLYOFFICE](</categories/onlyoffice/>). Η [ενσωμάτωση ONLYOFFICE](<https://nextcloud.com/onlyoffice/>) στο Nextcloud δίνει τη δυνατότητα στους χρήστες να συνεργάζονται σε έγγραφα γραφείου με τα μέλη της ομάδας τους σε πραγματικό χρόνο. Η συμβατότητα με τις μορφές του Microsoft Office σημαίνει τέλεια έγγραφα, κάθε φορά.  
   
 
@@ -53,17 +53,17 @@ author: "Efstathios Iosifidis"
   
 (Σημείωση: η εγκατάσταση θα διαρκέσει λίγο καθώς η εφαρμογή είναι μεγάλη).  
   
-![Εγκατάσταση του διακομιστή εγγράφων](/images/blogger/installing-the-community-document-server.png)  
+![Εγκατάσταση του διακομιστή εγγράφων](/images/onlyoffice/installing-the-community-document-server.png)  
 2\. Στη συνέχεια, εγκαταστήστε την εφαρμογή [App OnlyOffice](<https://apps.nextcloud.com/apps/onlyoffice>) Χρησιμοποιήστε την λέξη κλειδί "onlyoffice" στην αναζήτησης της οθόνη εγκατάστασης εφαρμογών στο Nextcloud. Για εγκατάσταση από τη γραμμή εντολών, χρησιμοποιήστε:  
   
 **occ app: install onlyoffice**  
   
 (Δεν χρειάζεται να ρυθμίσετε τίποτα!).  
   
-![Εγκατάσταση εφαρμογής ενσωμάτωσης ONLYOFFICE](/images/blogger/installing-the-ONLYOFFICE-integration-app.png)  
+![Εγκατάσταση εφαρμογής ενσωμάτωσης ONLYOFFICE](/images/onlyoffice/installing-the-ONLYOFFICE-integration-app.png)  
 3\. Είστε έτοιμοι!  
   
-![Το ONLYOFFICE δουλεύει μετά την εγκατάσταση](/images/blogger/a-working-ONLYOFFICE.png)  
+![Το ONLYOFFICE δουλεύει μετά την εγκατάσταση](/images/onlyoffice/a-working-ONLYOFFICE.png)  
 
 ## **Μερικά σημαντικά πράγματα που πρέπει να σημειώσουμε**
 
@@ -78,7 +78,7 @@ author: "Efstathios Iosifidis"
 
 .   
 Η προεπιλογή είναι συχνά 120 δευτερόλεπτα, δύο λεπτά, τα οποία για λήψη > 300 mb μπορεί να είναι πολύ μικρό διάστημα. Μπορείτε να το ρυθμίσετε σε μεγαλύτερο χρονικό διάστημα, αλλά σας συνιστούμε να επαναφέρετε την προεπιλογή μετά την εγκατάσταση της εφαρμογής. Αναζητούμε άλλους τρόπους να επεξεργαστούμε αυτόν τον περιορισμό για μια μελλοντική έκδοση.
-![Σφάλμα λήψης διακομιστή εγγράφων](/images/blogger/error-downloading-the-community-document-server.png)
+![Σφάλμα λήψης διακομιστή εγγράφων](/images/onlyoffice/error-downloading-the-community-document-server.png)
   * Όπως αναφέρθηκε ήδη, θα πρέπει να εγκαταστήσετε τη σύνδεση ONLYOFFICE (βήμα 2). Απλά κατεβάστε την εφαρμογή από το [App Store](<https://apps.nextcloud.com/apps/onlyoffice>), όλα τα άλλα έχουν προ-ρυθμιστεί.
   * Ο [κοινοτικός διακομιστής εγγράφων](<https://apps.nextcloud.com/apps/documentserver_community>) θα ρυθμιστεί αυτόματα αν δεν έχει ρυθμιστεί κανένας άλλος διακομιστής εγγράφων στις ρυθμίσεις ONLYOFFICE (η "Υπηρεσία επεξεργασίας εγγράφου" είναι κενή). Όλες οι άλλες "Ρυθμίσεις διακομιστή" θα πρέπει να παραμένουν κενές.
 

@@ -10,7 +10,7 @@ categories:
   - "e17"
   - "opensuse-en"
   - "network install"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/e17/enlightenment.png"
+featured_image: "/images/opensuse/e17/enlightenment.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,7 +21,7 @@ As you probably know, openSUSE provides Enlightenment as 5th official desktop en
 3\. Boot and start installation of openSUSE.  
 5\. There's a step where you choose the GUI you prefer. There's an option for **Enlightenment Desktop**.  
   
-![Enlightenment Desktop](https://dl.dropboxusercontent.com/u/20413076/opensuse/e17/enlightenment.png)  
+![Enlightenment Desktop](/images/opensuse/e17/enlightenment.png)  
 The only "negative" is that during installation, you should have internet plugged on your computer (ethernet). That mean you cannot have wireless (or at least I couldn't find the way to do that). Another solution might be to have USB theathering from your Android phone (NOT TESTED).  
   
 More information about Enlightenment, check out our [portal](<https://en.opensuse.org/Portal:Enlightenment>).  

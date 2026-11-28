@@ -6,7 +6,7 @@ slug: "repositories"
 categories:
   - "opensuse-gr"
   - "repositories"
-featured_image: "/images/000webhost/suse/repo/repo1_thumb.png"
+featured_image: "/images/opensuse/suse/repo/repo1_thumb.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -16,27 +16,27 @@ author: "Efstathios Iosifidis"
   
 2\. Στη συνέχεια πατήστε στις πηγές λογισμικού.  
   
-![](/images/000webhost/suse/repo/repo1_thumb.png)  
+![](/images/opensuse/suse/repo/repo1_thumb.png)  
   
 3\. Στη συνέχεια επιλέξτε προσθήκη.  
   
-![](/images/000webhost/suse/repo/repo2_thumb.png)  
+![](/images/opensuse/suse/repo/repo2_thumb.png)  
   
 4\. Πατήστε Επόμενο (Καθορισμός URL)  
   
-![](/images/000webhost/suse/repo/repo3_thumb.png)  
+![](/images/opensuse/suse/repo/repo3_thumb.png)  
   
 5\. Από την λίστα που ακολουθεί, γράψτε το όνομα και δώστε την σωστή διεύθυνση. Πατήστε επόμενο.  
   
-![](/images/000webhost/suse/repo/repo4_thumb.png)  
+![](/images/opensuse/suse/repo/repo4_thumb.png)  
   
 6\. Αφού μπεί στην λίστα, πατήστε ΟΚ.  
   
-![](/images/000webhost/suse/repo/repo5_thumb.png)  
+![](/images/opensuse/suse/repo/repo5_thumb.png)  
   
 7\. Θα σας ζητήσει να βάλει το κλειδί ασφαλείας. Επιλέξτε Εισαγωγή.  
   
-![](/images/000webhost/suse/repo/repo7_thumb.png)  
+![](/images/opensuse/suse/repo/repo7_thumb.png)  
   
 Και είστε έτοιμοι.  
   

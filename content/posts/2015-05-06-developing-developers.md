@@ -10,11 +10,11 @@ categories:
   - "en"
   - "opensuse-en"
   - "Gnome"
-featured_image: "/images/blogger/community-board.jpg"
+featured_image: "/images/onlyoffice/community-board.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Community](/images/blogger/community-board.jpg)
+![Community](/images/onlyoffice/community-board.jpg)
 
 ## Building a Community
 

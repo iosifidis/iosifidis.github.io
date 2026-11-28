@@ -9,11 +9,11 @@ categories:
   - "windows 7"
   - "windows"
   - "windows 10"
-featured_image: "/images/blogger/windows.png"
+featured_image: "/images/misc/windows.png"
 author: "Efstathios Iosifidis"
 ---
 
-![modern windows](/images/blogger/windows.png)  
+![modern windows](/images/misc/windows.png)  
 Έστω ότι έχετε ένα όχι και τόσο γρήγορο υπολογιστή με Windows και θέλετε να τον μοσχοπουλήσετε (προφανώς σε κάποιον άσχετο με την τεχνολογία). Ένα τρικ που μπορείτε να κάνετε είναι να πειράξετε το WEI score.  
   
 Καταρχήν να πούμε τι είναι το WEI score. Είναι αρχικά από τις λέξεις Windows Experience Index (WEI), δηλαδή σε ελεύθερη μετάφραση είναι η βαθμολόγηση της εμπειρίας χρήσης των windows.  
@@ -31,7 +31,7 @@ author: "Efstathios Iosifidis"
   
 4\. Ψάξτε το κομμάτι   
   
-![Αλλαγή WEI score](/images/blogger/WEI-score.png)  
+![Αλλαγή WEI score](/images/misc/WEI-score.png)  
   
 και κάνετε τις αλλαγές που θέλετε...**ΜΗΝ ΤΟ ΠΑΡΑΚΑΝΕΤΕ!!!**  
   

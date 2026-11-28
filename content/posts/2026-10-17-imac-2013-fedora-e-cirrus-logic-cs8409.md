@@ -10,11 +10,11 @@ categories:
   - "Cirrus CS8409"
   - "iMac"
   - "apple"
-featured_image: "/images/blogger/Cirrus_Logic_CS8409.webp"
+featured_image: "/images/fedora/Cirrus_Logic_CS8409.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Ήχος σε iMac 2013 με Fedora 44: εγκατάσταση οδηγού Cirrus Logic CS8409](/images/blogger/Cirrus_Logic_CS8409.webp)
+![Ήχος σε iMac 2013 με Fedora 44: εγκατάσταση οδηγού Cirrus Logic CS8409](/images/fedora/Cirrus_Logic_CS8409.webp)
 
 Η εγκατάσταση Linux σε παλαιότερο Apple hardware μπορεί να είναι μια πολύ καλή επιλογή, ειδικά όταν το μηχάνημα διαθέτει ακόμη αρκετά ισχυρό hardware. Στην περίπτωση όμως των iMac με Cirrus Logic CS8409, το υποσύστημα ήχου μπορεί να χρειαστεί λίγη περισσότερη δουλειά από μια τυπική εγκατάσταση Fedora. 
 

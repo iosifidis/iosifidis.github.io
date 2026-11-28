@@ -11,11 +11,11 @@ categories:
   - "LLM"
   - "llama"
   - "tutorial"
-featured_image: "/images/blogger/tw.png"
+featured_image: "/images/opensuse/tw.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Εκτελώντας Τοπικά Γλωσσικά Μοντέλα \(LLMs\) με το Ollama στο openSUSE Tumbleweed](/images/blogger/tw.png)
+![Εκτελώντας Τοπικά Γλωσσικά Μοντέλα \(LLMs\) με το Ollama στο openSUSE Tumbleweed](/images/opensuse/tw.png)
 
 Η εκτέλεση μεγάλων γλωσσικών μοντέλων (LLMs) στον τοπικό σας υπολογιστή έχει γίνει όλο και πιο δημοφιλής, προσφέροντας ιδιωτικότητα, πρόσβαση χωρίς σύνδεση στο διαδίκτυο και δυνατότητες παραμετροποίησης. Το [Ollama](<https://build.opensuse.org/package/show/openSUSE%3AFactory/ollama>) είναι ένα φανταστικό εργαλείο που απλοποιεί τη διαδικασία λήψης, ρύθμισης και εκτέλεσης LLMs τοπικά. Χρησιμοποιεί το ισχυρό [llama.cpp](<https://build.opensuse.org/package/show/openSUSE%3AFactory/llamacpp>) ως backend, επιτρέποντας αποδοτική εξαγωγή συμπερασμάτων σε ποικιλία υλικού. Αυτός ο οδηγός θα σας καθοδηγήσει στην εγκατάσταση του Ollama στο openSUSE Tumbleweed και θα εξηγήσει βασικές έννοιες όπως τα Modelfiles, οι ετικέτες μοντέλων και η κβαντοποίηση.
 

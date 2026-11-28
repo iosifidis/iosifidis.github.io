@@ -10,11 +10,11 @@ categories:
   - "leap"
   - "κυκλοφορία"
   - "15.2"
-featured_image: "/images/blogger/Leap-container.png"
+featured_image: "/images/opensuse/Leap-container.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE Leap 15.2 container](/images/blogger/Leap-container.png)  
+![openSUSE Leap 15.2 container](/images/opensuse/Leap-container.png)  
 Η κοινότητα openSUSE με υπερηφάνεια ανακοινώνει τη διαθεσιμότητα του openSUSE Leap 15.2. Οι επαγγελματίες χρήστες, από επιτραπέζιους υπολογιστές και διακομιστές κέντρων δεδομένων έως τις εικονικές μηχανές (VM), θα μπορούν να χρησιμοποιούν το Leap 15.2 ως ένα υψηλής ποιότητας, εύχρηστο, λειτουργικό σύστημα Linux επιπέδου επιχειρήσεων.  
   
 [![Λήψη openSUSE Leap 15.2](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZT3bDwN3E50C_vdOsxut2NivMGsH-xacWobupSOoxno1ZXVzvVcCL9NZRxvPgIlgM23arzY88J2OaqoD3lok5l38j26MOv5KZwAj_Ftj5U2xCDWucNuXsR1H2KZz2q0uyIAiUVXIcmstN/s320/%25CE%25BB%25CE%25AE%25CF%2588%25CE%25B7.png)](<https://software.opensuse.org/distributions/leap>)  

@@ -10,14 +10,14 @@ categories:
   - "en"
   - "opensuse-en"
   - "Nuremberg"
-featured_image: "/images/blogger/openSUSE-Conference-2024.jpeg"
+featured_image: "/images/events/openSUSE-Conference-2024.jpeg"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE Conference 2024](/images/blogger/openSUSE-Conference-2024.jpeg)   
+![openSUSE Conference 2024](/images/events/openSUSE-Conference-2024.jpeg)   
 Attending the [openSUSE Conference 2024 in Nuremberg, June 27-29](<https://events.opensuse.org/conferences/oSC24/>), was once again an incredibly rewarding experience. From the moment I arrived, I was immersed in an atmosphere of enthusiasm. This year's conference was not just about technology and software, it was about reconnecting with old friends and making new ones, all while sharing our collective passion for open source.  
   
-![openSUSE conference 2024 Stathis](/images/blogger/opensuse24-Stathis.jpg)
+![openSUSE conference 2024 Stathis](/images/opensuse/opensuse24-Stathis.jpg)
 
 ## My fav Presentations
 
@@ -76,7 +76,7 @@ One of my favorite sessions was Robert Sirchia's presentation on contribution be
 
 ## Community and Celebration
 
-The BBQ/Release Party was a blast, offering a perfect blend of relaxation and celebration. It provided an excellent opportunity for attendees to unwind, enjoy good food, and celebrate the successes of the openSUSE community. The informal setting fostered deeper connections and meaningful conversations, rounding off the conference on a high note. ![openSUSE Leap at Conference](/images/blogger/opensuse24-sweets.jpg)
+The BBQ/Release Party was a blast, offering a perfect blend of relaxation and celebration. It provided an excellent opportunity for attendees to unwind, enjoy good food, and celebrate the successes of the openSUSE community. The informal setting fostered deeper connections and meaningful conversations, rounding off the conference on a high note. ![openSUSE Leap at Conference](/images/opensuse/opensuse24-sweets.jpg)
 
 ## Conclusion
 

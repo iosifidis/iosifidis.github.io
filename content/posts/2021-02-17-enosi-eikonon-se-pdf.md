@@ -15,11 +15,11 @@ categories:
   - "opensuse-gr"
   - "Linux Mint"
   - "ImageMagick"
-featured_image: "/images/blogger/ImageMagick.png"
+featured_image: "/images/opensuse/ImageMagick.png"
 author: "Efstathios Iosifidis"
 ---
 
-![ImageMagick](/images/blogger/ImageMagick.png)
+![ImageMagick](/images/opensuse/ImageMagick.png)
 
 ## **Η ΑΝΑΓΚΗ**
 

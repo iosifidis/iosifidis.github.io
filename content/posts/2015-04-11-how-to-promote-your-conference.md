@@ -20,11 +20,11 @@ categories:
   - "lanyard"
   - "events"
   - "promotion"
-featured_image: "/images/blogger/promote.jpg"
+featured_image: "/images/nextcloud/promote.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Promotion](/images/blogger/promote.jpg) [The local open source community](</2014/11/how-to-organize-a-community.html>) is bigger now and the next step for you is to organize (or join) global conferences. One part of the organization is the promotion of the conference. You want to have as many visitors as you can.  
+![Promotion](/images/nextcloud/promote.jpg) [The local open source community](</2014/11/how-to-organize-a-community.html>) is bigger now and the next step for you is to organize (or join) global conferences. One part of the organization is the promotion of the conference. You want to have as many visitors as you can.  
   
 I will try to write down what I did during openSUSE global conferences and some local events.  
   
@@ -73,7 +73,7 @@ The messages can be 2-3 per day but not at the same time. Try to have a 4-5 hour
 Create a twitter account that will be used for the conference. Everyone can use it as a hashtag (#) and also can communicate with you before and during the conference. For openSUSE, we had #opensuseconf as a hashtag. The account was @opensuseconf  
 The same account can create the Lanyard event (you'll see next).  
   
-![](/images/blogger/facebook-twitter-head.jpg) **5\. Facebook event page**  
+![](/images/nextcloud/facebook-twitter-head.jpg) **5\. Facebook event page**  
   
 Create a Facebook event page under the official account of the project. Post the tweets here as well. Post the messages (no 2). If you have some cool documentation of the subject that will be presented, just post it.  
   
@@ -84,7 +84,7 @@ Since the address will be difficult to remember, create a subdomain under your p
 Do the same as facebook. Some people hate to use facebook, so google plus is the solution. Do the same also with the URL.  
 Google Plus event notifies to e-mail every user about changes. So if you post, they'll get a notification.   
   
-![](/images/blogger/google-plus.png) **7.[Lanyard event page](<http://lanyrd.com/>)**  
+![](/images/nextcloud/google-plus.png) **7.[Lanyard event page](<http://lanyrd.com/>)**  
   
 This isn't very famous but it's very cool. It uses twitter accounts. You setup the event and when you have the schedule, you can add the subject and mention the speaker. You can also use it to post announcements.  
 Here is the lanyard of [openSUSE conference 2014](<http://lanyrd.com/2014/osc14/>)  

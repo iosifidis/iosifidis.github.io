@@ -11,11 +11,11 @@ categories:
   - "opensuse-en"
   - "community"
   - "Gnome"
-featured_image: "/images/blogger/community-board.jpg"
+featured_image: "/images/onlyoffice/community-board.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/community-board.jpg)   
+![](/images/onlyoffice/community-board.jpg)   
 This is an attempt to make a list of things that a group of people can follow so they can develop a healthy community or team. This post is an overview of what I did with Kostas for the Greek openSUSE community.  
 A small detail is that we were only 2. So we took decisions fast. We didn't have to vote or anything.  
 We had an "advantage" because we have an awesome global community and we asked for something we weren't sure how to proceed with.  
@@ -44,7 +44,7 @@ The next step is to advertise the whole project/distro. This can happen:
   
 Before deciding what social media accounts to create, be aware that you have to maintain them. So search the web, what social media is more famous to users. For "tech" users, Google Plus Communities is the perfect place. It also can be used instead of Forums.  
   
-![](/images/blogger/we-are-a-community.jpg) A distro or project, it's not all about write code. It's having fun. So advertise it.  
+![](/images/nextcloud/we-are-a-community.jpg) A distro or project, it's not all about write code. It's having fun. So advertise it.  
 1\. [Release parties](</2013/10/community-how-to-organize-release-party.html>). When a new release is out, it's time to party.  
 2\. Meet-ups. A good place to organize them is <http://meetup.com/>. A meet-up can be also a hangout.  
 3\. Special teams. Check [Fedora](<https://fedoraproject.org/wiki/Category:SIGs>)'s example.  
@@ -52,7 +52,7 @@ Before deciding what social media accounts to create, be aware that you have to 
 5\. Organize events on your own (start small and then go big). For example install fest or special nights (2 hours of projects presentations and 3-4 hours hacking). Join events (even cohost with other organizations) or conferences that will show people what you do. You should search for some big events in your country and attend. [Here is a tutorial](</2013/10/community-how-to-organize-your-trip.html>) about your presence at the conference.  
 6\. Then go big. Examples? Organize something like _openSUSE summer collaboration camp_ or if there's a global conference, you can host it.  
   
-![](/images/blogger/community-people.png) After you find people to follow you, then you can let them run special tasks (such as social media handling or forum moderator). When you're all set locally, then you can go global and show what you did.  
+![](/images/nextcloud/community-people.png) After you find people to follow you, then you can let them run special tasks (such as social media handling or forum moderator). When you're all set locally, then you can go global and show what you did.  
   
 During the process, don't act as leader or president. Since we're all volunteers on this, no one likes it if someone is ordering people to do tasks. People like coordination. Someone that will remind the community of deadlines, news, special days. Announce the results of a task, cheer up people by rewarding them (somehow).  
   

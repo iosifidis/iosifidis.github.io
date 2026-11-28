@@ -7,7 +7,7 @@ categories:
   - "mint"
   - "lightDM"
   - "MDM"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/linuxmint/lightDM.png"
+featured_image: "/images/ubuntu/linuxmint/lightDM.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -47,6 +47,6 @@ su lightdm -s /bin/bash
 dconf-editor   
   
 Μετακινηθείτε στο **/com/canonical/unity-greeter** και αλλάξτε τις ρυθμίσεις στο background και logo. Προτιμήστε να αποθηκεύσετε τις 2 φωτογραφίες στο ίδιο κατάλογο που γράφει στις προεπιλογές.  
-![dconf-editor](https://dl.dropboxusercontent.com/u/20413076/linuxmint/lightDM.png)  
+![dconf-editor](/images/ubuntu/linuxmint/lightDM.png)  
   
 Εάν θέλετε να πάρετε screenshot της οθόνης σύνδεσης, μπορείτε να ακολουθήσετε τον οδηγό του Νίκου που θα βρείτε στο [blog του](<https://nicktux.wordpress.com/2013/07/15/screenshot-login-screen-ubuntu/>).

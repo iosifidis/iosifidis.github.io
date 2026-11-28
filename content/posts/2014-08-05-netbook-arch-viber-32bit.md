@@ -8,11 +8,11 @@ categories:
   - "viber"
   - "Broadcom"
   - "ssd"
-featured_image: "/images/blogger/Archlinux-logo.png"
+featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Arch Linux Logo](/images/blogger/Archlinux-logo.png)  
+![Arch Linux Logo](/images/arch/Archlinux-logo.png)  
 Έχω ένα netbook HP 210-1100 στο οποίο ήθελα να αλλάξω τον δίσκο του από απλό μηχανικό σε έναν SSD που είχα. Στον SSD είχα εγκατεστημένο Arch 32bit. Οι διαφορές με το προηγούμενο σύστημα ήταν:  
   
 1\. Διπύρηνο - Atom  

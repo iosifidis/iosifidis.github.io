@@ -11,11 +11,11 @@ categories:
   - "archlinux"
   - "SSH"
   - "εγκατάσταση"
-featured_image: "/images/blogger/Archlinux-logo.png"
+featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/Archlinux-logo.png)
+![](/images/arch/Archlinux-logo.png)
 
 # ΙΔΕΑ
 
@@ -31,9 +31,9 @@ author: "Efstathios Iosifidis"
 ## ΠΡΟΕΤΟΙΜΑΣΙΑ
 
 1\. Αφού κατεβάσετε το ISO και το περάσετε σε ένα USB, εκκινήστε τον υπολογιστή σας με αυτό.  
-![Arch Linux grub](/images/blogger/archlinux-grub.png) 2\. Θα ανοίξει μια οθόνη τερματικού. Εκεί θα πρέπει να ορίσετε το συνθηματικό για τον root με την εντολή.  
-passwd ![Αλλαγή συνθηματικού root στο Arch Linux](/images/blogger/archlinux-passwd.png) 3\. Στη συνέχεια θα πρέπει να ελέξετε εάν η πρόσβαση στον χρήστη root με ssh είναι ενεργοποιημένη.  
-nano /etc/ssh/sshd_config ![Arch Linux Permit Root Login](/images/blogger/archlinux-permitrootlogin.png) 4\. Εκκινήστε την υπηρεσία ssh.  
+![Arch Linux grub](/images/arch/archlinux-grub.png) 2\. Θα ανοίξει μια οθόνη τερματικού. Εκεί θα πρέπει να ορίσετε το συνθηματικό για τον root με την εντολή.  
+passwd ![Αλλαγή συνθηματικού root στο Arch Linux](/images/arch/archlinux-passwd.png) 3\. Στη συνέχεια θα πρέπει να ελέξετε εάν η πρόσβαση στον χρήστη root με ssh είναι ενεργοποιημένη.  
+nano /etc/ssh/sshd_config ![Arch Linux Permit Root Login](/images/arch/archlinux-permitrootlogin.png) 4\. Εκκινήστε την υπηρεσία ssh.  
 systemctl start sshd 5\. Δείτε ποιά IP έχει λάβει το σύστημα (εδώ 192.168.1.106) και ανοίξτε την πόρτα 22 στο ρούτερ σας.  
-ip add show ![Arch Linux ποια είναι η IP](/images/blogger/archlinux-ip.png) 6\. Συνδεθείτε μέσω SSH και προχωρήστε στην εγκατάσταση.  
-ssh root@192.168.1.106 ![Arch Linux σύνδεση με ssh](/images/blogger/archlinux-ssh.png) Έχετε πλέον συνδεθεί και είστε έτοιμοι για την εγκατάσταση του Arch Linux. Μπορείτε να ανατρέξετε στον [οδηγό εγκατάστασης](</2013/09/arch-linux-egatastasi.html>) είτε στο [wiki](<https://wiki.archlinux.org/title/installation_guide>).
+ip add show ![Arch Linux ποια είναι η IP](/images/arch/archlinux-ip.png) 6\. Συνδεθείτε μέσω SSH και προχωρήστε στην εγκατάσταση.  
+ssh root@192.168.1.106 ![Arch Linux σύνδεση με ssh](/images/arch/archlinux-ssh.png) Έχετε πλέον συνδεθεί και είστε έτοιμοι για την εγκατάσταση του Arch Linux. Μπορείτε να ανατρέξετε στον [οδηγό εγκατάστασης](</2013/09/arch-linux-egatastasi.html>) είτε στο [wiki](<https://wiki.archlinux.org/title/installation_guide>).

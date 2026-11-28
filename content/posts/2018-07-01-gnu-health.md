@@ -9,11 +9,11 @@ categories:
   - "Health"
   - "opensuse-gr"
   - "EMR"
-featured_image: "/images/blogger/GNUHealthISO.png"
+featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GNU Health logo](/images/blogger/GNUHealthISO.png)  
+![GNU Health logo](/images/gnu-health/GNUHealthISO.png)  
   
 Το [GNU Health](<http://health.gnu.org/>) είναι ένα σύστημα ιατρικού φακέλου ελεύθερου λογισμικού με έντονη έμφαση στη δημόσια υγεία και την ιατρική. Η λειτουργικότητά του περιλαμβάνει τη διαχείριση των ηλεκτρονικών ιατρικών αρχείων και τη λειτουργικότητα του συστήματος διαχείρισης πληροφοριών εργαστηρίου.  
   

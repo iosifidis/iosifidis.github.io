@@ -8,7 +8,7 @@ categories:
   - "P1006"
   - "LasetJet"
   - "printer"
-featured_image: "/images/000webhost/fedora/hp_p1006/1.jpg"
+featured_image: "/images/fedora/hp_p1006/1.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -33,29 +33,29 @@ su - -c "hp-setup"
   
 3\. Θα ανοίξει γραφικό περιβάλλον. Επιλέξτε USB και πατήστε Next.  
   
-![](/images/000webhost/fedora/hp_p1006/1.jpg)  
+![](/images/fedora/hp_p1006/1.jpg)  
   
 4\. Θα μας βρει ποιον εκτυπωτή έχουμε. Πατήστε Next.  
   
-![](/images/000webhost/fedora/hp_p1006/2.jpg)  
+![](/images/fedora/hp_p1006/2.jpg)  
   
   
 5\. Στο βήμα αυτό θα κατεβάσει τον οδηγό για τον εκτυπωτή.  
   
-![](/images/000webhost/fedora/hp_p1006/3.jpg)  
+![](/images/fedora/hp_p1006/3.jpg)  
   
   
 6\. Συμφωνείτε με τους όρους.  
   
-![](/images/000webhost/fedora/hp_p1006/4.jpg)  
+![](/images/fedora/hp_p1006/4.jpg)  
   
 7\. Στο βήμα αυτό θα τελειώσει την εγκατάσταση των οδηγών.  
   
-![](/images/000webhost/fedora/hp_p1006/5.jpg)  
+![](/images/fedora/hp_p1006/5.jpg)  
   
 8\. Πατήστε το Add Printer και τελειώσατε με την εγκατάσταση.  
   
-![](/images/000webhost/fedora/hp_p1006/6.jpg)  
+![](/images/fedora/hp_p1006/6.jpg)  
   
 Η παραπάνω διαδικασία δουλεύει με οποιονδήποτε εκτυπωτή HP έχετε.  
   

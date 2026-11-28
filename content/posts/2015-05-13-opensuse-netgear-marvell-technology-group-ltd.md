@@ -19,7 +19,7 @@ author: "Efstathios Iosifidis"
   
 2\. Κατεβάστε το αρχείο  
   
-wget <https://dl.dropboxusercontent.com/u/20413076/opensuse/netgear-marvell/wg311v3_1_0.zip>  
+wget </files/opensuse/netgear-marvell/wg311v3_1_0.zip>  
 3\. Αποσυμπιέστε το αρχείο και μετακινηθείτε στον κατάλογο Windows XP (δεξί πλήκτρο>άνοιγμα τερματικού εδώ) και δείτε εάν έχετε τα αρχεία cat,sys και inf (με την εντολή ls).  
   
 4\. Ως διαχειριστές, δώστε την εντολή  

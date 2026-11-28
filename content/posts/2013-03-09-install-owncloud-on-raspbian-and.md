@@ -132,4 +132,4 @@ Increase the file size you are allowed to upload from 2MB to 1000MB.
 10\. If you want more security, you can check the tutorial [here](</2013/02/remotly-secure-internet-access-using.html>). Change the SSH port (step 3) and create SSH keys (step 7). This way, you'll have secure access to change your installation ONLY from your computer.  
   
 Check out the conectivity:  
-![owncloud on Raspberry Pi using Raspbian](http://dl.dropbox.com/u/20413076/raspberry/PiCloud_router.jpg)
+![owncloud on Raspberry Pi using Raspbian](/images/raspberry-pi/raspberry/PiCloud_router.jpg)

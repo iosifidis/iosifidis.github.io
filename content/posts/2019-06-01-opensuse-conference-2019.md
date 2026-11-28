@@ -14,11 +14,11 @@ categories:
   - "ARM"
   - "Gnome"
   - "guadec"
-featured_image: "/images/blogger/oSC19_logo_thumb.png"
+featured_image: "/images/nextcloud/oSC19_logo_thumb.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![openSUSE conference 2019](/images/blogger/oSC19_logo_thumb.png)](<https://events.opensuse.org/conferences/oSC19>)  
+[![openSUSE conference 2019](/images/nextcloud/oSC19_logo_thumb.png)](<https://events.opensuse.org/conferences/oSC19>)  
 **Event:** [openSUSE conference](<https://events.opensuse.org/conferences/oSC19>)  
 **Date:** May 24 - 26, 2019  
 **Place:** [Z-Bau](<http://z-bau.com/>)  
@@ -31,10 +31,10 @@ I was so excited for the conference. My friends are jealous of me traveling a lo
   
 A long wait to airports and flights and most of all ALONE. That's the hard part. I have to walk around airports, check my phone, go to stores. But more or less, the time passes and I'm ready for the flight.  
   
-![Gecko at airport](/images/blogger/gecko-gr.jpg)  
+![Gecko at airport](/images/nextcloud/gecko-gr.jpg)  
 After a long ride, I arrived at Nuremberg. It's the second time I visit this historical city. I had free time before I meet my friends, so I had lunch and a coffee near the rail station.  
   
-![Amey and me in Nuremberg](/images/blogger/amey-nuremberg.jpg)  
+![Amey and me in Nuremberg](/images/nextcloud/amey-nuremberg.jpg)  
 First day started at 9.30 with the first keynote [YaST – Yet another SUSE Talk?](<https://www.youtube.com/watch?v=nlyrT8jB57M>) by Thomas Di Giacomo.  
   
 After keynote we had to register. This year we had to choose between a backpack or t-shirt. Logistically speaking, a backpack is the best solution for everyone. I mean the project doesn't have spend a fortune to print all T-shirt sizes (for men and women). I'm not sure but maybe next year we stick only on backpacks.  
@@ -53,7 +53,7 @@ At the end of the second day (Saturday), we had barbecue and SUSE band rocked fo
   
 I met a lot of friends there. Some of them I read them on e-mails. Some of them came from far away (Mauritius, Taiwan, Indonesia, India). So the conference is the chance to meet everyone once a year. As we say: **Have a lot of fun**.  
   
-![Ish and me](/images/blogger/ish-nuremberg.jpg)  
+![Ish and me](/images/nextcloud/ish-nuremberg.jpg)  
 My trip ended little bit badly because the flight from Nuremberg to Munich was canceled and I had to go to the airport and check my options. They booked me another set of flights and I reached Thessaloniki 3 hours later than my initial flight.  
   
 Soon enough I will have a video ready from my trip. Please bare with me. I'll change this post with the video.  

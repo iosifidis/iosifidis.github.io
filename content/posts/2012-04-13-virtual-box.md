@@ -5,7 +5,7 @@ lastmod: 2012-05-21T17:24:34.922Z
 slug: "virtual-box"
 categories:
   - "virtual box"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/vbox/vbox_error.jpg"
+featured_image: "/images/opensuse/vbox/vbox_error.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -13,7 +13,7 @@ author: "Efstathios Iosifidis"
   
 Εγκατέστησα λοιπόν το [Virtual Box](<https://www.virtualbox.org/wiki/Linux_Downloads>) και θέλησα να δω αν ανοίγουν κανονικά αυτά που είχα εγκατεστημένα. Μάταια όμως. Μου έβγαζε το εξής μήνυμα:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/vbox/vbox_error.jpg)  
+![](/images/opensuse/vbox/vbox_error.jpg)  
 
 <!--more-->
 

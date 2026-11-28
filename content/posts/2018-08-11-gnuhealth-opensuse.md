@@ -12,11 +12,11 @@ categories:
   - "pi"
   - "EMR"
   - "raspberry pi"
-featured_image: "/images/blogger/GNUHealthISO.png"
+featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GNU Health logo](/images/blogger/GNUHealthISO.png)  
+![GNU Health logo](/images/gnu-health/GNUHealthISO.png)  
 Είδαμε σε [παλιότερη ανάρτηση](</2018/07/gnu-health.html>), το σημαντικό έργο που επιτελεί το [GNU Health](<http://health.gnu.org/>). Το GNU Health είναι ένα πληροφοριακό σύστημα για την υγεία και ειδικότερα τα νοσοκομεία που παρέχει ολοκληρωμένη ιατρική προσέγγιση, συμπεριλαμβανομένων των ακόλουθων λειτουργιών:  
   
 

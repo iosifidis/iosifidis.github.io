@@ -8,16 +8,16 @@ categories:
   - "fosscomm 2022"
   - "en"
   - "onlyoffice"
-featured_image: "/images/blogger/onlyoffice-logo.png"
+featured_image: "/images/onlyoffice/onlyoffice-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![ONLYOFFICE](/images/blogger/onlyoffice-logo.png) It is this time of the year when open source communities gather to present what is new. But the real reason is to meet our open source friends. This year, I had the opportunity to represent [ONLYOFFICE](<https://www.onlyoffice.com/>) at [FOSSCOMM 2022 in Lamia](<https://2022.fosscomm.gr/en/>).   
+![ONLYOFFICE](/images/onlyoffice/onlyoffice-logo.png) It is this time of the year when open source communities gather to present what is new. But the real reason is to meet our open source friends. This year, I had the opportunity to represent [ONLYOFFICE](<https://www.onlyoffice.com/>) at [FOSSCOMM 2022 in Lamia](<https://2022.fosscomm.gr/en/>).   
   
 For those of you who don't know, ONLYOFFICE is a powerful online office suite that combines text, spreadsheet, and presentation editors with a range of collaborative features. ONLYOFFICE has a solid commitment to open source software and regularly participates in conferences and events around the world to share knowledge and experience with the open source community.   
   
 At the FOSSCOMM conference, I had the chance to present the latest developments in the office suite and the benefits it brings to businesses and individuals. Attendees had the opportunity to learn about the many features of ONLYOFFICE, including real-time collaboration, document management, and integration with popular cloud storage platforms.   
-![ONLYOFFICE at FOSSCOMM 2022](/images/blogger/ONLYOFFICE-FOSSCOMM-22.jpg)   
+![ONLYOFFICE at FOSSCOMM 2022](/images/onlyoffice/ONLYOFFICE-FOSSCOMM-22.jpg)   
 In addition to the presentation, ONLYOFFICE had a booth at the conference where attendees got hands-on demonstrations of the software. There asked questions about ONLYOFFICE since they weren't familiar with it. Actually they didn't know that it exist and it offers such features.   
   
 Overall, the ONLYOFFICE representation at the FOSSCOMM conference was a great opportunity for attendees to learn more about this innovative and powerful open source office suite and how it can improve their productivity and collaboration.   

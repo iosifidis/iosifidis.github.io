@@ -11,11 +11,11 @@ categories:
   - "en"
   - "opensuse-en"
   - "Gnome"
-featured_image: "/images/blogger/fosdem2019.jpg"
+featured_image: "/images/events/fosdem2019.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud at FOSDEM](/images/blogger/fosdem2019.jpg)  
+![Nextcloud at FOSDEM](/images/events/fosdem2019.jpg)  
 ---  
 Nextcloud group  
   
@@ -29,30 +29,30 @@ FOSDEM supposed to be all about the talks but usually is all about meeting new p
   
 FOSDEM usually starts on Friday at [Delirium Cafe](<https://www.deliriumvillage.com/bar/delirium-cafe/>) ([map](<https://goo.gl/maps/zetdNY3ba1A2>)) with the [beer event](<https://fosdem.org/2019/beerevent/>). The place is awesome and it has plenty of beers but you better go little early. It'll be crowded and you might have to wait 30 mins to get your beer.  
   
-![Stathis at Delirium Cafe](/images/blogger/delirium19.jpg)  
+![Stathis at Delirium Cafe](/images/nextcloud/delirium19.jpg)  
 The first conference day is all about finding the buildings, rooms, etc and also the booths of my fav projects.  
   
 One of my favs is [openSUSE](</categories/opensuse/>) booth. Beer is always the no1 item that people are interested (obviously). Free stickers and Linux magazine. [GNU Health](</categories/gnu-health/>) was also there.  
   
-![openSUSE booth at FOSDEM 2019](/images/blogger/opensuse-fosdem19.jpg)  
+![openSUSE booth at FOSDEM 2019](/images/events/opensuse-fosdem19.jpg)  
 ---  
 openSUSE booth  
   
 Next stop [GNOME](</categories/gnome/>) booth. This year is special for me because [GUADEC](<https://2019.guadec.org/>) will be held at my city.  
   
-![GNOME booth at FOSDEM 2019](/images/blogger/gnome-fosdem19.jpg)  
+![GNOME booth at FOSDEM 2019](/images/events/gnome-fosdem19.jpg)  
 ---  
 GNOME booth  
   
 And finally [Nextcloud](</categories/nextcloud/>) booth where it was the place I talked to many people about the project.  
   
-![Nextcloud booth at FOSDEM 2019](/images/blogger/nextcloud-fosdem19.jpg)  
+![Nextcloud booth at FOSDEM 2019](/images/nextcloud/nextcloud-fosdem19.jpg)  
 ---  
 Nextcloud booth  
   
 I had the chance to take a picture with an elephant. Relax, the [PostgreSQL](<https://www.postgresql.org/>) one.  
   
-![PostgreSQL at FOSDEM 2019](/images/blogger/postgresql-fosdem19.jpg)  
+![PostgreSQL at FOSDEM 2019](/images/events/postgresql-fosdem19.jpg)  
 During those 2 days, I met many Greek friends from FOSS communities. I also met some friends who moved to Belgium due to Greek's financial issues.  
   
 Here is a video:  

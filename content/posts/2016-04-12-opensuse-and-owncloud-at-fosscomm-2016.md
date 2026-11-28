@@ -8,11 +8,11 @@ categories:
   - "opensuse-en"
   - "owncloud-en"
   - "fosscomm 2016"
-featured_image: "https://www.dropbox.com/s/0p5mjwvohl6kmjg/fscm_banner_02b.jpg?raw=1"
+featured_image: "/images/events/fosscomm/2016/fscm_banner_02b.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/0p5mjwvohl6kmjg/fscm_banner_02b.jpg?raw=1)  
+![](/images/events/fosscomm/2016/fscm_banner_02b.jpg)  
 This weekend (April 16-17), I'll be at [FOSSCOMM](<http://fosscomm.cs.unipi.gr/>) (Free and Open Source Software Communities Meeting). FOSSCOMM is an annual Greek event that FOSS communities gather and present what's new.  
   
 I'll present "[Why you should use openSUSE Tumbleweed](<http://fosscomm.cs.unipi.gr/index.php/event/eustathios-iosifidis>)". I'll show how this version is built, tested and released to the end users.  

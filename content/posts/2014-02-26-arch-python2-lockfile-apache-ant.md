@@ -9,11 +9,11 @@ categories:
   - "archlinux"
   - "pacman-key"
   - "python2-lockfile"
-featured_image: "/images/blogger/Archlinux-logo.png"
+featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Σφάλματα στην ενημέρωση του Arch Linux και λύση τους \(python2-lockfile, apache-ant\)](/images/blogger/Archlinux-logo.png) Σήμερα ξεκίνησα μια ενημέρωση των πακέτων σε Arch Linux συστήματα που έχω εγκαταστήσει.  
+![Σφάλματα στην ενημέρωση του Arch Linux και λύση τους \(python2-lockfile, apache-ant\)](/images/arch/Archlinux-logo.png) Σήμερα ξεκίνησα μια ενημέρωση των πακέτων σε Arch Linux συστήματα που έχω εγκαταστήσει.  
 Δίνω την εντολή για ενημέρωση:  
   
 pacman -Syu  

@@ -24,12 +24,12 @@ author: "Efstathios Iosifidis"
   
 Μερικές φωτογραφίες της εκδήλωσης  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/xariseto_14_5_2011/1.jpg)  
+![](/images/opensuse/xariseto_14_5_2011/1.jpg)  
 Το κομμάτι του τραπεζιού με το υλικό ΕΛΛΑΚ  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/xariseto_14_5_2011/2.jpg)  
+![](/images/opensuse/xariseto_14_5_2011/2.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/xariseto_14_5_2011/3.jpg)  
+![](/images/opensuse/xariseto_14_5_2011/3.jpg)  
 Μαζί με τα παιδιά της ομάδας του Xariseto.gr  
   
 Για περισσότερες πληροφορίες σχετικά με την διοργάνωση, δείτε στην [ιστοσελίδα](<http://www.xariseto.gr/viewtopic.php?f=320&t=42161&p=282939#p282939>) των διοργανωτών.

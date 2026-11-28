@@ -7,11 +7,11 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "tumbleweed"
-featured_image: "/images/blogger/tumbleweed-logo.jpg"
+featured_image: "/images/opensuse/tumbleweed-logo.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/tumbleweed-logo.jpg)  
+![](/images/opensuse/tumbleweed-logo.jpg)  
   
 Πληροφορίες για το τι είναι το Tumbleweed μπορείτε να βρείτε στο [Portal](<http://en.opensuse.org/Portal:Tumbleweed>).  
   

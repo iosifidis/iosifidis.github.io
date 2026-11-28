@@ -8,7 +8,7 @@ categories:
   - "kernel 4"
   - "openSUSE"
   - "tumbleweed"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/kernel4/1.png"
+featured_image: "/images/opensuse/tumbleweed/kernel4/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -29,18 +29,18 @@ sudo zypper ref
 sudo zypper in --repo kernel_4 kernel-default  
 θα εγκατασταθούν και άλλα πακέτα (εγώ το έκανα μέσω του YaST. Το K3B είναι άσχετο)  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/kernel4/1.png)
+![](/images/opensuse/tumbleweed/kernel4/1.png)
 
 <!--more-->
 
   
 όταν θα τελειώσει, θα ζητήσει επανεκκίνηση.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/kernel4/2.png)  
+![](/images/opensuse/tumbleweed/kernel4/2.png)  
 Να δηλαδή τι έχει κάνει...  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/kernel4/3.png)  
+![](/images/opensuse/tumbleweed/kernel4/3.png)  
 4\. Μετά την επανεκκίνηση, όλα είναι ΟΚ.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/tumbleweed/kernel4/4.png)  
+![](/images/opensuse/tumbleweed/kernel4/4.png)  
 Χρειάζομαι λίγο χρόνο για να δω εάν υπάρχει κάποιο θεματάκι αλλά μέχρι στιγμής δουλεύει μια χαρά.

@@ -16,11 +16,11 @@ categories:
   - "βοήθεια"
   - "ερωτήσεις"
   - "onlyoffice"
-featured_image: "/images/blogger/sostes_erotisis_voitheias.jpg"
+featured_image: "/images/onlyoffice/sostes_erotisis_voitheias.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Πώς να κάνετε ερωτήσεις στο facebook όταν ζητάτε βοήθεια](/images/blogger/sostes_erotisis_voitheias.jpg)
+![Πώς να κάνετε ερωτήσεις στο facebook όταν ζητάτε βοήθεια](/images/onlyoffice/sostes_erotisis_voitheias.jpg)
 
 ## **Πώς μπορώ να κάνω μια καλή ερώτηση σε ένα φόρουμ;**
 

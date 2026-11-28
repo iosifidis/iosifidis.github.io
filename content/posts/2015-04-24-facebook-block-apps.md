@@ -6,14 +6,14 @@ slug: "facebook-block-apps"
 categories:
   - "μπλοκάρισμα εφαρμογών"
   - "facebook"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/facebook/facebook-no.png"
+featured_image: "/images/misc/facebook/facebook-no.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://dl.dropboxusercontent.com/u/20413076/facebook/facebook-no.png)  
+![](/images/misc/facebook/facebook-no.png)  
 Συχνά πυκνά βλέπω πολλούς φίλους να είναι αγανακτισμένοι διότι στο facebook τους καλούν οι φίλοι τους για να παίξουν. Βέβαια οι φίλοι σας δεν σας καλούν επειδή σας μισούν. Με τον τρόπο αυτό ίσως πάρουν ζωή ή νόμισμα κλπ.  
 Η λύση είναι πολύ απλή για να μην εμφανίζονται μια αράδα από ειδοποιήσεις. Πρέπει να κάνετε κάτι στις ρυθμίσεις σας.  
   
 Από επάνω δεξιά, μπείτε στις ρυθμίσεις σας. Στην αριστερή μπάρα, θα δείτε την επιλογή **Μπλοκάρισμα**. Στην ενότητα **Μπλοκάρισμα προσκλήσεων για εφαρμογές** , προσθέστε όσους χρήστες σας στέλνουν συχνά προσκλήσεις για εφαρμογές. Έτσι ΔΕΝ θα βλέπετε ειδοποιήσεις.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/facebook/facebook.png)
+![](/images/misc/facebook/facebook.png)

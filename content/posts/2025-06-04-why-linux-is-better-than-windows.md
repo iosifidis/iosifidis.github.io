@@ -15,11 +15,11 @@ categories:
   - "ασφάλεια IT"
   - "Linux"
   - "misc"
-featured_image: "/images/blogger/linux-win-mac-security.png"
+featured_image: "/images/misc/linux-win-mac-security.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Γιατί το Linux είναι καλύτερο από τα Windows ή το macOS για την ασφάλεια](/images/blogger/linux-win-mac-security.png)
+![Γιατί το Linux είναι καλύτερο από τα Windows ή το macOS για την ασφάλεια](/images/misc/linux-win-mac-security.png)
 
 Οι αποφάσεις πάρθηκαν πριν από χρόνια σχετικά με το ποιο λειτουργικό σύστημα θα μπορούσε να επηρεάσει ασφάλεια των εταιριών σήμερα. Το πιο ασφαλές λειτουργικό σύστημα μπορεί να θεωρηθεί το Linux, από τα μεγάλα, ευρέως διαδεδομένα λειτουργικά συστήματα.
 

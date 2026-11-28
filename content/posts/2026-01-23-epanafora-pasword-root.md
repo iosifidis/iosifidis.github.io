@@ -15,11 +15,11 @@ categories:
   - "System Administration"
   - "Ubuntu"
   - "tutorial"
-featured_image: "/images/blogger/restore-password-root.webp"
+featured_image: "/images/opensuse/restore-password-root.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![επαναφορά root password linux οδηγός](/images/blogger/restore-password-root.webp)
+![επαναφορά root password linux οδηγός](/images/opensuse/restore-password-root.webp)
 
 Πλήρης οδηγός για Debian, Ubuntu, Linux Mint, Arch, Fedora και openSUSE
 

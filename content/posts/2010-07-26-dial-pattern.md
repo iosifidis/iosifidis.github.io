@@ -6,11 +6,11 @@ slug: "dial-pattern"
 categories:
   - "τηλεφωνικό κέντρο"
   - "elastix"
-featured_image: "https://www.dropbox.com/s/hfuuh90n81hx39o/Isotipo-elastix.png?raw=1"
+featured_image: "/images/misc/elastix/Isotipo-elastix.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/hfuuh90n81hx39o/Isotipo-elastix.png?raw=1)  
+![](/images/misc/elastix/Isotipo-elastix.png)  
 Θα χρησιμοποιήσετε το Dial pattern όταν θα προσθέσετε ενα Outbound Routing. Δρούν ως φίλτρα στα οποία επιτρέπουν να τηλεφωνήσετε στον κόσμο.  
 Αυτά που υπάρχουν είναι:  
   

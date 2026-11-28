@@ -4,7 +4,7 @@ date: 2026-05-20T19:58:29.448Z
 lastmod: 2026-05-20T20:44:51.201Z
 draft: true
 slug: "multidistroflasher-φτιάξτε-τον-απόλυτο-σταθμό-εγκατάστασης-linux-με-ένα-raspberry-pi"
-featured_image: "/images/blogger/admin.png"
+featured_image: "/images/raspberry-pi/admin.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -37,7 +37,7 @@ Open Source & DIY Hardware
 
 Μέσα από το Admin Panel, ο διαχειριστής έχει πλήρη ελευθερία να διαμορφώσει τον σταθμό σύμφωνα με τις ανάγκες του: μπορεί να προσθέσει νέες Linux διανομές, να ορίσει το μοναδικό χρώμα της μάρκας τους, να ανεβάσει λογότυπα και screenshots για κάθε έκδοση, καθώς και να ρυθμίσει τα μοτίβα ονοματολογίας. Με ένα απλό πάτημα του κουμπιού "Scan ISOs", η εφαρμογή σκανάρει τον φάκελο των ISO και αντιστοιχίζει αυτόματα τα φυσικά αρχεία με τις ρυθμισμένες διανομές! 
 
-![MultiDistroFlasher Admin Panel](/images/blogger/admin.png)
+![MultiDistroFlasher Admin Panel](/images/raspberry-pi/admin.png)
 
 Ο πίνακας διαχείρισης του MultiDistroFlasher, όπου γίνεται η παραμετροποίηση των διανομών, η αντιστοίχιση των ISO αρχείων και το ανέβασμα των απαραίτητων assets. 
 
@@ -47,7 +47,7 @@ Open Source & DIY Hardware
 
 Χάρη στην τεχνολογία των **WebSockets** , η επικοινωνία μεταξύ της συσκευής εγγραφής και του browser είναι ακαριαία. Ο χρήστης δεν βλέπει απλώς μια στατική οθόνη αναμονής, αλλά παρακολουθεί σε πραγματικό χρόνο μια δυναμική μπάρα προόδου, την τρέχουσα ταχύτητα μεταφοράς των δεδομένων (σε MB/s) και τον ακριβή υπολειπόμενο χρόνο μέχρι την ολοκλήρωση. 
 
-![MultiDistroFlasher Flashing Progress](/images/blogger/dd.png)
+![MultiDistroFlasher Flashing Progress](/images/raspberry-pi/dd.png)
 
 Η οθόνη εγγραφής σε εξέλιξη. Η χρήση της low-level εντολής dd εξασφαλίζει μέγιστη ταχύτητα εγγραφής, ενώ η πρόοδος εμφανίζεται real-time στον χρήστη. 
 

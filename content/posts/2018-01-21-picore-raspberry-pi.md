@@ -8,11 +8,11 @@ categories:
   - "tinycore"
   - "piCore"
   - "raspberry pi"
-featured_image: "/images/blogger/tinycore.png"
+featured_image: "/images/raspberry-pi/tinycore.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Tiny Core Logo](/images/blogger/tinycore.png)  
+![Tiny Core Logo](/images/raspberry-pi/tinycore.png)  
 **Γιατί όχι Raspbian;**  
 Υπάρχουν πολλές διανομές που μπορείτε να χρησιμοποιήσετε για να φτιάξετε το project σας πάνω στο Raspberry Pi. Όμως σε όλες τις διανομές θα χρειαστείτε κάποιον τρόπο να σβήσετε το Raspberry Pi. Εάν στο project σας το χρησιμοποιείτε πχ σαν controller, τότε μπορείτε να φτιάξετε ένα κουμπί on/off. Εάν το χρησιμοποιείτε ως server, τότε θα πρέπει να μπείτε με SSH (πχ [ServerAssistant](<https://play.google.com/store/apps/details?id=org.openobjectives.serverassistant&hl=el>) από το τηλέφωνό σας) και να δώσετε την εντολή να σβήσει. Αυτό δεν είναι όμως πολύ εύχρηστο.  
   

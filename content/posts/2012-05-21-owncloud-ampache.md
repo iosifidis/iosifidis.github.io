@@ -22,8 +22,8 @@ author: "Efstathios Iosifidis"
   
 **zypper in banshee-extension-ampache**  
   
-Καταρχήν πρέπει να ενεργοποιήσουμε το πρόσθετο μέσα από τις προτιμήσεις. ![](http://dl.dropbox.com/u/20413076/owncloud/ampache/banshee1.jpg)
+Καταρχήν πρέπει να ενεργοποιήσουμε το πρόσθετο μέσα από τις προτιμήσεις. ![](/images/nextcloud/owncloud/ampache/banshee1.jpg)
 
 <!--more-->
 
-Στη συνέχεια να δώσουμε τα στοιχεία του εξυπηρετητή. ![](http://dl.dropbox.com/u/20413076/owncloud/ampache/banshee2.jpg) Και αφού επιλέξουμε ampache θα μας εμφανίσει τα αρχεία που μπορούμε να αναπαράγουμε. ![](http://dl.dropbox.com/u/20413076/owncloud/ampache/banshee3.jpg) Το amarok έχει την δυνατότητα ampache που απλά πρέπει να την ενεργοποιήσετε. ![](http://dl.dropbox.com/u/20413076/owncloud/ampache/amarok.jpg) Αφού βάλετε τα στοιχεία του εξυπηρετητή σας (θα τα δείτε από την επιλογή Προσωπικά του ownCloud), μπορείτε να επιλέξετε στο amarok το ampache και θα σας επιστρέψει τα αρχεία που έχετε στον εξυπηρετητή. ![](http://dl.dropbox.com/u/20413076/owncloud/ampache/amarok1.jpg)
+Στη συνέχεια να δώσουμε τα στοιχεία του εξυπηρετητή. ![](/images/nextcloud/owncloud/ampache/banshee2.jpg) Και αφού επιλέξουμε ampache θα μας εμφανίσει τα αρχεία που μπορούμε να αναπαράγουμε. ![](/images/nextcloud/owncloud/ampache/banshee3.jpg) Το amarok έχει την δυνατότητα ampache που απλά πρέπει να την ενεργοποιήσετε. ![](/images/nextcloud/owncloud/ampache/amarok.jpg) Αφού βάλετε τα στοιχεία του εξυπηρετητή σας (θα τα δείτε από την επιλογή Προσωπικά του ownCloud), μπορείτε να επιλέξετε στο amarok το ampache και θα σας επιστρέψει τα αρχεία που έχετε στον εξυπηρετητή. ![](/images/nextcloud/owncloud/ampache/amarok1.jpg)

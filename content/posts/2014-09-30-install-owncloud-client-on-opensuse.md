@@ -24,25 +24,25 @@ For 13.1 (current version) is the following
 <!--more-->
 
   
-![ownCloud client](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/1-click-client.png)  
-![ownCloud repository](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/1-click-repo.png)  
-![ownCloud overview](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/1-click-overview.png)  
-![ownCloud finish](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/1-click-finish.png)  
+![ownCloud client](/images/nextcloud/owncloud/client/1-click-client.png)  
+![ownCloud repository](/images/nextcloud/owncloud/client/1-click-repo.png)  
+![ownCloud overview](/images/nextcloud/owncloud/client/1-click-overview.png)  
+![ownCloud finish](/images/nextcloud/owncloud/client/1-click-finish.png)  
 2\. **Run the client and setup the instance:** Find the ownCloud client and run it. You have to setup the client with server/username/password etc.  
   
 Write the server URL:  
-![ownCloud server URL](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/owncloud-serverURL.png)  
+![ownCloud server URL](/images/nextcloud/owncloud/client/owncloud-serverURL.png)  
 Write your username and password:  
-![ownCloud username and password](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/owncloud-client-authentication.png)  
+![ownCloud username and password](/images/nextcloud/owncloud/client/owncloud-client-authentication.png)  
   
   
 Setup the folders you want to sync:  
-![ownCloud folders](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/owncloud-client-folders.png)  
+![ownCloud folders](/images/nextcloud/owncloud/client/owncloud-client-folders.png)  
 You're all set. Connect to server.  
-![ownCloud connect](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/owncloud-client-local-folder.png)  
+![ownCloud connect](/images/nextcloud/owncloud/client/owncloud-client-local-folder.png)  
 3\. **Sync desktop with server:** Your desktop will start sync with server.  
   
 Everything is synced.  
-![ownCloud synced](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/owncloud-client-synced.png)  
+![ownCloud synced](/images/nextcloud/owncloud/client/owncloud-client-synced.png)  
 There's an indicator that shows your desktop is synced. You can open local folder, server folder, properties etc by clicking on this icon (the cloud with temperature is GNOME weather extension):  
-![ownCloud indicator](https://dl.dropboxusercontent.com/u/20413076/owncloud/client/owncloud-client-synced-indicator.png)
+![ownCloud indicator](/images/nextcloud/owncloud/client/owncloud-client-synced-indicator.png)

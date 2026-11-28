@@ -12,11 +12,11 @@ categories:
   - "leap"
   - "SLE"
   - "tumbleweed"
-featured_image: "/images/blogger/Opensuse-logo.png"
+featured_image: "/images/opensuse/Opensuse-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/Opensuse-logo.png)
+![openSUSE](/images/opensuse/Opensuse-logo.png)
 
 ## Τύποι διανομών Linux
 
@@ -53,7 +53,7 @@ author: "Efstathios Iosifidis"
 ## Κοινή ανάπτυξη openSUSE & SLE
 
 Ακολουθεί μια απλή εικόνα που περιγράφει τη σχέση μεταξύ του openSUSE & SLE από την ημερομηνία κυκλοφορίας του Leap 15.0 (25 Μαΐου 2018):   
-![Κοινή ανάπτυξη openSUSE & SLE](/images/blogger/opensuse-sle.001.png)   
+![Κοινή ανάπτυξη openSUSE & SLE](/images/opensuse/opensuse-sle.001.png)   
 Το Factory Project είναι το αποθετήριο για ανάπτυξη κώδικα όπου βασίζονται όλες οι διανομές SUSE και openSUSE, ΔΕΝ είναι διανομή Linux! Είναι η άμεση πηγή για το openSUSE Tumbleweed και τελικά καταλήγει στις διανομές openSUSE Leap και SUSE Linux Enterprise. Με απλά λόγια, το Factory είναι το αποθετήριο ανάπτυξης για το openSUSE και το SUSE!   
   
 Τώρα ίσως αναρωτιέστε ποια είναι η σχέση Factory and openSUSE Tumbleweed; Είναι πολύ απλό! Το Factory λαμβάνει μια συνεχή ροή κώδικα χωρίς καμία σωστή **Διασφάλιση Ποιότητας** εκτός από κάποια ανασκόπηση κώδικα (κυρίως από bots), οπότε η κοινότητα του openSUSE δημιουργεί στιγμιότυπα του Factory που έχουν δοκιμαστεί με το [openQA](<https://openqa.opensuse.org/>). Όταν ένα στιγμιότυπο είναι απαλαγμένο από σφάλματα, αποτελεί ενημέρωση για το openSUSE Tumbleweed, ως εκ τούτου χαρακτηρίζεται ως κυλιόμενη έκδοση.   
@@ -72,7 +72,7 @@ author: "Efstathios Iosifidis"
 ## Πώς «χτιζόταν» οι openSUSE & SLE μέχρι τώρα
 
 Ας δούμε λίγο τεχνικά πώς δημιουργήθηκαν οι διανομές openSUSE & SLE μέχρι την έκδοση openSUSE Leap 15.2 και την SUSE Linux Enterprise 15 Service Pack 2.   
-![Πώς «χτίζονται» οι openSUSE & SLE μέχρι τώρα](/images/blogger/opensuse-sle.002.png)   
+![Πώς «χτίζονται» οι openSUSE & SLE μέχρι τώρα](/images/opensuse/opensuse-sle.002.png)   
 Η κορυφή της εικόνας αναφέρθηκε στο προηγούμενο τμήμα του άρθρου. Γίνεται χρήση της ίδιας ομάδας πηγών πακέτων για τη δημιουργία της openSUSE Leap και της SUSE Linux Enterprise Server.   
   
 Αυτό συμβαίνει επειδή το openSUSE Leap και το SLE ήθελαν 
@@ -91,7 +91,7 @@ author: "Efstathios Iosifidis"
 ## openSUSE & SLE στο μέλλον
 
 Μόλις είδαμε τη «περίεργη συμβίωση», αλλά πώς μπορεί να γίνει καλύτερη; Είναι εύκολη, απλοποιώντας τη μεγάλη εικόνα:   
-![openSUSE & SLE στο μέλλον](/images/blogger/opensuse-sle.003.png)   
+![openSUSE & SLE στο μέλλον](/images/opensuse/opensuse-sle.003.png)   
 Στην προηγούμενη ενότητα (Πώς «χτιζόταν» οι openSUSE & SLE μέχρι τώρα) η διαδικασία χρησιμοποιήθηκε από τουλάχιστον τις 3 τελευταίες κυκλοφορίες, αλλά η SUSE πίστεψε ότι θα μπορούσε να κάνει περισσότερα, οπότε έκανε την πρόταση _[Closing the Leap Gap](<https://en.opensuse.org/Portal:Leap/FAQ/ClosingTheLeapGap>)_ (Κλείσιμο του χάσματος με την Leap[](</2020/04/suse-sle-binaries-opensuse-leap.html>)) στην κοιντότητα openSUSE, κατά τη [φάση ανάπτυξης της SLE 15 SP2](<https://www.suse.com/c/sle-15-sp2-schedule-and-closing-the-opensuse-leap-gap/>). Για να συντομεύσουμε την ιστορία, η πρόταση ήταν να συμπεριληφθούν τα προκατασκευασμένα αρχεία binaries από το SLE, εκτός από τα πηγαία binaries που ήδη παρέχονται, για να αυξηθεί η συμβατότητα. Για περισσότερες λεπτομέρειες σχετικά με όλες τις πτυχές αυτής της πρότασης, δείτε την [σελίδα openSUSE FAQ](<https://en.opensuse.org/Portal:Leap/FAQ/ClosingTheLeapGap>).   
   
 Οι αλλαγές έγιναν επειδή για ομαλότερη μετανάστευσης μεταξύ των SLE και openSUSE Leap αλλά και για μια πιο άμεση συνεργασία με την κοινότητα openSUSE. Επομένως, η SUSE διευκολύνει την κοινότητα να συνεισφέρει απευθείας στο openSUSE και το SLE μέσω νέων αποκλειστικών καναλιών. Έτσι, η κοινότητα εξακολουθεί να είναι σε θέση να διαμορφώσει και να υποβάλει αλλαγές στην επόμενη έκδοση διανομής με αυτήν το νέο τρόπο.   

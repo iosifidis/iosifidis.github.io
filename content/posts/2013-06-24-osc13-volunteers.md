@@ -46,6 +46,6 @@ author: "Efstathios Iosifidis"
 Πολλοί με ρωτούν γιατί να γίνω εθελοντής; Ο κύριος λόγος είναι η αγάπη μας για το ανοικτό λογισμικό και η ευχαρίστηση της προσφοράς σε κάτι που αγαπάμε, χωρίς την προσμονή για ανταπόδοση (χρηματική ή κάτι άλλο). Υπάρχουν κάποια άτομα (και εγώ μέσα σε αυτούς), που μας αρέσει να παίρνουμε μπλουζάκια. Στην περίπτωσή μας θα λάβετε και ένα μπλουζάκι εθελοντή... ;-)  
 Ααααα, μην ξεχνάτε να γραφτείτε στον παρακάτω σύνδεσμο:  
   
-[ ![](https://dl.dropboxusercontent.com/u/20413076/opensuse/conference/register_now.png) ](<https://conference.opensuse.org/osem/conference/osc2013/register> "register openSUSE Conference 2013, 18-22 July, Thessaloniki, Greece")  
+[ ![](/images/opensuse/conference/register_now.png) ](<https://conference.opensuse.org/osem/conference/osc2013/register> "register openSUSE Conference 2013, 18-22 July, Thessaloniki, Greece")  
   
 Οι διοργανωτές θα μπορούν να προγραμματίσουν για πόσα άτομα θα κανονίσουν τα parties αλλά και ότι υλικά θα δώσουν.

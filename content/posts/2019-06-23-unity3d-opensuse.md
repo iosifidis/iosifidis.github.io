@@ -11,11 +11,11 @@ categories:
   - "leap"
   - "παιχνίδια"
   - "tumbleweed"
-featured_image: "/images/blogger/Unity.png"
+featured_image: "/images/opensuse/Unity.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![Unity 3D logo](/images/blogger/Unity.png)](<https://unity.com/>)  
+[![Unity 3D logo](/images/opensuse/Unity.png)](<https://unity.com/>)  
   
 Το [Unity 3D](<https://unity3d.com/>) είναι ίσως η δημοφιλέστερη μηχανή κατασκευής παιχνιδιών. Για "προσωπική χρήση" και ειδικότερα για το ξεκίνημά σας παρέχεται δωρεάν, αρκεί τα ετήσια κέρδη να μην υπερβαίνουν τα $100 χιλ. Το παραπάνω έχει μια λογική διότι η εταιρία επιτρέπει τον κάθε χρήστη να χρησιμοποιήσει την πλατφόρμα της, να δημιουργήσει ένα παιχνίδι με βάση το πρόγραμμα Unity 3D και εάν αυτό είναι είναι επιτυχημένο, τότε προτρέπει στην αγορά της άδειας χρήσης. Εάν ο δημιουργός έχει έσοδα 100.000$, τότε δεν θα έχει πρόβλημα να πληρώνει 125$ το μήνα (ήτοι 1500$ το χρόνο).  
   
@@ -25,13 +25,13 @@ author: "Efstathios Iosifidis"
   
 1\. Αφού κατεβάσατε το [Unity Hub για Linux](<https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.AppImage>), πρέπει να το κάνετε εκτελέσιμο. Πατήστε _δεξί πλήκτρο >Ιδιότητες_ και στην καρτέλα δικαιώματα, επιλέξτε το **Να επιτρέπεται η εκτέλεση του αρχείου ως πρόγραμμα**.   
   
-![Unity 3D, Εκτέλεση του αρχείου ως πρόγραμμα](/images/blogger/1unity3d.jpg)  
+![Unity 3D, Εκτέλεση του αρχείου ως πρόγραμμα](/images/opensuse/1unity3d.jpg)  
 2\. Διπλό κλικ πάνω στο αρχείο. Θα ερωτηθείτε εάν συμφωνείτε με την άδεια χρήσης:  
   
-![Unity 3D, Άδεια χρήσης](/images/blogger/2unity3d.jpg)  
+![Unity 3D, Άδεια χρήσης](/images/opensuse/2unity3d.jpg)  
 Ενώ στη συνέχεια θα ερωτηθείτε εάν θέλετε να προστεθεί στο μενού.  
   
-![Unity 3D, Προσθήκη στο μενού](/images/blogger/3unity3d.jpg)  
+![Unity 3D, Προσθήκη στο μενού](/images/opensuse/3unity3d.jpg)  
 Η αλήθεια είναι ότι όταν το εγκατέστησα δεν μου το πρόσθεσε. Κάθε φορά το άνοιγα με διπλό κλικ στο αρχείο. Εναλλακτικά μπορείτε να το εισάγετε με το menulibre ή με τερματικό:  
   
 Δημιουργήστε ένα αρχείο unity3d.desktop στο /usr/share/applications (ή ~/.local/share/applications ή κατευθείαν στο ~/Desktop) με τον παρακάτω κώδικα:  
@@ -50,30 +50,30 @@ Icon=/path/to/unity/icon (εκεί που βρίσκεται το εικονίδ
   
 3\. Μόλις ανοίξει, θα σας ζητήσει άδεια χρήσης. Προφανώς έχετε την προσωπική χρήση, οπότε απλά δεν σας ενδιαφέρει για τώρα.  
   
-![Unity 3D, Ερώτηση για άδεια χρήσης](/images/blogger/4unity3d.jpg)  
+![Unity 3D, Ερώτηση για άδεια χρήσης](/images/opensuse/4unity3d.jpg)  
 Πατήστε επάνω δεξιά για να εισέλθετε (εάν έχετε λογαριασμό) ή να δημιουργήσετε νέο λογαριασμό.  
   
-![Unity 3D, Unity ID](/images/blogger/5unity3d.jpg)  
+![Unity 3D, Unity ID](/images/opensuse/5unity3d.jpg)  
 Εάν δεν έχετε, πατήστε _Create one_. Αλλιώς εισάγετε τα όνομα χρήστη και συνθηματικό.  
   
-![Unity 3D, Οθόνη εισόδου](/images/blogger/6unity3d.jpg)  
+![Unity 3D, Οθόνη εισόδου](/images/opensuse/6unity3d.jpg)  
 Αφού εισέλθετε θα δείτε τα στοιχεία σας επάνω δεξιά.  
   
-![Unity 3D, Εισήλθαμε στον λογαριασμό μας](/images/blogger/8unity3d.jpg)  
+![Unity 3D, Εισήλθαμε στον λογαριασμό μας](/images/opensuse/8unity3d.jpg)  
 4\. Μετακινούμαστε στην οθόνη των Projects.  
   
-![Unity 3D, Οθόνη projects](/images/blogger/9unity3d.jpg)  
+![Unity 3D, Οθόνη projects](/images/opensuse/9unity3d.jpg)  
 Εδώ θεωρητικά πατάμε το _Add_ και ξεκινάμε νέο έργο για κατασκευή παιχνιδιού. Όμως δεν είναι ακόμα εγκατεστημένο το Unity 3D. Οπότε πρέπει να πατήσουμε στο Installs.  
   
 5\. Στο Installs, πατάμε το Add.  
   
-![Unity 3D, Εγκατάσταση Unity](/images/blogger/10unity3d.jpg)  
+![Unity 3D, Εγκατάσταση Unity](/images/opensuse/10unity3d.jpg)  
 Τώρα θα μας ρωτήσει ποια έκδοση Unity θέλουμε να εγκαταστήσουμε.  
   
-![Unity 3D, Επιλογή έκδοσης Unity](/images/blogger/11unity3d.jpg)  
+![Unity 3D, Επιλογή έκδοσης Unity](/images/opensuse/11unity3d.jpg)  
 Αφού επιλέξουμε την έκδοση, θα πρέπει να επιλέξουμε και κάποια πρόσθετα. Ανάλογα για ποια πλατφόρμα θέλετε να έχετε διαθέσιμο το παιχνίδι, εγκαθιστάτε τα ανάλογα πρόσθετα.  
   
-![Unity 3D, Εγκατάσταση προσθέτων](/images/blogger/12unity3d.jpg)  
+![Unity 3D, Εγκατάσταση προσθέτων](/images/opensuse/12unity3d.jpg)  
 Όταν τελειώστε, πρέπει να περιμένετε, ανάλογα με την ταχύτητα του δικτύου σας.  
   
 Παρόμοια διαδικασία ακολουθείται και στις άλλες διανομές.  

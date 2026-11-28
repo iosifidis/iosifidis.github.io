@@ -8,11 +8,11 @@ categories:
   - "arch linux"
   - "cloud computing"
   - "yandex"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/logos/yandex.png"
+featured_image: "/images/nextcloud/logos/yandex.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![](https://dl.dropboxusercontent.com/u/20413076/logos/yandex.png)](<https://disk.yandex.com/invite/?hash=8CKSUBTG>)  
+[![](/images/nextcloud/logos/yandex.png)](<https://disk.yandex.com/invite/?hash=8CKSUBTG>)  
   
 Τελευταία είναι της μόδας η αποθήκευση αρχείων σε υπηρεσίες όπως πχ το [Dropbox](<http://db.tt/qtDTu2p>) (σας επιτρέπει να αποθηκεύσετε 2GB δεδομένων) ή το [Ubuntu One](<https://one.ubuntu.com/referrals/referee/1361236/>) (σας επιτρέπει την αποθήκευση 5GB δεδομένων). Υπάρχουν βέβαια και άλλες υπηρεσίες παρόμοιες, ας το παραδεχτούμε όμως, ότι αυτές οι υπηρεσίες δεν είναι και ότι καλύτερο από θέμα "ασφάλειας" προσωπικών δεδομένων. Γι' αυτό αποθηκεύστε αρχεία χωρίς διαβάθμιση (απόρρητα κλπ). Αν έχετε δικό σας server, μπορείτε να στήσετε μια λύση [ownCloud](</categories/owncloud/>). Το ownCloud έχει δικό του client που μπορείτε να συνδεθείτε με τον server (το ίδιο που κάνετε με το [Dropbox](<http://db.tt/qtDTu2p>) και το [Ubuntu One](<https://one.ubuntu.com/referrals/referee/1361236/>)).  
   

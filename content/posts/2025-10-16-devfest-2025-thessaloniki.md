@@ -8,11 +8,11 @@ categories:
   - "DevFest"
   - "DevFest2025"
   - "conference"
-featured_image: "/images/blogger/devfest2025.png"
+featured_image: "/images/events/devfest2025.png"
 author: "Efstathios Iosifidis"
 ---
 
-![DevFest 2025](/images/blogger/devfest2025.png)
+![DevFest 2025](/images/events/devfest2025.png)
 
 This past weekend, on October 11th, the vibrant city of Thessaloniki hosted [DevFest 2025](<https://gdg.community.dev/events/details/google-gdg-cloud-thessaloniki-presents-devfest-2025/>), and what a day it was! For those who may not be familiar, DevFest is a global, community-led developer conference series hosted by [Google Developer Groups (GDGs)](<https://gdg.community.dev/>) around the world. These events are a chance for developers, students, tech enthusiasts, and industry professionals to come together, learn about the latest in technology, and connect with like-minded individuals.
 
@@ -20,7 +20,7 @@ Following the success of [last year's event](<https://gdg.community.dev/events/d
 
 The heart of any DevFest is, of course, its speakers and the knowledge they share. This year, we were privileged to host a lineup of incredible speakers from around the world. Each session was insightful, but a few resonated with me on a very personal level. [Nicola Guglielmi](<https://www.linkedin.com/in/nicola-guglielmi/>)'s talk on building teams before products struck a chord, as it touched upon many of the challenges and strategies I encounter in my daily work. [Adi Mazor Kario](<https://www.linkedin.com/in/adimazorkario>)’s presentation on entrepreneurship in the age of AI was particularly inspiring, as it connected directly with my university studies. Furthermore, with my master's thesis focused on AI, all the talks centered around this transformative technology were incredibly relevant and thought-provoking.
 
-![DevFest 2025](/images/blogger/devfest2025.jpeg)
+![DevFest 2025](/images/events/devfest2025.jpeg)
 
 The agenda was carefully crafted to take the audience on a journey through the modern tech landscape, and the feedback from the attendees on the quality and variety of the sessions was overwhelmingly positive. The day's sessions included:
 
@@ -39,12 +39,12 @@ An event of this scale would not be possible without the incredible support of o
 
 We are also immensely grateful to our inspiring speakers. They are the ones who ignite the passion and curiosity within our community, and we are so fortunate that they shared their time and expertise with us.
 
-![DevFest 2025](/images/blogger/devfest2025-speakers-organizers.jpeg)   
+![DevFest 2025](/images/events/devfest2025-speakers-organizers.jpeg)   
 
 Finally, I want to personally thank my co-organizers, **Ilias** and **Paraskevi**. The countless hours we spent planning and executing this event were fueled by our shared passion for technology and community. It was a pleasure to work alongside both of you.
 
 To close out a fantastic day, we hosted a special gathering for our speakers and volunteers. It was a wonderful opportunity to unwind in a pleasant space, share food and drinks, and continue the inspiring conversations that DevFest is all about.
 
-![Devfest 2025](/images/blogger/devfest2025-sugard-draft.jpeg)
+![Devfest 2025](/images/events/devfest2025-sugard-draft.jpeg)
 
 DevFest Thessaloniki 2025 was more than just a conference, it was a celebration of our thriving tech community. Thank you to everyone who was a part of it. We can't wait to see you next year.

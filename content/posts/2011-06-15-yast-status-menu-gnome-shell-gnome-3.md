@@ -8,11 +8,11 @@ categories:
   - "openSUSE 11.4"
   - "Gnome"
   - "gnome 3"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/gnome3/logo.png"
+featured_image: "/images/opensuse/gnome3/logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/logo.png)  
+![](/images/opensuse/gnome3/logo.png)  
   
 Είχα γράψει την παλιότερη [ανάρτηση](<http://stathisuse.blogspot.com/2011/05/yast-status-menu-gnome-shell-gnome-3.html>) για το πως μπορεί κάποιος να προσθέσει το YaST στο status menu του Gnome Shell.  
   
@@ -41,4 +41,4 @@ author: "Efstathios Iosifidis"
   
 Το αποτέλεσμα θα είναι:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/gnome3/yast.png)
+![](/images/opensuse/gnome3/yast.png)

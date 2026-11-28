@@ -16,11 +16,11 @@ categories:
   - "Software Development Best Practices"
   - "Tech Debt"
   - "Vibe Coding"
-featured_image: "/images/blogger/vibe-coding-agile-age-of-product-com-1200x900-cropped.jpg"
+featured_image: "/images/arch/vibe-coding-agile-age-of-product-com-1200x900-cropped.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Vibe Coding: Οι 7 κανόνες για Production-Ready λογισμικό με AI](/images/blogger/vibe-coding-agile-age-of-product-com-1200x900-cropped.jpg)
+![Vibe Coding: Οι 7 κανόνες για Production-Ready λογισμικό με AI](/images/arch/vibe-coding-agile-age-of-product-com-1200x900-cropped.jpg)
 
 Το **vibe coding** έχει εξελιχθεί ραγδαία. Μέσα σε έναν χρόνο, περάσαμε από τη δημιουργία απλών landing pages σε πλήρως λειτουργικές εφαρμογές παραγωγής με βάσεις δεδομένων, authentication, πληρωμές και πραγματικούς χρήστες. Η υπόσχεση είναι δελεαστική: περιγράφεις αυτό που θέλεις σε φυσική γλώσσα και το AI γράφει τον κώδικα. 
 
@@ -42,7 +42,7 @@ author: "Efstathios Iosifidis"
   * **Χρησιμοποίησε Plan Mode:** Τα περισσότερα σύγχρονα εργαλεία AI (Claude Code, Cursor, Antigravity, Windsurf) διαθέτουν λειτουργία σχεδιασμού. Ζήτα από το AI να σου παρουσιάσει αναλυτικά τα αρχεία που θα δημιουργήσει ή τροποποιήσει, τα function signatures, και — το σημαντικότερο — **τις υποθέσεις που κάνει**. Μία από τις πιο συχνές αιτίες αποτυχίας είναι η ασυμφωνία ανάμεσα σε αυτά που υπέθεσε το AI και σε αυτά που πραγματικά ήθελες.
   * **Επανάληψη στο πλάνο, όχι στον κώδικα:** Δούλεψε με το AI σε Markdown, όχι σε κώδικα. Όταν το πλάνο είναι έτοιμο, χρησιμοποίησε έναν **AI Plan-Reviewer** (ένα ξεχωριστό agent) για να το ελέγξει από φρέσκια σκοπιά, εντοπίζοντας κενά, λογικά λάθη και τυφλά σημεία.
 
-![3 layert of software](/images/blogger/3-layers-of-software.webp)
+![3 layert of software](/images/arch/3-layers-of-software.webp)
 
 * * *
 
@@ -88,7 +88,7 @@ author: "Efstathios Iosifidis"
 
 Συχνό αίτιο Η πιο συχνή αιτία των επίμονων bugs είναι η **ασυμφωνία στα 3 layers** της εφαρμογής: Data Layer (αποθήκευση), Controller Layer (λογική), View Layer (διεπαφή). Όταν αλλάζουν οι απαιτήσεις, το AI συχνά ξεχνά να ενημερώσει και τα τρία layers, με αποτέλεσμα ανεξήγητα bugs.
 
-![Vibe Coding Doom Loop](/images/blogger/doom_loop.jpg)
+![Vibe Coding Doom Loop](/images/arch/doom_loop.jpg)
 
 * * *
 
@@ -133,7 +133,7 @@ author: "Efstathios Iosifidis"
   * **Typecheck & Linting μετά από κάθε αλλαγή:** Τρέξε `typecheck`, `test` και `lint` αμέσως μετά από κάθε αποδεκτή αλλαγή. Μην περιμένεις να συσσωρευτούν οι αλλαγές — όσο πιο γρήγορα εντοπιστεί ένα πρόβλημα, τόσο πιο εύκολα διορθώνεται.
   * **Αυτοματοποίησε ό,τι μπορείς:** Τα σύγχρονα εργαλεία μπορούν να τρέχουν αυτόματα tests, να τραβούν screenshots, να ελέγχουν αν κάθε ενέργεια λειτουργεί όπως αναμένεται, και να διορθώνουν προβλήματα χωρίς ανθρώπινη παρέμβαση.
 
-![Σχεδιασμός για το Unhappy Path full stack](/images/blogger/full_stack.webp)
+![Σχεδιασμός για το Unhappy Path full stack](/images/arch/full_stack.webp)
 
 * * *
 

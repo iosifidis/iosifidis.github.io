@@ -15,10 +15,21 @@
 │   └── pages/              # Στατικές σελίδες (/p/communities.html, /p/videos.html, κ.λπ.)
 ├── static/
 │   ├── favicon.ico
+│   ├── files/              # Μη-εικόνες αρχεία (.rpm, .deb, .pdf, .zip, κ.λπ.)
 │   └── images/
-│       ├── blogger/        # Εικόνες από το παλιό Blogger album
-│       ├── 000webhost/     # Διασωθέντα αρχεία/εικόνες από το 000webhost
-│       └── posts/          # (Προαιρετικός) φάκελος για νέες εικόνες άρθρων
+│       ├── opensuse/       # Εικόνες ανά θεματική κατηγορία
+│       ├── nextcloud/
+│       ├── fedora/
+│       ├── ubuntu/
+│       ├── onlyoffice/
+│       ├── gnome/
+│       ├── kde/
+│       ├── raspberry-pi/
+│       ├── gnu-health/
+│       ├── arch/
+│       ├── pclinuxos/
+│       ├── events/
+│       └── misc/           # Γενικές εικόνες / διάφορα
 ├── themes/
 │   └── iblog/              # Custom responsive Hugo theme
 │       ├── layouts/        # HTML templates & partials (hero, mega-menu, sidebar, spotlight search)

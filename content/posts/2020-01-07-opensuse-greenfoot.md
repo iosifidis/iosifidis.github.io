@@ -12,11 +12,11 @@ categories:
   - "Greenfoot"
   - "Oracle"
   - "tumbleweed"
-featured_image: "/images/blogger/opensuse-greenfoot.png"
+featured_image: "/images/opensuse/opensuse-greenfoot.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Greenfoot on openSUSE](/images/blogger/opensuse-greenfoot.png)  
+![Greenfoot on openSUSE](/images/opensuse/opensuse-greenfoot.png)  
 
 ### **ΤΙ ΕΙΝΑΙ ΤΟ GREENFOOT**
 
@@ -64,11 +64,11 @@ sudo update-alternatives --config java
   
 java -jar Greenfoot-*.jar  
   
-![Εγκατάσταση με java -jar Greenfoot-*.jar](/images/blogger/Greefoot_1.png)  
+![Εγκατάσταση με java -jar Greenfoot-*.jar](/images/opensuse/Greefoot_1.png)  
 3\. Στο παράθυρο που θα ανοίξει, φροντίστε τους καταλόγους.  
 Προτιμώ τον κατάλογο bin μέσα στον προσωπικό μου κατάλογο, ώστε να γνωρίζω που έκανα την εγκατάσταση. Όσον αφορά τον JDK κατάλογο, τον βρήκε αυτόματα (Tumbleweed). Εάν δεν τον βρει, τότε προσπαθήστε να βρείτε εδώ **/usr/lib64/jvm/java-1.8.0-openjdk-1.8.0**. Εάν δεν υπάρχει, μάλλον δεν έχει εγκατασταθεί σωστά η Java.  
   
-![Εγκατάσταση Greenfoot σε openSUSE](/images/blogger/Greefoot_2.png)  
+![Εγκατάσταση Greenfoot σε openSUSE](/images/opensuse/Greefoot_2.png)  
 Απλά πατήστε το Install και περιμένετε να ολοκληρωθεί η εγκατάσταση.  
   
   
@@ -81,20 +81,20 @@ java -jar Greenfoot-*.jar
 2\. Αλλαγή γλώσσας στα Ελληνικά.  
 Ανοίξτε το Greenfoot.  
   
-![Άνοιγμα Greenfoot σε openSUSE](/images/blogger/Greefoot_3.png)  
+![Άνοιγμα Greenfoot σε openSUSE](/images/opensuse/Greefoot_3.png)  
 Στη συνέχεια πάμε στο **Edit**.  
   
-![Περιβάλλον εργασίας Greenfoot](/images/blogger/Greefoot_4.png)  
+![Περιβάλλον εργασίας Greenfoot](/images/opensuse/Greefoot_4.png)  
 Στο **Preferences**.  
   
-![Αλλαγή ρυθμίσεων του Greenfoot](/images/blogger/Greefoot_5.png)  
+![Αλλαγή ρυθμίσεων του Greenfoot](/images/opensuse/Greefoot_5.png)  
 Στην καρτέλα **Interfaces** αλλάζουμε σε **Greek**.  
   
-![Αλλαγή γλώσσας στα Ελληνικά](/images/blogger/Greefoot_6.png)  
+![Αλλαγή γλώσσας στα Ελληνικά](/images/opensuse/Greefoot_6.png)  
 Αφού τελειώσει, κλείστε και ανοίξτε ξανά το πρόγραμμα.  
   
-![Greefoot στα Ελληνικά](/images/blogger/Greefoot_7.png)  
+![Greefoot στα Ελληνικά](/images/opensuse/Greefoot_7.png)  
 3\. Μπορείτε να φτιάξετε την δικιά σας εφαρμογή.  
   
-![Greenfoot σε πλήρη λειτουργία](/images/blogger/Greefoot_8.png)  
+![Greenfoot σε πλήρη λειτουργία](/images/opensuse/Greefoot_8.png)  
 Εάν θέλετε να κατεβάσετε και να δοκιμάσετε τα αρχεία που δημιούργησα στα πλαίσια του σχολικού μαθήματος, μπορείτε να επισκεφθείτε το [github μου εδώ](<https://github.com/iosifidis/EPAL/tree/master/%CE%94%CE%A0/%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%AC%20%CE%B8%CE%AD%CE%BC%CE%B1%CF%84%CE%B1%20%CF%83%CF%84%CE%BF%CE%BD%20%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C>).

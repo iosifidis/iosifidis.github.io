@@ -12,11 +12,11 @@ categories:
   - "fast.com"
   - "opensuse-gr"
   - "speedtest-cli"
-featured_image: "/images/blogger/internetspeed.png"
+featured_image: "/images/opensuse/internetspeed.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/internetspeed.png)
+![](/images/opensuse/internetspeed.png)
 
 # ΜΕΤΡΗΣΗ ΤΑΧΥΤΗΤΑΣ ΔΙΚΤΥΟΥ
 

@@ -17,7 +17,7 @@ author: "Efstathios Iosifidis"
   
 Πως μπορείτε να δείτε το μενού αυτό; Επάνω δεξιά θα υπάρχει το username σας. Από εκεί θα έχετε πρόσβαση:  
   
-![Settings](https://www.dropbox.com/s/tnwlfsbmhum4y87/settings.png?raw=1)  
+![Settings](/images/nextcloud/owncloud/version5/settings.png)  
   
 
 <!--more-->
@@ -26,13 +26,13 @@ author: "Efstathios Iosifidis"
   
 Αυτή την επιλογή την έχουν όλοι οι χρήστες. Εδώ μπορείτε να αλλάξετε τον κωδικό σας, να δηλώσετε τις προτιμήσεις σας, να βρείτε όλα τα link που πιθανό να σας χρειάζονται για όλα τα λοιπά προγράμματα (πχ Ampache, WebDAV, CardDAV κλπ). Επίσης μπορείτε να κάνετε εξαγωγή των στοιχείων του λογαριασμού σας ώστε να τα κάνετε εισαγωγή σε ένα άλλο ownCloud instance. Σας υπενθυμίζει και την ύπαρξη client για κινητά και όχι μόνο.  
   
-![Προσωπικές Ρυθμίσεις](https://www.dropbox.com/s/ii8nzi3f85hukui/personal.png?raw=1)  
+![Προσωπικές Ρυθμίσεις](/images/nextcloud/owncloud/version5/personal.png)  
   
 **ΧΡΗΣΤΕΣ:**  
   
 Αυτή είναι επιλογή μόνο για τους διαχειριστές. Εισάγουν τα στοιχεία του χρήστη και διαμορφώνουν τις ρυθμίσεις όπως επιθυμούν. Σε αυτό το σημείο, δείτε ότι υπάρχει η έννοια της ομάδας. Θα δούμε σε επόμενο άρθρο τον διαμοιρασμό αρχείων. Μπορεί να γίνει μεταξύ της ομάδας.  
   
-![Χρήστες](https://www.dropbox.com/s/jvfjyj67j0gn6cr/users.png?raw=1)  
+![Χρήστες](/images/nextcloud/owncloud/version5/users.png)  
   
 **ΕΝΕΡΓΟΠΟΙΗΣΗ ΠΡΟΣΘΕΤΩΝ:**  
   
@@ -55,4 +55,4 @@ author: "Efstathios Iosifidis"
   
 Αυτή η επιλογή είναι για όλους τους χρήστες. Εδώ παρέχεται βοήθεια για την χρήση του ownCloud (στα Αγγλικά). Όταν το εγκαταστήσετε, θα υπάρχει έτοιμη. Στην φωτογραφία βλέπετε το demo στην ιστοσελίδα του ownCloud.  
   
-![Βοήθεια](https://www.dropbox.com/s/3c4t5nm96u3awel/help.png?raw=1)
+![Βοήθεια](/images/nextcloud/owncloud/version5/help.png)

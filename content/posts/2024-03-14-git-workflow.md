@@ -8,11 +8,11 @@ categories:
   - "workflow"
   - "ανάπτυξη λογισμικού"
   - "tutorial"
-featured_image: "/images/blogger/Git-logo.png"
+featured_image: "/images/misc/Git-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Git Logo](/images/blogger/Git-logo.png) Η διαδικασία που ακολουθείτε για τη διαχείριση του κώδικα στο GitHub μπορεί να βασίζεται σε ένα τυπικό workflow χρήσης του Git, όπως ο κεντρικός κλάδος (main branch) και οι κλάδοι λειτουργίας (feature branches). Εδώ είναι μια συνηθισμένη διαδικασία, μαζί με τις αντίστοιχες εντολές Git που χρησιμοποιούνται:  
+![Git Logo](/images/misc/Git-logo.png) Η διαδικασία που ακολουθείτε για τη διαχείριση του κώδικα στο GitHub μπορεί να βασίζεται σε ένα τυπικό workflow χρήσης του Git, όπως ο κεντρικός κλάδος (main branch) και οι κλάδοι λειτουργίας (feature branches). Εδώ είναι μια συνηθισμένη διαδικασία, μαζί με τις αντίστοιχες εντολές Git που χρησιμοποιούνται:  
   
 
 ### 0\. Forking & Cloning:
@@ -74,4 +74,4 @@ git pull origin main
 
 Στη συνέχεια θα δούμε τρόπο εργασίας και χρήση εντολών (το είχαμε δει και σε προηγούμενο άρθρο).  
   
-![Git Workflow](/images/blogger/git-workflow.gif)
+![Git Workflow](/images/misc/git-workflow.gif)

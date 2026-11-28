@@ -10,13 +10,13 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "hands free"
-featured_image: "https://www.dropbox.com/s/sl7j6ze67pizob9/h350.jpg?raw=1"
+featured_image: "/images/opensuse/bluetooth_audio/h350.jpg"
 author: "Efstathios Iosifidis"
 ---
 
 Έχω στην κατοχή μου ένα παροπλισμένο bluetooth όπως βλέπετε της φωτογραφίας.  
   
-![](https://www.dropbox.com/s/sl7j6ze67pizob9/h350.jpg?raw=1)  
+![](/images/opensuse/bluetooth_audio/h350.jpg)  
   
 Σκέφτηκα το εξής. Μιας και το έχω που κάθεται, δεν το δοκιμάζω να το κάνω ακουστικό-μικρόφωνο για τον υπολογιστή ώστε να μην έχω καλώδια κλπ; Καλά ήταν και η περιέργεια να δω αν γίνεται.  
   

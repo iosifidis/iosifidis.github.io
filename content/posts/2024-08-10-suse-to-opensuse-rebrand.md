@@ -9,11 +9,11 @@ categories:
   - "opensuse-gr"
   - "rebrand"
   - "misc"
-featured_image: "/images/blogger/openSUSE-logo24.png"
+featured_image: "/images/opensuse/openSUSE-logo24.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE new logo](/images/blogger/openSUSE-logo24.png)
+![openSUSE new logo](/images/opensuse/openSUSE-logo24.png)
 
 > Το διοικητικό συμβούλιο του openSUSE συζητά το αίτημα της SUSE να σταματήσει να χρησιμοποιεί την επωνυμία της, τονίζοντας την ανάγκη για συνεργασία και καλή θέληση.
 

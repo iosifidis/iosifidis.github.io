@@ -32,12 +32,12 @@ I had left over swag from previous conferences I've been, so participants took e
 <!--more-->
 
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_owncloud_swag.JPG)  
+![](/images/nextcloud/owncloud/monades_aristeias_owncloud_swag.JPG)  
 Here are some pictures from the presentation:  
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_nov_12/1.jpg)  
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_nov_12/2.jpg)  
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_nov_12/3.jpg)  
+![](/images/nextcloud/owncloud/monades_aristeias_nov_12/1.jpg)  
+![](/images/nextcloud/owncloud/monades_aristeias_nov_12/2.jpg)  
+![](/images/nextcloud/owncloud/monades_aristeias_nov_12/3.jpg)  
 Here is the video of the presentation (Greek):  
 
 <iframe width="560" height="315" src="//www.youtube.com/embed/ih-5-oAXM20" frameborder="0" allowfullscreen></iframe>

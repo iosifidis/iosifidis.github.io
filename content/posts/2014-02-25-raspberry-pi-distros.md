@@ -64,4 +64,4 @@ user: root
 pass: linux  
   
 Προσωπικά, έχω συνδέσει το Raspberry Pi κατευθείαν επάνω στο router και δουλεύει μια χαρά.  
-![owncloud on Raspberry Pi using Raspbian](http://dl.dropbox.com/u/20413076/raspberry/PiCloud_router.jpg)
+![owncloud on Raspberry Pi using Raspbian](/images/raspberry-pi/raspberry/PiCloud_router.jpg)

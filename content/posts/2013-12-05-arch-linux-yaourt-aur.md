@@ -7,11 +7,11 @@ categories:
   - "arch linux"
   - "yaourt"
   - "AUR"
-featured_image: "/images/blogger/arch-8bit.jpg"
+featured_image: "/images/arch/arch-8bit.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Μικρή συμβουλή για την εγκατάσταση με το yaourt \(αποθετήριο AUR\)](/images/blogger/arch-8bit.jpg) Ωραίο είναι το αποθετήριο AUR στη διανομή Arch Linux αλλά ρωτάει πολλά. Εάν εγκαθιστάτε πολλά προγράμματα (πχ μετά από format) θα σας ρωτάει τα εξής:  
+![Μικρή συμβουλή για την εγκατάσταση με το yaourt \(αποθετήριο AUR\)](/images/arch/arch-8bit.jpg) Ωραίο είναι το αποθετήριο AUR στη διανομή Arch Linux αλλά ρωτάει πολλά. Εάν εγκαθιστάτε πολλά προγράμματα (πχ μετά από format) θα σας ρωτάει τα εξής:  
   
 Edit PKGBUILD ? [Y/n] ("A" to abort)  
 Edit .install ? [Y/n] ("A" to abort)  

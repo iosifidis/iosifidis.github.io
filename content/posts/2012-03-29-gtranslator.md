@@ -8,7 +8,7 @@ categories:
   - "gtranslator"
   - "Gnome"
   - "μετάφραση"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/vertaal/mnimi.png"
+featured_image: "/images/opensuse/vertaal/mnimi.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,7 +21,7 @@ author: "Efstathios Iosifidis"
   
 2\. Ανοίξτε το gtranslator> Επεξεργασία> Προτιμήσεις> Μεταφραστική μνήμη  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/vertaal/mnimi.png)  
+![](/images/opensuse/vertaal/mnimi.png)  
 
 <!--more-->
 

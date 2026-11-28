@@ -9,7 +9,7 @@ categories:
   - "13.1"
   - "evergreen"
   - "Firefox"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/terminal.png"
+featured_image: "/images/opensuse/11_4_evergreen/terminal.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -22,7 +22,7 @@ author: "Efstathios Iosifidis"
 Ίσως είναι ο πιο εύκολος τρόπος. Ανοίξτε τερματικό και δώστε την εντολή:  
 sudo zypper ar --refresh -r http://download.opensuse.org/evergreen/11.4/openSUSE:Evergreen:11.4.repo   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/terminal.png)  
+![](/images/opensuse/11_4_evergreen/terminal.png)  
   
 
 <!--more-->
@@ -36,24 +36,24 @@ zypper patch
 http://download.opensuse.org/evergreen/11.4/   
   
 όπως δείχνει η εικόνα:  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/yast.png)  
+![](/images/opensuse/11_4_evergreen/yast.png)  
   
 Αφού προστεθεί, πρέπει να βλέπετε τα αποθετήριά σας:  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/evergreen-repo.png)  
+![](/images/opensuse/11_4_evergreen/evergreen-repo.png)  
   
 Εδώ αξίζει να πούμε ότι τα αποθετήρια που πρέπει να είναι ενεργοποιημένα είναι τα openSUSE 11.4 oss, non-oss, packman και Evergreen. Οτιδήποτε άλλο, μπορεί να μην είναι σταθερό για το σύστημά σας.  
   
 Πατήστε λοιπόν OK για να συνεχίσετε. Αποδέχεστε το κλειδί.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/evergreen-trust.png)  
+![](/images/opensuse/11_4_evergreen/evergreen-trust.png)  
   
 Και προχωρήστε στην αναβάθμιση.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/update.png)  
+![](/images/opensuse/11_4_evergreen/update.png)  
   
 Αφού αναβαθμιστούν όλα, θα χρειαστείτε επανεκκίνηση.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/terminal-kernel.png)  
+![](/images/opensuse/11_4_evergreen/terminal-kernel.png)  
   
 Όπως βλέπετε, η έκδοση έχει **GNOME 2.32.1** και πυρήνα **3.0.80-52**.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/system-monitor.png)  
+![](/images/opensuse/11_4_evergreen/system-monitor.png)  
   
 Τέλος βλέπουμε **Firefox 23**.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/11_4_evergreen/firefox.png)
+![](/images/opensuse/11_4_evergreen/firefox.png)

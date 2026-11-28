@@ -12,13 +12,13 @@ categories:
   - "opensuse-en"
   - "Gnome"
   - "owncloud"
-featured_image: "http://dl.dropbox.com/u/20413076/fosscomm/2012/DSC02857.JPG"
+featured_image: "/images/events/fosscomm/2012/DSC02857.JPG"
 author: "Efstathios Iosifidis"
 ---
 
 [Fosscomm](<http://serres.fosscomm.gr/>) is the annual conference of the Greek Free Software communities. This year took place on May 12-13 and I had 4 presentations.  
 We organized the road trip with friends from Thessaloniki.  
-![](http://dl.dropbox.com/u/20413076/fosscomm/2012/DSC02857.JPG)   
+![](/images/events/fosscomm/2012/DSC02857.JPG)   
   
 
 <!--more-->
@@ -33,7 +33,7 @@ Here some pictures.
   
 **openSUSE medical project**   
 [openSUSE medical project](<http://en.opensuse.org/Portal:Medical>), is a medical oriented flavor of openSUSE. I presented the project, what's in it now and the future of the project. I had some buttons with me that I gave to the audience. You can find my presentation (in Greek) [here](<http://serres.fosscomm.gr/Presentations/medical@FOSSCOMM-2012.pdf>).  
-Here's the picture: ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/medical.jpg)   
+Here's the picture: ![](/images/gnu-health/fosscomm/2012/medical.jpg)   
   
 **ownCloud**   
 [ownCloud](<http://owncloud.org>) is an awesome tool for store files, calendar, contacts, bookmarks etc. It was one of the projects that I worked a lot before the conference. I had some swag that I made myself and also some livecds with the openSUSE's owncloud in a box appliance.  
@@ -41,7 +41,7 @@ See my presentation:
 
 <iframe src="https://docs.google.com/presentation/embed?id=1ZlwGdUnF2syOvmz1sCxZPFtVZ3L1a7F_ChqgU_hpWU8&amp;start=false&amp;loop=true&amp;delayms=3000" frameborder="0" width="480" height="389" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
-Some pictures: ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/owncloud/owncloud-booth.JPG) ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/owncloud/owncloud.JPG) ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/owncloud/owncloud1.JPG) ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/owncloud/owncloud0.JPG)   
+Some pictures: ![](/images/nextcloud/fosscomm/2012/owncloud/owncloud-booth.JPG) ![](/images/nextcloud/fosscomm/2012/owncloud/owncloud.JPG) ![](/images/nextcloud/fosscomm/2012/owncloud/owncloud1.JPG) ![](/images/nextcloud/fosscomm/2012/owncloud/owncloud0.JPG)   
   
 **Animal Shelter Manager**   
 [Animal Shelter Manager](<http://sheltermanager.com/site/en_home.html>) is an open source project that helps Animal Shelters to manage their animals and publish them to the web, so the animals can be adopted by pet lovers. I had with me [livecds based on Gnome with the program](<http://sourceforge.net/projects/pclosasm/>). Fortunately, local animal shelter president and assistants contacted me and they're interested to apply it to their shelter. I guess I have to visit them again ;-)  
@@ -50,4 +50,4 @@ The presentation:
 <iframe src="https://docs.google.com/presentation/embed?id=1mUjb4UGjk1T4tHnxFCwWlwAoPqOPQOp6LeP2V8sNJJ4&amp;start=false&amp;loop=true&amp;delayms=3000" frameborder="0" width="480" height="389" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
   
-Some pictures: ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/asm1.JPG) ![](http://dl.dropbox.com/u/20413076/fosscomm/2012/asm2.JPG) Family picture: ![](http://gnome.gr/wp-content/uploads/2012/05/IMG_5987.jpg) Thank you SerLUG for the conference.
+Some pictures: ![](/images/events/fosscomm/2012/asm1.JPG) ![](/images/events/fosscomm/2012/asm2.JPG) Family picture: ![](http://gnome.gr/wp-content/uploads/2012/05/IMG_5987.jpg) Thank you SerLUG for the conference.

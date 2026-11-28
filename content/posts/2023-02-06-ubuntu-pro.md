@@ -8,11 +8,11 @@ categories:
   - "Ubuntu Pro"
   - "LTS"
   - "Ubuntu LTS"
-featured_image: "/images/blogger/ubuntu-pro.jpg"
+featured_image: "/images/ubuntu/ubuntu-pro.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Ubuntu Pro](/images/blogger/ubuntu-pro.jpg)
+![Ubuntu Pro](/images/ubuntu/ubuntu-pro.jpg)
 
 # Ubuntu Pro
 
@@ -147,7 +147,7 @@ $ pro fix CVE-2021-3583
 Οι άδειες συνδέονται με τα εγκατεστημένα συστήματά σας που λειτουργούν με Ubuntu. Συνδέετε σε κάθε Ubuntu το προσωπικό σου "token" και το Ubuntu Pro μπαίνει σε λειτουργία.  
 $ sudo pro attach TOKEN   
 Μπορείτε να δείτε τις άδειές σας (με το "token") και πόσα μηχανήματα έχετε συνδέσει στην διεύθυνση <https://ubuntu.com/pro/dashboard>   
-![Ubuntu Pro Dashboard](/images/blogger/UA%2Bscr%2B3.jpg)
+![Ubuntu Pro Dashboard](/images/ubuntu/UA%2Bscr%2B3.jpg)
 
 ### Χρειαζόμαστε το Ubuntu Pro; Υποβαθμίζεται το Ubuntu LTS;
 

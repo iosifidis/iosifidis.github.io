@@ -8,11 +8,11 @@ categories:
   - "στατική IP"
   - "arch linux"
   - "archlinux"
-featured_image: "/images/blogger/Archlinux-logo.png"
+featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Στατική IP σε Arch](/images/blogger/Archlinux-logo.png)   
+![Στατική IP σε Arch](/images/arch/Archlinux-logo.png)   
 Αυτό είναι ένα θέμα που με απασχόλησε κυρίως στο Raspberry Pi. Σε Debian-οειδή είναι αρκετά εύκολη κατάσταση. Εδώ γίνεται με αρκετούς τρόπους. Ο πιο εύκολος νομίζω είναι μέσω του netctl. Εάν δεν το έχετε εγκαταστήσει, τότε μπορείτε να το εγκαταστήσετε με το **pacman -S netctl**.  
 Πάμε να δούμε τις ρυθμίσεις του:  
   

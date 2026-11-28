@@ -15,11 +15,11 @@ categories:
   - "εγκατάσταση"
   - "VNC"
   - "remote"
-featured_image: "/images/blogger/Opensuse-logo.png"
+featured_image: "/images/opensuse/Opensuse-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE logo](/images/blogger/Opensuse-logo.png)
+![openSUSE logo](/images/opensuse/Opensuse-logo.png)
 
 # ΠΡΟΒΛΗΜΑ
 
@@ -58,9 +58,9 @@ THE END...
 4\. Εάν δεν κάνετε εγκατάσταση dual boot (Windows και Linux), τότε αγνοήστε. Πρέπει να φτιάξετε τα partitions μέσα από τα windows. Ανοίξτε το Disk Management και επιλέξτε τον δίσκο που θα κάνετε εγκατάσταση το Linux. Εκεί θα πρέπει να μικρύνετε το partition και να φτιάξετε ένα νέο partition.  
   
 5\. Κάνετε εκκίνηση του υπολογιστή από το USB. Επιλέξτε Installation.  
-![openSUSE Installation](/images/blogger/vnc-installation.png)   
+![openSUSE Installation](/images/opensuse/vnc-installation.png)   
 6\. Εκεί θα πρέπει να γράψετε τα εξείς:  
-netsetup=1 vnc=1 ![openSUSE installation values](/images/blogger/vnc-installation-values.png)  
+netsetup=1 vnc=1 ![openSUSE installation values](/images/opensuse/vnc-installation-values.png)  
 Ας αναλύσουμε το παραπάνω.  
   
 
@@ -68,12 +68,12 @@ netsetup=1 vnc=1 ![openSUSE installation values](/images/blogger/vnc-installatio
 
 **netsetup=τιμη**  
 Εδώ ουσιαστικά ενεργοποιούμε το δίκτυο στην εγκατάσταση. Με την τιμή 1, απλά του λέμε ότι θέλουμε να το ενεργοποιήσουμε. Σε επόμενη φάση, θα μας ρωτήσει αν θέλουμε να ρυθμιστεί αυτόματα το DHCP.  
-![Ερώτημα για αυτόματη ρύθμιση του DHCP](/images/blogger/vnc-question-dhcp.png)   
+![Ερώτημα για αυτόματη ρύθμιση του DHCP](/images/opensuse/vnc-question-dhcp.png)   
 Άλλες τιμές είναι οι εξής:  
 \- **netsetup=dhcp** : Εδώ του λέμε ότι θέλουμε να γίνει αυτόματη λήψη στοιχείων μέσω DHCP. Θα εμφανιστεί η παρακάτω οθόνη, και θα συνεχίσει η διαδικασία.  
-![Λήψη ρυθμίσεων από DHCP](/images/blogger/vnc-enable-dhcp.png)   
+![Λήψη ρυθμίσεων από DHCP](/images/opensuse/vnc-enable-dhcp.png)   
 \- **netsetup=-dhcp** : Εδώ του λέμε ότι θέλουμε να εισάγουμε εμείς τις ρυθμίσεις δικτύου. Θα εμφανιστεί η παρακάτω οθόνη, και θα συνεχίσει η διαδικασία.  
-![Χειροκίνητη ρύθμιση DCHP](/images/blogger/vnc-manual-dhcp.png)  
+![Χειροκίνητη ρύθμιση DCHP](/images/opensuse/vnc-manual-dhcp.png)  
 Εκτός της IP, θα σας ζητήσει και την διεύθυνση geteway, name server.  
   
 
@@ -81,9 +81,9 @@ netsetup=1 vnc=1 ![openSUSE installation values](/images/blogger/vnc-installatio
 
 **vnc=1**  
 Εδώ ουσιαστικά ενεργοποιούμε τον VNC server κατά την εγκατάσταση. Θα μας εμφανιστεί η οθόνη για να εισάγουμε το συνθηματικό.  
-![Εισαγωγή συνθηματικού](/images/blogger/vnc-password.png)   
+![Εισαγωγή συνθηματικού](/images/opensuse/vnc-password.png)   
 Αυτό μπορεί να μην εμφανιστεί εάν εισάγετε το συνθηματικό (πχ opensuse) στην αρχή. Δηλαδή εάν δώσετε την εντολή: vnc=1 vncpassword=opensuse Τελικά, θα καταλήξετε στην παρακάτω οθόνη.  
-![Δίκτυο VNC](/images/blogger/vnc-network.png)   
+![Δίκτυο VNC](/images/opensuse/vnc-network.png)   
 7\. [Port foward](<https://portforward.com/>) στο Router σας. Ποιες πόρτες πρέπει να ανοίξουν; Για αρχή πρέπει να ανοίξετε τις **TCP 5901** και **TCP 5801** για την διεπαφή μέσω browser. Όπως βλέπετε στην παραπάνω φωτογραφία, λέει ότι θα χρησιμοποιηθεί η πόρτα **TCP 5801**.  
   
 7.1 Εάν δεν θέλετε να στέλνετε την εξωτερική σας IP (δεν συνίσταται), καλό είναι να στήσετε ένα ddns και να δώσετε αυτό στον φίλο σας.  
@@ -98,43 +98,43 @@ gvncviewer 192.168.1.100:1
   
 **Για openSUSE:**  
 vncviewer 192.168.1.100:1 Η παραπάνω πόρτα είναι η 5801.  
-![Σύνδεση μέσω VNC στο απομακρυσμένο σύστημα](/images/blogger/vnc-vncviewer-connect.png)   
+![Σύνδεση μέσω VNC στο απομακρυσμένο σύστημα](/images/opensuse/vnc-vncviewer-connect.png)   
 Αφού εισάγει το συνθηματικό που ορίστηκε στην αρχή στο σύστημα host, τότε περιμένει να γίνει η σύνδεση και θα δεί την παρακάτω εικόνα.  
-![Εγκατάσταση openSUSE στο απομακρυσμένο σύστημα](/images/blogger/vnc-vncviewer-install.png) Εδώ βλέουμε στα δεξιά το απομακρυσμένο σύστημα (είναι σε VirtualBox για τις δοκιμές ώστε να γραφτεί το άρθρο), στα αριστερά είναι το τερματικό του απομακρυσμένου υπολογιστή και στο κέντρο είναι αυτό που βλέπει ο απομακρυσμένος χρήστης για να προχωρήσει στην εγκατάσταση.  
+![Εγκατάσταση openSUSE στο απομακρυσμένο σύστημα](/images/opensuse/vnc-vncviewer-install.png) Εδώ βλέουμε στα δεξιά το απομακρυσμένο σύστημα (είναι σε VirtualBox για τις δοκιμές ώστε να γραφτεί το άρθρο), στα αριστερά είναι το τερματικό του απομακρυσμένου υπολογιστή και στο κέντρο είναι αυτό που βλέπει ο απομακρυσμένος χρήστης για να προχωρήσει στην εγκατάσταση.  
   
 8.1.1 Αντίστοιχα, μπορεί να ανοίξετε το Gnome-boxes και να δημιουργήσει νέα σύνδεση σε απομακρυσμένο υπολογιστή. Στο παράθυρο που θα ανοίξει, πληκτρολογεί:  
-vnc://192.168.1.100:5901 ![GNOME Boxes σύνδεση](/images/blogger/vnc-boxes-connect.png)   
+vnc://192.168.1.100:5901 ![GNOME Boxes σύνδεση](/images/opensuse/vnc-boxes-connect.png)   
 Και αφού εισάγει το συνθηματικό του vnc του host, τότε θα συνδεθεί.  
-![GNOME Boxes εγκατάσταση](/images/blogger/vnc-boxes-install.png)   
+![GNOME Boxes εγκατάσταση](/images/opensuse/vnc-boxes-install.png)   
   
 8.2 Πιο όμορφο είναι μέσω browser. Όπως μας έχει πει παραπάνω, πρέπει να μπορεί να εκτελεί προγράμματα Java. Εδώ πρέπει να χρησιμοποιήσει την IP διεύθυνση που δώσατε κατά την ρύθμιση DHCP (192.168.1.100):  
-192.168.1.100:5801 ![Περιηγητής με vnc](/images/blogger/vnc-browser.png) Εδώ πατάει σύνδεση και του ζητείται το συνθηματικό.  
-![Εισαγωγή συνθηματικού VNC στον περιηγητή](/images/blogger/vnc-browser-connect.png) Και καταλήγουμε στην εικόνα να ξεκινήσουμε την εγκατάσταση.  
-![Εγκατάσταση openSUSE μέσω περιηγητή](/images/blogger/vnc-browser-install.png)   
+192.168.1.100:5801 ![Περιηγητής με vnc](/images/opensuse/vnc-browser.png) Εδώ πατάει σύνδεση και του ζητείται το συνθηματικό.  
+![Εισαγωγή συνθηματικού VNC στον περιηγητή](/images/opensuse/vnc-browser-connect.png) Και καταλήγουμε στην εικόνα να ξεκινήσουμε την εγκατάσταση.  
+![Εγκατάσταση openSUSE μέσω περιηγητή](/images/opensuse/vnc-browser-install.png)   
   
 
 ## BONUS
 
 Η εγκατάσταση μπορεί να γίνει και μέσω ssh. Είναι προτιμότερη μέσω ssh δίοτι είναι πιο ασφαλές περιβάλλον. Πως γίνεται αυτό; Ουσιαστικά είναι ίδια διδικασία. Κατά την έναρξη, δίνετε τα παρακάτω:  
-netsetup=1 ssh=1 ssh.password=opensuse ![Εγκατάσταση με ssh](/images/blogger/ssh-values-net.png) Με την ίδια λογική για το netsetup. Το έχω δοκιμάσει και χωρίς το netsetup και δουλεύει μια χαρά.  
+netsetup=1 ssh=1 ssh.password=opensuse ![Εγκατάσταση με ssh](/images/opensuse/ssh-values-net.png) Με την ίδια λογική για το netsetup. Το έχω δοκιμάσει και χωρίς το netsetup και δουλεύει μια χαρά.  
   
 \- **ssh=1** : Ενεργοποιεί την εγκατάσταση μέσω ssh.  
   
 \- **ssh.password=κωδικός** : Καθορίζει το συνθηματικό SSH του χρήστη root για την εγκατάσταση.  
   
-![ssh ready](/images/blogger/ssh-network.png) Και τώρα θα δούμε επίσης 2 τρόπους.  
+![ssh ready](/images/opensuse/ssh-network.png) Και τώρα θα δούμε επίσης 2 τρόπους.  
   
 **1ος τρόπος: GNOME-BOXES**  
   
 Στο Gnome Boxes πρέπει να δημιουργήσει νέα σύνδεση σε απομακρυσμένο υπολογιστή. Στο παράθυρο που θα ανοίξει, πληκτρολογεί:  
-![Σύνδεση gnome-boxes με SSH](/images/blogger/ssh-gnome-boxes-connect.png) Θα ανοίξει ένα παράθυρο, όπου πρέπει να αποδεχτεί το κλειδί και να πληκτρολογήσει το συνθηματικό (είχαμε δώσει opensuse).  
-![Gnome Boxes password](/images/blogger/ssh-gnome-boxes-password.png) Στη συνέχεια για να ξεκινήσει η εγκατάσταση, βλέπουμε τι μας λέει και εκτελούμε την εντολή:  
-yast.ssh ![Gnome Boxes εγκατάσταση openSUSE μέσω ssh](/images/blogger/ssh-gnome-boxes-install.png) **2ος τρόπος: Τερματικό**  
+![Σύνδεση gnome-boxes με SSH](/images/gnome/ssh-gnome-boxes-connect.png) Θα ανοίξει ένα παράθυρο, όπου πρέπει να αποδεχτεί το κλειδί και να πληκτρολογήσει το συνθηματικό (είχαμε δώσει opensuse).  
+![Gnome Boxes password](/images/gnome/ssh-gnome-boxes-password.png) Στη συνέχεια για να ξεκινήσει η εγκατάσταση, βλέπουμε τι μας λέει και εκτελούμε την εντολή:  
+yast.ssh ![Gnome Boxes εγκατάσταση openSUSE μέσω ssh](/images/gnome/ssh-gnome-boxes-install.png) **2ος τρόπος: Τερματικό**  
   
 Στο τερματικό εκτελούμε την παρακάτω εντολή:  
 ssh root@IP Θα μας ζητήσει το συνθηματικό και θα μπούμε. Επόμενο βήμα να εκτελέσουμε την εντολή:  
-yast.ssh ![Είσοδος με χρήση ssh μεσω τερματικού εγκατάσταση openSUSE](/images/blogger/ssh-terminal-yast.png) Και είμαστε έτοιμοι να εγκαταστήσουμε το openSUSE.  
-![Εγκατάσταση με χρήση ssh μέσω τερματικού και εγκατάσταση openSUSE](/images/blogger/ssh-terminal-install.png)   
+yast.ssh ![Είσοδος με χρήση ssh μεσω τερματικού εγκατάσταση openSUSE](/images/opensuse/ssh-terminal-yast.png) Και είμαστε έτοιμοι να εγκαταστήσουμε το openSUSE.  
+![Εγκατάσταση με χρήση ssh μέσω τερματικού και εγκατάσταση openSUSE](/images/opensuse/ssh-terminal-install.png)   
   
 Για το πως θα γίνει η εγκατάσταση, υπάρχουν πολλοί οδηγοί στην σελίδα μου αλλά μπορείτε να [βρείτε και εδώ](<https://opensuse-guide.org/installation.php>).  
   

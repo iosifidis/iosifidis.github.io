@@ -6,17 +6,17 @@ slug: "opensuse-gnome-fosscomm-2011"
 categories:
   - "Gnome"
   - "opensuse-gr"
-featured_image: "/images/blogger/banner-box.png"
+featured_image: "/images/events/banner-box.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/banner-box.png)  
+![](/images/events/banner-box.png)  
   
 Όπως κάθε χρόνο, έτσι και φέτος διεξήχθη το συνέδριο [FOSSCOMM στην Πάτρα στις 7 – 8 Μαϊου](<http://patras.fosscomm.gr/>) από το Patras Linux User Group (PLUG) και το Τμήμα Μηχανικών Ηλεκτρονικών Υπολογιστών & Πληροφορικής (Εργαστήριο Ηλεκτρονικών Υπολογιστών/ Υπολογιστικό Κέντρο) του Πανεπιστημίου Πατρών.  
   
 Μαζί με την κοινότητα openSUSE, εκπροσώπησα και την κοινότητα Gnome.  
   
-Με την κοινότητα openSUSE, παρουσίασα το [SUSE Studio](<http://dl.dropbox.com/u/20413076/opensuse/presentations/SUSE-Studio-el.odp>), συμμετείχα στην παρουσίαση της [openSUSE medical](<http://patras.fosscomm.gr/talks/remove%20software%20FOSSCOMM2011.odp>), παρουσίασα τον Οδηγό επιβίωσης για νέους χρήστες openSUSE-Χρήση Κοινοτικών Εργαλείων.  
+Με την κοινότητα openSUSE, παρουσίασα το [SUSE Studio](</files/opensuse/presentations/SUSE-Studio-el.odp>), συμμετείχα στην παρουσίαση της [openSUSE medical](<http://patras.fosscomm.gr/talks/remove%20software%20FOSSCOMM2011.odp>), παρουσίασα τον Οδηγό επιβίωσης για νέους χρήστες openSUSE-Χρήση Κοινοτικών Εργαλείων.  
 
 <!--more-->
 

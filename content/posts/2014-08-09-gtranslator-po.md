@@ -8,7 +8,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "μετάφραση"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/gnome/gtranslator/01.png"
+featured_image: "/images/gnome/gtranslator/01.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -22,18 +22,18 @@ author: "Efstathios Iosifidis"
   
 1\. Αρχικά έχει κάποια δημογραφικά. Όνομα και e-mail. Βλέπετε ότι λέει και profil. Εδώ θα βάλετε το όνομα του profil που θα ρυθμίσετε. Εάν πχ μεταφράζετε άλλο project, μπορείτε να χρησιμοποιήσετε διαφορετικό mail αλλά και διεύθυνση της ομάδας.  
   
-![Προσωπικά στοιχεία](https://dl.dropboxusercontent.com/u/20413076/gnome/gtranslator/01.png)
+![Προσωπικά στοιχεία](/images/gnome/gtranslator/01.png)
 
 <!--more-->
 
   
 2\. Στο σημείο αυτό έχει πολλές ρυθμίσεις. Όμως μπορούν να γίνουν με μία κίνηση. Γράψτε **el** στο Language code και θα συμπληρώσει αυτόματα όλα τα άλλα.   
   
-![Ρυθμίσεις ομάδας](https://dl.dropboxusercontent.com/u/20413076/gnome/gtranslator/02.png)  
+![Ρυθμίσεις ομάδας](/images/gnome/gtranslator/02.png)  
 Το μόνο που θα χρειαστείτε να συμπληρώσετε εσείς, είναι η διεύθυνση της ομάδας. Το πρόγραμμα "αφήνει" ένα ίχνος στο αρχείο, έτσι ώστε να γνωρίζει κάποιος που θα ψάξει, το mail της μεταφραστικής ομάδας.  
   
-![Mail ομάδας](https://dl.dropboxusercontent.com/u/20413076/gnome/gtranslator/03.png)  
+![Mail ομάδας](/images/gnome/gtranslator/03.png)  
 3\. Στο σημείο αυτό έχετε τελειώσει. Σας παρουσιάζει μια σύνοψη των ρυθμίσεών σας.  
   
-![Περίληψη ρυθμίσεων](https://dl.dropboxusercontent.com/u/20413076/gnome/gtranslator/04.png)  
+![Περίληψη ρυθμίσεων](/images/gnome/gtranslator/04.png)  
 Επόμενο βήμα είναι να ανοίξετε το αρχείο po και να μεταφράσετε. Σε περίπτωση που έχετε αποθηκευμένα τα αρχεία του project, μπορείτε να δημιουργήσετε μια μεταφραστική μνήμη όπου κατά τη μετάφραση, θα σας εμφανίζει υποδείξεις μετάφρασης.

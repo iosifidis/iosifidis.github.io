@@ -13,11 +13,11 @@ categories:
   - "νοσοκομεία"
   - "EMR"
   - "raspberry pi"
-featured_image: "/images/blogger/gnuhealth_new_banner_dna_adn-e1571264090274.png"
+featured_image: "/images/gnu-health/gnuhealth_new_banner_dna_adn-e1571264090274.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![GNU Health](/images/blogger/gnuhealth_new_banner_dna_adn-e1571264090274.png)](<https://www.gnuhealth.org/>)  
+[![GNU Health](/images/gnu-health/gnuhealth_new_banner_dna_adn-e1571264090274.png)](<https://www.gnuhealth.org/>)  
 Το [GNU Health](</categories/gnu-health/>) είναι ένα ανοικτού κώδικα σύστημα διαχείρισης πληροφοριών νοσοκομείων (HIS). Κατασκευάστηκε με σκοπό να εξοικονομήσει ένα τεράστιο χρηματικό ποσό στην υγειονομική περίθαλψη.  
   
 Το GNU Health αναπτύχθηκε αρχικά από τον [Dr. Luis Falcon, MD](<https://twitter.com/meanmicio>), έναν γιατρό και επιστήμονα ηλεκτρονικών υπολογιστών που είναι και ακριβιστής του ελεύθερου λογισμικού / λογισμικού ανοικτού κώδικα. Είναι ο ιδρυτής του GNU Solidario, του κύριου οργανισμού της GNU Health, με πρωταρχικό στόχο την υγειονομική περίθαλψη και την εκπαίδευση.  
@@ -37,7 +37,7 @@ author: "Efstathios Iosifidis"
 ## **Τα βασικά χαρακτηριστικά του GNU Health**
 
   
-![Ημερολόγιο GNU Health](/images/blogger/GNUHealth_calendar.png)  
+![Ημερολόγιο GNU Health](/images/gnu-health/GNUHealth_calendar.png)  
 Διαχείριση ημερολογίου GNU Health  
 
   * Πρωτοβάθμια ιατρική περίθαλψη και οικογενειακό ιατρικό ιστορικό
@@ -94,7 +94,7 @@ author: "Efstathios Iosifidis"
 ## **Έτοιμο σύστημα πληροφοριών νοσοκομείων στο RaspberryPi**
 
   
-![Έτοιμο σύστημα πληροφοριών νοσοκομείων στο RaspberryPi](/images/blogger/gnu-health-box.jpg)  
+![Έτοιμο σύστημα πληροφοριών νοσοκομείων στο RaspberryPi](/images/gnu-health/gnu-health-box.jpg)  
 Το [GNU Health χρησιμοποιεί το RaspberryPi](<http://health.gnu.org/embedded>) για να δημιουργήσει ένα πλήρως έτοιμο για χρήση σύστημα EMR, το οποίο μπορεί να χρησιμοποιηθεί χωρίς την ανάγκη δικτύου.  
   
   

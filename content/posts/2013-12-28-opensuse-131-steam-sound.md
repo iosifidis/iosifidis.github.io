@@ -8,11 +8,11 @@ categories:
   - "13.1"
   - "steam"
   - "openSUSE"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/Steam.png"
+featured_image: "/images/opensuse/steam/Steam.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Steam](https://dl.dropboxusercontent.com/u/20413076/opensuse/steam/Steam.png)   
+![Steam](/images/opensuse/steam/Steam.png)   
   
 Έχουμε δει στο παρελθόν πως μπορούμε να εγκαταστήσουμε το [Steam στο openSUSE 12.3](</2013/06/install-steam-on-opensuse.html>). Η εγκατάσταση στην έκδοση 13.1 (αλλά και στις επόμενες επερχόμενες εκδόσεις), γίνεται με τον ίδιο τρόπο.  
   

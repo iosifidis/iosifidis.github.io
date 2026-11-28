@@ -51,4 +51,4 @@ Will copy the file to /etc/sysconfig
   
 4\. Reboot. If everything was OK, then you'll see the following screen. Change session to MATE and you're all set.  
   
-![Login Screen](https://dl.dropboxusercontent.com/u/20413076/opensuse/mate/script/MATE_script.png)
+![Login Screen](/images/opensuse/mate/script/MATE_script.png)

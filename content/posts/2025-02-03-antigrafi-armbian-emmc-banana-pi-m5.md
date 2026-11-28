@@ -9,13 +9,13 @@ categories:
   - "BPi-M5"
   - "pi"
   - "tutorial"
-featured_image: "/images/blogger/Banana_Pi_BPI-M5.jpg"
+featured_image: "/images/misc/Banana_Pi_BPI-M5.jpg"
 author: "Efstathios Iosifidis"
 ---
 
 Το [Banana-Pi BPi-M5](<https://wiki.banana-pi.org/Banana_Pi_BPI-M5?rel=iosifidis.gr>) συνοδεύεται από 16 GB ενσωματωμένης κάρτας πολυμέσων (eMMC). Το eMMC είναι χώρος αποθήκευσης που αποτελείται από μνήμη flash NAND και έναν απλό ελεγκτή αποθήκευσης. Επιπλέον, είναι εξαιρετικά γρήγορο. 
 
-![Banana Pi M5](/images/blogger/Banana_Pi_BPI-M5.jpg)
+![Banana Pi M5](/images/misc/Banana_Pi_BPI-M5.jpg)
 
 Το [Armbian](<https://armbian.com/?rel=iosifidis.gr>), είναι μια δωρεάν έκδοση ανοιχτού κώδικα του Linux που τρέχει σε έναν αριθμό Small Board Computers (SMC), προσφέροντας στους χρήστες τη δυνατότητα να χρησιμοποιήσουν το [Debian](<https://debian.org/?rel=iosifidis.gr>) ή το [Ubuntu](<https://ubuntu.com/?rel=iosifidis.gr>). Με την υποστήριξη της κοινότητας, το Armbian προσφέρει ένα ενημερωμένο σύστημα λειτουργίας για πολλά συστήματα. 
 
@@ -60,12 +60,12 @@ sudo dd if=armbian_bookworm_xfce.img of=mmcblk1 bs=10M status=noxfer
 
 Μόλις γίνει αυτό. Απενεργοποιήστε το BPi-M5 και αφαιρέστε την κάρτα SD.
 
-![Banana Pi M5](/images/blogger/bpi-mi5-ssh.jpg)
+![Banana Pi M5](/images/misc/bpi-mi5-ssh.jpg)
 
 Το Banana-Pi BPi-M5 εκτελείται τώρα από το χώρο αποθήκευσης **eMMC**. 
 
 Η εκτέλεση του "_fdisk -l_ " για άλλη μια φορά θα δείξει επίσης ότι το Banana-Pi BPi-M5 εκτελείται από το eMMc. 
 
-![Banana Pi M5 fdisk](/images/blogger/bpi-mi5-ssh.jpg)
+![Banana Pi M5 fdisk](/images/misc/bpi-mi5-ssh.jpg)
 
 Είναι ένας απλός και γρήγορος τρόπος για να εκτελείτε το BPi-M5 από το **eMMC**.

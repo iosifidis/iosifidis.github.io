@@ -16,11 +16,11 @@ categories:
   - "εγκατάσταση"
   - "Apache"
   - "απεγκατάσταση"
-featured_image: "/images/blogger/XAMPP_logo.png"
+featured_image: "/images/opensuse/XAMPP_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Λογότυπο XAMPP](/images/blogger/XAMPP_logo.png)
+![Λογότυπο XAMPP](/images/opensuse/XAMPP_logo.png)
 
 ## Τι είναι το XAMPP
 
@@ -46,12 +46,12 @@ author: "Efstathios Iosifidis"
 chmod a+x xampp-linux-x64-*-installer.run   
 3\. Στη συνέχεια εισάγετε την παρακάτω εντολή, ώστε να εκκινήσει η εγκατάσταση: sudo ./xampp-linux-x64-*-installer.run   
 4\. Πατήστε **Next** και περιμένετε:  
-![Εγκατάσταση XAMPP](/images/blogger/xampp-install-1.png) ![Εγκατάσταση XAMPP](/images/blogger/xampp-install-2.png) 5\. Όταν τελειώσει η εγκατάσταση, πατήστε το κουμπί **Finish**.  
-![Τερματισμός εγκατάστασης XAMPP](/images/blogger/xampp-install-finish.png) Αυτό θα έχει ως αποτέλεσμα να ανοίξει το xampp. Αν βλεπετε την παρακάτω εικόνα, έχει ολοκηρωθεί επιτυχώς η εγκατάσταση.  
-![XAMPP Manager](/images/blogger/xampp-manager.png) 6\. Αφού ανοίξει το xampp, καλό είναι να δοκιμάσετε εάν δουλεύει. Πως θα το κάνετε αυτό; Μετακινηθείτε στην καρτέλα **Manage Servers** όπου θα σας εμφανίσει τους servers που πρέπει να ενεργοποιήσετε.  
-![Διακομιστές XAMPP απενεργοποιημένοι](/images/blogger/xampp-servers-disabled.png) Επιλέξτε **Apache Web Server** και **MySQL Database** και πατήστε το **Start**. Θα πρέπει να βλέπετε την παρακάτω εικόνα:  
-![Διακομιστές XAMPP απενεργοποιημένοι](/images/blogger/xampp-servers-enabled.png) 7\. Αφού είναι ενεργά, ανοίξτε τον browser και γράψτε **localhost**. Θα πρέπει να βλέπετε την παρακάτω σελίδα:  
-![XAMPP localhost](/images/blogger/xampp-localhost.png) Για να κλείσετε το xampp, πρέπει να κλείσετε τους servers (επιλέξτε τους **Apache Web Server** και **MySQL Database** και πατήστε το Stop).   
+![Εγκατάσταση XAMPP](/images/opensuse/xampp-install-1.png) ![Εγκατάσταση XAMPP](/images/opensuse/xampp-install-2.png) 5\. Όταν τελειώσει η εγκατάσταση, πατήστε το κουμπί **Finish**.  
+![Τερματισμός εγκατάστασης XAMPP](/images/opensuse/xampp-install-finish.png) Αυτό θα έχει ως αποτέλεσμα να ανοίξει το xampp. Αν βλεπετε την παρακάτω εικόνα, έχει ολοκηρωθεί επιτυχώς η εγκατάσταση.  
+![XAMPP Manager](/images/opensuse/xampp-manager.png) 6\. Αφού ανοίξει το xampp, καλό είναι να δοκιμάσετε εάν δουλεύει. Πως θα το κάνετε αυτό; Μετακινηθείτε στην καρτέλα **Manage Servers** όπου θα σας εμφανίσει τους servers που πρέπει να ενεργοποιήσετε.  
+![Διακομιστές XAMPP απενεργοποιημένοι](/images/opensuse/xampp-servers-disabled.png) Επιλέξτε **Apache Web Server** και **MySQL Database** και πατήστε το **Start**. Θα πρέπει να βλέπετε την παρακάτω εικόνα:  
+![Διακομιστές XAMPP απενεργοποιημένοι](/images/opensuse/xampp-servers-enabled.png) 7\. Αφού είναι ενεργά, ανοίξτε τον browser και γράψτε **localhost**. Θα πρέπει να βλέπετε την παρακάτω σελίδα:  
+![XAMPP localhost](/images/opensuse/xampp-localhost.png) Για να κλείσετε το xampp, πρέπει να κλείσετε τους servers (επιλέξτε τους **Apache Web Server** και **MySQL Database** και πατήστε το Stop).   
   
 
 ## Εκκίνηση
@@ -93,11 +93,11 @@ sudo mv wordpress /opt/lampp/htdocs/
 3\. Αλλάξτε τα δικαιώματα με την εντολή:  
 sudo chown -R daemon /opt/lampp/htdocs/wordpress   
 4\. Δημιουργήστε μια βάση δεδομένων. Αφού έχετε εκκινήσει το XAMPP, πρέπει να μετακινηθείτε στην διεύθυνση **http://localhost/phpmyadmin** και πατήστε στην καρτέλα **Βάσεις δεδομένων**. Πχ ονομάστε την wordpress (τι πρωτότυπο) και ως κωδικοποίηση (το ονομάζει Σύνθεση ή Coalition) επιλέξτε είτε **utf8_general_ci** είτε **utf8_unicode_ci** , όπως φαίνεται στην εικόνα.  
-![XAMPP δημιουργία βάσης δεδομένων](/images/blogger/xampp-database.png) 5\. Εγκαταστήστε το wordpress (http://localhost/wordpress). Στο σημείο που θα χρειαστεί να εισάγετε τα δεδομένα της βάσης, θα χρησιμοποιήσετε τα παρακάτω.  
+![XAMPP δημιουργία βάσης δεδομένων](/images/opensuse/xampp-database.png) 5\. Εγκαταστήστε το wordpress (http://localhost/wordpress). Στο σημείο που θα χρειαστεί να εισάγετε τα δεδομένα της βάσης, θα χρησιμοποιήσετε τα παρακάτω.  
 **Database** – wordpress  
 **Username** – root  
 **Password** – (αφήστε το κενό)   
-![Εγκατάσταση wordpress, βάση δεδομένων](/images/blogger/editing-database.jpg) Στις τελευταίες εκδόσεις, προτού ξεκινήσετε την εγκατάσταση του wordpress, πρέπει να επεξεργαστείτε ένα αρχείο. Αυτό είναι το **wp-config.php** στο οποίο εισάγετε το όνομα της βάσης, τον χρήστη και το συνθηματικό. Οπότε δεν θα χρειαστεί να δείτε την παραπάνω οθόνη.   
+![Εγκατάσταση wordpress, βάση δεδομένων](/images/opensuse/editing-database.jpg) Στις τελευταίες εκδόσεις, προτού ξεκινήσετε την εγκατάσταση του wordpress, πρέπει να επεξεργαστείτε ένα αρχείο. Αυτό είναι το **wp-config.php** στο οποίο εισάγετε το όνομα της βάσης, τον χρήστη και το συνθηματικό. Οπότε δεν θα χρειαστεί να δείτε την παραπάνω οθόνη.   
   
 
 ## Απεγκατάσταση

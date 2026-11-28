@@ -8,7 +8,7 @@ categories:
   - "blockchain"
   - "end to end"
   - "onlyoffice"
-featured_image: "/images/blogger/1_onlyoffice_test_e2e.png"
+featured_image: "/images/onlyoffice/1_onlyoffice_test_e2e.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -34,7 +34,7 @@ author: "Efstathios Iosifidis"
   
 Εκκινήστε την εφαρμογή και μεταβείτε στην καρτέλα Ρυθμίσεις (Settings). Κάντε κλικ στο διακόπτη 'Test encryption end-to-end'. Η καρτέλα κρυπτογράφησης από άκρο σε άκρο είναι τώρα διαθέσιμη στην αριστερή πλαϊνή γραμμή:  
   
-![ONLYOFFICE end to end encryption switcher](/images/blogger/1_onlyoffice_test_e2e.png)  
+![ONLYOFFICE end to end encryption switcher](/images/onlyoffice/1_onlyoffice_test_e2e.png)  
   
 
 ### **Βήμα 3: Δημιουργήστε ένα λογαριασμό στο δοκιμαστικό δίκτυο blockchain**
@@ -42,13 +42,13 @@ author: "Efstathios Iosifidis"
   
 Μεταβείτε στην καρτέλα κρυπτογράφησης "End to end" και κάντε κλικ στο κουμπί "Δημιουργία λογαριασμού":  
   
-![ONLYOFFICE encryption tab](/images/blogger/2_onlyoffice_test_e2e.png)  
+![ONLYOFFICE encryption tab](/images/onlyoffice/2_onlyoffice_test_e2e.png)  
 Στο νέο παράθυρο, θα δείτε μια Mnemonic φράση που χρησιμοποιείται για τη δημιουργία του ζεύγους κλειδιών (ιδιωτικού και δημόσιου). Διατηρήστε την ασφαλή, καθώς είναι ο μόνος τρόπος για να ξεκλειδώσετε το blockchain λογαριασμό σας (απαιτείται για να επαναφέρετε το συνθηματικό σας, να έχετε πρόσβαση στο υπάρχον λογαριασμό από άλλο τοπικό μηχάνημα ή να κάνετε εναλλαγή μεταξύ πολλών λογαριασμών).  
 Καθορίστε και επιβεβαιώστε το συνθηματικό του λογαριασμού σας, το οποίο πρέπει να περιέχει τουλάχιστον 8 χαρακτήρες. Θα χρειαστείτε αυτό το συνθηματικό για να ενεργοποιήσετε τη λειτουργία κρυπτογράφησης κατά τις επόμενες συνεδρίες.  
   
 Κάντε κλικ στο κουμπί Δημιουργία λογαριασμού.  
   
-![ONLYOFFICE create blockchain account](/images/blogger/3_onlyoffice_test_e2e.png)  
+![ONLYOFFICE create blockchain account](/images/onlyoffice/3_onlyoffice_test_e2e.png)  
 **Λάβετε υπόψη ότι το ιδιωτικό δίκτυο ONLYOFFICE χρησιμοποιείται μόνο για σκοπούς δοκιμής. Δεν συνιστάται να δοκιμάσετε τη λύση με τα ευαίσθητα έγγραφα.**  
   
 Αυτό είναι όλο! Αρχίστε να επεξεργάζεστε τα τοπικά σας έγγραφα με κρυπτογραφημένη μορφή.

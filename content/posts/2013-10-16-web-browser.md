@@ -9,7 +9,7 @@ categories:
   - "opensuse-gr"
   - "mint"
   - "arch linux"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/elinks/url.png"
+featured_image: "/images/opensuse/elinks/url.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,9 +25,9 @@ pacman -S links elinks
 Για το Links, μπορείτε να εγκαταστήσετε από την διεύθυνση <http://software.opensuse.org/package/links>. Εκεί θα βρείτε τον σύνδεσμο για εγκατάσταση με _1 click install_.  
   
 Αφού το εγκαταστήσετε, ανοίξτε το τερματικό και δώστε είτε links είτε elinks. Θα δείτε την παρακάτω εικόνα που σας ζητάει τον σύνδεσμο για να επισκεφθείτε.  
-![](https://dl.dropboxusercontent.com/u/20413076/elinks/url.png)  
+![](/images/opensuse/elinks/url.png)  
   
   
   
 Να πως φαίνεται η σελίδα σε text based browser.  
-![](https://dl.dropboxusercontent.com/u/20413076/elinks/my_site.png)
+![](/images/opensuse/elinks/my_site.png)

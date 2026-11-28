@@ -9,11 +9,11 @@ categories:
   - "virtual box"
   - "Gnome"
   - "GNOME-Unstable"
-featured_image: "/images/blogger/Archlinux-logo.png"
+featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Εγκατάσταση GNOME-Unstable σε Virtual Box σε Arch Linux](/images/blogger/Archlinux-logo.png)   
+![Εγκατάσταση GNOME-Unstable σε Virtual Box σε Arch Linux](/images/arch/Archlinux-logo.png)   
 Η νέα έκδοση GNOME θα είναι διαθέσιμη σε λίγες ημέρες. Οι περισσότερες διανομές έχουν την υπό ανάπτυξη έκδοση στο δοκιμαστικό αποθετήριο. Από αυτές που γνωρίζω, η Arch Linux και η openSUSE Tumbleweed θα την έχουν σε λίγες ημέρες μετά την επίσημη έκδοση.  
   
 Στην Arch Linux, πως είναι δυνατό να εγκαταστήσουμε την δοκιμαστική έκδοση; Πολύ απλή διαδικασία.  
@@ -48,4 +48,4 @@ pacman -S virtualbox-guest-utils virtualbox-guest-modules
   
 Να και το αποτέλεσμα  
   
-![](https://dl.dropboxusercontent.com/u/20413076/arch/gnome315/2.png)
+![](/images/gnome/arch/gnome315/2.png)

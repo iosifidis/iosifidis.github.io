@@ -10,11 +10,11 @@ categories:
   - "XFCE"
   - "leap"
   - "tumbleweed"
-featured_image: "https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1"
+featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1)  
+![](/images/opensuse/logos/geeko-head-black.png)  
 Κατά την εγκατάσταση του openSUSE θα σας ζητηθεί να επιλέξετε το γραφικό περιβάλλον μεταξύ GNOME/KDE/server/other. Στο other υπάρχει η επιλογή να εγκαταστήσετε το XFCE. Όμως ας πάρουμε την περίπτωση που έχετε εγκαταστήσει κάποιο γραφικό περιβάλλον ή το IceWM και θέλετε να εγκαταστήσετε το XFCE. Προτού το εγκαταστήσετε, ρίξτε μια ματιά στο [Portal](<https://en.opensuse.org/Portal:Xfce>).  
   
 

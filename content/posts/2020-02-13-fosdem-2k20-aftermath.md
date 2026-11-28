@@ -11,11 +11,11 @@ categories:
   - "en"
   - "βρυξέλλες"
   - "onlyoffice"
-featured_image: "/images/blogger/FOSDEM2020_Nextcloud_team.jpg"
+featured_image: "/images/nextcloud/FOSDEM2020_Nextcloud_team.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/FOSDEM2020_Nextcloud_team.jpg)  
+![](/images/nextcloud/FOSDEM2020_Nextcloud_team.jpg)  
 Nextcloud, ONLYOFFICE, DAVx5  
 Every year, the first conference I attend is [FOSDEM](<https://fosdem.org/2020/>). 2020 is no different ([check last year](</2019/02/fosdem-2019-aftermath.html>)). This year was a [Coronavirus](<https://www.cdc.gov/coronavirus/about/index.html>) panic, at least back in Greece. So we had to be prepared for the situation (as much as we can). Although news frightened us, there weren't many people wearing masks.  
   
@@ -25,7 +25,7 @@ My trip this time was via Athens. The "bad" thing was that I woke up pretty earl
   
 On Friday we tried to go to [FSFE PRE-FOSDEM event](<https://registration.fsfe.org/Pre-FOSDEM-2020>), but we missed to meet on time with my friend Isabel. So we managed to arrive at the end. We met there my friends Luis and Axel. So we went straight to [Beer Event](<https://fosdem.org/2020/beerevent/>). Well, it was the first time we arrive early and finally had a BEEEEEEEERRRRRR!!!!!!! :-)  
   
-![Me, Fani, Isabel, Luis on our way to Delirium](/images/blogger/FOSDEM2020-Stathis-Fani-Isabel-Luis.jpg)  
+![Me, Fani, Isabel, Luis on our way to Delirium](/images/events/FOSDEM2020-Stathis-Fani-Isabel-Luis.jpg)  
 Me, Fani, Isabel, Luis on our way to Delirium  
 The first FOSDEM day, we arrived at Nextcloud booth, early in the morning. I was so glad to meet Jos once again and also my friends from [Nextcloud](<https://nextcloud.com/>), [ONLYOFFICE](<https://www.onlyoffice.com/>), and [DAVx5](<https://www.davx5.com/>). 3 projects together, awesome team. Personally, I'm involved in ONLYOFFICE translating and promoting it in Greece, and I also translate DAVx5.  
   
@@ -37,7 +37,7 @@ We've been to building K many times. Meaning took a lot of swag. Well, not for u
   
 Although I've been to Brussels 3 times, no sightseeing, no live presentation. I always say that this year I will attend a presentation but usually I end up watching at my home wearing PJ and slippers. Hopefully next time, at least I can go one day earlier or leave a day later, so I will have a free day to see the city. This time I had the chance to visit Manneken Pis because it was 4 minutes from our Airbnb.  
   
-![Stathis at Manneken Pis](/images/blogger/IMG_20200203_000353.jpg)  
+![Stathis at Manneken Pis](/images/onlyoffice/IMG_20200203_000353.jpg)  
 This year, I didn't take videos to create a VLOG. I did it last year. I also have some videos from previous conferences but no time to edit them.  
   
 You can read the [post of my friends at ONLYOFFICE](<https://www.onlyoffice.com/blog/2020/02/fosdem-2020-onlyoffice-highlights/>).  

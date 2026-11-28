@@ -8,11 +8,11 @@ categories:
   - "gnome-shell"
   - "gnome 3.2"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/gnome/gnome-shell.jpg"
+featured_image: "/images/gnome/gnome-shell.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/gnome/gnome-shell.jpg)  
+![](/images/gnome/gnome-shell.jpg)  
   
 Η κοινότητα Gnome, δημιούργησε μια ιστοσελίδα όπου οι χρήστες του Gnome 3.2 μπορούν να προσθέτουν με ένα απλό κλικ πρόσθετα στο Gnome-Shell. Η διαδικασία είναι απλή, όπως ακριβώς το κάνετε για τα πρόσθετα στον Firefox.  
   

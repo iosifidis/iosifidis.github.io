@@ -7,7 +7,7 @@ categories:
   - "στατιστικά"
   - "συγκριτικά"
   - "windows 10"
-featured_image: "https://www.dropbox.com/s/7h863qzjq50nz4f/winsat.png?raw=1"
+featured_image: "/images/misc/windows/winsat/winsat.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,4 +25,4 @@ Get-WmiObject -class Win32_WinSAT
   
 και θα δείτε τα αποτελέσματα ως εξής:  
   
-![cmd system info windows 10](https://www.dropbox.com/s/7h863qzjq50nz4f/winsat.png?raw=1)
+![cmd system info windows 10](/images/misc/windows/winsat/winsat.png)

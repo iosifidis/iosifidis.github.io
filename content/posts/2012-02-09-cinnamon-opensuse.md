@@ -8,7 +8,7 @@ categories:
   - "εγκατάσταση"
   - "cinnamon"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/cinnamon.png"
+featured_image: "/images/opensuse/cinnamon.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -34,7 +34,7 @@ openSUSE Factory - [ΚΛΙΚ ΓΙΑ ΕΓΚΑΤΑΣΤΑΣΗ](<http://download.ope
   
 Φωτογραφία  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/cinnamon.png)  
+![](/images/opensuse/cinnamon.png)  
   
 ΠΗΓΗ:  
 [openSUSE:GNOME Cinnamon](<http://el.opensuse.org/openSUSE:GNOME_Cinnamon>)

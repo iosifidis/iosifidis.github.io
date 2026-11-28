@@ -8,11 +8,11 @@ categories:
   - "opensuse-gr"
   - "στατική IP"
   - "openSUSE"
-featured_image: "https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1"
+featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1)  
+![](/images/opensuse/logos/geeko-head-black.png)  
 Έχω αναφερθεί πως μπορεί να βάλει κάποιος στατική IP με την [χρήση του YaST](</2015/05/set-static-ip-on-your-opensuse-raspberry-pi.html>). Το συγκεκριμένο άρθρο αναφέρεται στο Raspberry Pi αλλά η χρήση του είναι ίδια και σε υπολογιστή.  
   
 Εδώ θα δούμε πως μπορούμε να ορίσουμε στατική IP με την χρήση τερματικού (όχι του YaST ncurses).  

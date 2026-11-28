@@ -9,11 +9,11 @@ categories:
   - "gnome-shell"
   - "extensions"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/gnome/weather2.png"
+featured_image: "/images/gnome/weather2.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/gnome/weather2.png)   
+![](/images/gnome/weather2.png)   
 Όπως πιθανό να διαβάσατε στο [post](</2012/10/opensuse-conference-2012-prague-here-i.html>), ετοιμάζομαι για το συνέδριο στην Πράγα. Όμως τι καιρό θα κάνει εκεί; Για να απαντήσω σε αυτή την ερώτηση, έψαξα κάποιο weather extension για το Gnome-Shell. Η αλήθεια είναι ότι βρήκα 2-3 αλλά επέλεξα το παρακάτω.  
   
 Καταρχήν, δείτε όλα που αφορούν το συγκεκριμένο extention στο [git](<https://github.com/Neroth/gnome-shell-extension-weather>).  

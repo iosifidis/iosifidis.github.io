@@ -7,7 +7,7 @@ categories:
   - "VOIP"
   - "FOIP"
   - "Fax"
-featured_image: "/images/000webhost/foip/t38%20synaptic.jpg"
+featured_image: "/images/misc/foip/t38%20synaptic.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -18,7 +18,7 @@ FOIP σημαίνει Fax over IP και αναφέρεται στη διαδι�
   
 1\. Εγκαταστήστε από το Synaptic το t38modem (δείτε την φωτογραφία):  
   
-![](/images/000webhost/foip/t38%20synaptic.jpg)  
+![](/images/misc/foip/t38%20synaptic.jpg)  
   
 2\. Κατεβάστε το [zoiper](<http://www.zoiper.com/>). Το zoiper είναι ένα μικρό-απλό VOIP προγραμματάκι. Κατεβάστε το από την σελίδα [download](<http://www.zoiper.com/zlinux.php>). Εμείς θα χρειαστούμε το αρχείο [zoiper211-linux.tar.gz](<http://www.zoiper.com/downloads/free/linux/zoiper211-linux.tar.gz>). Όταν κατέβει, σε τερματικό δώστε:  
   
@@ -30,7 +30,7 @@ tar zxf zoiper211-linux.tar.gz
   
 και θα ανοίξει το πρόγραμμα:  
   
-![zoiper](/images/000webhost/foip/zoiper_screenshot_new3.jpg)  
+![zoiper](/images/misc/foip/zoiper_screenshot_new3.jpg)  
   
 Για περισσότερες πληροφορίες, μπορείτε να δείτε και το [Zoiper Free manual](<http://www.zoiper.com/downloads/Zoiper_2.0_Free_Manual.pdf>).  
   
@@ -44,7 +44,7 @@ tar zxf zoiper211-linux.tar.gz
   
 3\. Πατήστε το εικονιδιάκι (όπως την εικόνα) που θα σας δείξει Send fax.  
   
-![zoiper2zoiperfax](/images/000webhost/foip/zoiper2zoiperfax.gif)  
+![zoiper2zoiperfax](/images/misc/foip/zoiper2zoiperfax.gif)  
   
 4\. Στη συνέχεια θα πρέπει να βρείτε το αρχείο TIFF που δημιουργήσατε στο 1ο βήμα.  
   

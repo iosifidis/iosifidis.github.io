@@ -14,11 +14,11 @@ categories:
   - "φίλοι"
   - "πυλώνες"
   - "misc"
-featured_image: "/images/blogger/Fedora_logo.png"
+featured_image: "/images/fedora/Fedora_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Fedora Logo](/images/blogger/Fedora_logo.png)
+![Fedora Logo](/images/fedora/Fedora_logo.png)
 
 # Εισαγωγή στο Fedora Project
 

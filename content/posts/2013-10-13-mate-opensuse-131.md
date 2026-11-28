@@ -7,11 +7,11 @@ categories:
   - "opensuse-gr"
   - "13.1"
   - "MATE"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/mate/13.1/openSUSE_13.1_RC1-MATE.png"
+featured_image: "/images/opensuse/mate/13.1/openSUSE_13.1_RC1-MATE.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/mate/13.1/openSUSE_13.1_RC1-MATE.png)  
+![](/images/opensuse/mate/13.1/openSUSE_13.1_RC1-MATE.png)  
   
   
 Αφορμή για το παρόν post ήταν η [δημοσίευση του φίλου Ish](<http://hacklog.in/opensuse-13-1-rc1-mate-desktop-experiment/>). Η λογική που ακολουθείται είναι η ίδια και για τις εκδόσεις 12.3 και 12.2.  
@@ -21,7 +21,7 @@ author: "Efstathios Iosifidis"
 1\. Κατεβάστε το DVD από την διεύθυνση <http://software.opensuse.org/131/en> ή για την υπό δοκιμή από εδώ <http://software.opensuse.org/developer/en>. Κάψτε το σε ένα δισκάκι και ξεκινήστε την εγκατάσταση.  
   
 2\. Στο σημείο που θα σας ζητηθεί να επιλέξετε γραφικό περιβάλλον, επιλέξτε **Minimal X Window** όπως στην φωτογραφία.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/mate/13.1/select-other-then-minimal-x-window.png)  
+![](/images/opensuse/mate/13.1/select-other-then-minimal-x-window.png)  
   
   
 

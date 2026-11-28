@@ -7,11 +7,11 @@ categories:
   - "opensuse-gr"
   - "desktop summit"
   - "Gnome"
-featured_image: "/images/blogger/DSCN1627.JPG"
+featured_image: "/images/opensuse/DSCN1627.JPG"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/desktopsummit/acquia_prosper_logo.png)   
+![](/images/opensuse/desktopsummit/acquia_prosper_logo.png)   
   
 Πρώτη μου έξοδος από τα σύνορα της Ελλάδας για να παρακολουθήσω συνέδριο που αφορά το Ελεύθερο Λογισμικό. Ενθουσιασμένος!!! Γνώρισα πολλά άτομα και την νοοτροπία τους. Τολμώ να πω, καμία σχέση με τα Ελληνικά δεδομένα.   
   
@@ -38,12 +38,12 @@ author: "Efstathios Iosifidis"
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-EaARctpVvVwzIwMBXegB6YMW-pcLey1b90lQtkfD4pqlj5P-JSBOJNtXBkO3R1hTMg4a3cbVrBLvt4w8Dank_J1RvsjQjhp7YQ24ay2Ft-dIuvMg-fIRWNQjEGaAhdVStjnXxHQTEN-6/)  
 Jos, Εγώ   
   
-![](/images/blogger/DSCN1627.JPG)  
+![](/images/opensuse/DSCN1627.JPG)  
 Andreas, Εγώ   
   
 Όμως δεν ήταν μόνο αυτοί. Συνάντησα το Mark Shuttleworth (ο οποίος κάθισε πίσω από εμάς στην ουρά στο εστιατόριο για το μεσημεριανό), τον Mark Kretschmann (μας έδειξε και το τατουάζ με το amarok), την Claudia του KDE, τον Manuel "Sputnick" Nickschas του [Quassel](<http://quassel-irc.org/>) (έμενε στο ίδιο δωμάτιο με τον φίλο Θοδωρή και τον Γιώργο Κιαγιαδάκη) κ.α.   
   
-![](/images/blogger/DSCN1640.JPG)  
+![](/images/opensuse/DSCN1640.JPG)  
 Izabel Valverde, Mark Shuttleworth, Εγώ   
   
 Ευχάριστη έκπληξη, την ώρα που μπαίναμε για την ομαδική φωτογραφία, μας μίλησε μια κοπελιά (μου διαφεύγει το όνομά της) από το aMSN. Ήταν η μόνη Ελληνίδα που συναντήσαμε στο συνέδριο.   

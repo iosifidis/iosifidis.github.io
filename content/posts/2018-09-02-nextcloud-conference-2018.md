@@ -14,11 +14,11 @@ categories:
   - "nextcloud pi"
   - "NEC"
   - "onlyoffice"
-featured_image: "/images/blogger/group-pic-2018.jpg"
+featured_image: "/images/onlyoffice/group-pic-2018.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud Conference 2018](/images/blogger/group-pic-2018.jpg)  
+![Nextcloud Conference 2018](/images/onlyoffice/group-pic-2018.jpg)  
 Ακόμα μια χρονιά συμμετείχα σε ένα καταπληκτικό συνέδριο της κοινότητας Nextcloud. Κλασικός τόπος διεξαγωγής του το Βερολίνο τις ημέρες 26-27 Αυγούστου. Το συνέδριο αποτελούνταν από hackdays, 2 ημέρες συνεδρίου με ομιλίες από την κοινότητα (26-27 Αυγούστου) και μια μέρα με ομιλίες για τους εταιρικούς πελάτες (δεν μας ενδιέφεραν). Αυτή τη φορά πήγα με τον Παντελεήμων Σαράντο που ήρθε πρώτη φορά πέρσι, μπήκε στο σούπερ project [Nextcloud Pi](<https://github.com/nextcloud/nextcloudpi>). Μαζί μου ήρθε και ο Ιωσήφ Αδαμίδης. Πρώτη φορά. Ελπίζω όχι η τελευταία!!!  
   
 Προσωπικά εκπροσώπησα το project openSUSE με booth στους διαδρόμους του πανεπιστημίου. Όμως βοήθησα λίγο τους διοργανωτές στο στήσιμο του συνεδρίου, σε ότι εργασία θεώρησαν ότι θα μπορούσα να βοηθήσω.  
@@ -59,7 +59,7 @@ author: "Efstathios Iosifidis"
 <https://nextcloud.com/signup/>  
 όπου θα γράψετε το mail σας και ένα password και θα εγγραφείτε στον κοντινότερο provider Nextcloud. Θα σας δώσει 2 GB χώρο αποθήκευσης. Το ίδιο μπορεί να γίνει και μέσα από τις εφαρμογές του κινητού σας.  
   
-![Who owns your data?](/images/blogger/whoownsyourdata.gif)  
+![Who owns your data?](/images/onlyoffice/whoownsyourdata.gif)  
   
 
 ## **NEC Platforms Ltd**

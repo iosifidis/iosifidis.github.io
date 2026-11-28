@@ -70,19 +70,19 @@ zypper lr
 # zypper rr _alias_   
   
 Όπου alias είναι το όνομα που αποθετηρίου. Δείτε παράδειγμα στην εικόνα.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/update/1.png)  
+![](/images/opensuse/update/1.png)  
   
 2\. Αλλάξτε τα αποθετήρια.  
   
 Αρχικά κάντε ένα backup:  
 # cp -Rv /etc/zypp/repos.d /etc/zypp/repos.d.Old   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/update/2.png)  
+![](/images/opensuse/update/2.png)  
   
 Και στη συνέχεια αλλάξτε στον αριθμό της νέας έκδοσης.  
 # sed -i 's/12\\.3/13\\.1/g' /etc/zypp/repos.d/*   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/update/3.png)  
+![](/images/opensuse/update/3.png)  
   
 3\. Εάν αναβαθμίζετε από την 12.1 ή μεταγενέστερη, προσθέστε το αποθετήριο _non-oss-update_.  
 # zypper ar -f http://download.opensuse.org/update/13.1-non-oss/ repo-update-non-oss   
@@ -93,10 +93,10 @@ zypper lr
 4\. Ακολουθεί η αναβάθμιση.  
 # zypper dup   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/update/4.png)  
+![](/images/opensuse/update/4.png)  
   
 Θα χρειαστεί να περιμένετε αρκετή ώρα μέχρι να κατέβουν όλα τα αρχεία και να εγκατασταθούν. Εξαρτάται από το σύστημά σας και τη σύνδεσή σας.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/update/5.png)  
+![](/images/opensuse/update/5.png)  
   
 Κάντε επανεκκίνηση του υπολογιστή σας.  
   
@@ -117,6 +117,6 @@ zypper addrepo --name Games http://download.opensuse.org/repositories/games:/too
 # zypper up   
   
 για να ενημερωθεί το σύστημα, και είστε έτοιμοι.  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/update/openSUSE_MATE.png)  
+![](/images/opensuse/update/openSUSE_MATE.png)  
   
 Περισσότερες πληροφορίες δείτε στο [wiki](<http://en.opensuse.org/SDB:System_upgrade>).

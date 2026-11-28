@@ -6,7 +6,7 @@ slug: "opensuse-android"
 categories:
   - "opensuse-gr"
   - "android"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/android/1.png"
+featured_image: "/images/opensuse/android/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -15,19 +15,19 @@ author: "Efstathios Iosifidis"
   
 Για αποτελέσματα δείτε φωτογραφίες:   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/android/1.png)   
+![](/images/opensuse/android/1.png)   
 
 <!--more-->
 
   
 Ανοίγουμε την εφαρμογή (το εικονίδιο με το κεφάλι της σαύρας).   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/android/2.png)   
+![](/images/opensuse/android/2.png)   
   
 Και βλέπουμε όλες τις ειδήσεις. Μάλιστα, κάνει μόνο του ανανέωση και ειδοποιεί αν έχει νέα είδηση. Για να δείτε λεπτομέρειες, επιλέξτε την είδηση που θέλετε και βλέπετε...   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/android/3.jpg)   
+![](/images/opensuse/android/3.jpg)   
   
 Για να την εγκαταστήσετε, μπορείτε να την κατεβάσετε από την διεύθυνση (είτε κατευθείαν με το QR code):   
   
-[![](http://dl.dropbox.com/u/20413076/opensuse/android/greek_android.png)](<http://dl.dropbox.com/u/20413076/opensuse/android/com.opensuse.greek.community.apk>)
+[![](/images/opensuse/android/greek_android.png)](</files/opensuse/android/com.opensuse.greek.community.apk>)

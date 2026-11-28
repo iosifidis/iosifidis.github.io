@@ -15,11 +15,11 @@ categories:
   - "self-hosting"
   - "Uptime Kuma"
   - "tutorial"
-featured_image: "/images/blogger/uptime-nextcloud.webp"
+featured_image: "/images/nextcloud/uptime-nextcloud.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Ενσωμάτωση Uptime Kuma v2 με Nextcloud Talk](/images/blogger/uptime-nextcloud.webp)
+![Ενσωμάτωση Uptime Kuma v2 με Nextcloud Talk](/images/nextcloud/uptime-nextcloud.webp)
 
 Αν διαχειρίζεστε υπηρεσίες στον δικό σας server — είτε πρόκειται για Nextcloud, [Audiobookshelf](<https://github.com/advplyr/audiobookshelf>), Plex, Proxmox ή οτιδήποτε άλλο — γνωρίζετε πόσο σημαντικό είναι να μαθαίνετε _αμέσως_ όταν κάτι πάει στραβά. Η αναμονή να ανακαλύψετε τυχαία ότι μια υπηρεσία «έπεσε» δεν είναι διαχείριση — είναι τύχη.
 

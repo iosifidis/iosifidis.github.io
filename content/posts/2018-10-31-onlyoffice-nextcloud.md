@@ -8,11 +8,11 @@ categories:
   - "docker compose"
   - "docker"
   - "onlyoffice"
-featured_image: "/images/blogger/onlyoffice-logo.png"
+featured_image: "/images/onlyoffice/onlyoffice-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![ONLYOFFICE](/images/blogger/onlyoffice-logo.png)](<https://www.onlyoffice.com/>)  
+[![ONLYOFFICE](/images/onlyoffice/onlyoffice-logo.png)](<https://www.onlyoffice.com/>)  
 Σε προηγούμενο άρθρο είδαμε την ύπαρξη του [ONLYOFFICE](</2018/09/onlyoffice.html>). Καλό ως εφαρμογή για desktop υπολογιστές, όμως η μεγάλη δύναμή του είναι στο Cloud. Γνώρισα την ομάδα του [ONLYOFFICE στο συνέδριο Nextcloud 2018](</2018/09/nextcloud-conference-2018.html>). Δοκίμασα την desktop έκδοση και τώρα ήρθε η ώρα να δοκιμάσω και την server έκδοση.  
   
   

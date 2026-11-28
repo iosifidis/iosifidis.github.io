@@ -26,4 +26,4 @@ Have a lot of fun.
   
 Poster of the party:   
   
-![](http://dl.dropbox.com/u/20413076/gnome/posters/blue_black_letters.png)
+![](/images/gnome/posters/blue_black_letters.png)

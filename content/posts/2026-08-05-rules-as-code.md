@@ -9,11 +9,11 @@ categories:
   - "ψηφιακές δημόσιες υπηρεσίες"
   - "e-government"
   - "ψηφιακός μετασχηματισμός"
-featured_image: "/images/blogger/rule-as-code.webp"
+featured_image: "/images/misc/rule-as-code.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/rule-as-code.webp)
+![](/images/misc/rule-as-code.webp)
 
 Πώς οι νόμοι μπορούν να γίνουν κατανοητοί όχι μόνο από νομικούς, αλλά και από υπολογιστές — και γιατί αυτό μπορεί να αλλάξει τον τρόπο που η δημόσια διοίκηση εξυπηρετεί τους πολίτες.
 

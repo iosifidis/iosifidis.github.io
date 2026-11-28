@@ -103,7 +103,7 @@ passwd diamond_gr
 smbpasswd -a diamond_gr   
   
 Τώρα μπορείτε να συνδεθείτε από το σύστημα Windows με τον διαχειριστή αρχείων (η διεύθυνση είναι \\\192.168.1.100 ή \\\192.168.1.100\diamond_gr για τον προσωπικό κατάλογο του χρήστη diamond_gr) με χρήση ως username το diamond_gr και ως συνθηματικό, αυτό που ορίσαμε. Απ' το **Nautilus** , απλά πατάμε το _Σύνδεση σε εξυπηρετητή_ και θέτουμε την διεύθυνση:  
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/nautilus-samba.png)  
+![](/images/opensuse/nautilus-samba.png)  
   
 Για περισσότερες πληροφορίες δείτε:  
   

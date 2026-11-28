@@ -8,11 +8,11 @@ categories:
   - "openSUSE Leap"
   - "opensuse-gr"
   - "leap"
-featured_image: "/images/blogger/leap-flag.jpg"
+featured_image: "/images/opensuse/leap-flag.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE Leap](/images/blogger/leap-flag.jpg)  
+![openSUSE Leap](/images/opensuse/leap-flag.jpg)  
 Τόσο η Red Hat όσο και η Canonical έχουν δωρεάν "εμπορικές" διανομές: η CentOS και η Ubuntu αντίστοιχα. Η SUSE δεν είχε κάτι αντίστοιχο, μέχρι την ελευση της έκδοσης [Leap](<https://en.opensuse.org/Portal:Leap>).  
   
 Η γέννηση της [Leap](<https://www.opensuse.org/#Leap>) έγινε στο συνέδριο SUSECon 2015 όπου έγινε η επίσημη ανακοίνωση από την SUSE. Η πληροφορία που διαδιδόταν τότε, και αποδείχτηκε περίτρανα τα επόμενα χρόνια, ήταν ότι η έκδοση Leap είναι μια εναλλακτική στο Ubuntu, το CentOS και το Debian για servers παραγωγής. Ωστόσο, λίγα είναι γνωστά για την Leap ακόμα και σήμερα. Γνώμη μου είναι ότι δεν έχει προωθηθεί ικανοποιητικά στην Ελλάδα για να είναι τόσο δημοφιλής όσο είναι οι άλλες διανομές. Σε συνέδρια του εξωτερικού έχω ακούσει ότι είναι περισσότερο σταθερή διανομή ακόμα και από την παρασοδιακή Ubuntu.  
@@ -60,7 +60,7 @@ author: "Efstathios Iosifidis"
   
 Θεωρητικά θα μπορούσατε να εγκαταστήσετε τα τελευταία πακέτα μέσω πρόσθετων αποθετηρίων. Η όλη ιδέα της έκδοσης Leap είναι να κρατήσει το σύστημα σταθερό. Σε αντίθεση με το Debian, το οποίο είναι γνωστό ότι είναι το πιο σταθερό λειτουργικό σύστημα, αλλά αν και είναι πάρα πολύ άκαμπτο, τα πακέτα είναι πολύ παλιά. Με openSUSE, παίρνετε τα καλύτερα και των δύο κόσμων: σταθερό και ώριμο, αλλά παίρνετε ενημερωμένα πακέτα. Ωστόσο, αν ψάχνετε για τα πιο πρόσφατα πακέτα, τότε θα πρέπει να δοκιμάσετε την έκδοση [Tumbleweed](</2018/06/why-you-should-use-opensuse-tumbleweed.html> "Γιατί να χρησιμοποιείσετε openSUSE Tumbleweed").  
   
-![openSUSE Leap 15 με classic session](/images/blogger/OpenSUSE_15.0_running_SLE_GNOME_Classic_session.png)  
+![openSUSE Leap 15 με classic session](/images/opensuse/OpenSUSE_15.0_running_SLE_GNOME_Classic_session.png)  
 
 ## **Κάνει και για τον διακομιστή σας**
 
@@ -76,7 +76,7 @@ author: "Efstathios Iosifidis"
   
 Υπάρχουν πολλές διανομές, κυρίως η Ubuntu, που δεν μπορούν να εγκαταστήσουν διαφορετικά περιβάλλοντα επιφάνειας εργασίας ταυτόχρονα, διότι οι διενέξεις των πακέτων προκαλούν μη λειτουργικό σύστημα. Αυτό δεν συμβαίνει με την openSUSE. Μπορείτε να εγκαταστήσετε πολλαπλές γραφικές διεπαφές πλάι-πλάι από το YaST χρησιμοποιώντας μοτίβα και εναλλαγή μεταξύ τους από την οθόνη σύνδεσης.  
   
-![openSUSE Leap](/images/blogger/Leap-green.png)  
+![openSUSE Leap](/images/opensuse/Leap-green.png)  
 
 ## **Επίλογος**
 

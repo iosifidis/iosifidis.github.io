@@ -31,7 +31,7 @@ author: "Efstathios Iosifidis"
   
 Κατεβάστε το script  
   
-wget <https://dl.dropboxusercontent.com/u/20413076/opensuse/mate/script/mate.sh>  
+wget </files/opensuse/mate/script/mate.sh>  
   
 Μετατρέψτε το σε εκτελέσιμο  
   

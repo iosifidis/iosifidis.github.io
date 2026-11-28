@@ -7,13 +7,13 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "GNOME 3.16 nautilus"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/gnome3/disk_analyzer.jpg"
+featured_image: "/images/opensuse/gnome3/disk_analyzer.jpg"
 author: "Efstathios Iosifidis"
 ---
 
 Μετά την αναβάθμιση σε GNOME 3.16, αντιμετώπιζα πρόβλημα κατά την προσάρτηση ενός USB. Το πρόγραμμα που άνοιγε ήταν το **disk usage analyzer**.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/gnome3/disk_analyzer.jpg)  
+![](/images/opensuse/gnome3/disk_analyzer.jpg)  
 Πως θα μπορούσατε να το διορθώσετε να ανοίγει με Nautilus; Εύκολα...  
   
 Ανοίξτε το αρχείο:  

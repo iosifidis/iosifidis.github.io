@@ -8,7 +8,7 @@ categories:
   - "owncloud-en"
   - "owncloud"
   - "owncloud 7"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/owncloud/7/setup-owncloud-php/1.png"
+featured_image: "/images/nextcloud/owncloud/7/setup-owncloud-php/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,18 +21,18 @@ The reason of this post, is to show everyone that it's way too easy to install o
 2\. Open your browser to the address   
 **http://serverIPaddress/owncloud/setup-owncloud.php**  
   
-![Web Installer](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/setup-owncloud-php/1.png)
+![Web Installer](/images/nextcloud/owncloud/7/setup-owncloud-php/1.png)
 
 <!--more-->
 
   
 3\. The installation proposes you to install ownCloud in the directory ownCloud. So when you open it, it'll be like http://serverIPadress/owncloud/owncloud, something that you don't want it. So if you type a dot (.), it'll install it inside the parent folder (http://serverIPadress/owncloud).  
   
-![Web Installer](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/setup-owncloud-php/2.png)  
+![Web Installer](/images/nextcloud/owncloud/7/setup-owncloud-php/2.png)  
 4\. If everything went OK, it'll return you the result.  
   
-![Web Installer](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/setup-owncloud-php/3.png)  
+![Web Installer](/images/nextcloud/owncloud/7/setup-owncloud-php/3.png)  
 5\. Now you're ready to create the administrator user and password. Also at Storage/Database, you better put the data file outside the installation folder due to security reasons.  
   
-![Web Installer](https://dl.dropboxusercontent.com/u/20413076/owncloud/7/setup-owncloud-php/4.png)  
+![Web Installer](/images/nextcloud/owncloud/7/setup-owncloud-php/4.png)  
 WARNING: If you have many users, DON'T use SQLite (default). Hit Storage/Database and change it there.

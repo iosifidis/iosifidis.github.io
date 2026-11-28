@@ -11,11 +11,11 @@ categories:
   - "grub"
   - "chroot"
   - "dualboot"
-featured_image: "/images/blogger/parrotsec.png"
+featured_image: "/images/opensuse/parrotsec.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Parrot Logo](/images/blogger/parrotsec.png) **ΙΣΤΟΡΙΚΟ:**  
+![Parrot Logo](/images/opensuse/parrotsec.png) **ΙΣΤΟΡΙΚΟ:**  
 Ο φίλος μου ο Αλέξανδρος μου έδωσε ένα δίσκο για το laptop ώστε να εγκαταστήσω εκεί το Parrot Security, μιας και τελευταία καταπιάνομαι (όσο το επιτρέπει ο χρόνος) και με αυτή την καταπληκτική διανομή. Επειδή παράλληλα ασχολούμαι και με άλλα projects όπως είναι το openSUSE (είμαι member) και το MATE (με μετάφραση και λίγο με προώθηση), θέλησα να κάνω dual boot. Εγκαθιστώ το openSUSE Tumbleweed MATE και στην συνέχεια δοκίμασα να εγκαταστήσω την έκδοση Parrot Secutiry 3.5 με τεράστια αποτυχία (κόλλησε στο GRUB). Δοκίμασα και την Kali Linux με επίσης τεράστια αποτυχία (δεν μπορούσε να βρει το ISO κατά την εγκατάσταση από live USB). Απογοητευμένος λοιπόν, έχω βγάλει το συμπέρασμα (που ισχύει ακόμα και μετά από αυτά που θα πω παρακάτω), οι διανομές βασισμένες στο Debian δεν είναι για εμένα, τόσο για Desktop όσο και για Server περιβάλλοντα.  
   
 **ΔΙΑΔΙΚΑΣΙΑ**  

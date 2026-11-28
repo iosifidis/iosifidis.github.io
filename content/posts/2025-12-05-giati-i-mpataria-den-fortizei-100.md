@@ -10,7 +10,7 @@ categories:
   - "Lenovo"
   - "Gnome"
   - "tutorial"
-featured_image: "/images/blogger/laptop-battery.png"
+featured_image: "/images/gnome/laptop-battery.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -24,7 +24,7 @@ author: "Efstathios Iosifidis"
 
 > **🔵 Preserve Battery Health**
 
-![Ρυθμίσεις μπαταρίας Fedora Linux - Preserve Battery Health vs Maximize Charge](/images/blogger/laptop-battery.png) Οι ρυθμίσεις διαχείρισης μπαταρίας στο περιβάλλον GNOME (Fedora).
+![Ρυθμίσεις μπαταρίας Fedora Linux - Preserve Battery Health vs Maximize Charge](/images/gnome/laptop-battery.png) Οι ρυθμίσεις διαχείρισης μπαταρίας στο περιβάλλον GNOME (Fedora).
 
 Όπως αναφέρει η περιγραφή, αυτή η επιλογή _"αυξάνει τη μακροζωία της μπαταρίας διατηρώντας χαμηλότερα επίπεδα φόρτισης"_. Στα περισσότερα σύγχρονα laptops, και ειδικά στα Lenovo ThinkPad, αυτή η ρύθμιση δίνει εντολή στο firmware να σταματήσει την παροχή ρεύματος στην μπαταρία όταν αυτή φτάσει περίπου στο **80%** (στο παράδειγμά μας βλέπουμε τα επίπεδα στο 77-79%, που είναι εντός των φυσιολογικών ορίων).
 

@@ -9,11 +9,11 @@ categories:
   - "χωρίς όρια"
   - "onlyoffice"
   - "tutorial"
-featured_image: "/images/blogger/ONLYOFFICE-20-connections.png"
+featured_image: "/images/onlyoffice/ONLYOFFICE-20-connections.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Build ONLYOFFICE χωρίς όριο 20 συνδέσεων](/images/blogger/ONLYOFFICE-20-connections.png)
+![Build ONLYOFFICE χωρίς όριο 20 συνδέσεων](/images/onlyoffice/ONLYOFFICE-20-connections.png)
 
 ## Εισαγωγή
 

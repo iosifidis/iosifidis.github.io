@@ -10,7 +10,7 @@ categories:
   - "PHP5"
   - "LAMP"
   - "Apache2"
-featured_image: "/images/000webhost/LAMP_opensuse/1.png"
+featured_image: "/images/opensuse/LAMP_opensuse/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -130,7 +130,7 @@ chkconfig --add apache2
   
 Τώρα από τον browser σας δώστε <http://192.168.0.100>, και θα δείτε την σελίδα από τον Apache2 (μην πανικοβάλεστε για το σφάλμα 403. Αυτό συμβαίνει γιατί δεν υπάρχει κάποιο αρχείο index στον root κατάλογο (πχ index.html):  
   
-![](/images/000webhost/LAMP_opensuse/1.png)  
+![](/images/opensuse/LAMP_opensuse/1.png)  
   
 Ο προεπιλεγμένος root κατάλογος του Apache στο OpenSUSE είναι ο /srv/www/htdocs/, και το αρχείο για την παραμετροποίηση είναι το /etc/apache2/httpd.conf. Περισσότερη παραμετροποίηση μπορεί να αποθηκευτεί στον κατάλογο /etc/apache2/conf.d/.  
   
@@ -158,7 +158,7 @@ vi /srv/www/htdocs/info.php
   
 Τώρα θα το καλέσουμε με τον browser (πχ <http://192.168.0.100/info.php>):  
   
-![](/images/000webhost/LAMP_opensuse/2.png)  
+![](/images/opensuse/LAMP_opensuse/2.png)  
   
 Όπως μπορείτε να δείτε, η PHP5 δουλεύει και δουλεύει και ο Apache 2.0 (όπως φαίνεται στην γραμμή Server API). Εαν πάτε λίγο παρακάτω, θα δείτε τις μοντούλες που είναι ενεργοποιημένες στην PHP5. Η MySQL δεν φαίνεται εκεί, πράγμα που σημαίνει ότι δεν έχουμε ακόμα υποστήριξη MySQL στην PHP5.  
   
@@ -173,7 +173,7 @@ yast2 -i php5-mysql php5-bcmath php5-bz2 php5-calendar php5-ctype php5-curl php5
   
 Ξαναφορτώστε το αρχείο <http://192.168.0.100/info.php> και μετακινηθείτε προς τα κάτω στο κομμάτι των modules. Θα δείτε πολλά καινούργια στην λίστα, μαζί με το MySQL module:  
   
-![](/images/000webhost/LAMP_opensuse/3.png)  
+![](/images/opensuse/LAMP_opensuse/3.png)  
   
 7\. phpMyAdmin  
 Το phpMyAdmin είναι ένα web interface μέσω του οποίου μπορείτε να επεξεργαστείτε τις βάσεις δεδομένων της MySQL.  
@@ -184,7 +184,7 @@ zypper install http://download.opensuse.org/repositories/server:/php:/applicatio
   
 Μετά, ανοίξτε το phpMyAdmin από την διεύθυνση <http://192.168.0.100/phpMyAdmin/>:  
   
-![](/images/000webhost/LAMP_opensuse/4.png)  
+![](/images/opensuse/LAMP_opensuse/4.png)  
   
 [Δείτε](<http://www.suseblog.com/opensuse-11-3-automagic-lamp-environment-setup-script-now-available/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+SuseLinuxRants+%28openSUSE+Linux+Rants%29>) και κάτι πιο εύκολο με αυτό το [σκριπτάκι](<http://www.suseblog.com/tools/opensuse113-lamp-install.sh.tar.bz2>).  
   

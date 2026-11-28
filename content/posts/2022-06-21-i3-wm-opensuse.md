@@ -11,11 +11,11 @@ categories:
   - "i3"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/i3-logo.png"
+featured_image: "/images/opensuse/i3-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![i3 logo](/images/blogger/i3-logo.png)
+![i3 logo](/images/opensuse/i3-logo.png)
 
 # ΕΠΙΛΟΓΗ ΓΡΑΦΙΚΟΥ ΠΕΡΙΒΑΛΛΟΝΤΟΣ
 
@@ -31,7 +31,7 @@ sudo zypper install i3 dmenu i3status
 Επειδή θα χρειαστούμε και κάποια εργαλεία (θα αναφέρω παρακάτω) καλύτερα να τα εγκαταστήσετε με τη μία, με την εντολή:  
 sudo zypper install i3 i3status i3lock dmenu gtk-doc gobject-introspection dh-autoreconf autoconf lxappearance automake libtool glib2-devel feh arandr rofi compton gtk-chtheme libnotify4 NetworkManager-applet maim xclip byzanz feh perl-Sys-MemInfo   
 Έτοιμο...  
-![openSUSE i3wm](/images/blogger/i3-desktop.jpg)   
+![openSUSE i3wm](/images/opensuse/i3-desktop.jpg)   
   
 
 ## ΡΥΘΜΙΣΕΙΣ
@@ -58,9 +58,9 @@ exec nm-applet
   
 Εάν είστε λίγο πιο hardcore τύποι, μπορείτε να συνδεθείτε με τη [βοήθεια του YaST](<https://en.opensuse.org/SDB:WiFi>). Όμως καλύτερα να ανοίξετε ένα τερματικό (**mod+enter**) και να γράψετε την εντολή:  
 nmtui   
-![openSUSE i3wm nmtui](/images/blogger/i3-nmtui.png)   
+![openSUSE i3wm nmtui](/images/opensuse/i3-nmtui.png)   
 Βλέπετε ότι η οθόνη είναι μεν στο τερματικό αλλά μπορείτε να χρησιμοποιήσετε τα βελάκια. Εάν επιλέξετε το ενεργοποιήστε μια σύνδεση, θα μπορείτε να επιλέξετε το ασύρματο δίκτυο που επιθυμείτε...  
-![openSUSE i3wm επιλογή ασύρματου δικτύου](/images/blogger/i3-nmtui-connect.png)   
+![openSUSE i3wm επιλογή ασύρματου δικτύου](/images/opensuse/i3-nmtui-connect.png)   
   
 
 ### ΕΝΑΛΛΑΓΗ ΓΛΩΣΣΑΣ
@@ -112,16 +112,16 @@ bindsym Ctrl+Print exec --no-startup-id maim | xclip -selection clipboard -t ima
 bindsym Ctrl+$mod+Print exec --no-startup-id maim --window $(xdotool getactivewindow) | xclip -selection clipboard -t image/png  
 bindsym Ctrl+Shift+Print exec --no-startup-id maim --select | xclip -selection clipboard -t image/png   
 Τελειώσαμε με το αρχείο config. Απλά για reference, σας αφήνω από την ιστοσελίδα του project, την χρήση του πληκτρολογίου.  
-![i3 χρήση πληκτρολογίου](/images/blogger/keyboard-layer1.png)   
+![i3 χρήση πληκτρολογίου](/images/opensuse/keyboard-layer1.png)   
   
-![i3 χρήση πληκτρολογίου](/images/blogger/keyboard-layer2.png)  
+![i3 χρήση πληκτρολογίου](/images/opensuse/keyboard-layer2.png)  
 Επίσης μπορείτε να [κατεβάσετε και το αρχείο pdf](<https://github.com/iosifidis/dot-files/blob/master/i3wm/i3%20-%20Reference%20Card.pdf>) με όλες τις λειτουργίες των συνδυασμών των πλήκτρων.   
   
 
 ## ΡΥΘΜΙΣΕΙΣ ΑΡΧΕΙΟΥ .i3status.conf
 
 Αυτο είναι ένα αρχείο που θα το αποθηκεύσετε στο home. Ουσιαστικά θα κάνει την ρύθμιση με τις πληροφορίες που θέλετε να φαίνεται στην κάτω μπάρα.  
-![i3 status μπάρα](/images/blogger/i3-status.jpg) Βλέπουμε στην παραπάνω μπάρα, εμφανίζονται με την σειρά:  
+![i3 status μπάρα](/images/opensuse/i3-status.jpg) Βλέπουμε στην παραπάνω μπάρα, εμφανίζονται με την σειρά:  
 
   1. Ένταση ηχείων
   2. Κατανάλωση μνήμης
@@ -136,9 +136,9 @@ bindsym Ctrl+Shift+Print exec --no-startup-id maim --select | xclip -selection c
   
 Δείτε μερικές φωτογραφίες:  
   
-![i3 dmenu](/images/blogger/i3-dmenu.jpg)i3 dmenu: Με την χρήση του πλήκτρου mod (πλήκτρο με το σήμα των windows) και το d, ανοίγει το πλαίσιο αυτό. Εδώ πληκτρολογείτε το πρόγραμμα που θελετε να ανοίξετε.   
-![i3 τερματικά](/images/blogger/i3-terminal.jpg)Υπάρχουν και προγράμματα που μπορείτε να κάνετε αυτό (Tmux). Εδώ βλέπουμε 3 τερματικά ανοικτά (μπορείτε να έχετε και άλλα προγράμματα ανοικτά)   
-![i3 Firefox](/images/blogger/i3-firefox.jpg)Εδώ είναι ανοικτό το Firefox με 2 παράθυρα ανοικτά και τακτοποιημένα σε καρτέλες (πάνω φαίνεται να είναι χωρισμένα στη μέση)   
+![i3 dmenu](/images/opensuse/i3-dmenu.jpg)i3 dmenu: Με την χρήση του πλήκτρου mod (πλήκτρο με το σήμα των windows) και το d, ανοίγει το πλαίσιο αυτό. Εδώ πληκτρολογείτε το πρόγραμμα που θελετε να ανοίξετε.   
+![i3 τερματικά](/images/opensuse/i3-terminal.jpg)Υπάρχουν και προγράμματα που μπορείτε να κάνετε αυτό (Tmux). Εδώ βλέπουμε 3 τερματικά ανοικτά (μπορείτε να έχετε και άλλα προγράμματα ανοικτά)   
+![i3 Firefox](/images/opensuse/i3-firefox.jpg)Εδώ είναι ανοικτό το Firefox με 2 παράθυρα ανοικτά και τακτοποιημένα σε καρτέλες (πάνω φαίνεται να είναι χωρισμένα στη μέση)   
   
 Όλα τα αρχεία βρίσκονται [εδώ](<https://github.com/iosifidis/dot-files/tree/master/i3wm>):  
   

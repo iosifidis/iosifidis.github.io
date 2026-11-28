@@ -6,7 +6,7 @@ slug: "cinnamon-opensuse"
 categories:
   - "opensuse-gr"
   - "cinnamon"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/opensuse/cinnamon/1.png"
+featured_image: "/images/opensuse/cinnamon/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -43,21 +43,21 @@ sudo zypper in patterns-openSUSE-cinnamon
   
 'Ωρα για εικόνες:  
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/cinnamon/1.png)  
+![](/images/opensuse/cinnamon/1.png)  
 Η επιφάνεια εργασίας  
   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/cinnamon/2.png)  
+![](/images/opensuse/cinnamon/2.png)  
 Το μενού  
   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/cinnamon/3.png)  
+![](/images/opensuse/cinnamon/3.png)  
 Επιλογές χρήστη  
   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/cinnamon/4.png)  
+![](/images/opensuse/cinnamon/4.png)  
 Το YaST  
   
   
-![](https://dl.dropboxusercontent.com/u/20413076/opensuse/cinnamon/5.png)  
+![](/images/opensuse/cinnamon/5.png)  
 Ο Firefox

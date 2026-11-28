@@ -66,4 +66,4 @@ vncserver :1 -geometry 1024x600 -depth 16 -pixelformat rgb565
   
   
 Δείτε μερικές φωτογραφίες:  
-![](http://dl.dropbox.com/u/20413076/raspberry/pisces-mate/pisces-mate.png) ![](http://dl.dropbox.com/u/20413076/raspberry/pisces-mate/pisces-midori.png)
+![](/images/raspberry-pi/raspberry/pisces-mate/pisces-mate.png) ![](/images/raspberry-pi/raspberry/pisces-mate/pisces-midori.png)

@@ -11,16 +11,16 @@ categories:
   - "slowroll"
   - "tumbleweed"
   - "tutorial"
-featured_image: "/images/blogger/Slowroll_logo_by_pprmint_text.png"
+featured_image: "/images/ubuntu/Slowroll_logo_by_pprmint_text.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Slowroll logo](/images/blogger/Slowroll_logo_by_pprmint_text.png)
+![Slowroll logo](/images/ubuntu/Slowroll_logo_by_pprmint_text.png)
 
 ## Τι είναι;
 
 Η Slowroll είναι μια νέα διανομή από το 2023 που βασίζεται στο Tumbleweed, αλλά "κυλάει" πιο αργά. Με μεγάλες ενημερώσεις κάθε έναν ή δύο μήνες, και συνεχείς διορθώσεις σφαλμάτων και διορθώσεις ασφαλείας καθώς εμφανίζονται.   
-![Slowroll](/images/blogger/Slowroll-vs-tumbleweed-updates.png)   
+![Slowroll](/images/opensuse/Slowroll-vs-tumbleweed-updates.png)   
 
 ## Εγκατάσταση - Χρήση
 

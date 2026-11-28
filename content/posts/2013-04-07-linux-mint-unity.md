@@ -6,11 +6,11 @@ slug: "linux-mint-unity"
 categories:
   - "mint"
   - "unity"
-featured_image: "http://dl.dropbox.com/u/20413076/linuxmint/mint-unity.png"
+featured_image: "/images/ubuntu/linuxmint/mint-unity.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/linuxmint/mint-unity.png)   
+![](/images/ubuntu/linuxmint/mint-unity.png)   
   
 Όπως γνωρίζετε πολύ καλά, από τη στιγμή που το Ubuntu πέρασε στο Unity, η διανομή Linux Mint έπρεπε να δώσει ένα δικό της χαρακτήρα στην διανομή, οπότε πέρασε στο Cinnamon και αργότερα στο MATE. Όμως τι θα γίνει αν κάποιος θέλει να έχει τα πλεονεκτήματα του Linux Mint και να χρησιμοποιεί Unity; Γίνεται εύκολα με 2-3 κινήσεις. Για να δούμε λοιπόν πως θα το φέρουμε στην παραπάνω κατάσταση.  
   
@@ -61,6 +61,6 @@ sudo dpkg-reconfigure mdm
 Εναλλακτικά μπορείτε να θέσετε και σε **['all']** (εγώ προσωπικά το έχω όπως στο άνω πλαίσιο).  
   
 Τέλος, κάτι που κάνω για να μην μου σπάει τα νεύρα κάθε φορά, είναι να απενεργοποιήσω τις ειδοποιήσεις κάθε φορά που εισέρχεται κάποιος φίλος μου. Έτσι ανοίγω στα Πρόσθετα (Plugins) και επιλέγω το **Libnotify Popups**. Εκεί επιλέγω να το παραμετροποιήσω, να αποεπιλέξω το _Buddy signs on_.  
-![](http://dl.dropbox.com/u/20413076/linuxmint/pidgin-libnotify-config.png)   
+![](/images/ubuntu/linuxmint/pidgin-libnotify-config.png)   
   
 Νομίζω τώρα είμαι ΟΚ.

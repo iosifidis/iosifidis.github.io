@@ -14,11 +14,11 @@ categories:
   - "εγκατάσταση"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/Opensuse-logo.png"
+featured_image: "/images/opensuse/Opensuse-logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/Opensuse-logo.png)
+![](/images/opensuse/Opensuse-logo.png)
 
 # ΠΡΟΒΛΗΜΑ
 
@@ -40,17 +40,17 @@ sudo zypper in autoyast2 autoyast2-installation
   
 Ανοίξτε τερματικό και δώστε την εντολή:  
 sudo yast2 clone_system Όπως λέει και η οθόνη, το αποτέλεσμα, θα βρεθεί στον κατάλογο **/root/autoinst.xml**.  
-![Δημιουργία autoinst.xml](/images/blogger/autoinstall-initial.png) Πρέπει να περιμένετε λίγο γιατί κλωνοποιεί όλο το σύστημά σας.  
-![Αναμονή για δημιουργία του aytoinst.xml](/images/blogger/autoinstall-wait.png) Μια εναλλακτική λύση είναι η εντολή:  
+![Δημιουργία autoinst.xml](/images/opensuse/autoinstall-initial.png) Πρέπει να περιμένετε λίγο γιατί κλωνοποιεί όλο το σύστημά σας.  
+![Αναμονή για δημιουργία του aytoinst.xml](/images/opensuse/autoinstall-wait.png) Μια εναλλακτική λύση είναι η εντολή:  
 /sbin/yast2 autoyast Θα σας ανοίξει το γραφικό YaST για να κάνετε τις ρυθμίσεις και μετά να αποθηκεύσετε.  
-![YaST δημιουργία του αρχείου autoinst.xml](/images/blogger/autoyast-gui.png) Επειδή κατά την εγκατάσταση, μπορεί να σας ρωτήσει (δείτε παρακάτω φωτογραφία) για κάποια GPG κλειδιά πχ από το Packman ή άλλα αποθετήρια, μπορείτε να ρυθμίσετε εδώ να τα αποδέχεστε. Μπορείτε να πάρετε και να επεξεργαστείτε το αρχείο, σύμφωνα με τα δεδομένα σας και με ένα απλό επεξεργαστή κειμένου. Απλά δείτε στην τεκμηρίωση που είναι αυτό που θέλετε να αλλάξετε. Υπάρχουν κάποια σημεία που πρέπει να δούμε πιο προσεκτικά, αλλά θα τα εξηγηθούν προς το τέλος.  
+![YaST δημιουργία του αρχείου autoinst.xml](/images/opensuse/autoyast-gui.png) Επειδή κατά την εγκατάσταση, μπορεί να σας ρωτήσει (δείτε παρακάτω φωτογραφία) για κάποια GPG κλειδιά πχ από το Packman ή άλλα αποθετήρια, μπορείτε να ρυθμίσετε εδώ να τα αποδέχεστε. Μπορείτε να πάρετε και να επεξεργαστείτε το αρχείο, σύμφωνα με τα δεδομένα σας και με ένα απλό επεξεργαστή κειμένου. Απλά δείτε στην τεκμηρίωση που είναι αυτό που θέλετε να αλλάξετε. Υπάρχουν κάποια σημεία που πρέπει να δούμε πιο προσεκτικά, αλλά θα τα εξηγηθούν προς το τέλος.  
   
 
 ## ΕΓΚΑΤΑΣΤΑΣΗ ΜΕ ΧΡΗΣΗ ΑΡΧΕΙΟΥ autoinst.xml
 
 Ξεκινήστε τον υπολογιστή με το DVD του [openSUSE](<https://www.opensuse.org/>) ([Leap](<https://get.opensuse.org/leap>) ή [Tumbleweed](<https://get.opensuse.org/tumbleweed>)). Στην οθόνη που εμφανίζεται, πατήστε τα βελάκια να μετακινηθείτε στο **Installation**. Στο πλαίσιο γράψτε την παρακάτω εντολή.  
 netsetup=1 autoyast=https://raw.githubusercontent.com/iosifidis/dot-files/master/openSUSE/autoinst-t.xml   
-![Εγκατάσταση με autoyast](/images/blogger/autoyast-install.png) Στην παραπάνω εικόνα, να σημειώσουμε τα εξής:  
+![Εγκατάσταση με autoyast](/images/opensuse/autoyast-install.png) Στην παραπάνω εικόνα, να σημειώσουμε τα εξής:  
   
 1\. Χρησιμοποιείται η έκδοση openSUSE Tumbleweed.  
 2\. Ξεκινάει το δίκτυο με το netsetup=1. Θα μας ρωτήσει εάν θέλουμε να ρυθμίσουμε μόνοι μας το δίκτυο ή να πάρει τις ρυθμίσεις από τον DHCP.  
@@ -60,7 +60,7 @@ netsetup=1 autoyast=https://raw.githubusercontent.com/iosifidis/dot-files/master
 \- **autoyast=https://[user:password@]SERVER/PATH** : Ανακτά το αρχείο ελέγχου από έναν διακομιστή με χρήση HTTPS. Το όνομα χρήστη και το συνθηματικό είναι προαιρετικά.  
   
 Περιμένετε λοιπόν να τελειώσει. Θα κάνει και επανεκκίνηση να ξέρετε. Και είστε έτοιμοι.  
-![Autoyast κατά την εγκατάσταση](/images/blogger/autoyast-installing.png)   
+![Autoyast κατά την εγκατάσταση](/images/opensuse/autoyast-installing.png)   
   
 
 ## ΠΙΘΑΝΑ ΠΡΟΒΛΗΜΑΤΑ
@@ -68,14 +68,14 @@ netsetup=1 autoyast=https://raw.githubusercontent.com/iosifidis/dot-files/master
 **1\. Ερωτήματα κατά την εγκατάσταση**  
   
 Όπως ειπώθηκε, αν έχετε προσθέσει και αποθετήρια που είναι εκτός openSUSE, θα ερωτηθείτε εάν αποδέχεστε το κλειδί. Οπότε έτσι "διακόπτεται" η εγκατάσταση χωρίς χέρια.  
-![Αποδοχή Untrusted GnuPG key](/images/blogger/autoyast-untrusted.png) Μπορείτε όμως να τα αλλάξετε, όπως είπαμε παραπάνω.  
+![Αποδοχή Untrusted GnuPG key](/images/opensuse/autoyast-untrusted.png) Μπορείτε όμως να τα αλλάξετε, όπως είπαμε παραπάνω.  
   
 **2\. Χρήστης και συνθηματικό**  
   
 Εάν ο σχεδιασμός των μαζικών εγκαταστάσεων απαιτεί ο κάθε υπολογιστής να έχει διαφορετικό χρήστη, τότε δεν εξυπηρετεί και τόσο. Για να δούμε λίγο τα πράγματα αναλυτικά.  
   
 Στο παραπάνω [αρχείο](<https://github.com/iosifidis/dot-files/blob/master/openSUSE/autoinst-t.xml>), βλέπουμε την γραμμή:  
-![Χρήστης autoyast](/images/blogger/autoyast-user.png) Εδώ βλέπουμε τον χρήστη yolo και ως κωδικό βλέπουμε να είναι κρυπτογραφημένο το **suserocks** (πράγματι, το openSUSE rocks). Από την τεκμηρίωση βλέπουμε ότι μπορεί να μπει και χωρίς encryption.  
+![Χρήστης autoyast](/images/opensuse/autoyast-user.png) Εδώ βλέπουμε τον χρήστη yolo και ως κωδικό βλέπουμε να είναι κρυπτογραφημένο το **suserocks** (πράγματι, το openSUSE rocks). Από την τεκμηρίωση βλέπουμε ότι μπορεί να μπει και χωρίς encryption.  
   
 Το ίδιο θα βρείτε (με τον ίδιο κωδικό) και για τον χρήστη root. Όμως τι συμβαίνει αν τυχόν θέλουμε άλλον χρήστη; Αρχικά μπορείτε να αλλάξετε το αρχείο (αναζητείστε στο αρχείο για yolo και αντικαταστήστε με αυτό που θέλετε). Εναλλακτικά μπορείτε να κάνετε την εγκατάσταση, να μπείτε στον χρήστη root και να διαγράψετε τον χρήστη yolo. Στην συνέχεια φτιάξτε έναν χρήστη, όπως θέλετε εσείς.  
   
@@ -84,7 +84,7 @@ netsetup=1 autoyast=https://raw.githubusercontent.com/iosifidis/dot-files/master
 Το θέμα των κατατμήσεων είναι το μόνο που μπορεί να αντιμετωπίσετε πρόβλημα. Υπάρχουν πολλά σενάρια. Ένα σενάριο είναι να είναι παλιός υπολογιστής με bios. Άλλο ένα σενάριο είναι ο παλιός υπολογιστής να είναι dual boot. Το άλλο σενάριο είναι να είναι νέου τύπου υπολογιστής με UEFI και τέλος αυτός ο υποογιστής να είναι dual boot. Σε όλες αυτές τις περιπτώσεις φανταστείτε ότι ο χώρος στον δίσκο είναι διαφορετικός κάθε φορά (ειδικά στις περιπτώσεις dual boot) και έτσι θα χρειαστεί διαφορετικό αρχείο autoyast. Μπορείτε να μελετήσετε την τεκμηρίωση [εδώ](<https://doc.opensuse.org/projects/autoyast/#CreateProfile-Partitioning>) αλλά και από την SUSE [εδώ](<https://documentation.suse.com/sles/15-SP2/html/SLES-all/cha-configuration-installation-options.html#CreateProfile-Partitioning>).  
   
 Στο αρχείο που βρήκατε παραπάνω, οι κατατμήσεις παρουσιάζονται παρακάτω:  
-![Κατατμήσεις autoyast](/images/blogger/autoyast-partitions.png)   
+![Κατατμήσεις autoyast](/images/opensuse/autoyast-partitions.png)   
 Να τα δούμε λίγο αναλυτικά:  
 1\. Κατάτμηση root (/): με σύστημα αρχείων ext4 και χωρητικότητα 30GB.  
 2\. Κατάτμηση swap: με χωρητικότητα 8GB.  

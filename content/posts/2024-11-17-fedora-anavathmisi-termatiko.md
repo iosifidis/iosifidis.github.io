@@ -8,11 +8,11 @@ categories:
   - "fedora"
   - "terminal"
   - "tutorial"
-featured_image: "/images/blogger/Fedora_logo.png"
+featured_image: "/images/fedora/Fedora_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Fedora Logo](/images/blogger/Fedora_logo.png)
+![Fedora Logo](/images/fedora/Fedora_logo.png)
 
 ## Αναβάθμιση του Fedora Linux με χρήση της πρόσθετου του DNF
 

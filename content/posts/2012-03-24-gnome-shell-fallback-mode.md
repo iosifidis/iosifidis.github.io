@@ -7,7 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "fallback"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/fallback/1_thumb.png"
+featured_image: "/images/opensuse/fallback/1_thumb.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -17,21 +17,21 @@ author: "Efstathios Iosifidis"
   
 1\. Ανοίξτε Username > Ρυθμίσεις Συστήματος. Αφού ανοίξει, πηγαίνετε στο Πληροφορίες Συστήματος (στην ομάδα Σύστημα).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/fallback/1_thumb.png)  
+![](/images/opensuse/fallback/1_thumb.png)  
 
 <!--more-->
 
   
 2\. Αφού ανοίξει, μετακινηθείτε στην καρτέλα Γραφικά.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/fallback/2_thumb.png)  
+![](/images/opensuse/fallback/2_thumb.png)  
   
 Βλέπετε ότι είναι off. Σύρτε το και κάντε το on.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/fallback/3_thumb.png)  
+![](/images/opensuse/fallback/3_thumb.png)  
   
 3\. Στη συνέχεια κάντε αποσύνδεση και συνδεθείτε ξανά.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/fallback/4_thumb.png)  
+![](/images/opensuse/fallback/4_thumb.png)  
   
 Και είστε έτοιμοι.

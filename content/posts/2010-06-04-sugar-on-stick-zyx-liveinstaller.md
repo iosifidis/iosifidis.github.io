@@ -6,17 +6,17 @@ slug: "sugar-on-stick-zyx-liveinstaller"
 categories:
   - "sugar"
   - "flash"
-featured_image: "http://dl.dropbox.com/u/20413076/fedora/sugar/Zyx-banner.png"
+featured_image: "/images/fedora/sugar/Zyx-banner.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/fedora/sugar/Zyx-banner.png)  
+![](/images/fedora/sugar/Zyx-banner.png)  
   
 Μπορείτε να κατεβάσετε το Sugar on a stick από [εδώ](<http://spins.fedoraproject.org/soas/#downloads>) και στη συνέχεια είτε να το κάψετε σε ενα δισκάκι, είτε να φτιάξετε ενα livecd μέσα από το πρόγραμμα [LiveUSB creator](</2010/02/liveusb-fedora-12.html>).  
   
 Σε συνέχεια της αναφοράς στο [post](<http://forum.greeklug.gr/viewtopic.php?f=45&t=536&p=2441#p2441>), αν σας αρέσει το περιβάλλον και θέλετε να το εγκαταστήσετε σε ενα υπολογιστή, θα πρέπει να χρησιμοποιήσετε το εργαλείο ZyX-Liveinstaller.  
   
-![](https://dl.dropbox.com/u/20413076/fedora/sugar/1.jpg)  
+![](/images/fedora/sugar/1.jpg)  
   
 BHMATA  
   
@@ -60,7 +60,7 @@ next -chose swap volume (επιλέξτε το swap και πατήστε επό
   
 Κατά τη διάρκεια της εγκατάστασης, μπορείτε να περιηγηθείτε το δισκάκι.  
   
-![](https://dl.dropbox.com/u/20413076/fedora/sugar/2.jpg)  
+![](/images/fedora/sugar/2.jpg)  
   
 Όταν τελειώσει, μπορείτε να βγάλετε το δισκάκι και να συνεχίσει να λειτουργεί το σύστημα.  
   
@@ -99,4 +99,4 @@ next -chose swap volume (επιλέξτε το swap και πατήστε επό
 ](<http://wiki.laptop.org/go/Adobe_Flash>)  
   
   
-![](https://dl.dropbox.com/u/20413076/fedora/sugar/3.jpg)
+![](/images/fedora/sugar/3.jpg)

@@ -9,7 +9,7 @@ categories:
   - "thunderbird"
   - "Gnome"
   - "ανάκτηση"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/evolution/restore/1.png"
+featured_image: "/images/opensuse/evolution/restore/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -33,15 +33,15 @@ author: "Efstathios Iosifidis"
 3\. Στη συνέχεια ανοίγουμε **File >Import** και στο παράθυρο πατάμε το κουμπί **Continue**.  
   
 4\. Στο επόμενο παράθυρο, επιλέγουμε **Import a single file** και πατάμε **Continue**.  
-![](https://dl.dropboxusercontent.com/u/20413076/evolution/restore/1.png)  
+![](/images/opensuse/evolution/restore/1.png)  
   
 5\. Επιλέγουμε το αρχείο που θέλουμε να εισάγουμε. Στον φάκελο **.thunderbird >PROFIL>Mail>pop.gmail.com** (όπου _PROFIL_ είναι το δικό σας χαρακτηριστικό και όπου _pop.gmail.com_ είναι η ονομασία που δώσατε στον λογαριασμό), θα βρείτε ένα αρχείο χωρίς κατάληξη και ένα αρχείο με κατάληξη **.msf**. Εσείς επιλέγετε το αρχείο ΧΩΡΙΣ κατάληξη. Πατήστε **Continue**.  
-![](https://dl.dropboxusercontent.com/u/20413076/evolution/restore/2.png)  
+![](/images/opensuse/evolution/restore/2.png)  
   
 6\. Επιλέξτε τον φάκελο του Gmail λογαριασμού που δημιουργήσατε στο βήμα 2. Πατήστε **Continue**.  
-![](https://dl.dropboxusercontent.com/u/20413076/evolution/restore/3.png)  
+![](/images/opensuse/evolution/restore/3.png)  
   
 7\. Τώρα απλά πατήστε **Apply**. Θα ξεκινήσει η εισαγωγή των mail. Θα ανεβάσει όλα τα μηνύματα στον φάκελο που δημιουργήσατε στο Gmail.  
-![](https://dl.dropboxusercontent.com/u/20413076/evolution/restore/4.png)  
+![](/images/opensuse/evolution/restore/4.png)  
   
 Αφού ολοκληρωθεί η διαδικασία, μπορείτε να προχωρήσετε στο επόμενο αρχείο. Σε περίπτωση που θέλετε να χρησιμοποιήσετε πάλι το Thunderbird, θα μπορέσετε να κατεβάσετε όλα τα προηγούμενα μηνύματα που είχατε αποθηκεύσει.

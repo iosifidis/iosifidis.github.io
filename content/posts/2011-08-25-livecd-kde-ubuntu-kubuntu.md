@@ -7,7 +7,7 @@ categories:
   - "χρήση"
   - "KDE"
   - "kubuntu"
-featured_image: "http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/1.jpg"
+featured_image: "/images/ubuntu/KDE_use/1.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -21,7 +21,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/1.jpg)  
+![](/images/ubuntu/KDE_use/1.jpg)  
   
   
   
@@ -29,7 +29,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/2.jpg)  
+![](/images/ubuntu/KDE_use/2.jpg)  
   
   
   
@@ -37,7 +37,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/3.jpg)  
+![](/images/ubuntu/KDE_use/3.jpg)  
   
   
   
@@ -49,7 +49,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/4.jpg)  
+![](/images/ubuntu/KDE_use/4.jpg)  
   
   
   
@@ -57,7 +57,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/5.jpg)  
+![](/images/ubuntu/KDE_use/5.jpg)  
   
   
   
@@ -65,7 +65,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/6.jpg)  
+![](/images/ubuntu/KDE_use/6.jpg)  
   
   
   
@@ -73,7 +73,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/7.jpg)  
+![](/images/ubuntu/KDE_use/7.jpg)  
   
   
   
@@ -81,7 +81,7 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/8.jpg)  
+![](/images/ubuntu/KDE_use/8.jpg)  
   
   
   
@@ -109,11 +109,11 @@ author: "Efstathios Iosifidis"
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/10.jpg)  
+![](/images/ubuntu/KDE_use/10.jpg)  
   
   
   
-![](http://dl.dropbox.com/u/20413076/ubuntu/KDE_use/11.jpg)  
+![](/images/ubuntu/KDE_use/11.jpg)  
   
   
   

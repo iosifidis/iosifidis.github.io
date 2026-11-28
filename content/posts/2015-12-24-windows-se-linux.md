@@ -10,11 +10,11 @@ categories:
   - "opensuse-gr"
   - "windows"
   - "windows σε linux"
-featured_image: "/images/blogger/linux-distro.png"
+featured_image: "/images/opensuse/linux-distro.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Πρώτες κινήσεις μετάβασης από Windows σε Linux](/images/blogger/linux-distro.png)   
+![Πρώτες κινήσεις μετάβασης από Windows σε Linux](/images/opensuse/linux-distro.png)   
 Σε αυτό το post θα προσπαθήσω να αναφέρω τις πρώτες κινήσεις που καλό θα ήταν να κάνει κάποιος που θέλει να μεταβεί από Windows σε Linux.  
   
 **ΣΗΜΕΙΩΣΗ** : Δεν αναφέρω από MAC OSX σε Linux γιατί τα ποσοστά μετάβασης μάλλον πρέπει να είναι αρνητικά. :-P  

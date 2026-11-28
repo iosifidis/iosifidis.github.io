@@ -11,7 +11,7 @@ categories:
   - "ZTE"
   - "MF110"
   - "MF636"
-featured_image: "https://www.dropbox.com/s/bqwxjgn8jkejrf3/cosmote.png?raw=1"
+featured_image: "/images/opensuse/ZTE_Fedora/cosmote.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,7 +25,7 @@ author: "Efstathios Iosifidis"
   
 Bus 001 Device 006: ID 19d2:0031 ONDA Communication S.p.A. ZTE MF636  
   
-![](https://www.dropbox.com/s/bqwxjgn8jkejrf3/cosmote.png?raw=1)  
+![](/images/opensuse/ZTE_Fedora/cosmote.png)  
   
 Τοποθετήστε το USB σε μια θύρα. Θεωρητικά, αν περιμένετε, μπορούν να γίνουν όλα αυτόματα. Θα χρειαστεί μόνο αν βάλετε το PIN. Για χειροκίνητη εγκατάσταση, ακολουθήστε τα παρακάτω:  
   

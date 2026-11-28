@@ -9,7 +9,7 @@ categories:
   - "etherpad"
   - "etherpad-lite"
   - "διακομιστής"
-featured_image: "https://www.dropbox.com/s/5mt432kqrnoan7w/etherpadlite.jpg?raw=1"
+featured_image: "/images/ubuntu/etherpad/etherpadlite.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -84,7 +84,7 @@ bin/run.sh
   
 Τώρα δώστε την <http://localhost:9001/> ή την διεύθυνση του δικού σας server. Η εικόνα που θα δείτε είναι η παρακάτω:  
   
-![Etherpad-Lite](https://www.dropbox.com/s/5mt432kqrnoan7w/etherpadlite.jpg?raw=1)  
+![Etherpad-Lite](/images/ubuntu/etherpad/etherpadlite.jpg)  
   
 6\. Επόμενο βήμα είναι να εκκινεί το etherpad-lite ως υπηρεσία.  
   

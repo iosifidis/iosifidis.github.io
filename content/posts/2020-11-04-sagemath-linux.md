@@ -22,11 +22,11 @@ categories:
   - "μαθηματικά"
   - "opensuse-gr"
   - "σημειωματάριο"
-featured_image: "/images/blogger/sagemath_logo.png"
+featured_image: "/images/opensuse/sagemath_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![SageMath Logo](/images/blogger/sagemath_logo.png)
+![SageMath Logo](/images/opensuse/sagemath_logo.png)
 
 ## ΠΡΟΛΟΓΟΣ
 
@@ -105,7 +105,7 @@ patching ... (long list of files)
 3\. Εκκίνηση του SageMath μαζί με το Jupyter Notebook. sudo docker run -p8888:8888 sagemath/sagemath:latest sage-jupyter   
   
 Αφού εκτελεστεί, δείτε λίγο τα μηνύματα που θα βγάλει. Θα σας εμφανίσει ένα token. Αυτό θα το χρειαστείτε για να κάνετε είσοδο από την διεύθυνση <http://localhost:8888> ή την τύπου http://IP:8888.   
-![SageMath στον Browser](/images/blogger/sagemath.jpg)   
+![SageMath στον Browser](/images/opensuse/sagemath.jpg)   
 4\. Αφού τελειώσετε, πρέπει να τερματίσετε τον server και να τερματίσετε το docker.  
   
 Αυτό γίνεται πολύ εύκολα με μια εντολή:  
@@ -131,6 +131,6 @@ sudo docker ps | grep sagemath | awk '{print $1}' | xargs docker stop
   
 <https://flathub.org/apps/details/org.cvfosammmm.Porto>  
   
-Ή εκτελέστε την εντολή sudo flatpak install org.cvfosammmm.Porto ![Porto notebook](/images/blogger/porto.jpg)   
+Ή εκτελέστε την εντολή sudo flatpak install org.cvfosammmm.Porto ![Porto notebook](/images/opensuse/porto.jpg)   
   
 [Δείτε πως μπορείτε να κάνετε εγκατάσταση από το πηγαίο αρχείο.](<https://doc.sagemath.org/html/en/installation/source.html>)

@@ -33,11 +33,11 @@ I also had the [liveISO](<https://susestudio.com/a/TadMax/owncloud-in-a-box>) (o
 
   
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_may_6/t-shirt.png)  
+![](/images/nextcloud/owncloud/monades_aristeias_may_6/t-shirt.png)  
 Here are some pictures from the presentation:  
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_may_6/DSC01191.JPG)  
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/monades_aristeias_may_6/DSC01197.JPG)  
+![](/images/nextcloud/owncloud/monades_aristeias_may_6/DSC01191.JPG)  
+![](/images/nextcloud/owncloud/monades_aristeias_may_6/DSC01197.JPG)  
 Here is the video of the presentation (Greek):  
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3aWqdLx7ORE" frameborder="0" allowfullscreen></iframe>

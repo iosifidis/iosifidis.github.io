@@ -8,11 +8,11 @@ categories:
   - "openSUSE"
   - "funny videos"
   - "SUSEcon"
-featured_image: "https://www.dropbox.com/s/qtrrjl3oqg6c9vi/openSUSE-funky.png?raw=1"
+featured_image: "/images/opensuse/happy_logos/openSUSE-funky.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/qtrrjl3oqg6c9vi/openSUSE-funky.png?raw=1)  
+![](/images/opensuse/happy_logos/openSUSE-funky.png)  
 Το συνέδριο [SUSECon](<http://www.susecon.com/>) είναι το παγκόσμιο συνέδριο της εταιρίας SUSE. Δικαίωμα συμμετοχής έχουν οι υπάλληλοι καθώς και πελάτες της πληρώνοντας εισιτήριο. Πραγματοποιείται είτε στην Ευρώπη, είτε στην Αμερική.  
   
 Η εταιρία SUSE στηρίζει την διανομή openSUSE.  

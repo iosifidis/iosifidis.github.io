@@ -13,11 +13,11 @@ categories:
   - "LLM hallucination"
   - "open source"
   - "AI"
-featured_image: "/images/blogger/ai-generated-security-report-n.webp"
+featured_image: "/images/misc/ai-generated-security-report-n.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Πώς να αναγνωρίσεις ένα AI-Generated Security Report και γιατί έχει σημασία](/images/blogger/ai-generated-security-report-n.webp)
+![Πώς να αναγνωρίσεις ένα AI-Generated Security Report και γιατί έχει σημασία](/images/misc/ai-generated-security-report-n.webp)
 
 Οι ψεύτικες αναφορές ασφαλείας που παράγουν AI chatbots πλημμυρίζουν τα open source projects. Πώς μοιάζουν και τι κάνουν οι προγραμματιστές γι'αυτό;
 

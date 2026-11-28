@@ -8,11 +8,11 @@ categories:
   - "numix"
   - "XFCE"
   - "numix circle"
-featured_image: "https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1"
+featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/anhmgd91ylak9a8/geeko-head-black.png?raw=1)  
+![](/images/opensuse/logos/geeko-head-black.png)  
 Στο netbook μου είχα εγκατεστημένο openSUSE Tumbleweed με γραφικό περιβάλλον MATE. Μετά από κάποια αναβάθμιση, δεν ξέρω τι έγινε και εξαφανίστηκε το κουμπί τερματισμού. Αυτός που κάνει port το MATE στο openSUSE, μου είχε πει στο παρελθόν ότι υπήρχε πρόβλημα στην ασφάλεια (ή κάτι τέτοιό) και γι' αυτό αργούσε να μπει το MATE στο openSUSE.  
 Είπα να δοκιμάσω λοιπόν το Cinnamon ([όπως έγραψα και σε προηγούμενο post](</2015/03/cinnamon-opensuse.html>)). Κάτι συνέβη όμως με το γραφικό (έβαλα και κάτι πακετάκια παραπάνω, άλλαξα και κάποιες επιλογές) και δεν άνοιγε. Οπότε αποφάσισα να εγκαταστήσω εκ νέου Tumbleweed αλλά με XFCE. Όλα καλά μέχρι εδώ.  
   
@@ -48,4 +48,4 @@ _numix-circle-icon-theme_
   
 Και η τελική εικόνα θα μοιάζει με την εξής:  
   
-![](https://www.dropbox.com/s/v0cwiaa2rze8tka/xfce-circle.png?raw=1)
+![](/images/opensuse/xfce/numix-whiskermenu/xfce-circle.png)

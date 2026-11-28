@@ -6,7 +6,7 @@ slug: "launch-party-opensuse-114"
 categories:
   - "opensuse-gr"
   - "release party"
-featured_image: "/images/blogger/lizard_sl_background-middle.png"
+featured_image: "/images/opensuse/lizard_sl_background-middle.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -20,7 +20,7 @@ author: "Efstathios Iosifidis"
 Εαν θέλετε μπορείτε να απαντήσετε στο μικρό [δημοψήφισμα](<https://connect.opensuse.org/pg/polls/read/bruno_friedmann/11711/virtual-party-will-you-be-there>) στο οποίο ζητάμε την βοήθειά σας.  
   
 ΤΟΠΟΘΕΣΙΑ;  
-![](/images/blogger/lizard_sl_background-middle.png)  
+![](/images/opensuse/lizard_sl_background-middle.png)  
 Το μπάρ των Geekos στο Second Life (SL).   
 
 <!--more-->
@@ -48,11 +48,11 @@ author: "Efstathios Iosifidis"
   
 ΠΟΙΟΣ;  
   
-![](/images/blogger/liz_tigerfoot.png)  
+![](/images/opensuse/liz_tigerfoot.png)  
   
 tigerfoot στο secondlife  
   
-![](/images/blogger/liz_morgane.png)  
+![](/images/opensuse/liz_morgane.png)  
   
 Morgane Marquis στο secondlife  
   
@@ -67,10 +67,10 @@ Morgane Marquis στο secondlife
   
 Μέσα στις επόμενες εβδομάδες, θα δημοσιεύσουμε περισσότερα τεχνικά άρθρα σχετικά με το πως θα εγκαταστήσετε τα τρισδιάστατα γραφικά στο σύστημά σας. Να μια συλλογή φωτογραφιών σχετικά με το project.  
   
-![](/images/blogger/005.png)  
-![](/images/blogger/004.png)  
-![](/images/blogger/002.png)  
-![](/images/blogger/001.png)  
+![](/images/opensuse/005.png)  
+![](/images/opensuse/004.png)  
+![](/images/opensuse/002.png)  
+![](/images/opensuse/001.png)  
   
 Αφίσες [νο1](<http://dl.dropbox.com/u/13333867/openSUSE/tri-folio-page1.svg>) και [νο2](<http://dl.dropbox.com/u/13333867/openSUSE/tri-folio-page2.svg>).  
   

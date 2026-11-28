@@ -10,11 +10,11 @@ categories:
   - "Visual Code"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/opensuse-visual_studio_code.png"
+featured_image: "/images/opensuse/opensuse-visual_studio_code.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Visual Studio Code installation on openSUSE](/images/blogger/opensuse-visual_studio_code.png)  
+![Visual Studio Code installation on openSUSE](/images/opensuse/opensuse-visual_studio_code.png)  
 Φίλε προγραμματιστή, εάν δεν μπορείς να βγεις από το Vim, τότε υπάρχει λύση για εσένα και ονομάζεται [Visual Studio Code](<https://code.visualstudio.com/>). Αρκετοί υπέρμαχοι του ελεύθερου λογισμικού (πχ εγώ) θα ξινίσουν λίγο επειδή το εργαλείο αυτό έχει την σφραγίδα Microsoft από κάτω. Προγραμματιστής που φτιάχνει το λογισμικό του για ένα λειτουργικό σύστημα, προφανώς δεν θεωρείται επιτυχημένος. Το λογισμικό πρέπει να έχει την ίδια λειτουργία στα πιο γνωστά λειτουργικά συστήματα (Windows, Linux, MAC OSX).   
   
 

@@ -12,11 +12,11 @@ categories:
   - "42.1"
   - "42.2"
   - "leap"
-featured_image: "https://www.dropbox.com/s/qtrrjl3oqg6c9vi/openSUSE-funky.png?raw=1"
+featured_image: "/images/opensuse/happy_logos/openSUSE-funky.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/qtrrjl3oqg6c9vi/openSUSE-funky.png?raw=1)  
+![](/images/opensuse/happy_logos/openSUSE-funky.png)  
 Σήμερα, 16 Νοεμβρίου 2016 είχαμε την κυκλοφορία της έκδοσης openSUSE Leap 42.2.   
 Το μεγάλο στοίχημα όλων των χρηστών διανομών Linux είναι η αναβάθμιση στη νέα έκδοση (όχι στις rolling εκδόσεις). Αυτό που προτείνουν οι περισσότεροι είναι να περιμένετε λίγο πριν αναβαθμίσετε κυρίως για να μην πέσετε σε ψηλή κίνηση κατά την αναβάθμιση και ίσως (δεν το έχω συναντήσει) σας εμφανίσει μήνυμα timeout. Επίσης, αφήστε να βγουν στην επιφάνεια κάποια [πιθανά αρχικά σφάλματα](<https://en.opensuse.org/openSUSE:Most_annoying_bugs>) που δεν μπόρεσαν να τα προβλέψουν. Στο GNOME για παράδειγμα, κυκλοφορεί μια έκδοση .1 σε ένα μήνα μετά την κύρια έκδοση.   
   
@@ -25,7 +25,7 @@ author: "Efstathios Iosifidis"
   
 Η αναβάθμιση που θα δείτε εδώ, στηρίζεται στο wiki [SDB:System upgrade](<https://en.opensuse.org/SDB:System_upgrade>). Αν και οι περισσότεροι χρήστες προτιμούν τον γραφικό τρόπο, πιο εύκολος είναι ο τρόπος με το τερματικό.  
   
-![](https://www.dropbox.com/s/z8phxbfv0po1nzm/open-suse-welcome.gif?raw=1)
+![](/images/opensuse/happy_logos/open-suse-welcome.gif)
 
 <!--more-->
 
@@ -115,7 +115,7 @@ sudo sed -i 's/42\\.1/42\\.2/g' /etc/zypp/repos.d/*
   
 Αλλιώς μπορείτε μέσα στο YaST να επιλέξετε το κάθε αποθετήριο (δυο είναι) και να αλλάξετε χειροκίνητα το νούμερο σε 42.2. Θα εμφανιστεί μια οθόνη με την άδεια χρήσης του λογισμικού. Αποδεχτείτε και πατήστε σε όλα ΟΚ.  
   
-![](https://www.dropbox.com/s/yo00pyhdug5cwf5/zypper_dup.jpg?raw=1)  
+![](/images/opensuse/happy_logos/zypper_dup.jpg)  
 _5) Λήψη πακέτων_  
 Αυτό το βήμα μπορεί να συγχωνευτεί με το επόμενο. Προτιμότερο είναι να κατεβάσετε μόνο τα νέα πακέτα και στη συνέχεια να κάνετε την αναβάθμιση ώστε να μην έχετε προβλήματα πχ timeout ή παγώματα της λήψης ή του γραφικού περιβάλλοντος.  
   

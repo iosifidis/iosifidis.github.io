@@ -8,11 +8,11 @@ categories:
   - "arch linux"
   - "archlinux"
   - "raspberry pi"
-featured_image: "/images/blogger/Arch_Linux_ARM_logo.png"
+featured_image: "/images/arch/Arch_Linux_ARM_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Arch στο Raspberry Pi, δημιουργία της κάρτας SD](/images/blogger/Arch_Linux_ARM_logo.png)  
+![Arch στο Raspberry Pi, δημιουργία της κάρτας SD](/images/arch/Arch_Linux_ARM_logo.png)  
 Η διανομή Arch, είναι η αγαπημένη μου για το Raspberry Pi. Είναι ίσως η μόνη που λειτουργεί αβασάνιστα. Ακόμα και με την κλασική Raspbian αντιμετώπισα πρόβλημα καθώς δεν άνοιγε το Raspberry. Δεν ξέρω τον λόγο.  
   
 Τελευταία, η διαδικασία να φτιάξω την SD κάρτα έχει αλλάξει. Περιγράφεται αναλυτικά στην σελίδα [archlinuxarm](<http://archlinuxarm.org/platforms/armv6/raspberry-pi>).  

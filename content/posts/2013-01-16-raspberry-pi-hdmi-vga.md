@@ -9,14 +9,14 @@ categories:
   - "vga"
   - "convert"
   - "raspberry pi"
-featured_image: "http://dl.dropbox.com/u/20413076/raspberry/hdmi2vga/hdmi2vga.jpg"
+featured_image: "/images/raspberry-pi/raspberry/hdmi2vga/hdmi2vga.jpg"
 author: "Efstathios Iosifidis"
 ---
 
 Το ρητό όσο ζεις, μαθαίνεις; Ισχύει 100%. Μέχρι τώρα λοιπόν, για να έχω εικόνα από το Raspberry Pi, χρησιμοποιούσα το RCA σε είσοδο SCART στην παλιά μου τηλεόραση. Μετά από αρκετό ψάξιμο, είδα ότι μπορεί να συνδεθεί το HDMI σε VGA. Πως έγινε αυτό;  
   
 Καταρχήν είχα αγοράσει ένα καλώδιο (σε μαύρο χρώμα):  
-![](http://dl.dropbox.com/u/20413076/raspberry/hdmi2vga/hdmi2vga.jpg)   
+![](/images/raspberry-pi/raspberry/hdmi2vga/hdmi2vga.jpg)   
   
 Δοκίμαζα, δοκίμαζα αλλά τίποτα. Δεν έδινε σήμα. Είχα απελπιστεί. Άλλα πόσα χρήματα χαμένα.  
 
@@ -29,13 +29,13 @@ hdmi_group=1 hdmi_mode=1
   
 Στην περίπτωσή μου, δοκίμασα στην κάρτα SD με την διανομή [Bodhi Linux](<http://www.bodhilinux.com/downloads_mobile.php>). Προσάρτησα το partition με το αρχείο config.txt και για καλή μου τύχη, ήταν έτοιμο. Απλά έλεγε να βγάλω το # για να εκκινήσει με την χρήση αυτών των παραμέτρων.  
   
-![](http://dl.dropbox.com/u/20413076/raspberry/hdmi2vga/hdmi2vga.png)   
+![](/images/raspberry-pi/raspberry/hdmi2vga/hdmi2vga.png)   
   
 Χρησιμοποίησα τις τιμές 1 και 1 (όπως παρακάτω):  
 hdmi_group=1 hdmi_mode=1   
   
 Εκκίνησα το Raspberry Pi και είδα την εικόνα:  
   
-![](http://dl.dropbox.com/u/20413076/raspberry/hdmi2vga/vgabodhi.jpg)   
+![](/images/raspberry-pi/raspberry/hdmi2vga/vgabodhi.jpg)   
   
 Τα γραφικά φαίνονται χάλια βέβαια. Αλλά θα συνεχίσω να παίζω ώστε να βρω την κατάλληλη ανάλυση για την οθόνη μου.

@@ -11,17 +11,17 @@ categories:
   - "en"
   - "FOSSCOMM 2023"
   - "onlyoffice"
-featured_image: "/images/blogger/ONLYOFFICE_logo.png"
+featured_image: "/images/onlyoffice/ONLYOFFICE_logo.png"
 author: "Efstathios Iosifidis"
 ---
 
-![ONLYOFFICE](/images/blogger/ONLYOFFICE_logo.png)   
+![ONLYOFFICE](/images/onlyoffice/ONLYOFFICE_logo.png)   
 The [Free and Open Source Software Communities Meeting (FOSSCOMM)](<https://2023.fosscomm.gr/rel?=iosifidis.gr>) for the year 2023 took place in the beautiful city of Heraklion, Crete, from October 21st to October 22nd. FOSSCOMM is an annual event that brings together professionals, enthusiasts, and advocates of open-source software to exchange ideas, experiences, and knowledge. It was the second year for me attending such a conference in Crete. I was so happy meeting my friends after a year of hard work.  
   
 
 ## Booth
 
-![ONLYOFFICE booth at FOSSCOMM 2023](/images/blogger/onlyoffice-booth-fosscomm23.jpg) At my booth, I offered a range of swag for visitors that includes pens, stickers, pouches, card holders, and post-it notes, all adorned with the distinctive [ONLYOFFICE](<https://www.onlyoffice.com/?rel=iosifidis.gr>) logo. The response has been overwhelmingly positive, with many attendees expressing keen interest in [ONLYOFFICE](<https://www.onlyoffice.com/?rel=iosifidis.gr>). Some individuals have even shared their positive experiences, already being avid users of the platform and expressing their satisfaction with its capabilities and features. It's been a great experience sharing the [ONLYOFFICE](<https://www.onlyoffice.com/?rel=iosifidis.gr>) brand and engaging with those who appreciate its value.  
+![ONLYOFFICE booth at FOSSCOMM 2023](/images/onlyoffice/onlyoffice-booth-fosscomm23.jpg) At my booth, I offered a range of swag for visitors that includes pens, stickers, pouches, card holders, and post-it notes, all adorned with the distinctive [ONLYOFFICE](<https://www.onlyoffice.com/?rel=iosifidis.gr>) logo. The response has been overwhelmingly positive, with many attendees expressing keen interest in [ONLYOFFICE](<https://www.onlyoffice.com/?rel=iosifidis.gr>). Some individuals have even shared their positive experiences, already being avid users of the platform and expressing their satisfaction with its capabilities and features. It's been a great experience sharing the [ONLYOFFICE](<https://www.onlyoffice.com/?rel=iosifidis.gr>) brand and engaging with those who appreciate its value.  
   
 
 ## My presentation

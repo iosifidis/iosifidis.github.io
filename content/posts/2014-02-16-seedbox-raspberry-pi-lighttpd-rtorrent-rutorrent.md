@@ -15,11 +15,11 @@ categories:
   - "torrent"
   - "seedbox"
   - "raspberry pi"
-featured_image: "/images/blogger/seedbox-rtorrent.png"
+featured_image: "/images/raspberry-pi/seedbox-rtorrent.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](/images/blogger/seedbox-rtorrent.png) You might saw the tutorial, [how to setup a seedbox using transmission on Raspbian](</2013/03/use-raspberry-pi-as-torrent-download.html>). Now we'll see a different way to setup a seedbox on Raspberry Pi.  
+![](/images/raspberry-pi/seedbox-rtorrent.png) You might saw the tutorial, [how to setup a seedbox using transmission on Raspbian](</2013/03/use-raspberry-pi-as-torrent-download.html>). Now we'll see a different way to setup a seedbox on Raspberry Pi.  
   
 This time, I used **Arch Linux**. As programs I used **Lighttpd** as web server, **rTorrent** as consol torrent client, **ruTorrent** as web interface for rTorrent.  
 Here are the contents of this tutorial. Let's start.  
@@ -212,7 +212,7 @@ Now it's time to install a web interface for rTorrent.
   
 # cd /srv/http  
   
-# wget <https://dl.dropboxusercontent.com/u/20413076/raspberry/rutorrent/rutorrent-3.6.tar.gz>  
+# wget </files/raspberry/rutorrent/rutorrent-3.6.tar.gz>  
   
 #tar xvfx rutorrent-3.6.tar.gz  
   
@@ -221,7 +221,7 @@ Now it's time to install a web interface for rTorrent.
 Alternative URL to download ([Github](<https://github.com/Novik/ruTorrent>)):  
   
 <https://rutorrent.googlecode.com/files/rutorrent-3.5.tar.gz>  
-<https://dl.dropboxusercontent.com/u/20413076/raspberry/rutorrent/rutorrent-3.5.tar.gz>  
+</files/raspberry/rutorrent/rutorrent-3.5.tar.gz>  
   
 2\. Install _ruTorrent_. Add --noconfirm at the end, so it won't ask you for verification for PKGBUILD etc.  
   

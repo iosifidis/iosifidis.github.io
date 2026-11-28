@@ -9,13 +9,13 @@ categories:
   - "OpenELEC"
   - "ARM"
   - "raspberry pi"
-featured_image: "/images/blogger/piou%20case.JPG"
+featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---
 
 ![](http://wiki.openelec.tv/images/7/79/Openelec_logo_transp_270x135.png) Όπως πιθανό να γνωρίζετε, έχω αποκτήσει το [Raspberry Pi](<http://www.raspberrypi.org/>)  
   
-![](/images/blogger/piou%20case.JPG)   
+![](/images/nextcloud/piou%20case.JPG)   
 Αρχίσανε οι δοκιμές λοιπόν. Μια από τις διανομές που μου άρεσε ήταν η [OpenELEC](<http://wiki.openelec.tv/index.php?title=Main_Page>) (δείτε την [επίσημη ιστοσελίδα](<http://openelec.tv/>) τους). Στην ουσία έχει στημένο το XMBC και μετατρέπει το Raspberry Pi σε home theatre.  
   
 Ωραία, πως εγκαθίστανται αυτά; Δεν έχω ιδέα. Ακολούθησα τις οδηγίες από το [wiki](<http://wiki.openelec.tv/index.php?title=Installing_OpenELEC_on_Raspberry_Pi>). Θα τα αναλύσω εν συντομία.  

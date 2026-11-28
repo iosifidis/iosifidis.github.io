@@ -13,11 +13,11 @@ categories:
   - "Gnome"
   - "guadec"
   - "Volunteers"
-featured_image: "/images/blogger/guadec.jpg"
+featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![GUADEC 2019, Thessaloniki](/images/blogger/guadec.jpg)](<https://2019.guadec.org/>)  
+[![GUADEC 2019, Thessaloniki](/images/events/guadec.jpg)](<https://2019.guadec.org/>)  
 Φέτος, το [GUADEC](<https://2019.guadec.org/>) θα πραγματοποιηθεί στο [Πανεπιστήμιο Μακεδονίας Θεσσαλονίκης](<https://www.uom.gr/>) στις 23-28 Αυγούστου. Είναι ένα σαββατοκύριακο συνομιλιών, ανοιχτού κώδικα, ανταλλαγής ιδεών και διασκέδασης! Πέρυσι, πολλοί ενθουσιώδεις εθελοντές βοήθησαν να κάνουμε ένα εκπληκτικό συνέδριο! Φέτος θέλουμε ξανά βοήθειά σας για να κάνουμε ακόμα καλύτερη την Ελληνική έκδοση του συνεδρίου!  
   
   
@@ -42,7 +42,7 @@ author: "Efstathios Iosifidis"
   * Βοήθεια για τον διαμοιρασμό και έλεγχο των κουπονιών σίτισης κατά τη διάρκεια του συνεδρίου
 
   
-![](/images/blogger/volunteer.jpg)  
+![](/images/events/volunteer.jpg)  
 
 ## **Οφέλη:**
 

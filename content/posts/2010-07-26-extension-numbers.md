@@ -6,11 +6,11 @@ slug: "extension-numbers"
 categories:
   - "τηλεφωνικό κέντρο"
   - "elastix"
-featured_image: "https://www.dropbox.com/s/hfuuh90n81hx39o/Isotipo-elastix.png?raw=1"
+featured_image: "/images/misc/elastix/Isotipo-elastix.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/hfuuh90n81hx39o/Isotipo-elastix.png?raw=1)  
+![](/images/misc/elastix/Isotipo-elastix.png)  
 Ποιά η χρησιμότητά του;  
   
 Μπορεί να χρησιμοποιηθεί σε συσκευές VOIP, προγράμματα softphones (zoiper, SJ phone κλπ) ή οποιαδήποτε άλλη συσκευή που δέχεται ανάλογες ρυθμίσεις.  
@@ -51,7 +51,7 @@ author: "Efstathios Iosifidis"
   
 α. Να γραφτούμε στην υπηρεσία [Dyndns](<http://www.dyndns.com>). Αφού γραφτούμε, πρέπει να βάλουμε τις ρυθμίσεις στο ρουτεράκι μας.  
   
-![](https://www.dropbox.com/s/91zm6yfcgryuf1v/dyndns.jpg?raw=1)  
+![](/images/misc/elastix/extension/dyndns.jpg)  
   
 β. Να κάνουμε Port Forward στο ρουτεράκι μας. Οι πόρτες θα είναι:  
   
@@ -64,11 +64,11 @@ author: "Efstathios Iosifidis"
 
   
   
-![](https://www.dropbox.com/s/jbg4thnojgduwr1/portforward.jpg?raw=1)  
+![](/images/misc/elastix/extension/portforward.jpg)  
   
 Αφού γίνουν τα παραπάνω, θα μπορείτε να ελέξετε αν τα 2 extensions που έχετε προσθέσει, λειτουργούν (βρίσκονται on-line).  
   
-![](https://www.dropbox.com/s/u7z4ngzo3mudylp/panel.jpg?raw=1)  
+![](/images/misc/elastix/extension/panel.jpg)  
   
 Μπορείτε να δείτε και το βίντεο:  
   

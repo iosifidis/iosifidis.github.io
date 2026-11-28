@@ -11,11 +11,11 @@ categories:
   - "Gnome"
   - "cloud computing"
   - "Οδηγός"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/box.com/box-banner.png"
+featured_image: "/images/opensuse/box.com/box-banner.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![](https://dl.dropboxusercontent.com/u/20413076/box.com/box-banner.png)](<https://www.box.com/>)  
+[![](/images/opensuse/box.com/box-banner.png)](<https://www.box.com/>)  
 Έχω αναφερθεί στο παρελθόν στις [λύσεις που μπορεί να χρησιμοποιήσει κάποιος ώστε να έχει τα δεδομένα του στο σύννεφο](</2014/01/cloud-storage.html>). Θεωρώ ότι η καλύτερη λύση είναι το [ownCloud](</categories/owncloud/>).   
   
 Εδώ θα δούμε πως μπορούμε να ενσωματώσουμε το [box.com](<https://www.box.com/>) στο nautilus. Η λύση του box.com παλιότερα είχε προσφορές που παρείχε 50GB χώρο. Δυστυχώς δεν έχει client για Linux. Πως μπορούμε να χρησιμοποιήσουμε λοιπόν το box.com στο Linux και ειδικότερα με το nautilus (σίγουρα θα δουλεύει και στο Dolphin αλλά δεν υπάρχει υπολογιστής να το δοκιμάσω).  

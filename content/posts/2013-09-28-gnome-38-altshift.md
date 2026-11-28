@@ -16,6 +16,6 @@ author: "Efstathios Iosifidis"
   
 Μετακινηθείτε στο μενού:  
 **settings- >keyboard->shortcuts->Typing->Modifiers Only to switch to next source**  
-![](https://dl.dropboxusercontent.com/u/20413076/gnome/alt-shift.png)  
+![](/images/gnome/alt-shift.png)  
   
 Αλλάξτε το σε **ALT+SHIFT**. Εάν έχετε ενεργοποιημένο και το Super+Space, θα μπορείτε να χρησιμοποιείτε και τους 2 συνδυασμούς πλήκτρων.

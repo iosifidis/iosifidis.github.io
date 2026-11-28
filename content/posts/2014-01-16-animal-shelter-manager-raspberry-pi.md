@@ -11,11 +11,11 @@ categories:
   - "asm"
   - "NOOBS"
   - "raspberry pi"
-featured_image: "https://www.dropbox.com/s/bja3gkgvnwag8pr/logo_50.png?raw=1"
+featured_image: "/images/raspberry-pi/asm/version3/logo_50.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/bja3gkgvnwag8pr/logo_50.png?raw=1)  
+![](/images/raspberry-pi/asm/version3/logo_50.png)  
 Το [Animal Shelter Manager](<http://sheltermanager.com>) είναι ένα πρόγραμμα που φτιάχτηκε κυρίως για να κρατάει ιστορικό των ζώων που φιλοξενούνται σε καταφύγια ζώων. Με λίγα λόγια αδέσποτων σκύλων και γατιών (αυτά είναι τα 2 ζώα στην χώρα μας). Επειδή είναι φτιαγμένο με τα Αμερικάνικα δεδομένα, σκοπός του είναι να "εκδίδει" τα ζώα που υπάρχουν, σε ιστοσελίδες που προωθούν την υιοθεσία. Για το τι προσφέρει το πρόγραμμα, μπορείτε να ψάξετε την ιστοσελίδα του.  
   
 Στο παρελθόν επιχείρησα να φτιάξω ένα livecd μιας διανομής Linux με στημένο το πρόγραμμα. Για περισσότερες πληροφορίες, μπορείτε να δείτε στην [ιστοσελίδα στο blog μου](</2012/05/animal-shelter-manager-livecd.html>). Το συγκεκριμένο, περιέχει την έκδοση 2 του προγράμματος και είναι απαρχαιωμένο. Θέλει αναβάθμιση το λειτουργικό σύστημα του livecd. Δεν είναι τίποτα δύσκολο.  
@@ -165,7 +165,7 @@ sudo apt-get -f install
   
 Και μου εγκατέστησε ότι χρειάστηκε.  
   
-6\. Στο αρχείο [README](<https://dl.dropboxusercontent.com/u/20413076/asm/version3/README>), μας λέει να πειράξουμε ένα αρχείο. Δώστε την εντολη:  
+6\. Στο αρχείο [README](</files/asm/version3/README>), μας λέει να πειράξουμε ένα αρχείο. Δώστε την εντολη:  
   
 sudo nano /usr/lib/sheltermanager3/sitedefs.py  
   

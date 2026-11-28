@@ -8,11 +8,11 @@ categories:
   - "e17"
   - "Enlightenment"
   - "livecd"
-featured_image: "https://www.dropbox.com/s/9v66b4xbc8jl9dj/pclos_c.jpg?raw=1"
+featured_image: "/images/pclinuxos/logos/pclos_c.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![PCLinuxOS.gr](https://www.dropbox.com/s/9v66b4xbc8jl9dj/pclos_c.jpg?raw=1)  
+![PCLinuxOS.gr](/images/pclinuxos/logos/pclos_c.jpg)  
   
 Είδαμε σε προηγούμενο θέμα πως μπορούμε να εγκαταστήσουμε το MATE. Εδώ θα δούμε πως μπορούμε να εγκαταστήσουμε το Enlightenment. Θα γνωρίζετε ότι έκανε σχεδόν 10 χρόνια για να βγει η σταθερή έκδοση στις 25 Δεκεμβρίου 2012. Τελευταία υπάρχουν πολλές διορθώσεις που ενσωματώνονται. Έτσι η τελευταία έκδοση 0.17.3 είναι διαθέσιμη στις περισσότερες διανομές. Αν και στην PCLinuxOS συντηρείται το KDE περισσότερο από ότι τα άλλα γραφικά περιβάλλοντα, έχει ενσωματωθεί η τελευταία έκδοση. Πως θα την εγκαταστήσετε; Δείτε παρακάτω:  
   
@@ -20,11 +20,11 @@ author: "Efstathios Iosifidis"
   
 Αφού κάνετε όλες τις αναβαθμίσεις, ανοίξετε το **Synaptic** και αναζητείστε την λέξη **enlightenment**. Στα αποτελέσματα που θα βγουν, προσθέστε το **e** , όπως δείχνει η εικόνα:  
   
-![Εγκατάσταση e](https://www.dropbox.com/s/g98chr92hs12snp/e17_install_e.jpg?raw=1)  
+![Εγκατάσταση e](/images/pclinuxos/e17/e17_install_e.jpg)  
   
 Ή εναλλακτικά μπορείτε να επιλέξετε **task-enlightenment**. Εμείς εδώ επιλέξαμε την πρώτη επιλογή. Αυτό συνιστούμε και σε εσάς.  
   
-![Εγκατάσταση task-enlightenment](https://www.dropbox.com/s/fis8mtsziz4x10e/e17_install_task.jpg?raw=1)  
+![Εγκατάσταση task-enlightenment](/images/pclinuxos/e17/e17_install_task.jpg)  
   
 Πριν πατήστε το apply, επιλέξτε και το **plymouth-theme-space-sunrise**. Όταν ολοκληρωθεί η εγκατάσταση, αποσυνδεθείτε και επανασυνδεθείτε.   
   

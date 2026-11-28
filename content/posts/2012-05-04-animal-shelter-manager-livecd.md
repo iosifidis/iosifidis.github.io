@@ -10,26 +10,26 @@ categories:
   - "livecd"
   - "sourceforge"
   - "asm"
-featured_image: "/images/blogger/main_menu.png"
+featured_image: "/images/misc/main_menu.png"
 author: "Efstathios Iosifidis"
 ---
 
 Το [Animal Shelter Manager](</categories/animal-shelter-manager/>) είναι ένα πρόγραμμα που φτιάχτηκε κυρίως για να κρατάει ιστορικό των ζώων που κρατώνται σε καταφύγια ζώων. Με λίγα λόγια αδέσποτων σκύλων και γατιών (αυτά είναι τα 2 ζώα στην χώρα μας). Το κύριο όπλο του προγράμματος είναι η έκδοση των ζώων προς υιοθεσία, σε ιστοσελίδες τύπου αγγελιών. Οι φιλόζωοι, αντί να ψάχνουν ζώωο κλπ, μπορούν να υιθετήσουν ένα πρώην ταλαιπωρημένο ζωάκι. Πρώην γιατί στο καταφύγιο έχει υποστεί όλη την ιατρική φροντίδα και είναι σε μια αρκετά καλή κατάσταση υγείας. Τι προσφέρει λοιπόν:   
-Στην αρχική οθόνη, βλέπουμε το ημερολόγιο:![](/images/blogger/main_menu.png)  
+Στην αρχική οθόνη, βλέπουμε το ημερολόγιο:![](/images/misc/main_menu.png)  
   
-Πλήρης καρτέλα ζώου: ![](/images/blogger/create_new_animal.png)  
+Πλήρης καρτέλα ζώου: ![](/images/misc/create_new_animal.png)  
   
-Καρτέλα ιδιοκτήτη: ![](/images/blogger/create_new_owner.png)  
+Καρτέλα ιδιοκτήτη: ![](/images/misc/create_new_owner.png)  
   
-Καρτέλα ζώου που χάθηκε: ![](/images/blogger/create_new_lost_animal.png)  
+Καρτέλα ζώου που χάθηκε: ![](/images/misc/create_new_lost_animal.png)  
   
-Καρτέλα ζώου που βρέθηκε: ![](/images/blogger/create_new_found_animal.png)  
+Καρτέλα ζώου που βρέθηκε: ![](/images/misc/create_new_found_animal.png)  
   
-Ημερολόγιο εμβολιασμών: ![](/images/blogger/vaccination_diary.png)  
+Ημερολόγιο εμβολιασμών: ![](/images/misc/vaccination_diary.png)  
   
-Βιβλιάριο Θεραπειών: ![](/images/blogger/medical_book.png)  
+Βιβλιάριο Θεραπειών: ![](/images/gnu-health/medical_book.png)  
   
-Ημερολόγιο για τον χρήστη guest ![](/images/blogger/diary_for_guest.png)  
+Ημερολόγιο για τον χρήστη guest ![](/images/misc/diary_for_guest.png)  
   
   
 Μπορείτε να κατεβάσετε το [ISO από το Github](<https://github.com/iosifidis/asm/releases/tag/2012.5>) (ή από [εδώ](<https://sourceforge.net/projects/pclosasm/>)) και να το δοκιμάσετε.  

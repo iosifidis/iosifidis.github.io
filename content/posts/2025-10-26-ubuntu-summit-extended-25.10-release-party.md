@@ -11,11 +11,11 @@ categories:
   - "conference"
   - "community"
   - "English"
-featured_image: "/images/blogger/Ubuntu-Summit-Extended-25.10.webp"
+featured_image: "/images/events/Ubuntu-Summit-Extended-25.10.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Ubuntu Summit Extended 25.10](/images/blogger/Ubuntu-Summit-Extended-25.10.webp)
+![Ubuntu Summit Extended 25.10](/images/events/Ubuntu-Summit-Extended-25.10.webp)
 
 The heart of the global Ubuntu community beat strongly in Thessaloniki on Saturday, October 25th, as the local community celebrated the new Ubuntu 25.10 release and participated in the global Ubuntu Summit with its own event. Following the new hybrid format of the conference, where the main event took place in London on October 23-24, open-source enthusiasts in Thessaloniki organized a successful "Ubuntu Summit Extended" at the University of Macedonia.
 
@@ -23,15 +23,15 @@ The event was a unique opportunity for community members to connect with the glo
 
 ## A Deep Dive into Knowledge from London
 
-![Ubuntu Summit Extended 25.10](/images/blogger/Ubuntu_Summit_25.10_extended_w.webp)
+![Ubuntu Summit Extended 25.10](/images/ubuntu/Ubuntu_Summit_25.10_extended_w.webp)
 
 The evening began in Hall 10 of the University of Macedonia, where attendees gathered to watch recorded talks from the main conference. The session kicked off with the [opening remarks](<https://discourse.ubuntu.com/t/ubuntu-summit-25-10-opening-remarks/67011>) from the founder of Canonical and Ubuntu, Mark Shuttleworth. Through his words, the Thessaloniki community connected directly with the vision and future goals of Ubuntu, feeling the pulse of the latest developments.
 
-![Ubuntu Summit Extended 25.10](/images/blogger/Ubuntu_Summit_25.10_extended_o.jpeg)
+![Ubuntu Summit Extended 25.10](/images/ubuntu/Ubuntu_Summit_25.10_extended_o.jpeg)
 
 Immediately after, the focus shifted to an unusual and fascinating topic with the talk "[DOOM in space](<https://discourse.ubuntu.com/t/doom-in-space/67019>)" by Ólafur Waage. The speaker presented the incredible story of the project to play the classic video game DOOM on a satellite, analyzing the technical and logistical challenges his team faced in collaboration with the European Space Agency.
 
-![Ubuntu Summit Extended 25.10](/images/blogger/Ubuntu_Summit_25.10_extended_g.webp)
+![Ubuntu Summit Extended 25.10](/images/ubuntu/Ubuntu_Summit_25.10_extended_g.webp)
 
 ## Release Party for Ubuntu 25.10 "Questing Quokka"
 
@@ -41,6 +41,6 @@ Community members exchanged views on the new technological features introduced i
 
 The date of October 25th proved to be ideal, allowing the local community to align with the global event, combining learning with fun and socialization.
 
-![Ubuntu 25.10 Release Party](/images/blogger/Ubuntu_25.10_release_party_g.webp)
+![Ubuntu 25.10 Release Party](/images/ubuntu/Ubuntu_25.10_release_party_g.webp)
 
 This successful evening could not have been possible without the valuable support of Canonical, whom the Thessaloniki community warmly thanks for sponsoring both the global Summit and the local Release Party.

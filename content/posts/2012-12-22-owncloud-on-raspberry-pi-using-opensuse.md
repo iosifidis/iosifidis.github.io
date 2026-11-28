@@ -10,7 +10,7 @@ categories:
   - "ARM"
   - "owncloud"
   - "raspberry pi"
-featured_image: "/images/blogger/piou%20case.JPG"
+featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,7 +25,7 @@ Finally, I made it!!! I used 3 of my favourite products. I'll show you what I di
 **1\. openSUSE installation**  
 This is very easy. I wrote a tutorial to the [openSUSE connect group](<https://connect.opensuse.org/mod/groups/topicposts.php?topic=42177&group_guid=42176>). You can visit the steps described there. If you have any questions, don't hesitate to ask at the group. Bernhard can answer your questions.   
   
-![](/images/blogger/piou%20case.JPG)   
+![](/images/nextcloud/piou%20case.JPG)   
 
 <!--more-->
 

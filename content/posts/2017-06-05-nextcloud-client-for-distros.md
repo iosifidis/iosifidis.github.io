@@ -17,7 +17,7 @@ categories:
   - "fedora-en"
   - "opensuse-en"
   - "Gnome"
-featured_image: "https://www.dropbox.com/s/3fw18an2vpttlpz/gnome-online.png?raw=1"
+featured_image: "/images/nextcloud/client/gnome-online.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -30,10 +30,10 @@ Download for [Android](<https://play.google.com/store/apps/details?id=com.nextcl
 **GNOME**  
 You don't need to install anything if you have GNOME version 3.24. You can go to **SYSTEM SETTINGS >ONLINE ACCOUNTS** and you'll see Nextcloud option.  
   
-![](https://www.dropbox.com/s/3fw18an2vpttlpz/gnome-online.png?raw=1)  
+![](/images/nextcloud/client/gnome-online.png)  
 You add your server and username/password.  
   
-![](https://www.dropbox.com/s/8mlz7d4id1tp9b9/gnome-online-server.png?raw=1)  
+![](/images/nextcloud/client/gnome-online-server.png)  
 And you can see a bookmark on Nautilus (Files). This option doesn't save anything on your local disk. It uploads the files to your instance. So it might be a little slow (depends on your bandwith).  
   
 If you have older version of GNOME, you can use ownCloud option. It works fine with your Nextcloud instance.  
@@ -41,7 +41,7 @@ If you have older version of GNOME, you can use ownCloud option. It works fine w
 **openSUSE**  
 openSUSE has nextcloud client in the repositories.  
   
-![](https://www.dropbox.com/s/f6mbn1yhu0xrokr/zypper-search-nextcloud.png?raw=1)  
+![](/images/nextcloud/client/zypper-search-nextcloud.png)  
 If you cannot find the files, you can search for the [packages here](<https://software.opensuse.org/search?utf8=%E2%9C%93&q=nextcloud>) and use 1 click install.  
   
 Here is how you can install the client  
@@ -107,12 +107,12 @@ apt-get install nextcloud-client
 Next step is to configure the client. It's very easy.  
   
 First of all enter the URL for your instance.  
-![](https://www.dropbox.com/s/f14jmthf4o6o7hf/client-server.png?raw=1)  
+![](/images/nextcloud/client/client-server.png)  
 Then enter username and password.  
-![](https://www.dropbox.com/s/4uvu8smn4mz21lf/client-username-pass.png?raw=1)  
+![](/images/nextcloud/client/client-username-pass.png)  
 Then configure what to be synced. Press connect.  
-![](https://www.dropbox.com/s/yt63g7398p8qpyt/client-sync.png?raw=1)  
+![](/images/nextcloud/client/client-sync.png)  
 And when everything is OK press Finish.  
-![](https://www.dropbox.com/s/isyaxncdjrgqlur/client-finish.png?raw=1)  
+![](/images/nextcloud/client/client-finish.png)  
 If you want to check the client properties, click on the cloud icon. There, you can add a second account, maybe from another Nextcloud instance.  
-![](https://www.dropbox.com/s/i21khr4fj4ls5xr/client-properties.png?raw=1)
+![](/images/nextcloud/client/client-properties.png)

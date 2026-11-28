@@ -8,11 +8,11 @@ categories:
   - "openSUSE"
   - "openSUSE Leap"
   - "openSUSE 15.0"
-featured_image: "/images/blogger/openSUSE-round.png"
+featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"
 ---
 
-![openSUSE](/images/blogger/openSUSE-round.png)  
+![openSUSE](/images/opensuse/openSUSE-round.png)  
 Η έκδοση openSUSE Leap 15.0 θα σταματήσει να υποστηρίζεται.  
   
 Στις 30 Νοεμβρίου 2019 η openSUSE Leap 15.0 θα φτάσει στο τέλος της υποστήριξης μετά από 1,5 χρόνια ζωής (κυκλοφόρησε τον Μάιο του 2018).  

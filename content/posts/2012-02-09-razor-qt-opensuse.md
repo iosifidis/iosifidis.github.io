@@ -39,7 +39,7 @@ author: "Efstathios Iosifidis"
   
 Στην συνέχεια αφού ανοίξετε τον διαχειριστή λογισμικού (προσθαφαίρεση λογισμικού), αναζητήστε για razorqt και ενεργοποιήστε το.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/razorqt/1.png)   
+![](/images/opensuse/razorqt/1.png)   
   
 Θα ξεκινήσει την εγκατάσταση και άλλων εξαρτήσεων.  
   
@@ -47,6 +47,6 @@ author: "Efstathios Iosifidis"
   
 Θα μοιάζει κάπως έτσι:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/razorqt/razorqt.png)   
+![](/images/opensuse/razorqt/razorqt.png)   
   
 Καλή διασκέδαση!!!

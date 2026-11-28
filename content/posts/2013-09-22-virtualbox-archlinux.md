@@ -6,7 +6,7 @@ slug: "virtualbox-archlinux"
 categories:
   - "arch linux"
   - "virtual box"
-featured_image: "https://dl.dropboxusercontent.com/u/20413076/arch/virtualbox/1.png"
+featured_image: "/images/arch/virtualbox/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -64,19 +64,19 @@ _build=
   
 Βλέπω την έκδοση του πακέτου και ποιο build έχει. Στην ιστοσελίδα, πηγαίνω στην έκδοση του πακέτου που είδα παραπάνω, και βλέπω ποιο είναι το τρέχον build (βλέπε φωτογραφία). Στη συνέχεια, πηγαίνω στο αρχείο και αλλάζω με αυτό από την ιστοσελίδα.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/arch/virtualbox/1.png)  
+![](/images/arch/virtualbox/1.png)  
   
   
   
 4\. Τώρα πρέπει να αλλάξουμε και το MD5SUMS. Στη ιστοσελίδα, υπάρχει ένα αρχείο που έχει τα αλφαριθμητικά για όλα τα αρχεία. Το αρχείο είναι το MD5SUMS. Βρείτε το κλειδί για την αρχιτεκτονική σας και κρατήστε το.  
-![](https://dl.dropboxusercontent.com/u/20413076/arch/virtualbox/2.png)  
+![](/images/arch/virtualbox/2.png)  
   
   
   
 5\. Στη συνέχεια βρείτε στο αρχείο το  
 [[ "${CARCH}" = i686 ]] && md5sums[0]='   
   
-και επικολλήστε το κλειδί που κρατήσατε στο βήμα 4. Δείτε στην φωτογραφία που περίπου βρίσκεται αυτό: ![](https://dl.dropboxusercontent.com/u/20413076/arch/virtualbox/4.png)  
+και επικολλήστε το κλειδί που κρατήσατε στο βήμα 4. Δείτε στην φωτογραφία που περίπου βρίσκεται αυτό: ![](/images/arch/virtualbox/4.png)  
   
   
   

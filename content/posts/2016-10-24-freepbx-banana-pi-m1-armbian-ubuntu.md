@@ -11,11 +11,11 @@ categories:
   - "Armbian"
   - "Asterisk"
   - "τηλεφωνικό κέντρο"
-featured_image: "https://www.dropbox.com/s/u31gs6pixajtl8l/freepbx.png?raw=1"
+featured_image: "/images/ubuntu/freepbx/freepbx.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/u31gs6pixajtl8l/freepbx.png?raw=1)  
+![](/images/ubuntu/freepbx/freepbx.png)  
 Έχω γράψει στο παρελθόν πως μπορούμε να στήσουμε ένα τηλεφωνικό κέντρο με την βοήθεια του [Elastix](</categories/elastix/>). Το Elastix αποτελεί μια διανομή βασισμένη σε CentOS με πλήρως στημένο το Asterisk και την γραφική διεπαφή του το Elastix. Εδώ θα δούμε μια άλλη γραφική διεπαφή, το [FreePBX](<https://www.freepbx.org/>). Ίσως να είναι πιο εύκολη στην διαχείριση των ρυθμίσεων.  
   
 Αφού έχετε ενημερώσει το σύστημά σας (λήψη από εδώ [http://image.armbian.com/](<http://image.armbian.com/Armbian_4.5_Bananapi_Ubuntu_trusty_4.2.3.zip>)) και έχετε θέσει στατική IP:   
@@ -54,7 +54,7 @@ pear install Console_Getopt
 Εγκατάσταση εξαρτήσεων εάν θέλετε να χρησιμοποιήσετε Google Voice (εάν απαιτείται). Μπορεί να παραλείψετε αυτό το βήμα εάν δεν θέλετε υποστήριξη για Google Voice.  
 Install iksemel  
 cd /usr/src  
-wget https://dl.dropboxusercontent.com/u/20413076/freepbx/files/iksemel-1.4.tar.gz  
+wget /files/freepbx/files/iksemel-1.4.tar.gz  
 tar xf iksemel-1.4.tar.gz  
 cd iksemel-*  
 ./configure  
@@ -123,7 +123,7 @@ make menuselect
   
 Σε αυτό το σημείο θα κληθείτε να επιλέξετε ποια modules θα δημιουργηθούν. Τα περισσότερα είναι επιλεγμένα αλλά εάν θέλετε να έχετε υποστήριξη MP3 (πχ, για μουσική στην αναμονή), πρέπει να ενεργοποιήσετε χειροκίνητα το 'format_mp3' στην πρώτη σελίδα.  
   
-![](https://www.dropbox.com/s/374s2oeztipbwep/ubuntu-2.jpg?raw=1)  
+![](/images/ubuntu/freepbx/install/ubuntu-2.jpg)  
 Αφού αποθηκεύσατε, συνεχίστε την εγκατάσταση. Εδώ θα σας πάρει αρκετή ώρα, οπότε βρείτε κάτι να περάσει η ώρα σας.  
 make  
 make install  
@@ -201,16 +201,16 @@ cd freepbx
 ./start_asterisk start  
 ./install -n  
   
-![](https://www.dropbox.com/s/g5g71ohs3jnvhpi/terminal-finish.png?raw=1)  
+![](/images/ubuntu/freepbx/install/terminal-finish.png)  
 Αυτό ήταν. Τώρα μπορείτε να ανοίξετε τον web browser στην στατική IP (192.168.1.100) ή στο hostname του διακομιστή FreePBX. Θα δείτε την σελίδα του διαχειριστή όπου θα πρέπει να δημιουργήσετε τον λογαριασμό του 'admin' (μην προτιμήσετε να χρησιμοποιήσετε κάποιο από τα ονόματα admin, administrator, root γιατί είναι τα πιο συνηθισμένα που δέχονται επίθεση.  
   
-![](https://www.dropbox.com/s/28w3w5n7ixlo1im/admin-setup.png?raw=1)  
+![](/images/ubuntu/freepbx/install/admin-setup.png)  
 Αφού δημιουργήσατε τον διαχειριστή, ώρα να μπείτε στο σύστημα.  
   
-![](https://www.dropbox.com/s/wx2ycmfi0y5600q/enter-freepbx.png?raw=1)  
+![](/images/ubuntu/freepbx/install/enter-freepbx.png)  
 ![](https://www.dropbox.com/s/42p3ua0x2f5jtm7/login.png?raw=1)  
 Και τώρα αρχίζουν οι ρυθμίσεις.  
   
-![](https://www.dropbox.com/s/ttxd4w5jokgwzyu/loggedin.png?raw=1)  
+![](/images/ubuntu/freepbx/install/loggedin.png)  
 Θα ακολουθήσουν ρυθμίσεις του FreePBX.  
 Περισσότερες πληροφορίες για το στήσιμο μπορείτε να [βρείτε στο wiki](<http://wiki.freepbx.org/display/FOP/Installing+FreePBX+13+on+Ubuntu+Server+14.04.2+LTS>).

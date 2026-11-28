@@ -11,11 +11,11 @@ categories:
   - "XWiki"
   - "libreoffice"
   - "OpenProject"
-featured_image: "/images/blogger/euro_office.webp"
+featured_image: "/images/nextcloud/euro_office.webp"
 author: "Efstathios Iosifidis"
 ---
 
-![Euro-Office 1.0](/images/blogger/euro_office.webp)
+![Euro-Office 1.0](/images/nextcloud/euro_office.webp)
 
 Στις 9 Ιουνίου 2026, η ευρωπαϊκή αγορά λογισμικού υποδέχτηκε μια από τις πιο συζητημένες κυκλοφορίες των τελευταίων ετών: το **Euro-Office 1.0**. Δημιουργημένο από έναν ισχυρό συνασπισμό ευρωπαϊκών εταιρειών και οργανισμών (όπως οι [Nextcloud](<https://nextcloud.com/>), [IONOS](<https://www.ionos.com/>), [XWiki](<https://www.xwiki.org/>), [OpenProject](<https://www.openproject.org/>), Soverin και άλλοι), το λογισμικό παρουσιάστηκε ως η ευρωπαϊκή απάντηση στην κυριαρχία του Microsoft 365 και του Google Workspace. Στόχος του; Η εδραίωση της λεγόμενης «ψηφιακής κυριαρχίας» (digital sovereignty) στην Ευρώπη.
 

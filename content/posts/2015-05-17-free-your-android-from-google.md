@@ -36,9 +36,9 @@ In ownCloud 8.0.x, calendar isn't enabled. So you have to enable the Calendar ap
   
 Log into your Google Calendar and go to the settings hidden behind the cog wheel icon in the upper right corner. Click on "Calendar" at the top. Look for a "export calendar" link. You will get a ZIP archive downloaded that contains an ICS file. Unpack that ZIP archive. Navigate to the files section on your ownCloud in the web browser and upload the ICS file to any folder using drag-and-drop. Then click on the file in the browser and confirm to have that ICS file imported to your ownCloud calendar. Now your calendar has been copied to ownCloud.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/calendar-import-google/1.png)  
+![](/images/nextcloud/owncloud/calendar-import-google/1.png)  
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/calendar-import-google/2.png)  
+![](/images/nextcloud/owncloud/calendar-import-google/2.png)  
   
 Finally remove the appointments from your Google calendar and **stop the sync** from your smartphone. Neither can you remove the Google calendar from Google nor from your phone. Make your ownCloud calendar the new default on your phone.   
   
@@ -52,9 +52,9 @@ In ownCloud 8.0.x, contacts isn't enabled.In ownCloud enable the contacts app. L
   
 Log into your GMail account contacts and click on "More" and "Export". Choose to export all contacts in vCard format. Navigate to the files section on your ownCloud in the web browser and upload the VCF file to any folder using drag-and-drop. Then click on the file in the browser and confirm to have that contacts imported to your OwnCloud contacts.  
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/contacts-from-google/1.png)  
+![](/images/nextcloud/owncloud/contacts-from-google/1.png)  
   
-![](https://dl.dropboxusercontent.com/u/20413076/owncloud/contacts-from-google/2.png)  
+![](/images/nextcloud/owncloud/contacts-from-google/2.png)  
   
 And finally remove your contacts from GMail and stop the sync.  
   

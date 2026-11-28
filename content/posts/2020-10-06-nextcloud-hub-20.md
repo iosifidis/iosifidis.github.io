@@ -7,11 +7,11 @@ categories:
   - "nextcloud"
   - "nextcloud hub 20"
   - "nextcloud hub"
-featured_image: "/images/blogger/nextcloud-hub.png"
+featured_image: "/images/nextcloud/nextcloud-hub.png"
 author: "Efstathios Iosifidis"
 ---
 
-![Nextcloud Hub 20](/images/blogger/nextcloud-hub.png) Στο [συνέδριο Nextcloud](<https://nextcloud.com/conf-2020/>), ο CEO του Nextcloud, Frank Karlitschek, παρουσίασε τη νέα έκδοση του Nextcloud Hub με πολλές βελτιώσεις στον τομέα του βασικού χειρισμού αρχείων, των επικοινωνιών και του groupware. Σε μια σημαντική αλλαγή, ανακοινώθηκε η ενοποίηση με πολλές πλατφόρμες τρίτων, συμπεριλαμβανομένων των Moodle, Microsoft Teams, Gitlab, Slack και πολλών άλλων. Οι χρήστες μπορούν να κατεβάσουν την τελευταία έκδοση από τον [ιστότοπό του Nextcloud](<https://nextcloud.com/install>) ή να να αναβαθμίσετε από προηγούμενη έκδοση, στην τελευταία.   
+![Nextcloud Hub 20](/images/nextcloud/nextcloud-hub.png) Στο [συνέδριο Nextcloud](<https://nextcloud.com/conf-2020/>), ο CEO του Nextcloud, Frank Karlitschek, παρουσίασε τη νέα έκδοση του Nextcloud Hub με πολλές βελτιώσεις στον τομέα του βασικού χειρισμού αρχείων, των επικοινωνιών και του groupware. Σε μια σημαντική αλλαγή, ανακοινώθηκε η ενοποίηση με πολλές πλατφόρμες τρίτων, συμπεριλαμβανομένων των Moodle, Microsoft Teams, Gitlab, Slack και πολλών άλλων. Οι χρήστες μπορούν να κατεβάσουν την τελευταία έκδοση από τον [ιστότοπό του Nextcloud](<https://nextcloud.com/install>) ή να να αναβαθμίσετε από προηγούμενη έκδοση, στην τελευταία.   
   
 **Τα τρία μεγαλύτερα χαρακτηριστικά είναι:**   
   

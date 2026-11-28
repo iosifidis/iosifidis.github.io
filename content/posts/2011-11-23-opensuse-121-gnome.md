@@ -8,7 +8,7 @@ categories:
   - "εγκατάσταση"
   - "12.1"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/1.png"
+featured_image: "/images/opensuse/12.1/gnome/1.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -25,23 +25,23 @@ author: "Efstathios Iosifidis"
   
 1\. Ξεκινήστε τον υπολογιστή σας με το δισκάκι μέσα στο DVD. Όταν ανοίξει πλήρως το γραφικό περιβάλλον, θα βλέπετε το εξής:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/1.png)   
+![](/images/opensuse/12.1/gnome/1.png)   
   
 2\. Μετακινήστε στο mouse επάνω αριστερά και επιλέξτε Install (όπως δείχνει η φωτογραφία).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/2.png)   
+![](/images/opensuse/12.1/gnome/2.png)   
   
 3\. Η οθόνη που θα σας εμφανιστεί, θα μπορέσετε να αλλάξετε την γλώσσα, σε περίπτωση που δεν την είχατε αλλάξει στην αρχή.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/3.png)   
+![](/images/opensuse/12.1/gnome/3.png)   
   
 Σας πληροφορεί ότι δεν έχουν αλλάξει όλα στα Ελληνικά. Μπορείτε να πατήσετε Continue και να συνεχίσετε.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/4.png)   
+![](/images/opensuse/12.1/gnome/4.png)   
   
 4\. Στην οθόνη αυτή σας ρωτάει την ζώνη ώρας.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/5.png)   
+![](/images/opensuse/12.1/gnome/5.png)   
   
 5\. Στο βήμα αυτό είναι που θα ορίσετε τα διαμερίσματα. Το λειτουργικό προτείνει σωστά 3 διαμερίσματα. Αυτός είναι ο σωστός τρόπος, ώστε αν χρειαστεί να εγκαταστήσετε ξανά το λειτουργικό, τα αρχεία του /home να μην πειραχτούν.  
   
@@ -53,49 +53,49 @@ author: "Efstathios Iosifidis"
   
 Για το root επιλέξτε 20GB, ext4 και mount point το /.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/6.png)   
+![](/images/opensuse/12.1/gnome/6.png)   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/7.png)   
+![](/images/opensuse/12.1/gnome/7.png)   
   
 Για το /home επιλέξτε maximum size.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/8.png)   
+![](/images/opensuse/12.1/gnome/8.png)   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/9.png)   
+![](/images/opensuse/12.1/gnome/9.png)   
   
 Ομοίως και για το swap επιλέξτε να είναι διπλάσια της φυσικής μνήμης.  
   
 Αυτή είναι η οθόνη που έχουμε μετά την επεξεργασία των κατατμήσεων.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/10.png)   
+![](/images/opensuse/12.1/gnome/10.png)   
   
 Πατώντας Accept, θα μας δείξει τι ενέργειες θα γίνουν με τις κατατμήσεις. Πατήστε Next για συνέχεια.  
   
 6\. Στο επόμενο βήμα θα ορίσετε Username και Password για χρήστη και administrator.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/11.png)   
+![](/images/opensuse/12.1/gnome/11.png)   
   
 Μάλιστα αν ο κωδικός σας δεν είναι μεγάλος, σας προειδοποιεί.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/12.png)   
+![](/images/opensuse/12.1/gnome/12.png)   
   
 7\. Στο βήμα αυτό, μπορείτε να δείτε πληροφορίες για το σύστημα που θα εγκαταστήσετε.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/13.png)   
+![](/images/opensuse/12.1/gnome/13.png)   
   
 Πατήστε Install και θα σας ρωτήσει αν είστε σίγουροι. Πατήστε ξανά Install και ξεκινάει η εγκατάσταση.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/14.png)   
+![](/images/opensuse/12.1/gnome/14.png)   
   
 8\. Στο σημείο αυτό θα κάνει εγκατάσταση όπως του ζητήσαμε.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/15.png)   
+![](/images/opensuse/12.1/gnome/15.png)   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/16.png)   
+![](/images/opensuse/12.1/gnome/16.png)   
   
 Θα κάνει επανεκκίνηση.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/12.1/gnome/17.png)   
+![](/images/opensuse/12.1/gnome/17.png)   
   
 9\. Όταν ξανανοίξει, θα κάνει κάποιες εγκαταστάσεις υλικού (adsl, modedms, εκτυπωτές κλπ). Όταν ανοίξει, είναι έτοιμο προς χρήση.  
   

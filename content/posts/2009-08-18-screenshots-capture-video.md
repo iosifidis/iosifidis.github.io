@@ -5,7 +5,7 @@ lastmod: 2012-09-10T19:41:16.694Z
 slug: "screenshots-capture-video"
 categories:
   - "multimedia"
-featured_image: "/images/000webhost/thumbnails/eftixismenoi.jpg"
+featured_image: "/images/misc/thumbnails/eftixismenoi.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -46,7 +46,7 @@ mencoder -ovc copy -oac copy -forceidx -o onoma_tainias_pou_grafetai.avi onoma_t
 Προσοχή το extention της ταινίας πρέπει να είναι το ίδιο.  
   
 ΠΑΡΑΔΕΙΓΜΑ:  
-![Movie Thumbnailer](/images/000webhost/thumbnails/eftixismenoi.jpg)  
+![Movie Thumbnailer](/images/misc/thumbnails/eftixismenoi.jpg)  
   
 ***********************************************************************************************************  
   
@@ -62,4 +62,4 @@ mencoder -ovc copy -oac copy -forceidx -o onoma_tainias_pou_grafetai.avi onoma_t
 4\. Μόλις την εισάγει, πατήστε Extract>Extract to file και σώστε την με το όνομα που θέλετε.  
   
 ΠΑΡΑΔΕΙΓΜΑ  
-![GframeCatcher](/images/000webhost/thumbnails/gframe.jpg)
+![GframeCatcher](/images/misc/thumbnails/gframe.jpg)

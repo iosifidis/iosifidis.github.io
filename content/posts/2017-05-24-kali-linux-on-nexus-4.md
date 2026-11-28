@@ -9,11 +9,11 @@ categories:
   - "Nexus 4"
   - "Nexus"
   - "android"
-featured_image: "https://www.dropbox.com/s/rgccnk7hostaims/google-nexus4.jpg?raw=1"
+featured_image: "/images/misc/kali/nexus-4/google-nexus4.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/rgccnk7hostaims/google-nexus4.jpg?raw=1)  
+![](/images/misc/kali/nexus-4/google-nexus4.jpg)  
 I bought a Nexus 4 from a veterinarian friend of mine. Before Nexus, I had a [SONY Ericsson K750i](<http://www.gsmarena.com/sony_ericsson_k750-1090.php>) and I didn't have plans to buy a smartphone. I was intrigued by Nexus 4+Kali Linux (and/or [KDE Plasma mobile](<https://www.youtube.com/watch?v=auuQA0Q8qpM>), unfortunately for me it stopped developement).  
   
 This tutorial has 2 sections.  
@@ -32,14 +32,14 @@ Install Nexus Root Toolkit. During installation, you'll be prompted to answer co
 Also make sure that Windows 10 and Nexus Root Toolkit recocnize your Nexus.  
 If not, then you should press the button **Full driver installation guide Automatic+Manual**.  
   
-![](https://www.dropbox.com/s/lhpekglkl6fit5p/full_driver_install.png?raw=1)
+![](/images/misc/kali/nexus-4/full_driver_install.png)
 
 <!--more-->
 
   
 And follow the steps.  
   
-![](https://www.dropbox.com/s/1p23a7migv39797/full_driver_install_steps.png?raw=1)  
+![](/images/misc/kali/nexus-4/full_driver_install_steps.png)  
 When you're sure, press the **backup** button and create a backup of your phone.   
   
 ![](https://www.dropbox.com/s/f7vufn1yloqvp0k/1.png?raw=1)  
@@ -105,7 +105,7 @@ apt dist-upgrade
   
 Here you can find the 3 icons  
   
-![](https://www.dropbox.com/s/kmtj7c6stf1r3yp/nexus4.jpg?raw=1)  
+![](/images/misc/kali/nexus-4/nexus4.jpg)  
 The files you'll need:  
 1\. [Nexus Root Toolkit.](<https://mega.nz/#!iFZWSSYb!HNdNOPkXYkvtIV-J-DT6QlxBHpUA1B3Q6-eqyXIgNIY>)  
 2\. [SR3-SuperSU-v2.79-SR3-20170114223742.zip](<https://mega.nz/#!PYowVL6T!USQ6HJfykS2EhY8lGxJEQ5E-ZX54JcETuHYA9gBsXIM>) (you'll be asked durin the Nexus Root Toolkit)  

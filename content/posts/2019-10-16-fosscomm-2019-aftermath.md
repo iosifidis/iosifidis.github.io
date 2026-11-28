@@ -20,18 +20,18 @@ categories:
   - "collabora"
   - "fsfe"
   - "Gnome"
-featured_image: "/images/blogger/fosscomm-banner.png"
+featured_image: "/images/events/fosscomm-banner.png"
 author: "Efstathios Iosifidis"
 ---
 
-[![FOSSCOMM 2019 - Lamia](/images/blogger/fosscomm-banner.png)](<https://2019.fosscomm.gr/>)  
+[![FOSSCOMM 2019 - Lamia](/images/events/fosscomm-banner.png)](<https://2019.fosscomm.gr/>)  
 **FOSSCOMM** (Free and Open Source Software Communities Meeting) is a Greek conference aiming at free-software and open-source enthusiasts, developers, and communities. This year was held at Lamia from October 11 to October 13.  
   
 It is a tradition for me to attend this conference. Usually, I have presentations and of course, booths to inform the attendees about the projects I represent.  
   
 This year the structure of the conference was kind of different. Usually, the conference starts on Friday with a "beer event". Now it started with registration and a presentation. Personally, I made my plan to leave Thessaloniki by bus. It took me about 4 hours on the road. So when I arrived, I went to my hotel and then waited for Pantelis to go to University and set up our booths.   
   
-![FOSSCOMM 2019 - Stathis at openSUSE and GNOME booth](/images/blogger/FOSSCOMM19-Stathis-booth.jpg)  
+![FOSSCOMM 2019 - Stathis at openSUSE and GNOME booth](/images/events/FOSSCOMM19-Stathis-booth.jpg)  
 **
 
 ### ALERT: Long projects presentation...
@@ -45,11 +45,11 @@ Well, Saturday started with registration. We put more swag on the booth (we saw 
   
 Glad I met Boris from Tirana. He did a presentation about Nextcloud as a service with [Cloud68](<https://cloud68.co/>). Never met before, although I can say that I know many people from Albania and [Open Labs](<https://openlabs.cc/en/>).  
   
-![FOSSCOMM 2019 - Nextcloud Booth - Stathis, Pantelis, Boris](/images/blogger/FOSSCOMM19-Stathis-Pantelis-Boris.jpg)FOSSCOMM 2019 - Nextcloud Booth - Stathis, Pantelis, Boris  
+![FOSSCOMM 2019 - Nextcloud Booth - Stathis, Pantelis, Boris](/images/events/FOSSCOMM19-Stathis-Pantelis-Boris.jpg)FOSSCOMM 2019 - Nextcloud Booth - Stathis, Pantelis, Boris  
 My presentation was the last one on Saturday, so I had plenty of time to be at the booth and inform anyone about all the above projects. Also, I had the opportunity to attend some talks I wanted to see. Well, my talk was about communities. I described my personal example. I started a little bit about what is a contribution to open source projects. I focused on my example, meaning on end-users that they like the software, they want to contribute but they don't have a clue about programming languages. Personally, I translate and promote (articles, conferences, etc). I met a lot of people (Greece and abroad) that I consider friends. Those friends maybe can help find a job (especially you are an IT). The best part though is when we meet AFK and we have fun.  
 You can see my presentation file here <https://tinyurl.com/fosscomm2019>.  
   
-![FOSSCOMM 2019 Stathis Iosifidis Presentation about contribution to communities](/images/blogger/FOSSCOMM19-presentation.jpg)FOSSCOMM 2019 - Contribution to communities, personal example   
+![FOSSCOMM 2019 Stathis Iosifidis Presentation about contribution to communities](/images/events/FOSSCOMM19-presentation.jpg)FOSSCOMM 2019 - Contribution to communities, personal example   
 After my presentation, there was a party (not because I finished it but because it was on schedule ;-) ). We had pizza and wine. Also, there was music. We left kind of early (I guess) with some FOSS friends and some volunteers. We had a beer at the center.  
   
 On Sunday I left Lamia by car with a friendly couple from Thessaloniki. Well, she had a presentation as well (before mine) about "Building digital competency in European small and medium-sized businesses with Free and Open Source Software: Results of the [FOSS4SMEs project](<https://www.foss4smes.eu/>)". I suppose to have another, more interesting talk for the Bioinformatics department (subject: "GNU HEALTH: The fight for our rights to universality and excellence in the Public Health System"), but due to my departure, it was canceled. I asked the organizers the day that the schedule was out to change my talk to Saturday but never got an answer.  

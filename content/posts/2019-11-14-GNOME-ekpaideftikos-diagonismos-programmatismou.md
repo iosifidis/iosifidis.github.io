@@ -8,11 +8,11 @@ categories:
   - "Coding Education Challenge"
   - "endless"
   - "Gnome"
-featured_image: "/images/blogger/gnome-endless.png"
+featured_image: "/images/gnome/gnome-endless.png"
 author: "Efstathios Iosifidis"
 ---
 
-![GNOME Foundation launches Coding Education Challenge](/images/blogger/gnome-endless.png)  
+![GNOME Foundation launches Coding Education Challenge](/images/gnome/gnome-endless.png)  
 Το [Ίδρυμα GNOME](<https://www.gnome.org/>), με την υποστήριξη της [Endless](<https://endlessnetwork.com/>), ανακοινώνει τον εκπαιδευτικό διαγωνισμό προγραμματισμού, ένας διαγωνισμό που αποσκοπεί στην προσέλκυση έργων που προσφέρουν στους εκπαιδευτικούς και τους σπουδαστές νέες και καινοτόμες ιδέες για να διδάξουν την προγραμματισμό με ελεύθερο λογισμικό / λογισμικό ανοικτού κώδικα. Η χρηματοδότηση ύψους 500.000 δολαρίων θα υποστηρίξει τα βραβεία, τα οποία θα απονεμηθούν στις ομάδες που θα προχωρήσουν στα τρία στάδια του διαγωνισμού.  
   
 Τόσο το GNOME Foundation όσο και η Endless μοιράζονται μια βαθιά δέσμευση για ένα έντονο οικοσύστημα ελεύθερου και ανοιχτού λογισμικού.  

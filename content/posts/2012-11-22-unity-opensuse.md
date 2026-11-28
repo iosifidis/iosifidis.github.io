@@ -8,11 +8,11 @@ categories:
   - "unity"
   - "Gnome"
   - "openSUSE"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/unity/6.png"
+featured_image: "/images/opensuse/unity/6.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/opensuse/unity/6.png)   
+![](/images/opensuse/unity/6.png)   
 Όπως γνωρίζετε όλοι, η διανομή Ubuntu πέρασε από Gnome σε Unity ως προεπιλεγμένη γραφική διεπαφή χρήστη. Η απόφασή της αυτή (δεν θα συζητήσουμε σωστά ή όχι) έφερε μεγάλη αναστάτωση στους χρήστες Ubuntu που είχαν συνηθίσει στο Gnome. Ήρθε και το τελειωτικό χτύπημα του Gnome 3 και τους αποτελείωσε.  
   
 Έτσι δημιουργήθηκαν οι διεπαφές Cinnamon και MATE που είναι πιο κοντά στα δεδομένα του Gnome Panel.  
@@ -58,10 +58,10 @@ Type=Application
   
   
 _Μερικές φωτογραφίες:_  
-![](http://dl.dropbox.com/u/20413076/opensuse/unity/2.png)   
-![](http://dl.dropbox.com/u/20413076/opensuse/unity/5.png)   
-![](http://dl.dropbox.com/u/20413076/opensuse/unity/7.png)   
-![](http://dl.dropbox.com/u/20413076/opensuse/unity/3.png)   
+![](/images/opensuse/unity/2.png)   
+![](/images/opensuse/unity/5.png)   
+![](/images/opensuse/unity/7.png)   
+![](/images/opensuse/unity/3.png)   
   
 **ΠΛΗΡΟΦΟΡΙΕΣ:**  
 WIKI [Αγγλικό](<http://en.opensuse.org/openSUSE:GNOME_Ayatana>) και [Ελληνικό](<http://el.opensuse.org/openSUSE:GNOME_Ayatana>)  

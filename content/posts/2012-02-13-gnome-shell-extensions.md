@@ -10,7 +10,7 @@ categories:
   - "opensuse-gr"
   - "gnome 3.2"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/extensions.jpg"
+featured_image: "/images/opensuse/extensions.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -19,7 +19,7 @@ author: "Efstathios Iosifidis"
 Θα σας πω τι χρησιμοποιώ στο δικό μου netbook.  
   
 Δείτε λίγο την μπάρα  
-![](http://dl.dropbox.com/u/20413076/opensuse/extensions.jpg)  
+![](/images/opensuse/extensions.jpg)  
   
 Όπως γνωρίζετε, το netbook φτάνει περίπου στις 10". Είναι πολύ μικρή η οθόνη του και θέλω να μην είναι γεμάτη από διάφορα που δεν χρησιμοποιώ.  
 

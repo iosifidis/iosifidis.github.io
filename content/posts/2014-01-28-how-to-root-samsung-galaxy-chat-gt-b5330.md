@@ -8,22 +8,22 @@ categories:
   - "GT-B5330"
   - "android"
   - "root"
-featured_image: "https://www.dropbox.com/s/91u9kzom3sbghyf/samsung-galaxy-chat-b5330-black.jpg?raw=1"
+featured_image: "/images/misc/Android/Samsung%20Galaxy%20Chat%20GT-B5330/samsung-galaxy-chat-b5330-black.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://www.dropbox.com/s/91u9kzom3sbghyf/samsung-galaxy-chat-b5330-black.jpg?raw=1)  
+![](/images/misc/Android/Samsung%20Galaxy%20Chat%20GT-B5330/samsung-galaxy-chat-b5330-black.jpg)  
 I bought a cool and cheap Android phone, Samsung Galaxy Chat GT-B5330. I had to gain root access, so I can install some programs that require root access. So I search the net and found how to do it.  
   
 Here is the info before try to root it.  
   
-![](https://www.dropbox.com/s/5acokwaa4jycgeh/settings.jpg?raw=1)
+![](/images/misc/Android/Samsung%20Galaxy%20Chat%20GT-B5330/settings.jpg)
 
 <!--more-->
 
   
   
-First of all, [![](https://www.dropbox.com/s/9vf4pf9k8em3b80/download.gif?raw=1)](<http://adf.ly/6023302/samsung-galaxy-chat-gt-b5330>) this file.  
+First of all, [![](/images/misc/Android/Samsung%20Galaxy%20Chat%20GT-B5330/download.gif)](<http://adf.ly/6023302/samsung-galaxy-chat-gt-b5330>) this file.  
   
 Procedure...  
   
@@ -59,7 +59,7 @@ Procedure...
   
 After restart, you'll see the icon **SuperSU** (as the picture shows).  
   
-![](https://www.dropbox.com/s/1mvi2p6thb9ubh1/rooted.jpg?raw=1)  
+![](/images/misc/Android/Samsung%20Galaxy%20Chat%20GT-B5330/rooted.jpg)  
 See the video.  
   
 
@@ -67,4 +67,4 @@ See the video.
 
   
 Download the files:  
-[![](https://www.dropbox.com/s/9vf4pf9k8em3b80/download.gif?raw=1)](<http://adf.ly/6023302/samsung-galaxy-chat-gt-b5330>)
+[![](/images/misc/Android/Samsung%20Galaxy%20Chat%20GT-B5330/download.gif)](<http://adf.ly/6023302/samsung-galaxy-chat-gt-b5330>)

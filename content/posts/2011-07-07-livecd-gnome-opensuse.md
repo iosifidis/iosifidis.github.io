@@ -9,7 +9,7 @@ categories:
   - "11.4"
   - "Gnome"
   - "χρήση"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/live/KDE/0.jpg"
+featured_image: "/images/opensuse/live/KDE/0.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -18,73 +18,73 @@ author: "Efstathios Iosifidis"
   
 1\. Αφού τοποθετήσετε το δισκάκι στον υπολογιστή σας και εκκινήστε τον. Συνήθως πατώντας το F10 ή F12 σας δίνει την δυνατότητα να ξεκινήσει ο υπολογιστής από το CD. Αν δεν γίνεται, τότε πρέπει να ρυθμίσετε το BIOS να εκκινεί από το CD/DVD. Αφού το κάνετε, θα δείτε την αρχική οθόνη:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/0.jpg)  
+![](/images/opensuse/live/KDE/0.jpg)  
 
 <!--more-->
 
   
 2\. Αφού περιμένετε λίγο, θα σας βγάλει στην επόμενη οθόνη όπου πατώντας το F2 και αλλάξτε την γλώσσα σε Ελληνικά.:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/1.jpg)  
+![](/images/opensuse/live/gnome/1.jpg)  
   
 Η αλλαγή της γλώσσας στο σημείο αυτό δεν θα ανοίξει το σύστημα στα Ελληνικά. Θα έχει μόνο ορισμένα κομμάτια Ελληνικά, θα χρησιμοποιήσει το Ελληνικό πληκτρολόγιο κλπ.  
   
 3\. Πατήστε το πλήκτρο Enter του πληκτρολογίου σας και περιμέντε μέχρι να ανοίξει πλήρως το σύστημα.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/2.jpg)  
+![](/images/opensuse/live/gnome/2.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/3.jpg)  
+![](/images/opensuse/live/gnome/3.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/4.jpg)  
+![](/images/opensuse/live/gnome/4.jpg)  
   
 4\. Έχετε φτάσει στο σημείο που έχει ανοίξει πλήρως το σύστημα:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/5.jpg)  
+![](/images/opensuse/live/gnome/5.jpg)  
 Πάμε να δούμε λοιπόν μερικά προγράμματα που κοιτούν οι περισσότεροι:  
   
 1\. Χρήση menu  
   
 Πατώντας στο Computer θα ανοίξει το menu.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/6.jpg)  
+![](/images/opensuse/live/gnome/6.jpg)  
   
 Εδώ στα δεξιά βλέπουμε εργαλεία συστήματος (YaST, Έξοδος κλπ) και στα αριστερά βλέπουμε:  
 \- Το πεδίο όπου μπορούμε να κάνουμε αναζήτηση.  
 \- Την ομάδα των εφαρμογών, η οποία χωρίζεται σε αγαπημένες εφαρμογές (εφαρμογές που ο χρήστης χρησιμοποιεί συνέχεια) και σε περισσότερες εφαρμογές, που πατώντας το κουμπί εκείνο, θα εμφανιστούν όλες οι εγκατεστημένες εφαρμογές.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/9_1.jpg)  
+![](/images/opensuse/live/gnome/9_1.jpg)  
   
 \- Η ομάδα των Εγγράφων (θα το δούμε αργότερα).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/7.jpg)  
+![](/images/opensuse/live/gnome/7.jpg)  
   
 \- Και η ομάδα των τοποθεσιών (θα το δούμε αργότερα).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/8.jpg)  
+![](/images/opensuse/live/gnome/8.jpg)  
   
 2\. Internet  
   
 Αφού πατήσουμε το Computer, ανοίγει το menu των εφαρμογών. Εκεί επιλέγουμε το Firefox, αφού είναι ήδη στις αγαπημένες εφαρμογές.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/10.jpg)  
+![](/images/opensuse/live/gnome/10.jpg)  
   
 Θα ανοίξει ο φυλλομετρητής Firefox και μπορείτε να περιηγηθείτε σε σελίδες της αρεσκείας σας.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/11.jpg)  
+![](/images/opensuse/live/gnome/11.jpg)  
   
 3\. Επεξεργαστής κειμένου  
   
 Για να ανοίξετε τον επεξεργαστή κειμένου, μετακινηθείτε στο Computer > Documents > New Document  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/12.jpg)  
+![](/images/opensuse/live/gnome/12.jpg)  
   
 Και περιμένετε να ανοίξει.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/13.jpg)  
+![](/images/opensuse/live/gnome/13.jpg)  
   
 Όταν ανοίξει, μπορείτε να γράψετε ότι θέλετε (ή να επεξεργαστείτε κάποιο αρχείο από το USB σας).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/14.jpg)  
+![](/images/opensuse/live/gnome/14.jpg)  
   
 Να πούμε ότι μπορούμε να αλλάξουμε γλώσσα με τα πλήκτρα Alt+Shift. Αυτό γίνεται διότι στην αρχή επιλέξαμε τα Ελληνικά ως γλώσσα.  
   
@@ -92,22 +92,22 @@ author: "Efstathios Iosifidis"
   
 Μετακινηθείτε Computer > Places.   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/8.jpg)  
+![](/images/opensuse/live/gnome/8.jpg)  
   
 Εδώ θα βρείτε όλους τους βασικούς φακέλους που υπάρχουν στο σύστημα. Πατώντας στο HOME, ή εναλλακτικά επάνω στην επιφάνεια εργασίας στο linux's Home  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/15.jpg)  
+![](/images/opensuse/live/gnome/15.jpg)  
   
 Θα ανοίξει το πρόγραμμα Nautilus που είναι το πρόγραμμα διαχείρισης αρχείων. Θα δείτε όλο το δίσκο με τα αρχεία που έχετε αποθηκευμένα.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/16.jpg)  
+![](/images/opensuse/live/gnome/16.jpg)  
   
 5\. Έξοδος από το σύστημα  
   
 Για να κλείσετε τον υπολογιστή σας, μετακινηθείτε στο Computer > Shut Down.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/17.jpg)  
+![](/images/opensuse/live/gnome/17.jpg)  
   
 Και πατήστε Shut Down.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/gnome/18.jpg)
+![](/images/opensuse/live/gnome/18.jpg)

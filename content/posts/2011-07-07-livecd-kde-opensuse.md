@@ -8,7 +8,7 @@ categories:
   - "opensuse-gr"
   - "11.4"
   - "KDE"
-featured_image: "http://dl.dropbox.com/u/20413076/opensuse/live/KDE/0.jpg"
+featured_image: "/images/opensuse/live/KDE/0.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -17,37 +17,37 @@ author: "Efstathios Iosifidis"
   
 1\. Αφού τοποθετήσετε το δισκάκι στον υπολογιστή σας και εκκινήστε τον. Συνήθως πατώντας το F10 ή F12 σας δίνει την δυνατότητα να ξεκινήσει ο υπολογιστής από το CD. Αν δεν γίνεται, τότε πρέπει να ρυθμίσετε το BIOS να εκκινεί από το CD/DVD. Αφού το κάνετε, θα δείτε την αρχική οθόνη:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/0.jpg)  
+![](/images/opensuse/live/KDE/0.jpg)  
 
 <!--more-->
 
   
 2\. Αφού περιμένετε λίγο, θα σας βγάλει στην επόμενη οθόνη:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/1.jpg)  
+![](/images/opensuse/live/KDE/1.jpg)  
   
 Εδώ σας περιγράφει τι θέλετε να κάνετε. Στην δοκιμή έχουμε το LiveCD. Έτσι έχει μόνο το KDE.  
 Αν ήταν το PromoDVD θα είχε την επιλογή και για το Gnome.  
   
 3\. Πατήστε το F2 και αλλάξτε την γλώσσα σε Ελληνικά.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/2.jpg)  
+![](/images/opensuse/live/KDE/2.jpg)  
   
 Η αλλαγή της γλώσσας στο σημείο αυτό δεν θα ανοίξει το σύστημα στα Ελληνικά. Θα έχει μόνο ορισμένα κομμάτια Ελληνικά, θα χρησιμοποιήσει το Ελληνικό πληκτρολόγιο κλπ.  
   
 4\. Πατήστε το πλήκτρο Enter του πληκτρολογίου σας και περιμέντε μέχρι να ανοίξει πλήρως το σύστημα.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/3.jpg)  
+![](/images/opensuse/live/KDE/3.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/4.jpg)  
+![](/images/opensuse/live/KDE/4.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/5.jpg)  
+![](/images/opensuse/live/KDE/5.jpg)  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/7.jpg)  
+![](/images/opensuse/live/KDE/7.jpg)  
   
 5\. Έχετε φτάσει στο σημείο που έχει ανοίξει πλήρως το σύστημα:  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/9_1.jpg)  
+![](/images/opensuse/live/KDE/9_1.jpg)  
   
 Πάμε να δούμε λοιπόν μερικά προγράμματα που κοιτούν οι περισσότεροι:  
   
@@ -55,11 +55,11 @@ author: "Efstathios Iosifidis"
   
 Πατώντας στην μπάρα τον Firefox  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/10.jpg)  
+![](/images/opensuse/live/KDE/10.jpg)  
   
 Θα ανοίξει ο φυλλομετρητής Firefox και μπορείτε να περιηγηθείτε σε σελίδες της αρεσκείας σας.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/10_2.jpg)  
+![](/images/opensuse/live/KDE/10_2.jpg)  
   
 2\. Χρήση menu  
   
@@ -67,41 +67,41 @@ author: "Efstathios Iosifidis"
   
 Καταρχήν, εμφανίζει όλα τα αγαπημένα, τα προγράμματα που ανοίγετε πιο συχνά, μπορείτε να τα έχετε συγκεντρωμένα όλα εδώ.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/11.jpg)  
+![](/images/opensuse/live/KDE/11.jpg)  
   
 Στο Applications θα βρείτε όλες τις εφαρμογές που έχει εγκατεστημένες το LiveCD. Τις έχει χωρισμένες ανά κατηγορία, ώστε να είναι ευκολότερο για τον χρήστη να ανοίξει κάποια εφαρμογή.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/12.jpg)  
+![](/images/opensuse/live/KDE/12.jpg)  
   
 Στο Computer, μπορεί κάποιον να βρει τον κατάλογο όπου αποθηκεύει τα αρχεία του, έως και πιο προχωρημένα θέματα, τον εγκαταστάτη νέων προγραμμάτων και το YaST το οποίο είναι το εργαλείο διαχείρισης όλου του υπολογιστή.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/17.jpg)  
+![](/images/opensuse/live/KDE/17.jpg)  
   
 Στο recently used θα βρείτε τις εφαρμογές ή αρχεία που χρησιμοποιήσατε τελευταία.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/18.jpg)  
+![](/images/opensuse/live/KDE/18.jpg)  
   
 Και τέλος στο Leave μπορείτε να αποσυνδεθείτε ή να σβήσετε τον υπολογιστή σας.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/19.jpg)  
+![](/images/opensuse/live/KDE/19.jpg)  
   
 3\. Επεξεργαστής κειμένου  
   
 Για να ανοίξετε τον επεξεργαστή κειμένου, μετακινηθείτε στο Applications> Office  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/13.jpg)  
+![](/images/opensuse/live/KDE/13.jpg)  
   
 Επιλέξτε Office (LibreOffice).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/14.jpg)  
+![](/images/opensuse/live/KDE/14.jpg)  
   
 Και περιμένετε να ανοίξει.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/15.jpg)  
+![](/images/opensuse/live/KDE/15.jpg)  
   
 Όταν ανοίξει, μπορείτε να γράψετε ότι θέλετε (ή να επεξεργαστείτε κάποιο αρχείο από το USB σας).  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/16.jpg)  
+![](/images/opensuse/live/KDE/16.jpg)  
   
 Να πούμε ότι μπορούμε να αλλάξουμε γλώσσα με τα πλήκτρα Alt+Shift. Αυτό γίνεται διότι στην αρχή επιλέξαμε τα Ελληνικά ως γλώσσα.  
   
@@ -109,8 +109,8 @@ author: "Efstathios Iosifidis"
   
 Για να κλείσετε τον υπολογιστή σας, μετακινηθείτε στο Leave και επιλέξτε Shut Down.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/20.jpg)  
+![](/images/opensuse/live/KDE/20.jpg)  
   
 Και πατήστε Turn off your computer.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/live/KDE/21.jpg)
+![](/images/opensuse/live/KDE/21.jpg)

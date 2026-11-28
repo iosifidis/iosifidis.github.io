@@ -10,25 +10,25 @@ categories:
   - "opensuse-gr"
   - "Microsoft"
   - "Gnome"
-featured_image: "http://dl.dropbox.com/u/20413076/gnome/skydrive/skydrive.jpg"
+featured_image: "/images/gnome/skydrive/skydrive.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-[![](http://dl.dropbox.com/u/20413076/gnome/skydrive/skydrive.jpg)](<https://skydrive.live.com/>)   
+[![](/images/gnome/skydrive/skydrive.jpg)](<https://skydrive.live.com/>)   
   
 Μέχρι τώρα, δεν έχουμε δει πως μπορούμε να χρησιμοποιήσουμε την υπηρεσία cloud που παρέχει η Microsoft (το Skydrive). Η μόνη διέξοδός είναι μέσω Browser. Το Gnome 3.6 έχει ενσωματώσει το Skydrive στο λειτουργικό σύστημα. Μπορείτε να βλέπετε τα έγγραφα που έχετε στο Skydrive μέσω του προγράμματος Documents. Πως θα το κάνετε αυτό;  
   
 1\. Ανοίξτε τους δικτυακούς λογαριασμούς και επιλέξτε Windows Live.  
-![](http://dl.dropbox.com/u/20413076/gnome/skydrive/1.png)  
+![](/images/gnome/skydrive/1.png)  
   
 
 <!--more-->
 
 2\. Στη συνέχεια εισάγετε τον λογαριασμό σας.  
-![](http://dl.dropbox.com/u/20413076/gnome/skydrive/2.png)  
+![](/images/gnome/skydrive/2.png)  
   
 3\. Αφού τον εισάγετε, θα σας ζητηθεί να επιβεβαιώσετε ότι θέλετε το Gnome να χρησιμοποιεί την υπηρεσία του Skydrive (μαζί με την συνομιλία).  
-![](http://dl.dropbox.com/u/20413076/gnome/skydrive/3.png)  
+![](/images/gnome/skydrive/3.png)  
   
 4\. Αφού ολοκληρωθεί αυτό το στάδιο, μπορείτε να έχετε πρόσβαση στα αρχεία σας μέσω του προγράμματος Documents (Έγγραφα).  
-![](http://dl.dropbox.com/u/20413076/gnome/skydrive/4.png)
+![](/images/gnome/skydrive/4.png)

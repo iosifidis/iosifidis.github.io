@@ -6,11 +6,11 @@ slug: "pclinuxos"
 categories:
   - "pclinuxos"
   - "education"
-featured_image: "http://dl.dropbox.com/u/20413076/linuxtracker/pclos/edu_gr/pclos_edu.jpg"
+featured_image: "/images/pclinuxos/linuxtracker/pclos/edu_gr/pclos_edu.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://dl.dropbox.com/u/20413076/linuxtracker/pclos/edu_gr/pclos_edu.jpg)  
+![](/images/pclinuxos/linuxtracker/pclos/edu_gr/pclos_edu.jpg)  
   
 Όσους προσπάθησαν να κατεβάσουν το [εξεληνισμένο pclos_edu](<http://pclosgr.blogspot.com/2011/10/pclinuxos.html>) τους περίμενε μάλλον μία δυσάρεστη έκπληξη αφού το αρχείο ISO που δινόταν για κατέβασμα ήταν κατεστραμμένο και δεν εκκινούσε!  
   

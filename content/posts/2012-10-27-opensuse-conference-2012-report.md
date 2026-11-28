@@ -8,7 +8,7 @@ categories:
   - "opensuse-en"
   - "oSc"
   - "Prague"
-featured_image: "/images/blogger/greeks.jpg"
+featured_image: "/images/events/greeks.jpg"
 author: "Efstathios Iosifidis"
 ---
 
@@ -28,7 +28,7 @@ The last day had a presentation called "Optimizing boot time, aka 2 sec boot" bu
   
 Apart from the presentations, I was happy that I met people I'm talking on the IRC. Also we had a lot of fun with the rest of the Greeks after the presentations.  
   
-![](/images/blogger/greeks.jpg)   
+![](/images/events/greeks.jpg)   
 Me and some of my Greek friends, visited SUSE's offices.  
 ![](https://lh6.googleusercontent.com/-8ZNiIKNl0N4/UIk8h9912mI/AAAAAAAAB8A/pvxn3YtVgvg/s903/12+-+1)   
 To rap it up, you can find the videos here:  

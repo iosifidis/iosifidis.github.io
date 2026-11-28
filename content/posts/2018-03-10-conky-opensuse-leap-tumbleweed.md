@@ -11,7 +11,7 @@ categories:
   - "system monitor"
   - "leap"
   - "tumbleweed"
-featured_image: "/images/blogger/conky.png"
+featured_image: "/images/opensuse/conky.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -160,4 +160,4 @@ sudo zypper -n in conky
     Comment=  
     
 
-Κάντε μια επανεκκίνηση sudo reboot Το αποτέλεσμα που θα βλέπετε θα είναι το παρακάτω: ![openSUSE conky](/images/blogger/conky.png)
+Κάντε μια επανεκκίνηση sudo reboot Το αποτέλεσμα που θα βλέπετε θα είναι το παρακάτω: ![openSUSE conky](/images/opensuse/conky.png)

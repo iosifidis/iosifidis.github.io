@@ -28,52 +28,52 @@ Linux diamond 2.6.37.6-0.5-default #1 SMP 2011-04-25 21:48:33 +0200 i686 i686 i3
   
 1\. Εγκατάσταση hplip. Ανοίγουμε το YaST και επιλέγουμε Προσθαφαίρεση Λογισμικού.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/1_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/1_thumb.png)   
   
 2\. Αφού εγκατασταθεί, πάμε στο YaST στους Εκτυπωτές.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/2_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/2_thumb.png)   
   
 3\. Πατάμε Προσθήκη.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/3_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/3_thumb.png)   
   
 4\. Αφού θα βρει και θα κατεβάσει κάποια στοιχεία, θα μας εμφανίσει τις επιλογές μας.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/4_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/4_thumb.png)   
   
 5\. Εμείς θα επιλέξουμε Run hp-setup.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/5_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/5_thumb.png)   
   
 6\. Επιλέγουμε τον εκτυπωτή USB (έτσι είναι συνδεδεμένος) και πατάμε Next.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/6_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/6_thumb.png)   
   
 7\. Μας ενημερώνει ποιον εκτυπωτή έχουμε για να κατεβάσει το αντίστοιχο driver. Πατάμε Next.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/7_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/7_thumb.png)   
   
 8\. Και στη συνέχεια Next για να κατεβάσει τον driver.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/8_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/8_thumb.png)   
   
 9\. Αποδεχόμαστε την άδεια.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/8_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/8_thumb.png)   
   
 10\. Περιμένουμε λίγο και έχει εγκατασταθεί.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/10_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/10_thumb.png)   
   
 11\. Add printer και τελειώσαμε.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/11_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/11_thumb.png)   
   
 12\. Αφού κάνει την ενημέρωση, είμαστε έτοιμοι.  
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/12_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/12_thumb.png)   
   
-![](http://dl.dropbox.com/u/20413076/opensuse/hp1006_gnome3/13_thumb.png)   
+![](/images/opensuse/hp1006_gnome3/13_thumb.png)   
   
 Η παραπάνω διαδικασία, αφορά όλους τους εκτυπωτές HP στο Gnome 3.
