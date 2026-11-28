@@ -5,25 +5,48 @@
     <div class="main-col">
       {{- $posts := where .Site.RegularPages "Section" "posts" -}}
 
-      {{- with index $posts 4 -}}
-      {{- $page := . -}}
-      <section class="spotlight-banner">
-        <a href="{{ .RelPermalink }}" class="spotlight-link">
-          {{- with .Params.featured_image -}}
-            <img src="{{ . | relURL }}" alt="{{ $page.Title }}" class="spotlight-img" loading="lazy">
-          {{- else -}}
-            <div class="spotlight-img hero-placeholder"></div>
+      {{- $sliderPosts := first 10 (after 4 $posts) -}}
+      {{- if gt (len $sliderPosts) 0 -}}
+      <section class="carousel" aria-roledescription="carousel" aria-label="Προτεινόμενες αναρτήσεις">
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" data-direction="previous" aria-label="Προηγούμενη διαφάνεια">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-btn" data-direction="next" aria-label="Επόμενη διαφάνεια">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+
+        <div class="carousel-track" tabindex="0" role="group" aria-label="Διαφάνειες">
+          {{- $total := len $sliderPosts -}}
+          {{- range $i, $page := $sliderPosts -}}
+          <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ add $i 1 }} από {{ $total }}" data-marker-name="Μετάβαση στη διαφάνεια {{ add $i 1 }}">
+            <a href="{{ $page.RelPermalink }}" class="spotlight-link">
+              {{- with $page.Params.featured_image -}}
+                {{- $imgSrc := . -}}
+                {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
+                  {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
+                {{- end -}}
+                <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" class="spotlight-img"{{ if gt $i 0 }} loading="lazy" fetchpriority="low"{{ end }}>
+              {{- else -}}
+                <div class="spotlight-img hero-placeholder"></div>
+              {{- end -}}
+              <div class="hero-overlay">
+                {{- with index ($page.GetTerms "categories") 0 -}}
+                  <span class="cat-badge">{{ .LinkTitle }}</span>
+                {{- end -}}
+                <h2 class="spotlight-title">{{ $page.Title }}</h2>
+                <div class="hero-meta">
+                  <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "02 Jan 2006" }}</time>
+                </div>
+              </div>
+            </a>
+          </article>
           {{- end -}}
-          <div class="hero-overlay">
-            {{- with index (.GetTerms "categories") 0 -}}
-              <span class="cat-badge">{{ .LinkTitle }}</span>
-            {{- end -}}
-            <h2 class="spotlight-title">{{ .Title }}</h2>
-            <div class="hero-meta">
-              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
-            </div>
-          </div>
-        </a>
+        </div>
+
+        <p class="visually-hidden" role="status" aria-live="polite"></p>
+        <nav class="carousel-markers" aria-label="Επιλογή διαφάνειας"></nav>
       </section>
       {{- end -}}
 
@@ -54,7 +77,7 @@
 
       {{- partial "category-block.html" (dict "Site" .Site "slug" "community" "title" "COMMUNITY" "layout" "grid3" "limit" 3) -}}
       {{- partial "category-block.html" (dict "Site" .Site "slug" "conference" "title" "CONFERENCE" "layout" "grid3" "limit" 3) -}}
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "tutorial" "title" "TUTORIALS" "layout" "grid3" "limit" 3) -}}
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "tutorial" "title" "TUTORIALS" "layout" "grid2" "limit" 2) -}}
     </div>
 
     {{- partial "sidebar.html" . -}}

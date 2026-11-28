@@ -12,7 +12,7 @@ featured_image: "/images/events/greeks.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://conference.opensuse.org/images/conference/all-artwork/banner.png)   
+![](http://conference.opensuse.org/images/misc/banner.png)   
   
 Now that the [openSUSE conference](<http://conference.opensuse.org/>) is over, I will write this report to tell you about my experience.  
   

@@ -124,6 +124,32 @@ a:hover {
   color: #ffffff;
 }
 
+/* Brand Bar above Navbar */
+.header-brand-bar {
+  background: #ffffff;
+  border-block-end: 1px solid var(--color-border);
+  padding-block: 0.85rem;
+}
+
+.header-brand-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-brand-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.site-brand-desc {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
 /* Navbar (Popover + ResizeObserver adaptive pattern) */
 .site-header {
   background: var(--color-nav);
@@ -142,7 +168,7 @@ a:hover {
   display: flex;
   align-items: safe center;
   gap: 1rem;
-  min-block-size: 3.75rem;
+  min-block-size: 3.25rem;
 }
 
 .header-inner > * {
@@ -153,10 +179,10 @@ a:hover {
 .site-logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  color: #ffffff;
+  gap: 0.75rem;
+  color: var(--color-ink);
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: 1.25rem;
 }
 
 .site-logo:hover {
@@ -622,13 +648,122 @@ a:hover {
   min-inline-size: 0;
 }
 
-/* Spotlight Banner */
-.spotlight-banner {
+/* Featured Carousel */
+.carousel {
   position: relative;
   border-radius: var(--radius);
   overflow: clip;
+  background: #1c2530;
+}
+
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  touch-action: manipulation;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .carousel-track {
+    scroll-behavior: smooth;
+  }
+}
+
+.carousel-track > * {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  position: relative;
   aspect-ratio: 16 / 9;
   background: #1c2530;
+}
+
+.carousel-track > :first-child {
+  order: clamp(0, var(--current) - (var(--children-count, sibling-count()) - 3), 1);
+}
+
+.carousel-track > :last-child {
+  order: calc(-1 * clamp(0, 2 - var(--current), 1));
+}
+
+.carousel-controls {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline: 0.75rem;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.carousel-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(18, 24, 32, 0.72);
+  color: #ffffff;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.carousel-btn:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.carousel-btn:focus-visible,
+.carousel-markers button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.carousel-markers {
+  position: absolute;
+  inset-block-end: 0.55rem;
+  inset-inline: 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.15rem;
+  z-index: 5;
+}
+
+.carousel-markers button {
+  inline-size: 24px;
+  block-size: 24px;
+  padding: 7px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.55);
+  background-clip: content-box;
+  cursor: pointer;
+  transition: inline-size 160ms ease, background-color 160ms ease;
+}
+
+.carousel-markers button[aria-current="true"] {
+  inline-size: 36px;
+  background: var(--color-accent);
+  background-clip: content-box;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75);
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .spotlight-link {

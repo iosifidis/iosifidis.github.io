@@ -8,11 +8,11 @@ categories:
   - "opensuse-en"
   - "oSc"
   - "Prague"
-featured_image: "http://conference.opensuse.org/images/conference/all-artwork/banner.png"
+featured_image: "http://conference.opensuse.org/images/misc/banner.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](http://conference.opensuse.org/images/conference/all-artwork/banner.png)   
+![](http://conference.opensuse.org/images/misc/banner.png)   
   
 My first openSUSE conference, first day is over.   
   

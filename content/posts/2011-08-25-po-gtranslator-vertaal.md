@@ -9,7 +9,7 @@ categories:
   - "Gnome"
   - "μετάφραση"
   - "vertaal"
-featured_image: "http://www.vertaal.com.ar/media/images/guide/project_list.png"
+featured_image: "http://www.vertaal.com.ar/media/images/opensuse/vertaal/project_list.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -62,42 +62,42 @@ author: "Efstathios Iosifidis"
   
 2\. Μόλις εγγραφείτε, μετακινηθείτε στο project openSUSE και κάντε join στην Ελληνική ομάδα.   
   
-![](http://www.vertaal.com.ar/media/images/guide/project_list.png)  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/project_list.png)  
   
 Θα έρθει μήνυμα στους διαχειριστές και θα σας αποδεχτούν στην ομάδα μεταφραστών.  
   
 3\. Παίξτε λίγο με το σύστημα να δείτε τι προσφέρει. Καταρχήν θα δείτε πχ στο openSUSE>Factory ποσοστά μετάφρασης.   
   
-![](http://www.vertaal.com.ar/media/images/guide/release_detail.png)  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/release_detail.png)  
   
 Μπορείτε να φιλτράρετε τι θέλετε να σας δείξει. Μπορείτε να διαλέξετε να κρύψει τα πλήρως μετεφρασμένα, ή να εμφανίσει μόνο τα αρχεία του yast κλπ.  
   
-![](http://www.vertaal.com.ar/media/images/guide/filters.png)  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/filters.png)  
   
 4\. Πως δουλεύουμε; Θα βλέπουμε την εικόνα αυτή:  
   
-![](http://www.vertaal.com.ar/media/images/guide/file_actions.png)  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/file_actions.png)  
   
 Τι σημαίνουν τα εικονίδια αυτά;  
   
-![](http://www.vertaal.com.ar/media/images/icons/page_white_magnify.png): Προβολή αρχείου.  
-![](http://www.vertaal.com.ar/media/images/icons/page_white_put.png): Λήψη αρχείου.  
-![](http://www.vertaal.com.ar/media/images/icons/page_white_edit.png): Επεξεργασία αρχείου. Αυτό ΔΕΝ προτείνεται στους χρήστες. Είναι μόνο για τους χρήστες που γνωρίζουν την δομή του po αρχείου. Όταν αποθηκευτεί, το αρχείο μετακινείται στην ουρά για υποβολή στον εξυπηρετητή.  
-![](http://www.vertaal.com.ar/media/images/icons/lock_none.png): Το αρχείο είναι ξεκλείδωτο. Πατήστε επάνω για να το κλειδώσετε.  
-![](http://www.vertaal.com.ar/media/images/icons/lock.png): Το αρχείο είναι κλειδωμένο και δεν μπορείτε να κάνετε τίποτα στο αρχείο αυτό.  
-![](http://www.vertaal.com.ar/media/images/icons/lock_break.png): Το αρχείο είναι κλειδωμένο και ανήκει σε εσάς. Το ξεκλειδώνετε με κλικ επάνω στην εικόνα. Όταν το κλειδώσετε, δείχνετε στην ομάδα ότι το δουλεύετε εσείς και τους λέτε να πάρουν άλλο αρχείο να μεταφράσουν.  
-![](http://www.vertaal.com.ar/media/images/icons/add.png): Θέστε τον εαυτό σας είτε σαν μεταφραστή, είτε σαν reviewer. Δεν μπορείτε να είστε και οι 2 ταυτόχρονα στο ίδιο αρχείο.  
-![](http://www.vertaal.com.ar/media/images/icons/delete.png): Αφαίρεση του ρόλου. Αυτό γίνεται μόνο από τους διαχειριστές.  
-Το ![](http://www.vertaal.com.ar/media/images/icons/bullet_star.png) μπαίνει δίπλα στο αρχείο που έχει υποβληθεί από εσάς και περιμένει έγκριση από τους διαχειριστές.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/page_white_magnify.png): Προβολή αρχείου.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/page_white_put.png): Λήψη αρχείου.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/page_white_edit.png): Επεξεργασία αρχείου. Αυτό ΔΕΝ προτείνεται στους χρήστες. Είναι μόνο για τους χρήστες που γνωρίζουν την δομή του po αρχείου. Όταν αποθηκευτεί, το αρχείο μετακινείται στην ουρά για υποβολή στον εξυπηρετητή.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/lock_none.png): Το αρχείο είναι ξεκλείδωτο. Πατήστε επάνω για να το κλειδώσετε.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/lock.png): Το αρχείο είναι κλειδωμένο και δεν μπορείτε να κάνετε τίποτα στο αρχείο αυτό.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/lock_break.png): Το αρχείο είναι κλειδωμένο και ανήκει σε εσάς. Το ξεκλειδώνετε με κλικ επάνω στην εικόνα. Όταν το κλειδώσετε, δείχνετε στην ομάδα ότι το δουλεύετε εσείς και τους λέτε να πάρουν άλλο αρχείο να μεταφράσουν.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/add.png): Θέστε τον εαυτό σας είτε σαν μεταφραστή, είτε σαν reviewer. Δεν μπορείτε να είστε και οι 2 ταυτόχρονα στο ίδιο αρχείο.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/delete.png): Αφαίρεση του ρόλου. Αυτό γίνεται μόνο από τους διαχειριστές.  
+Το ![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/bullet_star.png) μπαίνει δίπλα στο αρχείο που έχει υποβληθεί από εσάς και περιμένει έγκριση από τους διαχειριστές.  
   
 ΣΗΜΑΙΕΣ  
-![](http://www.vertaal.com.ar/media/images/icons/flag_red.png): Σημαίνει ότι το αρχείο έχει μεταφραστεί.  
-![](http://www.vertaal.com.ar/media/images/icons/flag_yellow.png): Σημαίνει ότι το αρχείο έχει υποστεί αναθεώριση.  
-![](http://www.vertaal.com.ar/media/images/icons/flag_green.png): Έχει ολοκληρωθεί. ΜΗΝ πειράζετε το αρχείο αυτό.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/flag_red.png): Σημαίνει ότι το αρχείο έχει μεταφραστεί.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/flag_yellow.png): Σημαίνει ότι το αρχείο έχει υποστεί αναθεώριση.  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/flag_green.png): Έχει ολοκληρωθεί. ΜΗΝ πειράζετε το αρχείο αυτό.  
   
 Ωραία. Πως ανεβάζουμε αρχεία; Αφού έχουμε πάρει το αρχείο, το έχουμε κλειδώσει στο σύστημα (για να μην το δουλέψει άλλος), πρέπει να το ανεβάσουμε. Υπάρχει το πεδίο  
   
-![](http://www.vertaal.com.ar/media/images/guide/upload.png)  
+![](http://www.vertaal.com.ar/media/images/opensuse/vertaal/upload.png)  
   
 όπου αναζητούμε το αρχείο και το ανεβάζουμε στον εξυπηρετητή.  
   

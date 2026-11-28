@@ -9,11 +9,11 @@ categories:
   - "Gnome"
   - "openSUSE"
   - "tumbleweed"
-featured_image: "https://en.opensuse.org/images/c/c1/Tumbleweed.png"
+featured_image: "https://en.opensuse.org/images/opensuse/Tumbleweed.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://en.opensuse.org/images/c/c1/Tumbleweed.png)  
+![](https://en.opensuse.org/images/opensuse/Tumbleweed.png)  
 Σύμφωνα με τα [τελευταία νέα](<https://news.opensuse.org/2014/10/24/tumbleweed-factory-rolling-releases-to-merge/>), οι εκδόσεις [openSUSE Tumbleweed](<https://en.opensuse.org/Portal:Tumbleweed>) και [Factory](</2014/08/opensuse-factory.html>) θα γίνουν μία. Σαν Factory θα συνεχίσει να αναπτύσσεται η επερχόμενη έκδοση (όπως γινόταν παλιότερα). Για τις τεχνικές πληροφορίες πως θα γίνει αυτό, θα γραφτούν πολλά όσο πλησιάζει η 4 Νοεμβρίου, ημερομηνία κυκλοφορίας της 13.2.  
   
 Τελευταία, αναφέρθηκαν αφενός πολλές εγκαταστάσεις Factory σε υπολογιστές, αφετέρου σταθερότητα του Factory. Να θυμίσουμε ότι σαν Factory αναφέρεται η έκδοση Rolling (κυλιόμενη), όπου λαμβάνει ότι τελευταίο κυκλοφορεί από λογισμικό. Περνάει πρώτα από διπλό έλεγχο από το Factory-testing.  

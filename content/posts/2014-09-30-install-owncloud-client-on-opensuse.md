@@ -7,7 +7,7 @@ categories:
   - "opensuse-en"
   - "owncloud-en"
   - "owncloud"
-featured_image: "https://en.opensuse.org/images/f/f1/Oneclick.png"
+featured_image: "https://en.opensuse.org/images/opensuse/install_software/oneclick.png"
 author: "Efstathios Iosifidis"
 ---
 
@@ -19,7 +19,7 @@ Lately I worked [ownCloud-openSUSE wiki](<https://en.opensuse.org/SDB:OwnCloud>)
 1\. **Install desktop client using 1-cick-install:** Go to [ownCloud client desktop installation page](<https://software.opensuse.org/download/package?project=isv:ownCloud:desktop&package=owncloud-client>) and choose openSUSE. There are all versions of openSUSE 1-click install links.  
   
 For 13.1 (current version) is the following  
-[![](https://en.opensuse.org/images/f/f1/Oneclick.png)](<http://software.opensuse.org/ymp/isv:ownCloud:desktop/openSUSE_13.1/owncloud-client.ymp>)
+[![](https://en.opensuse.org/images/opensuse/install_software/oneclick.png)](<http://software.opensuse.org/ymp/isv:ownCloud:desktop/openSUSE_13.1/owncloud-client.ymp>)
 
 <!--more-->
 

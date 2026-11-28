@@ -3,7 +3,7 @@
   <div class="main-col">
     <article class="single-article">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="{{ "/" | relURL }}">Αρχική</a>
+        <a href="{{ .Site.Home.RelPermalink }}">Αρχική</a>
         {{- with index (.GetTerms "categories") 0 -}}
           <span>/</span>
           <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>

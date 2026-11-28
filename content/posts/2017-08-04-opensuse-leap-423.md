@@ -11,11 +11,11 @@ categories:
   - "leap"
   - "42.3"
   - "NET install ISO"
-featured_image: "https://en.opensuse.org/images/0/0e/Leap-green.png"
+featured_image: "https://en.opensuse.org/images/opensuse/Leap-green.png"
 author: "Efstathios Iosifidis"
 ---
 
-![](https://en.opensuse.org/images/0/0e/Leap-green.png)  
+![](https://en.opensuse.org/images/opensuse/Leap-green.png)  
 Στις 26 Ιουλίου κυκλοφόρησε η έκδοση [openSUSE Leap 42.3](<https://software.opensuse.org/distributions/leap>) από το [openSUSE Project](<https://www.opensuse.org/>). Η έκδοση αυτή φέρνει την κοινοτική έκδοση ακόμα πιο κοντά στον βασικό της πυρήνα, δηλαδή στο [SUSE Linux Enterprise](<https://www.suse.com/products/server/>) (SLE) 12 Service Pack 3.  
   
 Τα κοινά πακέτα των διανομών Leap και SLE είναι ένας βασικός λόγος χρήσης της νέας έκδοσης τόσο από τελικούς χρήστες όσο και από διαχειριστές συστημάτων και προγραμματιστών.  

@@ -13,7 +13,11 @@
         <article class="{{ $slot }}">
           <a href="{{ $p.RelPermalink }}" class="hero-link">
             {{- with $p.Params.featured_image -}}
-              <img src="{{ . | relURL }}" alt="{{ $p.Title }}" class="hero-img">
+              {{- $imgSrc := . -}}
+              {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
+                {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
+              {{- end -}}
+              <img src="{{ $imgSrc | safeURL }}" alt="{{ $p.Title }}" class="hero-img"{{ if eq $i 0 }} fetchpriority="high"{{ end }}>
             {{- else -}}
               <div class="hero-img hero-placeholder"></div>
             {{- end -}}

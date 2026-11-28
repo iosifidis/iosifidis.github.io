@@ -8,7 +8,11 @@
           <li>
             <a href="{{ .RelPermalink }}" class="footer-post-item">
               {{- with .Params.featured_image -}}
-                <img src="{{ . | relURL }}" alt="{{ $page.Title }}" loading="lazy">
+                {{- $imgSrc := . -}}
+                {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
+                  {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
+                {{- end -}}
+                <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" loading="lazy">
               {{- end -}}
               <div>
                 <span class="footer-post-title">{{ .Title }}</span>
@@ -28,7 +32,11 @@
           <li>
             <a href="{{ .RelPermalink }}" class="footer-post-item">
               {{- with .Params.featured_image -}}
-                <img src="{{ . | relURL }}" alt="{{ $page.Title }}" loading="lazy">
+                {{- $imgSrc := . -}}
+                {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
+                  {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
+                {{- end -}}
+                <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" loading="lazy">
               {{- end -}}
               <div>
                 <span class="footer-post-title">{{ .Title }}</span>
