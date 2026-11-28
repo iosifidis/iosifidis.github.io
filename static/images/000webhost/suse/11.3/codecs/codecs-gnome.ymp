@@ -1,0 +1,842 @@
+<metapackage xmlns:os="http://opensuse.org/Standards/One_Click_Install" xmlns="http://opensuse.org/Standards/One_Click_Install">
+
+<!--This ymp is maintained by Francis Giannaros <http://francis.giannaros.org> -->
+
+<group distversion="openSUSE 11.3">
+    <name>Codecs for openSUSE GNOME</name>
+    <summary>Extra Multimedia Codecs and Proprietary Software for KDE</summary>
+    <description>An easy way to install a selection of popular multimedia codecs, including:
+	    * Flash
+	    * Java
+	    * Encrypted DVD
+	    * Extra XINE Codecs, for DivX/Xvid etc. (libxine1)
+	    * Win 32 Codecs (w32codec-all)
+
+	    ...as well as have the option to install other additional software that might not be shipped with openSUSE.
+
+Click "Customise" on the next screen to get the option to select more software.
+
+For more information see http://opensuse-community.org/Restricted_Formats</description>
+    <repositories>
+       <repository recommended="true">
+        <name>Packman Repository</name>
+        <summary>Packman Software Repository</summary>
+        <description>Packman build software packages to enable users to easily install and remove software on Linux. More specifically, they do so for software that is not shipped as part of distributions or that are shipped as an outdated version.</description>
+        <url>http://packman.inode.at/suse/11.3/</url>
+      </repository>
+      <repository recommended="true">
+    <name>openSUSE-11.3-Oss</name>
+    <summary>Main OSS Repository</summary>
+    <description>The largest and main repository from openSUSE for open source software</description>
+    <url>http://download.opensuse.org/distribution/11.3/repo/oss</url>
+      </repository>
+      <repository recommended="true">
+        <name>openSUSE-11.3-Non-Oss</name>
+        <summary>Main repository of openSUSE 11.3 (Non-Open Source Software)</summary>
+        <description>The main, official openSUSE 11.3 repository for all the Non Open Source Software maintained by the openSUSE team. In here you can find Real Player, Opera, Java, Flash, and much more.</description>
+        <url>http://download.opensuse.org/distribution/11.3/repo/non-oss</url>
+      </repository>
+     <repository>
+	<name>Libdvdcss repository</name>
+	<summary>Repository with Libdvdcss</summary>
+	<description>Encrypted DVD support (libdvdcss) etc. </description>
+	<url>http://download.videolan.org/pub/vlc/SuSE/11.3/</url>
+    </repository>
+</repositories>
+       <software>
+    <item>
+        <name>libdvdcss</name>
+        <summary>Select this to be able to play Encrypted DVDs.</summary>
+        <description>A simple library designed for accessing DVDs without having to bother about the decryption. Install this to be able to play Encrypted DVDs.</description>
+      </item>
+      <item>
+        <name>libxine1</name>
+        <summary>This will allow you to play MP3s, DiVX, Quicktime, RealMedia etc.</summary>
+        <description>libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+	      <name>amarok-xine</name>
+	      <summary>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.</summary>
+	      <description>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.
+
+libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+        <name>k3b-codecs</name>
+        <summary>Extra Multimedia Codecs for K3b</summary>
+        <description>This package extends the opensuse package with some codecs. http://software.opensuse.org/download/KDE:/Backports/openSUSE_10.2
+
+K3b is a CD burning application that supports Ogg Vorbis, MP3 audio files, DVD burning, CDDB, and much more.</description>
+      </item>
+      <item>
+        <name>w32codec-all</name>
+        <summary>Win 32 Codecs</summary>
+        <description>This packages contains the media player windows codec dlls for several multimedia formats.</description>
+      </item>
+      <item>
+        <name>ffmpeg</name>
+        <summary>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder</summary>
+        <description>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder.</description>
+      </item>
+      <item>
+	      <name>flash-player</name>
+	      <summary>Macromedia Flash Plug-In</summary>
+	      <description>This package contains Macromedia's Flash plug-in for the supported Web browsers. This includes Netcape6, Mozilla (all Gecko browsers), and Konqueror. Netscape 4 is not able to use Flash 6. </description>
+       </item>
+      <item>
+	      <name>gstreamer-0_10-fluendo-mpegdemux</name>
+	      <summary>Fluendo GStreamer plug-in for MPEG demuxing</summary>
+	      <description>Fluendo GStreamer plug-in for MPEG demuxing</description>
+       </item>
+      <item>
+	      <name>gstreamer-0_10-fluendo-mpegmux</name>
+	      <summary>Fluendo GStreamer plug-in for MPEG Transport Stream muxing</summary>
+	      <description>Fluendo GStreamer plug-in for MPEG Transport Stream muxing</description>
+       </item>
+      <item>
+	      <name>gstreamer-0_10-fluendo-mp3</name>
+	      <summary>Fully licensed GStreamer mp3-decoder binary</summary>
+	      <description>Fully licensed GStreamer mp3-decoder binary</description>
+       </item>
+  <!--     <item>
+	<name>java-1_5_0-sun-plugin</name>
+	<summary>Browser plugin files for java-1_5_0-sun</summary>
+	<description>This package contains browser plugin files for java-1_5_0-sun. Note: this package supports browsers built with GCC 3.2 and later.</description>
+       </item>-->
+<!-- Extra Software -->
+             <item recommended="false">
+        <name>MPlayer</name>
+        <summary>Multimedia Player</summary>
+        <description>MPlayer plays most MPEG/VOB, AVI, Ogg/OGM, VIVO, ASF/WMA/WMV, QT/MOV/MP4, RealMedia, Matroska, NUT, NuppelVideo, FLI, YUV4MPEG, FILM, RoQ, PVA files, supported by many native, XAnim, and Win32 DLL codecs. You can watch VideoCD, SVCD, DVD, 3ivx, DivX 3/4/5 and even WMV movies.</description>
+       </item>
+      <item recommended="false">
+	<name>opera</name>
+	<summary>The Opera Web Browser</summary>
+	<description>Opera is user-friendly, secure, and exceptionally fast. The browser is small, yet full-featured and functions well on systems with limited resources. Opera supports all common Web standards and implements them according to the official recommendations. </description>
+       </item>
+       <item recommended="false">
+	<name>vlc</name>
+	<summary>The VideoLAN client, also a very good standalone video player.</summary>
+	<description>VideoLAN is a highly portable multimedia player for various audio and video formats (MPEG-1, MPEG-2, MPEG-4, DivX, mp3, ogg, ...) as well as DVDs, VCDs, and various streaming protocols. It can also be used as a server to stream in unicast or multicast in IPv4 or IPv6 on a high-bandwidth network.</description>
+       </item>
+       <item recommended="false">
+	<name>dragonplayer</name>
+	<summary>Dragon Player is a simple video player for KDE 4.</summary>
+	<description>Dragon Player is a simple video player for KDE 4.</description>
+       </item>
+              <item>
+	               <name>gstreamer-0_10-ffmpeg</name>
+		                <summary>GStreamer FFmpeg plug-in</summary>
+				         <description>GStreamer FFmpeg plug-in contains one plugin with a set of elements using the FFmpeg library code. It contains most popular decoders as well as very fast colorspace conversion elements.</description>
+					        </item>
+						       
+						              <item>
+							               <name>gstreamer-0_10-plugins-good</name>
+								                <summary>GStreamer Good Plug-ins</summary>
+										         <description>GStreamer Good Plug-ins is a set of plug-ins that are considered to have good quality code, correct functionality, and the preferred opensource licenses (LGPL for the plug-in code, LGPL or LGPL-compatible for the supporting library).</description>
+											        </item>
+												       
+												              <item>
+													               <name>gstreamer-0_10-plugins-bad</name>
+														                <summary>GStreamer Bad Plug-ins</summary>
+																         <description>GStreamer Bad Plug-ins is a set of plug-ins that aren't up to par compared to the rest. They might be close to being good quality, but they're missing something - be it a good code review, some documentation, a set of tests, a real live maintainer, or some actual wide use.</description>
+																	        </item>
+																		       
+																		              <item>
+																			               <name>gstreamer-0_10-plugins-ugly</name>
+																				                <summary>GStreamer Ugly Plug-ins</summary>
+																						         <description>GStreamer Ugly Plug-ins is a set of plug-ins that have good quality and correct functionality, but distributing them might pose problems. The license on either the plug-ins or the supporting libraries might not be how we'd like. The code might be widely known to present patent problems.</description>
+																							        </item>
+       <!-- commented out until fixed
+       <item>
+	       <name>totem</name>
+	       <summary>Totem packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem packages, for DiVX/Xvid, etc</description>
+	       <name>totem-xine</name>
+	       <summary>Totem XINE packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem XINE packages, for DiVX/Xvid, etc</description>
+       </item>
+       -->
+</software>
+</group>
+
+<group distversion="openSUSE 11.2">
+    <name>Codecs for openSUSE GNOME</name>
+    <summary>Extra Multimedia Codecs and Proprietary Software for KDE</summary>
+    <description>An easy way to install a selection of popular multimedia codecs, including:
+	    * Flash
+	    * Java
+	    * Encrypted DVD
+	    * Extra XINE Codecs, for DivX/Xvid etc. (libxine1)
+	    * Win 32 Codecs (w32codec-all)
+
+	    ...as well as have the option to install other additional software that might not be shipped with openSUSE.
+
+Click "Customise" on the next screen to get the option to select more software.
+
+For more information see http://opensuse-community.org/Restricted_Formats</description>
+    <repositories>
+       <repository recommended="true">
+        <name>Packman Repository</name>
+        <summary>Packman Software Repository</summary>
+        <description>Packman build software packages to enable users to easily install and remove software on Linux. More specifically, they do so for software that is not shipped as part of distributions or that are shipped as an outdated version.</description>
+        <url>http://packman.inode.at/suse/11.2/</url>
+      </repository>
+      <repository recommended="true">
+    <name>openSUSE-11.2-Oss</name>
+    <summary>Main OSS Repository</summary>
+    <description>The largest and main repository from openSUSE for open source software</description>
+    <url>http://download.opensuse.org/distribution/11.2/repo/oss</url>
+      </repository>
+      <repository recommended="true">
+        <name>openSUSE-11.2-Non-Oss</name>
+        <summary>Main repository of openSUSE 11.2 (Non-Open Source Software)</summary>
+        <description>The main, official openSUSE 11.2 repository for all the Non Open Source Software maintained by the openSUSE team. In here you can find Real Player, Opera, Java, Flash, and much more.</description>
+        <url>http://download.opensuse.org/distribution/11.2/repo/non-oss</url>
+      </repository>
+     <repository>
+	<name>Libdvdcss repository</name>
+	<summary>Repository with Libdvdcss</summary>
+	<description>Encrypted DVD support (libdvdcss) etc. </description>
+	<url>http://download.videolan.org/pub/vlc/SuSE/11.2/</url>
+    </repository>
+</repositories>
+       <software>
+    <item>
+        <name>libdvdcss</name>
+        <summary>Select this to be able to play Encrypted DVDs.</summary>
+        <description>A simple library designed for accessing DVDs without having to bother about the decryption. Install this to be able to play Encrypted DVDs.</description>
+      </item>
+      <item>
+        <name>libxine1</name>
+        <summary>This will allow you to play MP3s, DiVX, Quicktime, RealMedia etc.</summary>
+        <description>libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+	      <name>amarok-xine</name>
+	      <summary>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.</summary>
+	      <description>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.
+
+libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+        <name>k3b-codecs</name>
+        <summary>Extra Multimedia Codecs for K3b</summary>
+        <description>This package extends the opensuse package with some codecs. http://software.opensuse.org/download/KDE:/Backports/openSUSE_10.2
+
+K3b is a CD burning application that supports Ogg Vorbis, MP3 audio files, DVD burning, CDDB, and much more.</description>
+      </item>
+      <item>
+        <name>w32codec-all</name>
+        <summary>Win 32 Codecs</summary>
+        <description>This packages contains the media player windows codec dlls for several multimedia formats.</description>
+      </item>
+      <item>
+        <name>ffmpeg</name>
+        <summary>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder</summary>
+        <description>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder.</description>
+      </item>
+      <item>
+	      <name>flash-player</name>
+	      <summary>Macromedia Flash Plug-In</summary>
+	      <description>This package contains Macromedia's Flash plug-in for the supported Web browsers. This includes Netcape6, Mozilla (all Gecko browsers), and Konqueror. Netscape 4 is not able to use Flash 6. </description>
+       </item>
+      <item>
+	      <name>gstreamer-0_10-fluendo-mpegdemux</name>
+	      <summary>Fluendo GStreamer plug-in for MPEG demuxing</summary>
+	      <description>Fluendo GStreamer plug-in for MPEG demuxing</description>
+       </item>
+      <item>
+	      <name>gstreamer-0_10-fluendo-mpegmux</name>
+	      <summary>Fluendo GStreamer plug-in for MPEG Transport Stream muxing</summary>
+	      <description>Fluendo GStreamer plug-in for MPEG Transport Stream muxing</description>
+       </item>
+      <item>
+	      <name>gstreamer-0_10-fluendo-mp3</name>
+	      <summary>Fully licensed GStreamer mp3-decoder binary</summary>
+	      <description>Fully licensed GStreamer mp3-decoder binary</description>
+       </item>
+  <!--     <item>
+	<name>java-1_5_0-sun-plugin</name>
+	<summary>Browser plugin files for java-1_5_0-sun</summary>
+	<description>This package contains browser plugin files for java-1_5_0-sun. Note: this package supports browsers built with GCC 3.2 and later.</description>
+       </item>-->
+<!-- Extra Software -->
+             <item recommended="false">
+        <name>MPlayer</name>
+        <summary>Multimedia Player</summary>
+        <description>MPlayer plays most MPEG/VOB, AVI, Ogg/OGM, VIVO, ASF/WMA/WMV, QT/MOV/MP4, RealMedia, Matroska, NUT, NuppelVideo, FLI, YUV4MPEG, FILM, RoQ, PVA files, supported by many native, XAnim, and Win32 DLL codecs. You can watch VideoCD, SVCD, DVD, 3ivx, DivX 3/4/5 and even WMV movies.</description>
+       </item>
+      <item recommended="false">
+	<name>opera</name>
+	<summary>The Opera Web Browser</summary>
+	<description>Opera is user-friendly, secure, and exceptionally fast. The browser is small, yet full-featured and functions well on systems with limited resources. Opera supports all common Web standards and implements them according to the official recommendations. </description>
+       </item>
+       <item recommended="false">
+	<name>vlc</name>
+	<summary>The VideoLAN client, also a very good standalone video player.</summary>
+	<description>VideoLAN is a highly portable multimedia player for various audio and video formats (MPEG-1, MPEG-2, MPEG-4, DivX, mp3, ogg, ...) as well as DVDs, VCDs, and various streaming protocols. It can also be used as a server to stream in unicast or multicast in IPv4 or IPv6 on a high-bandwidth network.</description>
+       </item>
+       <item recommended="false">
+	<name>dragonplayer</name>
+	<summary>Dragon Player is a simple video player for KDE 4.</summary>
+	<description>Dragon Player is a simple video player for KDE 4.</description>
+       </item>
+              <item>
+	               <name>gstreamer-0_10-ffmpeg</name>
+		                <summary>GStreamer FFmpeg plug-in</summary>
+				         <description>GStreamer FFmpeg plug-in contains one plugin with a set of elements using the FFmpeg library code. It contains most popular decoders as well as very fast colorspace conversion elements.</description>
+					        </item>
+						       
+						              <item>
+							               <name>gstreamer-0_10-plugins-good</name>
+								                <summary>GStreamer Good Plug-ins</summary>
+										         <description>GStreamer Good Plug-ins is a set of plug-ins that are considered to have good quality code, correct functionality, and the preferred opensource licenses (LGPL for the plug-in code, LGPL or LGPL-compatible for the supporting library).</description>
+											        </item>
+												       
+												              <item>
+													               <name>gstreamer-0_10-plugins-bad</name>
+														                <summary>GStreamer Bad Plug-ins</summary>
+																         <description>GStreamer Bad Plug-ins is a set of plug-ins that aren't up to par compared to the rest. They might be close to being good quality, but they're missing something - be it a good code review, some documentation, a set of tests, a real live maintainer, or some actual wide use.</description>
+																	        </item>
+																		       
+																		              <item>
+																			               <name>gstreamer-0_10-plugins-ugly</name>
+																				                <summary>GStreamer Ugly Plug-ins</summary>
+																						         <description>GStreamer Ugly Plug-ins is a set of plug-ins that have good quality and correct functionality, but distributing them might pose problems. The license on either the plug-ins or the supporting libraries might not be how we'd like. The code might be widely known to present patent problems.</description>
+																							        </item>
+       <!-- commented out until fixed
+       <item>
+	       <name>totem</name>
+	       <summary>Totem packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem packages, for DiVX/Xvid, etc</description>
+	       <name>totem-xine</name>
+	       <summary>Totem XINE packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem XINE packages, for DiVX/Xvid, etc</description>
+       </item>
+       -->
+</software>
+</group>
+
+<group distversion="openSUSE 11.1">
+    <name>Codecs for openSUSE GNOME</name>
+    <summary>Extra Multimedia Codecs and Proprietary Software for KDE</summary>
+    <description>An easy way to install a selection of popular multimedia codecs, including:
+	    * Flash
+	    * Java
+	    * Encrypted DVD
+	    * Extra XINE Codecs, for DivX/Xvid etc. (libxine1)
+	    * Win 32 Codecs (w32codec-all)
+
+	    ...as well as have the option to install other additional software that might not be shipped with openSUSE.
+
+Click "Customise" on the next screen to get the option to select more software.
+
+For more information see http://opensuse-community.org/Restricted_Formats</description>
+    <repositories>
+       <repository recommended="true">
+        <name>Packman Repository</name>
+        <summary>Packman Software Repository</summary>
+        <description>Packman build software packages to enable users to easily install and remove software on Linux. More specifically, they do so for software that is not shipped as part of distributions or that are shipped as an outdated version.</description>
+        <url>http://packman.inode.at/suse/11.1/</url>
+      </repository>
+      <repository recommended="true">
+    <name>openSUSE-11.1-Oss</name>
+    <summary>Main OSS Repository</summary>
+    <description>The largest and main repository from openSUSE for open source software</description>
+    <url>http://download.opensuse.org/distribution/11.1/repo/oss</url>
+      </repository>
+      <repository recommended="true">
+        <name>openSUSE-11.1-Non-Oss</name>
+        <summary>Main repository of openSUSE 11.1 (Non-Open Source Software)</summary>
+        <description>The main, official openSUSE 11.1 repository for all the Non Open Source Software maintained by the openSUSE team. In here you can find Real Player, Opera, Java, Flash, and much more.</description>
+        <url>http://download.opensuse.org/distribution/11.1/repo/non-oss</url>
+      </repository>
+     <repository>
+	<name>Libdvdcss repository</name>
+	<summary>Repository with Libdvdcss</summary>
+	<description>Encrypted DVD support (libdvdcss) etc. </description>
+	<url>http://suse.linuxin.dk/repo/11.1/</url>
+    </repository>
+</repositories>
+       <software>
+    <item>
+        <name>libdvdcss</name>
+        <summary>Select this to be able to play Encrypted DVDs.</summary>
+        <description>A simple library designed for accessing DVDs without having to bother about the decryption. Install this to be able to play Encrypted DVDs.</description>
+      </item>
+      <item>
+        <name>libxine1</name>
+        <summary>This will allow you to play MP3s, DiVX, Quicktime, RealMedia etc.</summary>
+        <description>libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+	      <name>amarok-xine</name>
+	      <summary>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.</summary>
+	      <description>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.
+
+libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+        <name>k3b-codecs</name>
+        <summary>Extra Multimedia Codecs for K3b</summary>
+        <description>This package extends the opensuse package with some codecs. http://software.opensuse.org/download/KDE:/Backports/openSUSE_10.2
+
+K3b is a CD burning application that supports Ogg Vorbis, MP3 audio files, DVD burning, CDDB, and much more.</description>
+      </item>
+      <item>
+        <name>w32codec-all</name>
+        <summary>Win 32 Codecs</summary>
+        <description>This packages contains the media player windows codec dlls for several multimedia formats.</description>
+      </item>
+      <item>
+        <name>ffmpeg</name>
+        <summary>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder</summary>
+        <description>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder.</description>
+      </item>
+      <item>
+	      <name>flash-player</name>
+	      <summary>Macromedia Flash Plug-In</summary>
+	      <description>This package contains Macromedia's Flash plug-in for the supported Web browsers. This includes Netcape6, Mozilla (all Gecko browsers), and Konqueror. Netscape 4 is not able to use Flash 6. </description>
+       </item>
+      <item>
+	      <name>gst-fluendo-mp3</name>
+	      <summary>Fully licensed GStreamer mp3-decoder binary</summary>
+	      <description>Fully licensed GStreamer mp3-decoder binary</description>
+       </item>
+  <!--     <item>
+	<name>java-1_5_0-sun-plugin</name>
+	<summary>Browser plugin files for java-1_5_0-sun</summary>
+	<description>This package contains browser plugin files for java-1_5_0-sun. Note: this package supports browsers built with GCC 3.2 and later.</description>
+       </item>-->
+<!-- Extra Software -->
+             <item recommended="false">
+        <name>MPlayer</name>
+        <summary>Multimedia Player</summary>
+        <description>MPlayer plays most MPEG/VOB, AVI, Ogg/OGM, VIVO, ASF/WMA/WMV, QT/MOV/MP4, RealMedia, Matroska, NUT, NuppelVideo, FLI, YUV4MPEG, FILM, RoQ, PVA files, supported by many native, XAnim, and Win32 DLL codecs. You can watch VideoCD, SVCD, DVD, 3ivx, DivX 3/4/5 and even WMV movies.</description>
+       </item>
+      <item recommended="false">
+	<name>opera</name>
+	<summary>The Opera Web Browser</summary>
+	<description>Opera is user-friendly, secure, and exceptionally fast. The browser is small, yet full-featured and functions well on systems with limited resources. Opera supports all common Web standards and implements them according to the official recommendations. </description>
+       </item>
+       <item recommended="false">
+	<name>vlc</name>
+	<summary>The VideoLAN client, also a very good standalone video player.</summary>
+	<description>VideoLAN is a highly portable multimedia player for various audio and video formats (MPEG-1, MPEG-2, MPEG-4, DivX, mp3, ogg, ...) as well as DVDs, VCDs, and various streaming protocols. It can also be used as a server to stream in unicast or multicast in IPv4 or IPv6 on a high-bandwidth network.</description>
+       </item>
+       <item recommended="false">
+	<name>dragonplayer</name>
+	<summary>Dragon Player is a simple video player for KDE 4.</summary>
+	<description>Dragon Player is a simple video player for KDE 4.</description>
+       </item>
+              <item>
+	               <name>gstreamer-0_10-ffmpeg</name>
+		                <summary>GStreamer FFmpeg plug-in</summary>
+				         <description>GStreamer FFmpeg plug-in contains one plugin with a set of elements using the FFmpeg library code. It contains most popular decoders as well as very fast colorspace conversion elements.</description>
+					        </item>
+						       
+						              <item>
+							               <name>gstreamer-0_10-plugins-good</name>
+								                <summary>GStreamer Good Plug-ins</summary>
+										         <description>GStreamer Good Plug-ins is a set of plug-ins that are considered to have good quality code, correct functionality, and the preferred opensource licenses (LGPL for the plug-in code, LGPL or LGPL-compatible for the supporting library).</description>
+											        </item>
+												       
+												              <item>
+													               <name>gstreamer-0_10-plugins-bad</name>
+														                <summary>GStreamer Bad Plug-ins</summary>
+																         <description>GStreamer Bad Plug-ins is a set of plug-ins that aren't up to par compared to the rest. They might be close to being good quality, but they're missing something - be it a good code review, some documentation, a set of tests, a real live maintainer, or some actual wide use.</description>
+																	        </item>
+																		       
+																		              <item>
+																			               <name>gstreamer-0_10-plugins-ugly</name>
+																				                <summary>GStreamer Ugly Plug-ins</summary>
+																						         <description>GStreamer Ugly Plug-ins is a set of plug-ins that have good quality and correct functionality, but distributing them might pose problems. The license on either the plug-ins or the supporting libraries might not be how we'd like. The code might be widely known to present patent problems.</description>
+																							        </item>
+       <!-- commented out until fixed
+       <item>
+	       <name>totem</name>
+	       <summary>Totem packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem packages, for DiVX/Xvid, etc</description>
+	       <name>totem-xine</name>
+	       <summary>Totem XINE packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem XINE packages, for DiVX/Xvid, etc</description>
+       </item>
+       -->
+</software>
+</group>
+  <group distversion="openSUSE 11.0">
+    <name>Codecs for openSUSE GNOME</name>
+    <summary>Extra Multimedia Codecs and Proprietary Software for KDE</summary>
+    <description>An easy way to install a selection of popular multimedia codecs, including:
+	    * Flash
+	    * Java
+	    * Encrypted DVD
+	    * Extra XINE Codecs, for DivX/Xvid etc. (libxine1)
+	    * Win 32 Codecs (w32codec-all)
+
+	    ...as well as have the option to install other additional software that might not be shipped with openSUSE.
+
+Click "Customise" on the next screen to get the option to select more software.
+
+For more information see http://opensuse-community.org/Restricted_Formats</description>
+    <repositories>
+      <repository recommended="true">
+	<name>Main Repository (OSS)</name>
+	<summary>Main OSS Repository</summary>
+	<description>The largest and main repository from openSUSE for open source software</description>
+	<url>http://download.opensuse.org/distribution/11.0/repo/oss</url>
+      </repository>
+      <repository recommended="true">
+        <name>Main Repository (NON-OSS)</name>
+        <summary>Main repository of openSUSE 11.0 (Non-Open Source Software)</summary>
+        <description>The main, official openSUSE 11.0 repository for all the Non Open Source Software maintained by the openSUSE team. In here you can find Real Player, Opera, Java, Flash, and much more.</description>
+        <url>http://download.opensuse.org/distribution/11.0/repo/non-oss/suse</url>
+      </repository>
+       <repository recommended="true">
+        <name>Packman Repository</name>
+        <summary>Packman Software Repository</summary>
+        <description>Packman build software packages to enable users to easily install and remove software on Linux. More specifically, they do so for software that is not shipped as part of distributions or that are shipped as an outdated version.</description>
+        <url>http://packman.inode.at/suse/11.0/</url>
+      </repository>
+     <repository recommended="true">
+	<name>VideoLan Repository</name>
+	<summary>VideoLan Repository</summary>
+	<description>The additional VideoLan repository to provide you with Encrypted DVD support (libdvdcss) etc.</description>
+	<url>http://download.videolan.org/pub/videolan/vlc/SuSE/11.0/</url>
+    </repository>
+    <!-- commented out until fixed
+     <repository recommended="true">
+	<name>GNOME_Community</name>
+	<summary>GNOME:Community Repository</summary>
+	<description>Open repository for GNOME related packages</description>
+	<url>http://download.opensuse.org/repositories/GNOME:/Community/openSUSE_11.0/</url>
+    </repository>
+    -->
+</repositories>
+       <software>
+    <item>
+        <name>libdvdcss</name>
+        <summary>Select this to be able to play Encrypted DVDs.</summary>
+        <description>A simple library designed for accessing DVDs without having to bother about the decryption. Install this to be able to play Encrypted DVDs.</description>
+      </item>
+      <item>
+        <name>libxine1</name>
+        <summary>This will allow you to play MP3s, DiVX, Quicktime, RealMedia etc.</summary>
+        <description>libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+	      <name>amarok-xine</name>
+	      <summary>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.</summary>
+	      <description>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.
+
+libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+        <name>k3b-codecs</name>
+        <summary>Extra Multimedia Codecs for K3b</summary>
+        <description>This package extends the opensuse package with some codecs. http://software.opensuse.org/download/KDE:/Backports/openSUSE_10.2
+
+K3b is a CD burning application that supports Ogg Vorbis, MP3 audio files, DVD burning, CDDB, and much more.</description>
+      </item>
+      <item>
+        <name>w32codec-all</name>
+        <summary>Win 32 Codecs</summary>
+        <description>This packages contains the media player windows codec dlls for several multimedia formats.</description>
+      </item>
+      <item>
+        <name>ffmpeg</name>
+        <summary>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder</summary>
+        <description>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder.</description>
+      </item>
+      <item>
+	      <name>flash-player</name>
+	      <summary>Macromedia Flash Plug-In</summary>
+	      <description>This package contains Macromedia's Flash plug-in for the supported Web browsers. This includes Netcape6, Mozilla (all Gecko browsers), and Konqueror. Netscape 4 is not able to use Flash 6. </description>
+       </item>
+      <item>
+	      <name>gst-fluendo-mp3</name>
+	      <summary>Fully licensed GStreamer mp3-decoder binary</summary>
+	      <description>Fully licensed GStreamer mp3-decoder binary</description>
+       </item>
+       <item>
+	<name>java-1_5_0-sun-plugin</name>
+	<summary>Browser plugin files for java-1_5_0-sun</summary>
+	<description>This package contains browser plugin files for java-1_5_0-sun. Note: this package supports browsers built with GCC 3.2 and later.</description>
+       </item>
+<!-- Extra Software -->
+             <item recommended="false">
+        <name>MPlayer</name>
+        <summary>Multimedia Player</summary>
+        <description>MPlayer plays most MPEG/VOB, AVI, Ogg/OGM, VIVO, ASF/WMA/WMV, QT/MOV/MP4, RealMedia, Matroska, NUT, NuppelVideo, FLI, YUV4MPEG, FILM, RoQ, PVA files, supported by many native, XAnim, and Win32 DLL codecs. You can watch VideoCD, SVCD, DVD, 3ivx, DivX 3/4/5 and even WMV movies.</description>
+       </item>
+      <item recommended="false">
+	<name>opera</name>
+	<summary>The Opera Web Browser</summary>
+	<description>Opera is user-friendly, secure, and exceptionally fast. The browser is small, yet full-featured and functions well on systems with limited resources. Opera supports all common Web standards and implements them according to the official recommendations. </description>
+       </item>
+       <item recommended="false">
+	<name>vlc</name>
+	<summary>The VideoLAN client, also a very good standalone video player.</summary>
+	<description>VideoLAN is a highly portable multimedia player for various audio and video formats (MPEG-1, MPEG-2, MPEG-4, DivX, mp3, ogg, ...) as well as DVDs, VCDs, and various streaming protocols. It can also be used as a server to stream in unicast or multicast in IPv4 or IPv6 on a high-bandwidth network.</description>
+       </item>
+       <item recommended="false">
+	<name>dragonplayer</name>
+	<summary>Dragon Player is a simple video player for KDE 4.</summary>
+	<description>Dragon Player is a simple video player for KDE 4.</description>
+       </item>
+              <item>
+	               <name>gstreamer-0_10-ffmpeg</name>
+		                <summary>GStreamer FFmpeg plug-in</summary>
+				         <description>GStreamer FFmpeg plug-in contains one plugin with a set of elements using the FFmpeg library code. It contains most popular decoders as well as very fast colorspace conversion elements.</description>
+					        </item>
+						       
+						              <item>
+							               <name>gstreamer-0_10-plugins-good</name>
+								                <summary>GStreamer Good Plug-ins</summary>
+										         <description>GStreamer Good Plug-ins is a set of plug-ins that are considered to have good quality code, correct functionality, and the preferred opensource licenses (LGPL for the plug-in code, LGPL or LGPL-compatible for the supporting library).</description>
+											        </item>
+												       
+												              <item>
+													               <name>gstreamer-0_10-plugins-bad</name>
+														                <summary>GStreamer Bad Plug-ins</summary>
+																         <description>GStreamer Bad Plug-ins is a set of plug-ins that aren't up to par compared to the rest. They might be close to being good quality, but they're missing something - be it a good code review, some documentation, a set of tests, a real live maintainer, or some actual wide use.</description>
+																	        </item>
+																		       
+																		              <item>
+																			               <name>gstreamer-0_10-plugins-ugly</name>
+																				                <summary>GStreamer Ugly Plug-ins</summary>
+																						         <description>GStreamer Ugly Plug-ins is a set of plug-ins that have good quality and correct functionality, but distributing them might pose problems. The license on either the plug-ins or the supporting libraries might not be how we'd like. The code might be widely known to present patent problems.</description>
+																							        </item>
+       <!-- commented out until fixed
+       <item>
+	       <name>totem</name>
+	       <summary>Totem packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem packages, for DiVX/Xvid, etc</description>
+	       <name>totem-xine</name>
+	       <summary>Totem XINE packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem XINE packages, for DiVX/Xvid, etc</description>
+       </item>
+       -->
+</software>
+</group>
+<group distversion="openSUSE 10.3">
+     <name>Extra Multimedia Codecs and Proprietary Software for GNOME</name>
+    <summary>An easy way to install a selection of popular multimedia codecs, including:
+	    * Flash
+	    * Java
+	    * Encrypted DVD
+	    * fluendo gstreamer plugins (MP3 playback etc)
+	    * Win 32 Codecs (w32codec-all)
+	    * Totem XINE (DiVX/Xvid etc.) support
+
+	    ...as well as have the option to install other additional software that might not be shipped with openSUSE.</summary>
+    <description>Click "Advanced" to get the option to select more software.</description>
+    <repositories>
+      <repository recommended="true">
+	<name>Main Repository (OSS)</name>
+	<summary>Main OSS Repository</summary>
+	<description>The largest and main repository from openSUSE for open source software</description>
+	<url>http://download.opensuse.org/repositories/openSUSE:10.3/standard/</url>
+      </repository>
+      <repository recommended="true">
+        <name>Main Repository (NON-OSS)</name>
+        <summary>Main repository of openSUSE 10.3 (Non-Open Source Software)</summary>
+        <description>The main, official openSUSE 10.3 repository for all the Non Open Source Software maintained by the openSUSE team. In here you can find Real Player, Opera, Java, Flash, and much more.</description>
+        <url>http://download.opensuse.org/distribution/10.3/repo/non-oss/</url>
+      </repository>
+      <repository recommended="true">
+        <name>Packman Repository</name>
+        <summary>Packman Package Repository</summary>
+        <description>Packman build software packages to enable users to easily install and remove software on Linux. More specifically, they do so for software that is not shipped as part of distributions or that are shipped as an outdated version.</description>
+        <url>http://packman.inode.at/suse/10.3/</url>
+      </repository>
+     <repository recommended="true">
+	<name>VideoLan Repository</name>
+	<summary>10.3 VideoLan Repository</summary>
+	<description>The additional VideoLan repository to provide you with Encrypted DVD support (libdvdcss) etc.</description>
+	<url>http://download.videolan.org/pub/videolan/vlc/SuSE/10.3/</url>
+    </repository>
+    </repositories>
+<!-- Selected by default -->
+    <software>
+      <item>
+        <name>libdvdcss</name>
+        <summary>Select this to be able to play Encrypted DVDs.</summary>
+        <description>A simple library designed for accessing DVDs without having to bother about the decryption. Install this to be able to play Encrypted DVDs.</description>
+      </item>
+      <item>
+        <name>libxine1</name>
+        <summary>This will allow you to play MP3s, DiVX, Quicktime, RealMedia etc.</summary>
+        <description>libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+	      <name>amarok-xine</name>
+	      <summary>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.</summary>
+	      <description>Providing an uncrippled version of Amarok with MP3 support etc. using the XINE engine.
+
+libxine is the beating heart of xine (a free gpl-licensed video player for unix-like systems) which among others provides support for decoding (and playing back) of many today available audio/video codecs, like mpeg-4 (DivX), mpeg-2 (DVD, SVCD), mpeg-1 (VCD), Quicktime and RealMedia just to name a few.  </description>
+      </item>
+      <item recommended="false">
+        <name>k3b-codecs</name>
+        <summary>Extra Multimedia Codecs for K3b</summary>
+        <description>This package extends the opensuse package with some codecs. http://software.opensuse.org/download/KDE:/Backports/openSUSE_10.2
+
+K3b is a CD burning application that supports Ogg Vorbis, MP3 audio files, DVD burning, CDDB, and much more.</description>
+      </item>
+      <item>
+        <name>w32codec-all</name>
+        <summary>Win 32 Codecs</summary>
+        <description>This packages contains the media player windows codec dlls for several multimedia formats.</description>
+      </item>
+      <item>
+        <name>ffmpeg</name>
+        <summary>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder</summary>
+        <description>Hyper fast MPEG1/MPEG4/H263/RV and AC3/MPEG audio encoder.</description>
+      </item>
+      <item>
+	      <name>flash-player</name>
+	      <summary>Macromedia Flash Plug-In</summary>
+	      <description>This package contains Macromedia's Flash plug-in for the supported Web browsers. This includes Netcape6, Mozilla (all Gecko browsers), and Konqueror. Netscape 4 is not able to use Flash 6. </description>
+       </item>
+      <item>
+	      <name>gst-fluendo-mp3</name>
+	      <summary>Fully licensed GStreamer mp3-decoder binary</summary>
+	      <description>Fully licensed GStreamer mp3-decoder binary</description>
+       </item>
+       <item>
+	<name>java-1_5_0-sun-plugin</name>
+	<summary>Browser plugin files for java-1_5_0-sun</summary>
+	<description>This package contains browser plugin files for java-1_5_0-sun. Note: this package supports browsers built with GCC 3.2 and later.</description>
+       </item>
+<!-- Extra Software -->
+
+      <item recommended="false">
+	<name>opera</name>
+	<summary>The Opera Web Browser</summary>
+	<description>Opera is user-friendly, secure, and exceptionally fast. The browser is small, yet full-featured and functions well on systems with limited resources. Opera supports all common Web standards and implements them according to the official recommendations. </description>
+       </item>
+       <item recommended="false">
+	<name>MPlayer</name>
+	<summary>Multimedia Player</summary>
+	<description>MPlayer plays most MPEG/VOB, AVI, Ogg/OGM, VIVO, ASF/WMA/WMV, QT/MOV/MP4, RealMedia, Matroska, NUT, NuppelVideo, FLI, YUV4MPEG, FILM, RoQ, PVA files, supported by many native, XAnim, and Win32 DLL codecs. You can watch VideoCD, SVCD, DVD, 3ivx, DivX 3/4/5 and even WMV movies.</description>
+       </item>
+       <item recommended="false">
+	<name>vlc</name>
+	<summary>The VideoLAN client, also a very good standalone video player.</summary>
+	<description>VideoLAN is a highly portable multimedia player for various audio and video formats (MPEG-1, MPEG-2, MPEG-4, DivX, mp3, ogg, ...) as well as DVDs, VCDs, and various streaming protocols. It can also be used as a server to stream in unicast or multicast in IPv4 or IPv6 on a high-bandwidth network.</description>
+       </item>
+
+       <item recommended="false">
+	<name>kplayer</name>
+	<summary>KDE Multimedia Player</summary>
+	<description>KPlayer is a KDE multimedia player. With KPlayer you can easily play a wide variety of video and audio files and streams using a rich and friendly interface that follows KDE standards.</description>
+       </item>
+	<item recommended="false">
+	<name>kmplayer-beta</name>
+	<summary>KDE MPlayer</summary>
+	<description>The KMPlayer KPart plugin for Konqueror mimics QuickTime, MS Media Player and
+RealPlayer plugin browser plugins.</description>
+	</item>
+       <item recommended="false">
+	<name>RealPlayer</name>
+	<summary>RealPlayer 10 for Linux</summary>
+	<description>RealPlayer is a media player providing solid media playback locally and via streaming. It plays RealAudio, RealVideo, MP3, 3GPP Video, Flash, SMIL 2.0, JPEG, GIF, PNG, RealPix, RealText, and more. RealPlayer 10 for Linux builds on top of the popular GPL/RPSL Helix Player 1.0.</description>
+       </item>
+       <item recommended="false">
+	<name>codeine</name>
+	<summary>Codeine is a simple xine-based video player</summary>
+	<description>What do you consider important in your video player? If you want a simple, usable solution that starts fast, plays all formats, works how you expect it to and doesn't crash then Codeine is for you. Features: () Plays DVDs, VCDs, all video formats () Bundled with a simple web-page KPart () Starts very quickly () Simple, uncluttered interface () "Session based" () Intelligent behaviour.</description>
+       </item>
+       <item recommended="false">
+	       <name>Azureus</name>
+	       <summary>Azureus provides a bittorrent protocol implementation using java
+ language.</summary>
+<description>Azureus provides a bittorrent protocol implementation using java
+	language. It offers multiple torrent downloads, queuing/priority systems (on torrents and files), start/stop seeding options and instant access to numerous pieces of information about your torrents.
+
+	Azureus now features an embedded tracker easily set up and ready to use.
+	</description>
+       </item>
+             <item recommended="false">
+	      <name>java-1_6_0-sun-plugin</name>
+	      <summary>Browser plugin files for java-1_6_0-sun</summary>
+	      <description>This package contains browser plugin files for java-1_6_0-sun. Note: this package supports browsers built with GCC 3.2 and later.
+
+You CANNOT select both Java 1.5 AND Java 1.6, as they are mutually exclusive.</description>
+       </item>
+<!--       <item>
+	       <name>totem</name>
+	       <summary>Media player for the GNOME 2.x Desktop based on the xine engine.</summary>
+	       <description>Media player for the GNOME 2.x Desktop based on the xine engine.
+
+	       This Package provides DiVX/Xvid etc. support to Totem</description>
+       </item>-->
+       <item>
+	       <name>totem</name>
+	       <summary>Totem XINE packages, for DiVX/Xvid, etc</summary>
+	       <description>Totem XINE packages, for DiVX/Xvid, etc</description>
+       </item>
+<!--        Gstreamer stuff -->
+       <item recommended="false">
+	       <name>gstreamer010-plugins-bad</name>
+	       <summary>Additional GStreamer codecs</summary>
+	       <description>Additional GStreamer codecs</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-plugins-base-oil</name>
+	       <summary>Additional GStreamer Codecs</summary>
+	       <description>Additional GStreamer Codecs</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-plugins-good</name>
+	       <summary>Additional GStreamer Codecs</summary>
+	       <description>Additional GStreamer Codecs</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-plugins-ugly</name>
+	       <summary>Additional GStreamer Codecs</summary>
+	       <description>Additional GStreamer Codecs</description>
+       </item>
+       <item recommended="true">
+	       <name>gstreamer010-plugins-good-extra</name>
+	       <summary>Additional GStreamer Codecs</summary>
+	       <description>Additional GStreamer Codecs</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-fluendo-mp3</name>
+	       <summary>Fluendo GStreamer plug-in for mp3 support.</summary>
+	       <description>Fluendo GStreamer plug-in for mp3 support.</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-fluendo-mpegmux</name>
+	       <summary>Fluendo GStreamer plug-in for MPEG Transport Stream muxing</summary>
+	       <description>Fluendo GStreamer plug-in for MPEG Transport Stream muxing</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-fluendo-mpegdemux</name>
+	       <summary>Fluendo GStreamer plug-in for MPEG demuxing.</summary>
+	       <description>Fluendo GStreamer plug-in for MPEG demuxing.</description>
+       </item>
+       <item recommended="false">
+	       <name>gstreamer010-ffmpeg</name>
+	       <summary>This plugin contains the FFmpeg codecs, containing codecs for most popular multimedia formats.</summary>
+	       <description>This plugin contains the FFmpeg codecs, containing codecs for most popular multimedia formats.</description>
+       </item>
+<!--        End of Gstreamer stuff -->
+<!--       Obsoleted
+	<item>
+	       <name>helix-banshee-plugins-DAAP</name>
+	       <summary>Digital Audio Access Protocol plugin for Helix Banshee</summary>
+	       <description>Digital Audio Access Protocol plugin for Helix Banshee. For sharing over iTunes network etc.</description>
+       </item>-->
+       <item recommended="false">
+	       <name>pitivi</name>
+	       <summary>Pitivi is a Non Linear Video Editor using the popular GStreamer media framework.</summary>
+	       <description>Pitivi is a Non Linear Video Editor using the popular GStreamer media framework.
+		       Pitivi is a software devoted to the multi-media assembly. It has several functions: * Acquisition and digitalization of the images coming from a camera source or a video tape recorder, * Edition of multimedia sources, * Assembly of sequences to compose films or video animations,
+		       This versatility makes of this software a complete tool to treat elements multimedia. It makes it possible to handle powerful functions of treatments which make it possible to the user to carry out animated compositions of quality.</description>
+       </item>
+     </software>
+  </group>
+</metapackage>

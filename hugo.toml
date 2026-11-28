@@ -1,0 +1,300 @@
+baseURL = "https://iosifidis.gr/"
+languageCode = "el"
+defaultContentLanguage = "el"
+title = "iBlog Efstathios Iosifidis"
+theme = "iblog"
+paginate = 12
+enableRobotsTXT = true
+
+[permalinks]
+  posts = "/:year/:month/:slug.html"
+
+[taxonomies]
+  category = "categories"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  description = "Efstathios Iosifidis' personal blog. Here you can find tutorials about openSUSE, GNU Health, GNOME, Nextcloud, ownCloud and reviews from events."
+  author = "Efstathios Iosifidis"
+  logo = "/images/blogger/opensuse200.png"
+  youtubeEmbed = "https://www.youtube.com/embed/qk5bd7lHwj8"
+  licenseText = "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
+  licenseUrl = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+
+  # Social links shown in topbar
+  [[params.social]]
+    name = "LinkedIn"
+    icon = "linkedin"
+    url = "https://www.linkedin.com/in/eiosifidis"
+  [[params.social]]
+    name = "GitHub"
+    icon = "github"
+    url = "https://github.com/iosifidis"
+  [[params.social]]
+    name = "Instagram"
+    icon = "instagram"
+    url = "https://www.instagram.com/e.iosifidis"
+  [[params.social]]
+    name = "Facebook"
+    icon = "facebook"
+    url = "https://facebook.com/eiosifidis"
+  [[params.social]]
+    name = "X"
+    icon = "x"
+    url = "https://x.com/nexteiosifidis"
+  [[params.social]]
+    name = "Mastodon"
+    icon = "mastodon"
+    url = "https://fosstodon.org/@iosifidis"
+  [[params.social]]
+    name = "YouTube"
+    icon = "youtube"
+    url = "https://www.youtube.com/channel/UCVig1YKl-BgxvNxIwnpSlYg?sub_confirmation=1"
+  [[params.social]]
+    name = "GitLab"
+    icon = "gitlab"
+    url = "https://gitlab.com/iosifidis"
+  [[params.social]]
+    name = "RSS"
+    icon = "rss"
+    url = "/index.xml"
+
+  # Sidebar projects list
+  [[params.projects]]
+    name = "LibreHub"
+    url = "https://iosifidis.github.io/librehub/"
+  [[params.projects]]
+    name = "My tutorials"
+    url = "/categories/tutorial/"
+  [[params.projects]]
+    name = "My professional journey"
+    url = "https://www.linkedin.com/in/eiosifidis"
+  [[params.projects]]
+    name = "ONLYOFFICE Greek blog"
+    url = "/categories/onlyoffice/"
+  [[params.projects]]
+    name = "Web programming tutorial"
+    url = "https://iosifidis.github.io/webprogrammingcourse/"
+
+[menu]
+  [[menu.topbar]]
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menu.topbar]]
+    name = "Communities"
+    url = "/p/communities.html"
+    weight = 2
+  [[menu.topbar]]
+    name = "My videos"
+    url = "/p/videos.html"
+    weight = 3
+  [[menu.topbar]]
+    name = "Privacy Policy"
+    url = "/p/privacypolicy.html"
+    weight = 4
+
+  [[menu.main]]
+    identifier = "nextcloud"
+    name = "Nextcloud"
+    url = "/categories/nextcloud/"
+    weight = 1
+    [menu.main.params]
+      megaCategory = "nextcloud"
+  [[menu.main]]
+    identifier = "opensuse"
+    name = "openSUSE"
+    url = "/categories/opensuse/"
+    weight = 2
+    [menu.main.params]
+      megaCategory = "opensuse"
+  [[menu.main]]
+    identifier = "fedora"
+    name = "Fedora"
+    url = "/categories/fedora/"
+    weight = 3
+    [menu.main.params]
+      megaCategory = "fedora"
+  [[menu.main]]
+    identifier = "ubuntu"
+    name = "Ubuntu"
+    url = "/categories/ubuntu/"
+    weight = 4
+    [menu.main.params]
+      megaCategory = "ubuntu"
+  [[menu.main]]
+    identifier = "onlyoffice"
+    name = "ONLYOFFICE"
+    url = "/categories/onlyoffice/"
+    weight = 5
+    [menu.main.params]
+      megaCategory = "onlyoffice"
+
+  [[menu.main]]
+    identifier = "translate"
+    name = "Μετάφραση"
+    url = "#"
+    weight = 6
+  [[menu.main]]
+    parent = "translate"
+    name = "GNOME"
+    url = "https://l10n.gnome.org/languages/el/"
+    weight = 1
+  [[menu.main]]
+    parent = "translate"
+    name = "openSUSE"
+    url = "https://l10n.opensuse.org/"
+    weight = 2
+  [[menu.main]]
+    parent = "translate"
+    name = "Ubuntu"
+    url = "https://launchpad.net/~ubuntu-l10n-el"
+    weight = 3
+  [[menu.main]]
+    parent = "translate"
+    name = "Nextcloud"
+    url = "https://app.transifex.com/nextcloud/"
+    weight = 4
+  [[menu.main]]
+    parent = "translate"
+    name = "ONLYOFFICE"
+    url = "https://translate.onlyoffice.com/"
+    weight = 5
+  [[menu.main]]
+    parent = "translate"
+    name = "Fedora Project"
+    url = "https://translate.fedoraproject.org/"
+    weight = 6
+  [[menu.main]]
+    parent = "translate"
+    name = "Raspberry Pi"
+    url = "https://raspberrypitranslation.atlassian.net/projects/GR/board"
+    weight = 7
+  [[menu.main]]
+    parent = "translate"
+    name = "ownCloud"
+    url = "https://app.transifex.com/owncloud-org/"
+    weight = 8
+  [[menu.main]]
+    parent = "translate"
+    name = "UBPorts"
+    url = "https://translate.ubports.com/"
+    weight = 9
+  [[menu.main]]
+    parent = "translate"
+    name = "GNU Health"
+    url = "https://translate.codeberg.org/projects/gnuhealth/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "projects"
+    name = "My Projects"
+    url = "#"
+    weight = 7
+  [[menu.main]]
+    parent = "projects"
+    name = "GitHub"
+    url = "https://github.com/iosifidis"
+    weight = 1
+  [[menu.main]]
+    parent = "projects"
+    name = "GitLab"
+    url = "https://gitlab.com/iosifidis"
+    weight = 2
+  [[menu.main]]
+    parent = "projects"
+    name = "Docker Hub"
+    url = "https://hub.docker.com/u/iosifidis"
+    weight = 3
+  [[menu.main]]
+    parent = "projects"
+    name = "Launchpad"
+    url = "https://launchpad.net/~iosifidis"
+    weight = 4
+  [[menu.main]]
+    parent = "projects"
+    name = "Roll My Dice"
+    url = "https://roll-my-dice.netlify.app/"
+    weight = 5
+  [[menu.main]]
+    parent = "projects"
+    name = "Flip My Coin"
+    url = "https://flip-my-coin.netlify.app"
+    weight = 6
+  [[menu.main]]
+    parent = "projects"
+    name = "Web Programming"
+    url = "https://iosifidis.github.io/webprogrammingcourse/"
+    weight = 7
+  [[menu.main]]
+    parent = "projects"
+    name = "Κοινότητα Open Source"
+    url = "https://iosifidis.github.io/fosscommunities/"
+    weight = 8
+
+  [[menu.main]]
+    identifier = "myblogs"
+    name = "MyBlogs"
+    url = "#"
+    weight = 8
+  [[menu.main]]
+    parent = "myblogs"
+    name = "Lizards"
+    url = "https://lizards.opensuse.org/author/diamond_gr/"
+    weight = 1
+  [[menu.main]]
+    parent = "myblogs"
+    name = "GitHub"
+    url = "https://iosifidis.github.io"
+    weight = 2
+  [[menu.main]]
+    parent = "myblogs"
+    name = "GitLab"
+    url = "https://eiosifidis.gitlab.io"
+    weight = 3
+
+  [[menu.main]]
+    identifier = "mywiki"
+    name = "MyWiki"
+    url = "#"
+    weight = 9
+  [[menu.main]]
+    parent = "mywiki"
+    name = "GNOME"
+    url = "https://live.gnome.org/EfstathiosIosifidis"
+    weight = 1
+  [[menu.main]]
+    parent = "mywiki"
+    name = "openSUSE"
+    url = "https://en.opensuse.org/User:Diamond_gr"
+    weight = 2
+  [[menu.main]]
+    parent = "mywiki"
+    name = "Ubuntu"
+    url = "https://wiki.ubuntu.com/iosifidis"
+    weight = 3
+  [[menu.main]]
+    parent = "mywiki"
+    name = "Fedora Project"
+    url = "https://fedoraproject.org/wiki/User:Iosifidis"
+    weight = 4
+
+  [[menu.footer]]
+    name = "Αρχική"
+    url = "/"
+    weight = 1
+  [[menu.footer]]
+    name = "My videos"
+    url = "/p/videos.html"
+    weight = 2
+  [[menu.footer]]
+    name = "Privacy policy"
+    url = "/p/privacypolicy.html"
+    weight = 3

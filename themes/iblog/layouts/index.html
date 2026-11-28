@@ -1,0 +1,61 @@
+{{- define "main" -}}
+  {{- partial "hero.html" . -}}
+
+  <div class="container site-shell">
+    <div class="main-col">
+      {{- $posts := where .Site.RegularPages "Section" "posts" -}}
+
+      {{- with index $posts 4 -}}
+      <section class="spotlight-banner">
+        <a href="{{ .RelPermalink }}" class="spotlight-link">
+          {{- with .Params.featured_image -}}
+            <img src="{{ . | relURL }}" alt="{{ .Title }}" class="spotlight-img" loading="lazy">
+          {{- else -}}
+            <div class="spotlight-img hero-placeholder"></div>
+          {{- end -}}
+          <div class="hero-overlay">
+            {{- with index (.GetTerms "categories") 0 -}}
+              <span class="cat-badge">{{ .LinkTitle }}</span>
+            {{- end -}}
+            <h2 class="spotlight-title">{{ .Title }}</h2>
+            <div class="hero-meta">
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+            </div>
+          </div>
+        </a>
+      </section>
+      {{- end -}}
+
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "nextcloud" "title" "NEXTCLOUD" "layout" "featured-plus-list" "limit" 5) -}}
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "opensuse" "title" "OPENSUSE" "layout" "grid3" "limit" 3) -}}
+
+      <div class="dual-blocks">
+        {{- partial "category-block.html" (dict "Site" .Site "slug" "ubuntu" "title" "UBUNTU" "layout" "stacked" "limit" 3) -}}
+        {{- partial "category-block.html" (dict "Site" .Site "slug" "fedora" "title" "FEDORA" "layout" "stacked" "limit" 3) -}}
+      </div>
+
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "onlyoffice" "title" "ONLYOFFICE" "layout" "horizontal-list" "limit" 3) -}}
+
+      <section class="cat-block">
+        <div class="section-bar">
+          <h2 class="section-bar-title">ΠΡΟΣΦΑΤΕΣ ΑΝΑΡΤΗΣΕΙΣ</h2>
+          <a class="section-bar-more" href="{{ "posts/" | relURL }}">ΕΜΦΑΝΙΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ &rsaquo;</a>
+        </div>
+        <div class="grid-2">
+          {{- range first 6 (after 4 $posts) -}}
+            {{- partial "post-card.html" (dict "page" . "showExcerpt" false) -}}
+          {{- end -}}
+        </div>
+        <div class="load-more-wrap">
+          <a href="{{ "posts/" | relURL }}" class="btn-primary">Περισσότερες αναρτήσεις</a>
+        </div>
+      </section>
+
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "community" "title" "COMMUNITY" "layout" "grid3" "limit" 3) -}}
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "conference" "title" "CONFERENCE" "layout" "grid3" "limit" 3) -}}
+      {{- partial "category-block.html" (dict "Site" .Site "slug" "tutorial" "title" "TUTORIALS" "layout" "grid3" "limit" 3) -}}
+    </div>
+
+    {{- partial "sidebar.html" . -}}
+  </div>
+{{- end -}}

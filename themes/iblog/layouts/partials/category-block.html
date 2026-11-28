@@ -1,0 +1,69 @@
+{{- $catSlug := .slug -}}
+{{- $title := .title -}}
+{{- $layout := .layout | default "grid3" -}}
+{{- $limit := .limit | default 3 -}}
+{{- $term := index $.Site.Taxonomies.categories $catSlug -}}
+{{- if $term -}}
+  {{- $pages := first $limit $term.Pages -}}
+  <section class="cat-block">
+    <div class="section-bar">
+      <h2 class="section-bar-title">{{ $title }}</h2>
+      <a class="section-bar-more" href="{{ $term.Page.RelPermalink }}">ΕΜΦΑΝΙΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ &rsaquo;</a>
+    </div>
+
+    {{- if eq $layout "featured-plus-list" -}}
+      <div class="block-featured-list">
+        {{- with index $pages 0 -}}
+          <div class="block-lead">
+            {{- partial "post-card.html" (dict "page" . "showExcerpt" true) -}}
+          </div>
+        {{- end -}}
+        <div class="block-side-list">
+          {{- range after 1 $pages -}}
+            {{- partial "post-card.html" (dict "page" . "compact" true) -}}
+          {{- end -}}
+        </div>
+      </div>
+    {{- else if eq $layout "stacked" -}}
+      <div class="block-stacked">
+        {{- with index $pages 0 -}}
+          {{- partial "post-card.html" (dict "page" . "showExcerpt" true) -}}
+        {{- end -}}
+        <div class="block-side-list">
+          {{- range after 1 $pages -}}
+            {{- partial "post-card.html" (dict "page" . "compact" true) -}}
+          {{- end -}}
+        </div>
+      </div>
+    {{- else if eq $layout "horizontal-list" -}}
+      <div class="block-horizontal-list">
+        {{- range $pages -}}
+          <article class="horiz-card">
+            <a href="{{ .RelPermalink }}" class="horiz-thumb-wrap">
+              {{- with .Params.featured_image -}}
+                <img src="{{ . | relURL }}" alt="{{ .Title }}" class="post-thumb" loading="lazy">
+              {{- else -}}
+                <div class="post-thumb post-thumb--placeholder"><span>{{ substr .Title 0 1 }}</span></div>
+              {{- end -}}
+            </a>
+            <div class="horiz-body">
+              <h3 class="post-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <div class="post-meta">
+                <span>{{ .Params.author | default $.Site.Params.author }}</span>
+                <span>•</span>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+              </div>
+              <p class="post-excerpt">{{ .Summary | plainify | truncate 160 }}</p>
+            </div>
+          </article>
+        {{- end -}}
+      </div>
+    {{- else -}}
+      <div class="grid-3">
+        {{- range $pages -}}
+          {{- partial "post-card.html" (dict "page" . "showExcerpt" false) -}}
+        {{- end -}}
+      </div>
+    {{- end -}}
+  </section>
+{{- end -}}

@@ -1,0 +1,31 @@
+{{- $compact := .compact | default false -}}
+{{- $p := .page -}}
+<article class="post-card {{ if $compact }}post-card--compact{{ end }}">
+  <a href="{{ $p.RelPermalink }}" class="post-thumb-wrap">
+    {{- with $p.Params.featured_image -}}
+      <img src="{{ . | relURL }}" alt="{{ $p.Title }}" class="post-thumb" loading="lazy">
+    {{- else -}}
+      <div class="post-thumb post-thumb--placeholder">
+        <span>{{ substr $p.Title 0 1 }}</span>
+      </div>
+    {{- end -}}
+    {{- if not $compact -}}
+      {{- with index ($p.GetTerms "categories") 0 -}}
+        <span class="cat-badge cat-badge--overlay">{{ .LinkTitle }}</span>
+      {{- end -}}
+    {{- end -}}
+  </a>
+  <div class="post-card-body">
+    <h3 class="post-card-title">
+      <a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+    </h3>
+    <div class="post-meta">
+      <span>{{ $p.Params.author | default $p.Site.Params.author }}</span>
+      <span>•</span>
+      <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "02 Jan 2006" }}</time>
+    </div>
+    {{- if and (not $compact) (.showExcerpt) -}}
+      <p class="post-excerpt">{{ $p.Summary | plainify | truncate 135 }}</p>
+    {{- end -}}
+  </div>
+</article>

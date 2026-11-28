@@ -1,0 +1,84 @@
+<aside class="sidebar" aria-label="Sidebar">
+  <section class="widget">
+    <h2 class="widget-title">BUY ME A COFFEE OR BEER</h2>
+    <div class="widget-body center-text">
+      <a class="donate-btn" href="https://www.paypal.com/donate/?business=SZA88U9LBMX66&currency_code=EUR" target="_blank" rel="noopener noreferrer">
+        Donate via PayPal
+      </a>
+    </div>
+  </section>
+
+  <section class="widget">
+    <h2 class="widget-title">ΚΑΤΗΓΟΡΙΕΣ</h2>
+    <div class="widget-body">
+      <ul class="cat-count-list">
+        {{- range first 15 .Site.Taxonomies.categories.ByCount -}}
+          <li>
+            <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
+            <span class="count">({{ .Count }})</span>
+          </li>
+        {{- end -}}
+      </ul>
+    </div>
+  </section>
+
+  <section class="widget">
+    <h2 class="widget-title">GDG CLOUD THESSALONIKI</h2>
+    <div class="widget-body center-text">
+      <a href="https://gdg.community.dev/gdg-cloud-thessaloniki/" target="_blank" rel="noopener noreferrer">
+        <img src="{{ "images/blogger/GDG-Cloud-Thessaloniki-white-square.png" | relURL }}" alt="GDG Cloud Thessaloniki" loading="lazy" class="sidebar-img">
+      </a>
+    </div>
+  </section>
+
+  <section class="widget">
+    <h2 class="widget-title">MY PROJECTS</h2>
+    <div class="widget-body">
+      <ul class="project-list">
+        {{- range .Site.Params.projects -}}
+          <li><a href="{{ .url | relURL }}"{{ if strings.HasPrefix .url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .name }}</a></li>
+        {{- end -}}
+      </ul>
+    </div>
+  </section>
+
+  {{- with .Site.Params.youtubeEmbed -}}
+  <section class="widget">
+    <h2 class="widget-title">ΤΕΛΕΥΤΑΙΟ ΒΙΝΤΕΟ ΜΟΥ</h2>
+    <div class="widget-body">
+      <div class="video-wrap">
+        <iframe src="{{ . }}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+  {{- end -}}
+
+  <section class="widget">
+    <h2 class="widget-title">GUADEC 2019</h2>
+    <div class="widget-body center-text">
+      <a href="https://events.gnome.org/event/11/" target="_blank" rel="noopener noreferrer">
+        <img src="{{ "images/blogger/19GUADEC-webabdgesgeneral.png" | relURL }}" alt="GUADEC 2019" loading="lazy" class="sidebar-img">
+      </a>
+    </div>
+  </section>
+
+  <section class="widget">
+    <h2 class="widget-title">KDE AKADEMY 2023</h2>
+    <div class="widget-body center-text">
+      <a href="https://akademy.kde.org/2023/" target="_blank" rel="noopener noreferrer">
+        <img src="{{ "images/blogger/kde_akademy_2023.jpeg" | relURL }}" alt="KDE Akademy 2023" loading="lazy" class="sidebar-img">
+      </a>
+    </div>
+  </section>
+
+  <section class="widget">
+    <h2 class="widget-title">LICENCE</h2>
+    <div class="widget-body center-text">
+      <p class="license-copy">
+        This work is licensed under<br>
+        <a href="{{ .Site.Params.licenseUrl }}" target="_blank" rel="noopener noreferrer">{{ .Site.Params.licenseText }}</a>
+      </p>
+      <div class="cc-badges">CC BY-NC-SA 4.0</div>
+    </div>
+  </section>
+</aside>

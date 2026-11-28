@@ -1,0 +1,21 @@
+{{- define "main" -}}
+<div class="container site-shell">
+  <div class="main-col">
+    <div class="section-bar">
+      <h1 class="section-bar-title">{{ .Title }}</h1>
+    </div>
+    <ul class="terms-grid">
+      {{- range .Data.Terms.ByCount -}}
+        <li>
+          <a href="{{ .Page.RelPermalink }}">
+            <span>{{ .Page.LinkTitle }}</span>
+            <span class="count">({{ .Count }})</span>
+          </a>
+        </li>
+      {{- end -}}
+    </ul>
+  </div>
+
+  {{- partial "sidebar.html" . -}}
+</div>
+{{- end -}}

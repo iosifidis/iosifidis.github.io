@@ -1,0 +1,7 @@
+name = "iblog"
+license = "MIT"
+description = "Custom responsive Hugo theme inspired by iBlog Efstathios Iosifidis"
+min_version = "0.120.0"
+
+[author]
+  name = "Efstathios Iosifidis"

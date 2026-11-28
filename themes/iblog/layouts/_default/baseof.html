@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "el" }}">
+<head>
+  {{- partial "head.html" . -}}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Μετάβαση στο περιεχόμενο</a>
+  {{- partial "topbar.html" . -}}
+  {{- partial "navbar.html" . -}}
+
+  <main id="main-content" class="site-main">
+    {{- block "main" . -}}{{- end -}}
+  </main>
+
+  {{- partial "footer.html" . -}}
+  {{- partial "search-dialog.html" . -}}
+  <script src="{{ "js/main.js" | relURL }}" defer></script>
+</body>
+</html>

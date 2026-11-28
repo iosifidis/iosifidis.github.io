@@ -1,0 +1,60 @@
+{{- define "main" -}}
+<div class="container site-shell">
+  <div class="main-col">
+    <article class="single-article">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ "/" | relURL }}">Αρχική</a>
+        {{- with index (.GetTerms "categories") 0 -}}
+          <span>/</span>
+          <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        {{- end -}}
+        <span>/</span>
+        <span aria-current="page">{{ .Title }}</span>
+      </nav>
+
+      <header class="article-header">
+        <h1 class="article-title">{{ .Title }}</h1>
+        <div class="article-meta">
+          <span>{{ .Params.author | default .Site.Params.author }}</span>
+          <span>•</span>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 January 2006" }}</time>
+          {{- if .ReadingTime -}}
+            <span>•</span>
+            <span>{{ .ReadingTime }} λεπτά ανάγνωσης</span>
+          {{- end -}}
+        </div>
+        {{- with .GetTerms "categories" -}}
+          <div class="article-cats">
+            {{- range . -}}
+              <a href="{{ .RelPermalink }}" class="cat-badge">{{ .LinkTitle }}</a>
+            {{- end -}}
+          </div>
+        {{- end -}}
+      </header>
+
+      <div class="article-content">
+        {{ .Content }}
+      </div>
+
+      {{- if eq .Section "posts" -}}
+      <nav class="post-nav" aria-label="Πλοήγηση άρθρων">
+        {{- with .PrevInSection -}}
+          <a class="post-nav-link post-nav-prev" href="{{ .RelPermalink }}">
+            <span class="post-nav-label">&lsaquo; Προηγούμενο</span>
+            <span class="post-nav-title">{{ .Title }}</span>
+          </a>
+        {{- end -}}
+        {{- with .NextInSection -}}
+          <a class="post-nav-link post-nav-next" href="{{ .RelPermalink }}">
+            <span class="post-nav-label">Επόμενο &rsaquo;</span>
+            <span class="post-nav-title">{{ .Title }}</span>
+          </a>
+        {{- end -}}
+      </nav>
+      {{- end -}}
+    </article>
+  </div>
+
+  {{- partial "sidebar.html" . -}}
+</div>
+{{- end -}}

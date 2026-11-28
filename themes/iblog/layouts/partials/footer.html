@@ -1,0 +1,63 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h3 class="footer-heading">Επιλεγμένες αναρτήσεις</h3>
+      <ul class="footer-post-list">
+        {{- range first 3 (where .Site.RegularPages "Section" "posts") -}}
+          <li>
+            <a href="{{ .RelPermalink }}" class="footer-post-item">
+              {{- with .Params.featured_image -}}
+                <img src="{{ . | relURL }}" alt="{{ .Title }}" loading="lazy">
+              {{- end -}}
+              <div>
+                <span class="footer-post-title">{{ .Title }}</span>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+              </div>
+            </a>
+          </li>
+        {{- end -}}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3 class="footer-heading">Τελευταίες αναρτήσεις</h3>
+      <ul class="footer-post-list">
+        {{- range first 3 (after 3 (where .Site.RegularPages "Section" "posts")) -}}
+          <li>
+            <a href="{{ .RelPermalink }}" class="footer-post-item">
+              {{- with .Params.featured_image -}}
+                <img src="{{ . | relURL }}" alt="{{ .Title }}" loading="lazy">
+              {{- end -}}
+              <div>
+                <span class="footer-post-title">{{ .Title }}</span>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+              </div>
+            </a>
+          </li>
+        {{- end -}}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3 class="footer-heading">Κύριες κατηγορίες</h3>
+      <ul class="footer-cat-list">
+        {{- range first 8 .Site.Taxonomies.categories.ByCount -}}
+          <li>
+            <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span>({{ .Count }})</span></a>
+          </li>
+        {{- end -}}
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; {{ now.Year }} {{ .Site.Title }} • Powered by Hugo</p>
+      <nav class="footer-menu" aria-label="Footer">
+        {{- range .Site.Menus.footer -}}
+          <a href="{{ .URL | relURL }}">{{ .Name }}</a>
+        {{- end -}}
+      </nav>
+    </div>
+  </div>
+</footer>

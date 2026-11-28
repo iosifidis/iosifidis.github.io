@@ -1,0 +1,37 @@
+{{- $posts := where .Site.RegularPages "Section" "posts" -}}
+{{- $heroPosts := first 4 $posts -}}
+{{- if ge (len $heroPosts) 4 -}}
+<section class="hero-section">
+  <div class="container">
+    <div class="hero-grid">
+      {{- range $i, $p := $heroPosts -}}
+        {{- $slot := "hero-card" -}}
+        {{- if eq $i 0 }}{{ $slot = "hero-card hero-left" }}{{ end -}}
+        {{- if eq $i 1 }}{{ $slot = "hero-card hero-mid-top" }}{{ end -}}
+        {{- if eq $i 2 }}{{ $slot = "hero-card hero-mid-bottom" }}{{ end -}}
+        {{- if eq $i 3 }}{{ $slot = "hero-card hero-right" }}{{ end -}}
+        <article class="{{ $slot }}">
+          <a href="{{ $p.RelPermalink }}" class="hero-link">
+            {{- with $p.Params.featured_image -}}
+              <img src="{{ . | relURL }}" alt="{{ $p.Title }}" class="hero-img">
+            {{- else -}}
+              <div class="hero-img hero-placeholder"></div>
+            {{- end -}}
+            <div class="hero-overlay">
+              {{- with index ($p.GetTerms "categories") 0 -}}
+                <span class="cat-badge">{{ .LinkTitle }}</span>
+              {{- end -}}
+              <h2 class="hero-title">{{ $p.Title }}</h2>
+              <div class="hero-meta">
+                <span>{{ $p.Params.author | default $.Site.Params.author }}</span>
+                <span>•</span>
+                <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "02 Jan 2006" }}</time>
+              </div>
+            </div>
+          </a>
+        </article>
+      {{- end -}}
+    </div>
+  </div>
+</section>
+{{- end -}}

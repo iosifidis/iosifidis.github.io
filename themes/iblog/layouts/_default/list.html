@@ -1,0 +1,20 @@
+{{- define "main" -}}
+<div class="container site-shell">
+  <div class="main-col">
+    <div class="section-bar">
+      <h1 class="section-bar-title">{{ .Title }}</h1>
+      <span class="section-bar-count">{{ len .Pages }} άρθρα</span>
+    </div>
+
+    <div class="grid-2">
+      {{- range .Paginator.Pages -}}
+        {{- partial "post-card.html" (dict "page" . "showExcerpt" true) -}}
+      {{- end -}}
+    </div>
+
+    {{- template "_internal/pagination.html" . -}}
+  </div>
+
+  {{- partial "sidebar.html" . -}}
+</div>
+{{- end -}}

@@ -1,0 +1,100 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-logo" href="{{ "/" | relURL }}">
+      {{- with .Site.Params.logo -}}
+        <img src="{{ . | relURL }}" alt="{{ $.Site.Title }}" width="40" height="35">
+      {{- end -}}
+      <span class="site-brand-text">{{ .Site.Title }}</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <button
+        class="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <span>Μενού</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu" popover="auto">
+        {{- range .Site.Menus.main -}}
+          {{- $megaCat := .Params.megaCategory -}}
+          {{- if $megaCat -}}
+            {{- $megaId := printf "megamenu-%s" .Identifier -}}
+            {{- $term := index $.Site.Taxonomies.categories $megaCat -}}
+            <li class="nav-dropdown nav-mega">
+              <button
+                class="dropdown-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="{{ $megaId }}"
+                popovertarget="{{ $megaId }}"
+              >
+                <span>{{ .Name }}</span>
+                <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="{{ $megaId }}" class="dropdown-list mega-panel">
+                {{- if $term -}}
+                  <div class="mega-grid">
+                    {{- range first 5 $term.Pages -}}
+                      <a href="{{ .RelPermalink }}" class="mega-card">
+                        {{- with .Params.featured_image -}}
+                          <img src="{{ . | relURL }}" alt="{{ .Title }}" loading="lazy" class="mega-thumb">
+                        {{- else -}}
+                          <div class="mega-thumb post-thumb--placeholder"><span>{{ substr .Title 0 1 }}</span></div>
+                        {{- end -}}
+                        <span class="mega-title">{{ .Title }}</span>
+                      </a>
+                    {{- end -}}
+                  </div>
+                  <div class="mega-footer">
+                    <a href="{{ .URL | relURL }}">Όλα τα άρθρα {{ .Name }} &rsaquo;</a>
+                  </div>
+                {{- end -}}
+              </div>
+            </li>
+          {{- else if .HasChildren -}}
+            {{- $subId := printf "submenu-%s" .Identifier -}}
+            <li class="nav-dropdown">
+              <button
+                class="dropdown-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="{{ $subId }}"
+                popovertarget="{{ $subId }}"
+              >
+                <span>{{ .Name }}</span>
+                <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <ul id="{{ $subId }}" class="dropdown-list">
+                {{- range .Children -}}
+                  <li>
+                    <a href="{{ .URL | relURL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
+                  </li>
+                {{- end -}}
+              </ul>
+            </li>
+          {{- else -}}
+            <li>
+              <a href="{{ .URL | relURL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+            </li>
+          {{- end -}}
+        {{- end -}}
+      </ul>
+    </nav>
+
+    <button class="search-trigger" type="button" aria-label="Αναζήτηση" id="open-search-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+  </div>
+</header>
