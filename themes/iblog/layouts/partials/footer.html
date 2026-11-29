@@ -93,11 +93,7 @@
       <p>&copy; {{ now.Year }} {{ .Site.Title }} • Powered by Hugo</p>
       <nav class="footer-menu" aria-label="Footer">
         {{- range .Site.Menus.footer -}}
-          {{- $fHref := .URL -}}
-          {{- if not (strings.HasPrefix $fHref "http") -}}
-            {{- $fHref = strings.TrimPrefix "/" $fHref | relURL -}}
-          {{- end -}}
-          <a href="{{ $fHref }}">{{ .Name }}</a>
+          <a href="{{ .URL }}">{{ .Name }}</a>
         {{- end -}}
       </nav>
     </div>

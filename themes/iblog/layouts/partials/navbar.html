@@ -62,11 +62,7 @@
                     {{- end -}}
                   </div>
                   <div class="mega-footer">
-                    {{- $catHref := .URL -}}
-                    {{- if not (strings.HasPrefix $catHref "http") -}}
-                      {{- $catHref = strings.TrimPrefix "/" $catHref | relURL -}}
-                    {{- end -}}
-                    <a href="{{ $catHref }}">Όλα τα άρθρα {{ .Name }} &rsaquo;</a>
+                    <a href="{{ .URL }}">Όλα τα άρθρα {{ .Name }} &rsaquo;</a>
                   </div>
                 {{- end -}}
               </div>
@@ -87,14 +83,14 @@
               <ul id="{{ $subId }}" class="dropdown-list">
                 {{- range .Children -}}
                   <li>
-                    <a href="{{ .URL | relURL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
+                    <a href="{{ .URL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
                   </li>
                 {{- end -}}
               </ul>
             </li>
           {{- else -}}
             <li>
-              <a href="{{ .URL | relURL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+              <a href="{{ .URL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
             </li>
           {{- end -}}
         {{- end -}}

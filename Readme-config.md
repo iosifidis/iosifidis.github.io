@@ -214,6 +214,32 @@
      ```
    - Όταν αλλάξετε το repository σε `iosifidis.github.io`, **δεν χρειάζεται καμία αλλαγή** στον Cloudflare Worker.
 
+---
+
+## 7. Κάτω Μαύρη Μπάρα Footer (`[[menu.footer]]`)
+
+Οι σύνδεσμοι τέρμα κάτω δεξιά στο footer (`Αρχική`, `My videos`, `Privacy policy`) ορίζονται στο `hugo.toml` κάτω από `[[menu.footer]]`:
+
+```toml
+  [[menu.footer]]
+    name = "Αρχική"
+    url = "/"
+    weight = 1
+  [[menu.footer]]
+    name = "My videos"
+    url = "/p/videos.html"
+    weight = 2
+  [[menu.footer]]
+    name = "Privacy policy"
+    url = "/p/privacypolicy.html"
+    weight = 3
+```
+
+- **Προσθήκη νέου συνδέσμου:** Προσθέστε ένα νέο `[[menu.footer]]` block με `name`, `url` (π.χ. `/p/about.html` για σελίδα εντός του site ή `https://...` για εξωτερική σελίδα) και `weight` (τη σειρά εμφάνισης).
+- **Αλλαγή συνδέσμου/ονόματος:** Αλλάξτε το `name` ή το `url` στο αντίστοιχο block.
+- **Διαγραφή συνδέσμου:** Σβήστε ολόκληρο το `[[menu.footer]]` block που δεν θέλετε.
+
+
 
 
 
