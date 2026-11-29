@@ -14,6 +14,6 @@
 
   {{- partial "footer.html" . -}}
   {{- partial "search-dialog.html" . -}}
-  <script src="{{ "js/main.js" | relURL }}" defer></script>
+  <script src="{{ "js/main.js" | relURL }}?v={{ now.Unix }}" defer></script>
 </body>
 </html>

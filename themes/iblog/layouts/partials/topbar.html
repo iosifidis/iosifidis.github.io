@@ -2,7 +2,11 @@
   <div class="container topbar-inner">
     <nav class="topbar-links" aria-label="Secondary">
       {{- range .Site.Menus.topbar -}}
-        <a href="{{ .URL | relURL }}"{{ if $.IsMenuCurrent "topbar" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{- $href := .URL -}}
+        {{- if not (strings.HasPrefix $href "http") -}}
+          {{- $href = strings.TrimPrefix "/" $href | relURL -}}
+        {{- end -}}
+        <a href="{{ $href }}"{{ if $.IsMenuCurrent "topbar" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
       {{- end -}}
     </nav>
     <div class="topbar-social" aria-label="Social links">

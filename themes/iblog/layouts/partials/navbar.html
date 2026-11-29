@@ -73,7 +73,11 @@
                     {{- end -}}
                   </div>
                   <div class="mega-footer">
-                    <a href="{{ .URL | relURL }}">Όλα τα άρθρα {{ .Name }} &rsaquo;</a>
+                    {{- $catHref := .URL -}}
+                    {{- if not (strings.HasPrefix $catHref "http") -}}
+                      {{- $catHref = strings.TrimPrefix "/" $catHref | relURL -}}
+                    {{- end -}}
+                    <a href="{{ $catHref }}">Όλα τα άρθρα {{ .Name }} &rsaquo;</a>
                   </div>
                 {{- end -}}
               </div>

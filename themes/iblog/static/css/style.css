@@ -767,6 +767,7 @@ a:hover {
 }
 
 .spotlight-link {
+  position: relative;
   display: block;
   inline-size: 100%;
   block-size: 100%;
