@@ -441,6 +441,32 @@ sudo zypper dup
    - Στη **μαύρη μπάρα μενού** (`[[menu.main]]` — βλ. Ενότητα 3.2)
    - Στην **κάτω μαύρη μπάρα footer** (`[[menu.footer]]` — βλ. Ενότητα 7)
 
+---
+
+## 14. Google Analytics 4 & Google Search Console
+
+### 14.1 Google Analytics 4 (GA4)
+1. Στο [Google Analytics](https://analytics.google.com/), πηγαίνετε **Admin → Data Streams → Web** και αντιγράψτε το **Measurement ID** (έχει τη μορφή `G-XXXXXXXXXX`).
+2. Βάλτε το στο `hugo.toml` κάτω από `[params]`:
+   ```toml
+   [params]
+     googleAnalyticsId = "G-XXXXXXXXXX"
+   ```
+3. Όταν το `googleAnalyticsId` είναι κενό (`""`), δεν φορτώνεται κανένα script.
+
+### 14.2 Google Search Console
+1. Στο [Google Search Console](https://search.google.com/search-console), πατήστε **Add property → URL prefix** (π.χ. `https://iosifidis.github.io/iblog/` ή αργότερα `https://iosifidis.github.io/`).
+2. Στη μέθοδο επιβεβαίωσης επιλέξτε **HTML tag** (`<meta name="google-site-verification" content="ΚΩΔΙΚΟΣ" />`).
+3. Αντιγράψτε **μόνο** τον κωδικό μέσα στο `content="..."` και βάλτε τον στο `hugo.toml`:
+   ```toml
+   [params]
+     googleSiteVerification = "ΚΩΔΙΚΟΣ"
+   ```
+4. Αφού γίνει deploy, πατήστε **Verify** στο Search Console.
+5. **Υποβολή Sitemap:** Στο μενού **Sitemaps** του Search Console, προσθέστε `sitemap.xml` (το Hugo παράγει αυτόματα το `sitemap.xml` και το [`robots.txt`](themes/iblog/layouts/robots.txt) το δηλώνει αυτόματα).
+6. *(Όταν μετονομάσετε το repo σε `iosifidis.github.io`, απλώς προσθέστε το νέο URL property `https://iosifidis.github.io/` στο Search Console και υποβάλετε ξανά `sitemap.xml`.)*
+
+
 
 
 
