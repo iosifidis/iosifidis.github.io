@@ -15,7 +15,7 @@
       <div class="block-featured-list">
         {{- with index $pages 0 -}}
           <div class="block-lead">
-            {{- partial "post-card.html" (dict "page" . "showExcerpt" true) -}}
+            {{- partial "post-card.html" (dict "page" . "showExcerpt" true "badge" $term.Page.LinkTitle) -}}
           </div>
         {{- end -}}
         <div class="block-side-list">
@@ -27,7 +27,7 @@
     {{- else if eq $layout "stacked" -}}
       <div class="block-stacked">
         {{- with index $pages 0 -}}
-          {{- partial "post-card.html" (dict "page" . "showExcerpt" true) -}}
+          {{- partial "post-card.html" (dict "page" . "showExcerpt" true "badge" $term.Page.LinkTitle) -}}
         {{- end -}}
         <div class="block-side-list">
           {{- range after 1 $pages -}}
@@ -66,13 +66,13 @@
     {{- else if eq $layout "grid2" -}}
       <div class="grid-2">
         {{- range $pages -}}
-          {{- partial "post-card.html" (dict "page" . "showExcerpt" true) -}}
+          {{- partial "post-card.html" (dict "page" . "showExcerpt" true "badge" $term.Page.LinkTitle) -}}
         {{- end -}}
       </div>
     {{- else -}}
       <div class="grid-3">
         {{- range $pages -}}
-          {{- partial "post-card.html" (dict "page" . "showExcerpt" false) -}}
+          {{- partial "post-card.html" (dict "page" . "showExcerpt" false "badge" $term.Page.LinkTitle) -}}
         {{- end -}}
       </div>
     {{- end -}}

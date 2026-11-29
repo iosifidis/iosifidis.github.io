@@ -1,5 +1,6 @@
 {{- $compact := .compact | default false -}}
 {{- $p := .page -}}
+{{- $badge := .badge | default "" -}}
 <article class="post-card {{ if $compact }}post-card--compact{{ end }}">
   <a href="{{ $p.RelPermalink }}" class="post-thumb-wrap">
     {{- with $p.Params.featured_image -}}
@@ -14,8 +15,12 @@
       </div>
     {{- end -}}
     {{- if not $compact -}}
-      {{- with index ($p.GetTerms "categories") 0 -}}
-        <span class="cat-badge cat-badge--overlay">{{ .LinkTitle }}</span>
+      {{- if $badge -}}
+        <span class="cat-badge cat-badge--overlay">{{ $badge }}</span>
+      {{- else -}}
+        {{- with index ($p.GetTerms "categories") 0 -}}
+          <span class="cat-badge cat-badge--overlay">{{ .LinkTitle }}</span>
+        {{- end -}}
       {{- end -}}
     {{- end -}}
   </a>
