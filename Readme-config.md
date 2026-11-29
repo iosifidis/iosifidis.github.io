@@ -173,4 +173,29 @@
 - **Αλλαγή της μπάρας κατηγοριών:** Αλλάξτε το `--color-section-bar` (π.χ. `#1c1c1c` για μαύρο, `#334155` για σκούρο γκρι κ.λπ.).
 - **Αλλαγή του μπλε χρώματος σε badges και κουμπί «ΕΜΦΑΝΙΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ»:** Αλλάξτε τα `--color-accent` και `--color-accent-hover`.
 
+---
+
+## 5. Αλλαγή Κατηγοριών στην Αρχική Σελίδα (Εκτός Πρόσφατων, Mega Menu & Carousel)
+
+Οι ενότητες κατηγοριών που εμφανίζονται στην αρχική σελίδα (`Nextcloud`, `openSUSE`, `Ubuntu`, `Fedora`, `ONLYOFFICE`, `Community`, `Conference`, `Tutorials`) ορίζονται στο αρχείο `themes/iblog/layouts/index.html`.
+
+Κάθε ενότητα καλεί το `category-block.html` με 4 παραμέτρους:
+
+```go-html-template
+{{- partial "category-block.html" (dict "Site" .Site "slug" "opensuse" "title" "OPENSUSE" "layout" "grid3" "limit" 3) -}}
+```
+
+- **`slug`**: Το slug της κατηγορίας/tag **με πεζά γράμματα και παύλες** αντί για κενά (π.χ. `"arch-linux"`, `"raspberry-pi"`, `"kde"`, `"gnu-health"`).
+- **`title`**: Ο τίτλος που εμφανίζεται στο μπλε πλαίσιο αριστερά της μπάρας (π.χ. `"ARCH LINUX"`).
+- **`limit`**: Πόσα άρθρα θα εμφανίζει η ενότητα.
+- **`layout`**: Η διάταξη της ενότητας:
+  - `"featured-plus-list"` — 1 μεγάλο άρθρο αριστερά + λίστα μικρών δεξιά (π.χ. `limit` 5)
+  - `"grid3"` — Πλέγμα 3 στηλών (π.χ. `limit` 3)
+  - `"grid2"` — Πλέγμα 2 στηλών με περίληψη (π.χ. `limit` 2)
+  - `"stacked"` — 1 μεγάλο επάνω + μικρά από κάτω (χρησιμοποιείται στις 2 στήλες πλάι-πλάι μέσα στο `<div class="dual-blocks">`)
+  - `"horizontal-list"` — Οριζόντιες κάρτες η μία κάτω από την άλλη (π.χ. `limit` 3)
+
+**Παράδειγμα:** Για να αλλάξετε την ενότητα `FEDORA` σε `ARCH LINUX`, αλλάζετε το `"slug" "fedora" "title" "FEDORA"` σε `"slug" "arch-linux" "title" "ARCH LINUX"`.
+
+
 

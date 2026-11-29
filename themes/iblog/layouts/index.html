@@ -84,7 +84,7 @@
           <a class="section-bar-more" href="{{ "posts/" | relURL }}">ΕΜΦΑΝΙΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ &rsaquo;</a>
         </div>
         <div class="grid-2">
-          {{- range first 6 (after 4 $posts) -}}
+          {{- range first 6 $posts -}}
             {{- partial "post-card.html" (dict "page" . "showExcerpt" false) -}}
           {{- end -}}
         </div>
