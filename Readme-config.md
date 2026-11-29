@@ -395,17 +395,52 @@ sudo zypper dup
   <a href="/iblog/p/communities.html" target="_blank" rel="noopener noreferrer">Communities</a>
   ```
 
-### 12.4 Αλλαγή μεγέθους εικόνας (π.χ. `width=50%`)
-Για να μικρύνετε μια εικόνα μέσα στο άρθρο, προσθέστε `"width=50%"` (ή `"width=400px"`) αμέσως μετά τη διαδρομή της εικόνας:
+### 12.4 Εισαγωγή εικόνας & αλλαγή μεγέθους (π.χ. `width=50%`)
+1. **Φάκελος αποθήκευσης:** Βάλτε την εικόνα στον αντίστοιχο υποφάκελο μέσα στο `static/images/` (π.χ. `static/images/opensuse/`, `static/images/nextcloud/`, `static/images/fedora/`, `static/images/misc/`).
+2. **Δήλωση στο `.md` αρχείο:**
+   - Κανονικό μέγεθος:
+     ```markdown
+     ![Περιγραφή εικόνας](/images/opensuse/screenshot.png)
+     ```
+   - Μικρότερο μέγεθος (π.χ. `50%` ή `400px`) προσθέτοντας `"width=..."`:
+     ```markdown
+     ![Περιγραφή εικόνας](/images/opensuse/screenshot.png "width=50%")
+     ```
 
-```markdown
-![Περιγραφή εικόνας](/images/opensuse/screenshot.png "width=50%")
-```
+### 12.5 Εισαγωγή βίντεο YouTube & Embedded κώδικα
+Επειδή το `unsafe = true` είναι ενεργό στο `hugo.toml`, μπορείτε να επικολλάτε **απευθείας** οποιονδήποτε embed κώδικα HTML (`<iframe>`, `<script>`, φόρμες, CodePen, PeerTube κ.λπ.) μέσα στο `.md` αρχείο (αφήνοντας μια κενή γραμμή πριν και μετά):
 
-### 12.5 Άλλα χρήσιμα για τη συγγραφή
-- **YouTube βίντεο:** Μπορείτε να επικολλήσετε απευθείας το `<iframe>` embed code του YouTube μέσα στο Markdown (το `unsafe = true` είναι ενεργό στο `hugo.toml`).
+- **Παράδειγμα YouTube** (από YouTube: *Κοινοποίηση / Share → Ενσωμάτωση / Embed*):
+  ```html
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+  ```
+- Οποιοσδήποτε άλλος embedded κώδικας μπαίνει με τον ίδιο ακριβώς τρόπο αυτούσιος μέσα στο κείμενο του `.md`.
+
+### 12.6 Άλλα χρήσιμα για τη συγγραφή
 - **Παραθέσεις / Σημειώσεις:** Ξεκινήστε τη γραμμή με `> Σημείωση...` για να εμφανιστεί με μπλε κάθετη γραμμή αριστερά.
 - **Κατηγορίες:** Χρησιμοποιείτε τα σταθερά ονόματα (π.χ. `openSUSE`, `Arch Linux`, `Raspberry Pi`, `Nextcloud`, `Fedora`, `Ubuntu`, `ONLYOFFICE`, `GNU Health`) ώστε τα άρθρα να ομαδοποιούνται σωστά στις ενότητες και στο Sidebar.
+
+---
+
+## 13. Δημιουργία Νέας Σελίδας (`content/pages/`)
+
+Οι στατικές σελίδες (όπως `Communities`, `Τα Βίντεό Μου`, `Privacy Policy`) δεν εμφανίζονται στη ροή των άρθρων, αλλά έχουν δικό τους σύνδεσμο.
+
+1. Δημιουργήστε ένα αρχείο Markdown στον φάκελο `content/pages/` (π.χ. `content/pages/about.md`):
+   ```yaml
+   ---
+   title: "Σχετικά με εμένα"
+   date: 2026-11-29T12:00:00+02:00
+   url: "/p/about.html"
+   ---
+
+   Γράψτε εδώ το περιεχόμενο της σελίδας (ισχύουν οι ίδιοι κανόνες Markdown, εικόνες, κώδικας, embeds όπως και στα άρθρα).
+   ```
+2. Για να εμφανιστεί η σελίδα στο μενού, προσθέστε το link `url = "/p/about.html"` σε όποια μπάρα θέλετε στο `hugo.toml`:
+   - Στην **επάνω μπλε μπάρα** (`[[menu.topbar]]` — βλ. Ενότητα 1.1)
+   - Στη **μαύρη μπάρα μενού** (`[[menu.main]]` — βλ. Ενότητα 3.2)
+   - Στην **κάτω μαύρη μπάρα footer** (`[[menu.footer]]` — βλ. Ενότητα 7)
+
 
 
 
