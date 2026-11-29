@@ -445,13 +445,14 @@ sudo zypper dup
    ```
 
 ### 14.2 Google Analytics 4 (GA4 — με banner συγκατάθεσης GDPR)
-1. Στο [Google Analytics](https://analytics.google.com/), πηγαίνετε **Admin → Data Streams → Web** και αντιγράψτε το **Measurement ID** (`G-XXXXXXXXXX`).
-2. Βάλτε το στο `hugo.toml` κάτω από `[params]`:
+1. Στο [Google Analytics](https://analytics.google.com/), πηγαίνετε **Διαχειριστής (Admin) → Ρυθμίσεις ιδιοκτησίας → Συλλογή και τροποποίηση δεδομένων → Ροές δεδομένων (Data streams)**.
+2. Πατήστε πάνω στη ροή **Ιστός (Web)** του site σας (ή πατήστε **Προσθήκη ροής → Ιστός** για να φτιάξετε νέα) και αντιγράψτε πάνω δεξιά το **Αναγνωριστικό μέτρησης (Measurement ID)** (`G-XXXXXXXXXX`).
+3. Βάλτε το στο `hugo.toml` κάτω από `[params]`:
    ```toml
    [params]
-     googleAnalyticsId = "G-XXXXXXXXXX"
+     googleAnalyticsId = "G-ZQCHRLB4MJ"
    ```
-3. Όταν συμπληρωθεί, εμφανίζεται διακριτικό banner στο κάτω μέρος. Το GA4 φορτώνεται **μόνο** αν ο επισκέπτης πατήσει «Αποδοχή».
+4. Όταν συμπληρωθεί, εμφανίζεται διακριτικό banner συγκατάθεσης στο κάτω μέρος της σελίδας. Το GA4 φορτώνεται **μόνο** αν ο επισκέπτης πατήσει «Αποδοχή» (ενώ το Cloudflare Web Analytics της ενότητας 14.1 δουλεύει πάντα χωρίς cookies).
 
 ### 14.3 Google Search Console
 1. Στο [Google Search Console](https://search.google.com/search-console), πατήστε **Add property → URL prefix** (π.χ. `https://iosifidis.github.io/` ή `https://iosifidis.gr/`).

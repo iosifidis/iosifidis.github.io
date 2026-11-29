@@ -32,7 +32,7 @@ enableRobotsTXT = true
   # Cloudflare Worker URL for live page views (leave empty to use popular: true in frontmatter)
   viewsEndpoint = "https://github-page.eiosifidis.workers.dev"
   # Google Analytics 4 Measurement ID (loaded only after GDPR consent, e.g. "G-XXXXXXXXXX")
-  googleAnalyticsId = ""
+  googleAnalyticsId = "G-ZQCHRLB4MJ"
   # Cloudflare Web Analytics Token (cookieless, always active, e.g. "abcdef123456...")
   cloudflareAnalyticsToken = ""
   # Google Search Console verification code (content="..." from HTML tag)
