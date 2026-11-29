@@ -49,33 +49,22 @@
 
         <p class="visually-hidden" role="status" aria-live="polite"></p>
         <nav class="carousel-markers" aria-label="Επιλογή διαφάνειας"></nav>
-        <script type="application/json" id="carousel-pool">
-        [
-          {{- $cPool := first 40 $posts -}}
-          {{- range $i, $p := $cPool -}}
-            {{- if $i }},{{ end -}}
-            {{- $img := "" -}}
-            {{- with $p.Params.featured_image -}}
-              {{- $img = . -}}
-              {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
-                {{- $img = strings.TrimPrefix "/" $img | relURL -}}
-              {{- end -}}
+        {{- $cPoolData := slice -}}
+        {{- range first 40 $posts -}}
+          {{- $img := "" -}}
+          {{- with .Params.featured_image -}}
+            {{- $img = . -}}
+            {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
+              {{- $img = strings.TrimPrefix "/" $img | relURL -}}
             {{- end -}}
-            {{- $cat := "" -}}
-            {{- with index ($p.GetTerms "categories") 0 -}}
-              {{- $cat = .LinkTitle -}}
-            {{- end -}}
-            {
-              "title": {{ $p.Title | jsonify }},
-              "url": {{ $p.RelPermalink | jsonify }},
-              "image": {{ $img | jsonify }},
-              "category": {{ $cat | jsonify }},
-              "date": {{ $p.Date.Format "02 Jan 2006" | jsonify }},
-              "datetime": {{ $p.Date.Format "2006-01-02" | jsonify }}
-            }
           {{- end -}}
-        ]
-        </script>
+          {{- $cat := "" -}}
+          {{- with index (.GetTerms "categories") 0 -}}
+            {{- $cat = .LinkTitle -}}
+          {{- end -}}
+          {{- $cPoolData = $cPoolData | append (dict "title" .Title "url" .RelPermalink "image" $img "category" $cat "date" (.Date.Format "02 Jan 2006") "datetime" (.Date.Format "2006-01-02")) -}}
+        {{- end -}}
+        <script type="application/json" id="carousel-pool">{{ $cPoolData | jsonify | safeJS }}</script>
       </section>
       {{- end -}}
 

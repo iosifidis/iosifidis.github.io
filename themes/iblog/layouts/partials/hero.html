@@ -43,32 +43,21 @@
       {{- end -}}
     </div>
   </div>
-  <script type="application/json" id="hero-pool">
-  [
-    {{- range $i, $p := $pool -}}
-      {{- if $i }},{{ end -}}
-      {{- $img := "" -}}
-      {{- with $p.Params.featured_image -}}
-        {{- $img = . -}}
-        {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
-          {{- $img = strings.TrimPrefix "/" $img | relURL -}}
-        {{- end -}}
+  {{- $poolData := slice -}}
+  {{- range $pool -}}
+    {{- $img := "" -}}
+    {{- with .Params.featured_image -}}
+      {{- $img = . -}}
+      {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
+        {{- $img = strings.TrimPrefix "/" $img | relURL -}}
       {{- end -}}
-      {{- $cat := "" -}}
-      {{- with index ($p.GetTerms "categories") 0 -}}
-        {{- $cat = .LinkTitle -}}
-      {{- end -}}
-      {
-        "title": {{ $p.Title | jsonify }},
-        "url": {{ $p.RelPermalink | jsonify }},
-        "image": {{ $img | jsonify }},
-        "category": {{ $cat | jsonify }},
-        "author": {{ ($p.Params.author | default $.Site.Params.author) | jsonify }},
-        "date": {{ $p.Date.Format "02 Jan 2006" | jsonify }},
-        "datetime": {{ $p.Date.Format "2006-01-02" | jsonify }}
-      }
     {{- end -}}
-  ]
-  </script>
+    {{- $cat := "" -}}
+    {{- with index (.GetTerms "categories") 0 -}}
+      {{- $cat = .LinkTitle -}}
+    {{- end -}}
+    {{- $poolData = $poolData | append (dict "title" .Title "url" .RelPermalink "image" $img "category" $cat "author" (.Params.author | default $.Site.Params.author) "date" (.Date.Format "02 Jan 2006") "datetime" (.Date.Format "2006-01-02")) -}}
+  {{- end -}}
+  <script type="application/json" id="hero-pool">{{ $poolData | jsonify | safeJS }}</script>
 </section>
 {{- end -}}
