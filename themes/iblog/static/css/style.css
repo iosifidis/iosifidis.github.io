@@ -177,6 +177,25 @@ a:hover {
   align-items: center;
 }
 
+.site-header:not(.is-wide) .site-nav {
+  order: 1;
+  margin-inline-start: 0;
+}
+
+.site-header:not(.is-wide) .site-logo {
+  order: 2;
+  margin-inline: auto;
+}
+
+.site-header:not(.is-wide) .search-trigger {
+  order: 3;
+}
+
+.site-header:not(.is-wide) .site-menu {
+  inset-inline-start: 1rem;
+  inset-inline-end: auto;
+}
+
 .menu-button {
   anchor-name: --menu-button;
   display: inline-flex;
