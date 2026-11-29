@@ -3,6 +3,7 @@ title: "Use Raspberry Pi as Torrent Download Server with transmission"
 date: 2013-03-14T11:26:00.002Z
 lastmod: 2021-10-01T19:47:55.397Z
 slug: "use-raspberry-pi-as-torrent-download"
+popular: true
 categories:
   - "Raspberry Pi"
   - "server"

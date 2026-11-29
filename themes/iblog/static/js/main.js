@@ -661,4 +661,45 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
 
     startAutoAdvance();
   });
+
+  // Footer "Αισθάνομαι τυχερός" (3 random posts on each page load)
+  const luckyPoolEl = document.getElementById("footer-lucky-pool");
+  const luckyListEl = document.getElementById("footer-lucky-list");
+  if (luckyPoolEl && luckyListEl) {
+    try {
+      const pool = JSON.parse(luckyPoolEl.textContent);
+      if (Array.isArray(pool) && pool.length >= 3) {
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+        luckyListEl.innerHTML = "";
+        pool.slice(0, 3).forEach((item) => {
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          a.href = item.url;
+          a.className = "footer-post-item";
+          if (item.image) {
+            const img = document.createElement("img");
+            img.src = item.image;
+            img.alt = item.title;
+            img.loading = "lazy";
+            a.appendChild(img);
+          }
+          const info = document.createElement("div");
+          const title = document.createElement("span");
+          title.className = "footer-post-title";
+          title.textContent = item.title;
+          const time = document.createElement("time");
+          time.setAttribute("datetime", item.datetime);
+          time.textContent = item.date;
+          info.appendChild(title);
+          info.appendChild(time);
+          a.appendChild(info);
+          li.appendChild(a);
+          luckyListEl.appendChild(li);
+        });
+      }
+    } catch (_) {}
+  }
 })();

@@ -1,9 +1,11 @@
+{{- $allPosts := where .Site.RegularPages "Section" "posts" -}}
+{{- $luckyPool := first 60 (shuffle $allPosts) -}}
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-col">
-      <h3 class="footer-heading">Επιλεγμένες αναρτήσεις</h3>
-      <ul class="footer-post-list">
-        {{- range first 3 (where .Site.RegularPages "Section" "posts") -}}
+      <h3 class="footer-heading">Αισθάνομαι τυχερός</h3>
+      <ul class="footer-post-list" id="footer-lucky-list">
+        {{- range first 3 $luckyPool -}}
           {{- $page := . -}}
           <li>
             <a href="{{ .RelPermalink }}" class="footer-post-item">
@@ -22,12 +24,24 @@
           </li>
         {{- end -}}
       </ul>
+      {{- $luckyData := slice -}}
+      {{- range $luckyPool -}}
+        {{- $img := "" -}}
+        {{- with .Params.featured_image -}}
+          {{- $img = . -}}
+          {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
+            {{- $img = strings.TrimPrefix "/" $img | relURL -}}
+          {{- end -}}
+        {{- end -}}
+        {{- $luckyData = $luckyData | append (dict "title" .Title "url" .RelPermalink "image" $img "date" (.Date.Format "02 Jan 2006") "datetime" (.Date.Format "2006-01-02")) -}}
+      {{- end -}}
+      <script type="application/json" id="footer-lucky-pool">{{ $luckyData | jsonify | safeJS }}</script>
     </div>
 
     <div class="footer-col">
       <h3 class="footer-heading">Τελευταίες αναρτήσεις</h3>
       <ul class="footer-post-list">
-        {{- range first 3 (after 3 (where .Site.RegularPages "Section" "posts")) -}}
+        {{- range first 3 $allPosts -}}
           {{- $page := . -}}
           <li>
             <a href="{{ .RelPermalink }}" class="footer-post-item">
@@ -49,11 +63,25 @@
     </div>
 
     <div class="footer-col">
-      <h3 class="footer-heading">Κύριες κατηγορίες</h3>
-      <ul class="footer-cat-list">
-        {{- range first 8 .Site.Taxonomies.categories.ByCount -}}
+      <h3 class="footer-heading">Δημοφιλείς αναρτήσεις</h3>
+      <ul class="footer-post-list">
+        {{- $popular := where $allPosts "Params.popular" true -}}
+        {{- range first 3 $popular -}}
+          {{- $page := . -}}
           <li>
-            <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span>({{ .Count }})</span></a>
+            <a href="{{ .RelPermalink }}" class="footer-post-item">
+              {{- with .Params.featured_image -}}
+                {{- $imgSrc := . -}}
+                {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
+                  {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
+                {{- end -}}
+                <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" loading="lazy">
+              {{- end -}}
+              <div>
+                <span class="footer-post-title">{{ .Title }}</span>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+              </div>
+            </a>
           </li>
         {{- end -}}
       </ul>

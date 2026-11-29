@@ -3,6 +3,7 @@ title: "Seedbox Raspberry Pi with Lighttpd, rTorrent, ruTorrent on Arch Linux"
 date: 2014-02-16T10:03:00.001Z
 lastmod: 2021-10-01T19:50:31.813Z
 slug: "seedbox-raspberry-pi-lighttpd-rtorrent-rutorrent"
+popular: true
 categories:
   - "rtorrent"
   - "Raspberry Pi"
