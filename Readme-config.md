@@ -92,3 +92,64 @@
      logo = "/images/misc/my-logo.png"
    ```
 3. **Σταθερό μικρό μέγεθος:** Ανεξάρτητα από τις πραγματικές διαστάσεις της εικόνας που θα βάλετε (π.χ. `200×200`, `1024×1024`, ορθογώνια ή τετράγωνη), το CSS (`.site-logo img` στο `themes/iblog/static/css/style.css`) την περιορίζει πάντα σε **`32×32 px`** με `object-fit: contain`, ώστε να μη μεγαλώνει η μπάρα και να διατηρούνται οι αναλογίες της.
+
+---
+
+## 3. Μαύρη Μπάρα Μενού (`[[menu.main]]`)
+
+Η μαύρη μπάρα περιέχει 5 Mega Menus κατηγοριών (αριστερά) και 4 αναπτυσσόμενα μενού συνδέσμων (δεξιά, πριν την αναζήτηση). Όλα ρυθμίζονται στο `hugo.toml` κάτω από `[[menu.main]]`.
+
+### 3.1 Τα 5 Mega Menus κατηγοριών
+
+Κάθε mega menu δείχνει αυτόματα τα 5 τελευταία άρθρα της αντίστοιχης κατηγορίας:
+
+```toml
+  [[menu.main]]
+    identifier = "nextcloud"
+    name = "Nextcloud"
+    url = "/categories/nextcloud/"
+    weight = 1
+    [menu.main.params]
+      megaCategory = "nextcloud"
+```
+
+- Για να αλλάξετε κατηγορία ή να προσθέσετε νέο mega menu, βάλτε το slug της κατηγορίας (με μικρά γράμματα) στο `megaCategory` και το αντίστοιχο `/categories/<slug>/` στο `url`.
+- Για να αφαιρέσετε ένα mega menu, διαγράψτε το `[[menu.main]]` block μαζί με το `[menu.main.params]` του.
+
+### 3.2 Τα 4 αναπτυσσόμενα μενού συνδέσμων (`Μετάφραση`, `My Projects`, `MyBlogs`, `MyWiki`)
+
+Κάθε αναπτυσσόμενο μενού αποτελείται από:
+1. **Το γονικό στοιχείο** (με μοναδικό `identifier` και `weight`):
+   - `identifier = "translate"` (`Μετάφραση`)
+   - `identifier = "projects"` (`My Projects`)
+   - `identifier = "myblogs"` (`MyBlogs`)
+   - `identifier = "mywiki"` (`MyWiki`)
+2. **Τους υπο-συνδέσμους**, που συνδέονται με το γονικό μέσω `parent = "<identifier>"`:
+
+```toml
+  [[menu.main]]
+    parent = "projects"
+    name = "GitHub"
+    url = "https://github.com/iosifidis"
+    weight = 1
+```
+
+- **Προσθήκη νέου συνδέσμου:** Προσθέστε ένα νέο `[[menu.main]]` block με το `parent` του μενού που θέλετε (π.χ. `parent = "translate"`, `parent = "projects"`, `parent = "myblogs"` ή `parent = "mywiki"`), δώστε `name`, `url` και `weight` (τη σειρά εμφάνισης).
+- **Αλλαγή συνδέσμου ή τίτλου:** Αλλάξτε το `name` ή το `url` στο αντίστοιχο block.
+- **Διαγραφή συνδέσμου:** Σβήστε ολόκληρο το `[[menu.main]]` block του συγκεκριμένου υπο-συνδέσμου.
+- **Άνοιγμα σε νέα καρτέλα:** Όλοι οι εξωτερικοί σύνδεσμοι που ξεκινούν με `http://` ή `https://` ανοίγουν **αυτόματα σε νέα καρτέλα** (`target="_blank" rel="noopener noreferrer"`). Εσωτερικοί σύνδεσμοι (που ξεκινούν με `/`) ανοίγουν στην ίδια καρτέλα.
+- **Προσθήκη ολόκληρου νέου dropdown μενού:**
+  ```toml
+  [[menu.main]]
+    identifier = "mynewmenu"
+    name = "Νέο Μενού"
+    url = "#"
+    weight = 10
+
+  [[menu.main]]
+    parent = "mynewmenu"
+    name = "Πρώτος σύνδεσμος"
+    url = "https://example.com"
+    weight = 1
+  ```
+
