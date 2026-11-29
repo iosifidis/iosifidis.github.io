@@ -301,6 +301,73 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     });
   }
 
+  // Randomize Hero 4-tile grid on each page load from recent posts pool
+  const heroPoolEl = document.getElementById("hero-pool");
+  if (heroPoolEl) {
+    try {
+      const pool = JSON.parse(heroPoolEl.textContent);
+      const cards = Array.from(document.querySelectorAll(".hero-grid .hero-card"));
+      if (Array.isArray(pool) && pool.length >= 4 && cards.length === 4) {
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+        cards.forEach((card, idx) => {
+          const item = pool[idx];
+          const link = card.querySelector(".hero-link");
+          const oldMedia = card.querySelector(".hero-img");
+          const overlay = card.querySelector(".hero-overlay");
+          if (!link || !overlay || !item) return;
+
+          link.href = item.url;
+          if (item.image) {
+            if (oldMedia && oldMedia.tagName === "IMG") {
+              oldMedia.src = item.image;
+              oldMedia.alt = item.title;
+            } else if (oldMedia) {
+              const img = document.createElement("img");
+              img.src = item.image;
+              img.alt = item.title;
+              img.className = "hero-img";
+              if (idx === 0) img.setAttribute("fetchpriority", "high");
+              oldMedia.replaceWith(img);
+            }
+          } else if (oldMedia && oldMedia.tagName === "IMG") {
+            const ph = document.createElement("div");
+            ph.className = "hero-img hero-placeholder";
+            oldMedia.replaceWith(ph);
+          }
+
+          let badge = overlay.querySelector(".cat-badge");
+          if (item.category) {
+            if (!badge) {
+              badge = document.createElement("span");
+              badge.className = "cat-badge";
+              overlay.prepend(badge);
+            }
+            badge.textContent = item.category;
+          } else if (badge) {
+            badge.remove();
+          }
+
+          const titleEl = overlay.querySelector(".hero-title");
+          if (titleEl) titleEl.textContent = item.title;
+
+          const metaEl = overlay.querySelector(".hero-meta");
+          if (metaEl) {
+            const authorSpan = metaEl.querySelector("span");
+            const timeEl = metaEl.querySelector("time");
+            if (authorSpan) authorSpan.textContent = item.author;
+            if (timeEl) {
+              timeEl.setAttribute("datetime", item.datetime);
+              timeEl.textContent = item.date;
+            }
+          }
+        });
+      }
+    } catch (_) {}
+  }
+
   // Featured Carousel (scroll-snap + looping via CSS order + settled-scroll status)
   document.querySelectorAll(".carousel").forEach((carousel) => {
     const track = carousel.querySelector(".carousel-track");

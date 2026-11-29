@@ -1,5 +1,11 @@
 {{- $posts := where .Site.RegularPages "Section" "posts" -}}
-{{- $heroPosts := first 4 $posts -}}
+{{- $cutoff := now.AddDate 0 -4 0 -}}
+{{- $recent := where $posts "Date" "ge" $cutoff -}}
+{{- if lt (len $recent) 12 -}}
+  {{- $recent = first 20 $posts -}}
+{{- end -}}
+{{- $pool := first 30 $recent -}}
+{{- $heroPosts := first 4 $pool -}}
 {{- if ge (len $heroPosts) 4 -}}
 <section class="hero-section">
   <div class="container">
@@ -37,5 +43,32 @@
       {{- end -}}
     </div>
   </div>
+  <script type="application/json" id="hero-pool">
+  [
+    {{- range $i, $p := $pool -}}
+      {{- if $i }},{{ end -}}
+      {{- $img := "" -}}
+      {{- with $p.Params.featured_image -}}
+        {{- $img = . -}}
+        {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
+          {{- $img = strings.TrimPrefix "/" $img | relURL -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $cat := "" -}}
+      {{- with index ($p.GetTerms "categories") 0 -}}
+        {{- $cat = .LinkTitle -}}
+      {{- end -}}
+      {
+        "title": {{ $p.Title | jsonify }},
+        "url": {{ $p.RelPermalink | jsonify }},
+        "image": {{ $img | jsonify }},
+        "category": {{ $cat | jsonify }},
+        "author": {{ ($p.Params.author | default $.Site.Params.author) | jsonify }},
+        "date": {{ $p.Date.Format "02 Jan 2006" | jsonify }},
+        "datetime": {{ $p.Date.Format "2006-01-02" | jsonify }}
+      }
+    {{- end -}}
+  ]
+  </script>
 </section>
 {{- end -}}
