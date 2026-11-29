@@ -262,6 +262,41 @@ communities:
   - `links`: λίστα με `label`, `url` και προαιρετικά `kind` (`home`, `forum`, `community`, `badge`, `translate`, `code`, `docs`, `event`, `travel`, `link`).
 - **Αλλαγή ή διαγραφή συνδέσμου:** Επεξεργαστείτε ή σβήστε το αντίστοιχο `- label` / `url` / `kind` κάτω από την κοινότητα. Όλοι οι σύνδεσμοι ανοίγουν αυτόματα σε νέα καρτέλα.
 
+---
+
+## 9. Δεξιά Μπάρα (Sidebar Boxes / Widgets)
+
+Τα πλαίσια («διαφημίσεις» / badges / widgets) στη δεξιά στήλη βρίσκονται στο αρχείο [`themes/iblog/layouts/partials/sidebar.html`](themes/iblog/layouts/partials/sidebar.html).
+
+Κάθε box ακολουθεί αυτή την απλή δομή:
+
+```html
+  <section class="widget">
+    <h2 class="widget-title">ΤΙΤΛΟΣ ΤΟΥ BOX</h2>
+    <div class="widget-body center-text">
+      <!-- Εδώ μπαίνει οποιοσδήποτε κώδικας HTML, εικόνα, banner ή script -->
+    </div>
+  </section>
+```
+
+### Πώς προσθέτω νέο box:
+1. Ανοίξτε το `themes/iblog/layouts/partials/sidebar.html`.
+2. Επικολλήστε το παραπάνω `<section class="widget">...</section>` στη θέση που θέλετε (π.χ. στην κορυφή ή κάτω από άλλο widget).
+3. Βάλτε τον τίτλο στο `<h2 class="widget-title">...</h2>` και τον κώδικα/HTML μέσα στο `<div class="widget-body center-text">`.
+   - **Παράδειγμα με τοπική εικόνα + σύνδεσμο** (προσοχή: χωρίς `/` στην αρχή μέσα στο `relURL`):
+     ```html
+     <a href="https://example.com" target="_blank" rel="noopener noreferrer">
+       <img src="{{ "images/events/banner.png" | relURL }}" alt="Περιγραφή" loading="lazy" class="sidebar-img">
+     </a>
+     ```
+   - **Παράδειγμα με εξωτερικό HTML / embed κώδικα (όπως το PayPal με εικονίδια καρτών):**
+     Μπορείτε να επικολλήσετε απευθείας τον HTML κώδικα μέσα στο `<div class="widget-body center-text">...</div>`.
+
+### Πώς αφαιρώ ή αλλάζω σειρά σε ένα box:
+- **Αφαίρεση:** Διαγράψτε ολόκληρο το αντίστοιχο `<section class="widget"> ... </section>`.
+- **Αλλαγή σειράς:** Μετακινήστε το `<section class="widget"> ... </section>` πιο πάνω ή πιο κάτω μέσα στο `sidebar.html`.
+
+
 
 
 
