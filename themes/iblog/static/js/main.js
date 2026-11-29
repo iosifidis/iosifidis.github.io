@@ -107,15 +107,20 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
       if (!open) hoverPreview = false;
 
       if (open && !supportsAnchorArea) {
-        const tRect = trigger.getBoundingClientRect();
-        const lRect = list.getBoundingClientRect();
-        let top = tRect.bottom + 6;
-        if (top + lRect.height > window.innerHeight) {
-          top = Math.max(8, tRect.top - lRect.height - 6);
+        if (list.classList.contains("mega-panel")) {
+          list.style.top = `${header.getBoundingClientRect().bottom}px`;
+          list.style.left = "";
+        } else {
+          const tRect = trigger.getBoundingClientRect();
+          const lRect = list.getBoundingClientRect();
+          let top = tRect.bottom + 6;
+          if (top + lRect.height > window.innerHeight) {
+            top = Math.max(8, tRect.top - lRect.height - 6);
+          }
+          const left = Math.max(8, Math.min(tRect.left, window.innerWidth - lRect.width - 8));
+          list.style.top = `${top}px`;
+          list.style.left = `${left}px`;
         }
-        const left = Math.max(8, Math.min(tRect.left, window.innerWidth - lRect.width - 8));
-        list.style.top = `${top}px`;
-        list.style.left = `${left}px`;
       }
     });
 

@@ -126,6 +126,7 @@ a:hover {
 
 /* Navbar (Popover + ResizeObserver adaptive pattern) */
 .site-header {
+  anchor-name: --site-header;
   background: var(--color-nav);
   color: #ffffff;
   position: sticky;
@@ -344,9 +345,15 @@ a:hover {
 
 /* Mega Menu & Inline Navbar Search */
 .site-header.is-wide .mega-panel[popover] {
-  inline-size: min(calc(100dvw - 2rem), var(--container-max));
+  position: fixed;
+  position-area: none;
+  position-try-fallbacks: none;
+  inset-block-start: 5.5rem;
+  inset-block-start: anchor(--site-header bottom);
   inset-inline: 0;
   margin-inline: auto;
+  margin-block-start: 0;
+  inline-size: min(calc(100dvw - 2rem), var(--container-max));
   padding: 1rem;
   background: #2b2b2b;
   white-space: normal;
