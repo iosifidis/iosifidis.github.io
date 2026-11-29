@@ -50,7 +50,18 @@
     <div class="widget-body">
       <ul class="project-list">
         {{- range .Site.Params.projects -}}
-          <li><a href="{{ .url | relURL }}"{{ if strings.HasPrefix .url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .name }}</a></li>
+          {{- $pHref := .url -}}
+          {{- if and (strings.HasPrefix $pHref "/") (not (strings.HasPrefix $pHref "//")) -}}
+            {{- $pHref = strings.TrimPrefix "/" $pHref | relURL -}}
+          {{- end -}}
+          <li>
+            <a href="{{ $pHref }}" class="community-link-item"{{ if strings.HasPrefix .url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>
+              <span class="community-link-icon">
+                {{- partial "community-icon.html" (.icon | default "link") -}}
+              </span>
+              <span>{{ .name }}</span>
+            </a>
+          </li>
         {{- end -}}
       </ul>
     </div>

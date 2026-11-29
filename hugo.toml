@@ -104,19 +104,32 @@ enableRobotsTXT = true
   # Sidebar projects list
   [[params.projects]]
     name = "LibreHub"
-    url = "https://iosifidis.github.io/librehub/"
-  [[params.projects]]
-    name = "My tutorials"
-    url = "/categories/tutorial/"
+    url = "https://librehub.gr"
+    icon = "community"
   [[params.projects]]
     name = "My professional journey"
-    url = "https://www.linkedin.com/in/eiosifidis"
+    url = "https://eiosifidis.gitlab.io/"
+    icon = "badge"
   [[params.projects]]
     name = "ONLYOFFICE Greek blog"
-    url = "/categories/onlyoffice/"
+    url = "https://www.onlyoffice.gr/"
+    icon = "onlyoffice"
+  [[params.projects]]
+    name = "Ansible tutorial"
+    url = "https://iosifidis.github.io/ansible/"
+    icon = "code"
   [[params.projects]]
     name = "Web programming tutorial"
     url = "https://iosifidis.github.io/webprogrammingcourse/"
+    icon = "docs"
+  [[params.projects]]
+    name = "FOSS communities tutorial"
+    url = "https://iosifidis.github.io/fosscommunities/"
+    icon = "community"
+  [[params.projects]]
+    name = "Lizards blog"
+    url = "https://lizards.opensuse.org/author/diamond_gr/"
+    icon = "opensuse"
 
 [menu]
   [[menu.topbar]]

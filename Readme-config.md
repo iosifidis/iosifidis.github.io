@@ -327,6 +327,25 @@ communities:
 - **Καρφωτές κατηγορίες (μόνο όσες θέλετε):** Βάλτε τα slugs τους (με πεζά γράμματα και παύλες, π.χ. `"arch-linux"`, `"gnu-health"`) μέσα στη λίστα `sidebarCategories`. Εμφανίζονται με τη σειρά που τα γράφετε, μαζί με τον ακριβή αριθμό άρθρων τους.
 - **Αυτόματη εμφάνιση των δημοφιλέστερων:** Αν αφήσετε τη λίστα κενή (`sidebarCategories = []`), εμφανίζονται αυτόματα οι `sidebarCategoriesLimit` κατηγορίες με τα περισσότερα άρθρα.
 
+---
+
+## 11. My Projects στο Sidebar (`[[params.projects]]`)
+
+Τα projects στη δεξιά στήλη εμφανίζονται ως κουμπιά-καρτέλες και ορίζονται στο `hugo.toml` κάτω από `[[params.projects]]`:
+
+```toml
+  [[params.projects]]
+    name = "LibreHub"
+    url = "https://librehub.gr"
+    icon = "community"
+```
+
+- **Προσθήκη νέου project:** Προσθέστε ένα νέο `[[params.projects]]` block με `name`, `url` και προαιρετικά `icon` (`community`, `badge`, `code`, `docs`, `opensuse`, `onlyoffice`, `gnome`, `fedora`, `ubuntu`, `nextcloud`, `gnuhealth`, `raspberrypi`, `gdg`, `link`).
+- **Αλλαγή ονόματος ή συνδέσμου:** Επεξεργαστείτε το `name` ή το `url` στο αντίστοιχο block.
+- **Διαγραφή project:** Σβήστε ολόκληρο το `[[params.projects]]` block.
+- **Αλλαγή σειράς:** Μετακινήστε το block πιο πάνω ή πιο κάτω μέσα στο `hugo.toml`.
+
+
 
 
 
