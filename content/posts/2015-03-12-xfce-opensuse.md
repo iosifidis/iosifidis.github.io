@@ -8,6 +8,7 @@ categories:
   - "numix"
   - "XFCE"
   - "numix circle"
+  - "openSUSE"
 featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"
 ---

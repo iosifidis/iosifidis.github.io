@@ -10,6 +10,7 @@ categories:
   - "raspbian"
   - "opensuse-gr"
   - "NOOBS"
+  - "openSUSE"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/raspberry/rpi.png"
 author: "Efstathios Iosifidis"
 ---

@@ -8,6 +8,7 @@ categories:
   - "εγκατάσταση"
   - "cinnamon"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/cinnamon.png"
 author: "Efstathios Iosifidis"
 ---

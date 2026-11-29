@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Netgear"
   - "marvell"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

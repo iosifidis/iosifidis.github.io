@@ -9,6 +9,7 @@ categories:
   - "P1006"
   - "LaserJet"
   - "printer"
+  - "openSUSE"
 featured_image: "/images/opensuse/suse/hp_p1006/1.jpg"
 author: "Efstathios Iosifidis"
 ---

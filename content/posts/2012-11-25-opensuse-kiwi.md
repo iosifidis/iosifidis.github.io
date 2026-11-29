@@ -6,6 +6,7 @@ slug: "opensuse-kiwi"
 categories:
   - "opensuse-gr"
   - "KIWI"
+  - "openSUSE"
 featured_image: "http://en.opensuse.org/images/7/7c/MyKiwiHeaderBG.gif"
 author: "Efstathios Iosifidis"
 ---

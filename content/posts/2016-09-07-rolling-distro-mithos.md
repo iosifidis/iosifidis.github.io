@@ -13,6 +13,7 @@ categories:
   - "Gnome"
   - "rolling release"
   - "tumbleweed"
+  - "openSUSE"
 featured_image: "/images/opensuse/linux-rolling-release-model-featuredimage.png"
 author: "Efstathios Iosifidis"
 ---

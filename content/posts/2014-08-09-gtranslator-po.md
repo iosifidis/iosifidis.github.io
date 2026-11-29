@@ -8,6 +8,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "μετάφραση"
+  - "openSUSE"
 featured_image: "/images/gnome/gtranslator/01.png"
 author: "Efstathios Iosifidis"
 ---

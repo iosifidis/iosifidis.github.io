@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "tumbleweed"
+  - "openSUSE"
 featured_image: "/images/opensuse/tumbleweed-logo.jpg"
 author: "Efstathios Iosifidis"
 ---

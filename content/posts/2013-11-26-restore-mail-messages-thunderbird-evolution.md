@@ -9,6 +9,7 @@ categories:
   - "thunderbird"
   - "Gnome"
   - "ανάκτηση"
+  - "openSUSE"
 featured_image: "/images/opensuse/evolution/restore/1.png"
 author: "Efstathios Iosifidis"
 ---

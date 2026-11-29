@@ -8,6 +8,7 @@ categories:
   - "opensuse-gr"
   - "extensions"
   - "Gnome"
+  - "openSUSE"
 featured_image: "https://extensions.gnome.org/extension-data/screenshots/screenshot_307_VW5dorQ.png"
 author: "Efstathios Iosifidis"
 ---

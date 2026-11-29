@@ -9,6 +9,7 @@ categories:
   - "Fork"
   - "Gnome"
   - "MATE"
+  - "openSUSE"
 featured_image: "/images/opensuse/mate/mate.png"
 author: "Efstathios Iosifidis"
 ---

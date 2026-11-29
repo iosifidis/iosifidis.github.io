@@ -9,6 +9,7 @@ categories:
   - "κάρτα γραφικών"
   - "tutorial"
   - "ati"
+  - "openSUSE"
 featured_image: "http://owncloud.comuv.com/Upload/images/dsc00243.jpg"
 author: "Efstathios Iosifidis"
 ---

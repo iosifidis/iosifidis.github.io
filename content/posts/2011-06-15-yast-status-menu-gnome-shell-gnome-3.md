@@ -8,6 +8,7 @@ categories:
   - "openSUSE 11.4"
   - "Gnome"
   - "gnome 3"
+  - "openSUSE"
 featured_image: "/images/opensuse/gnome3/logo.png"
 author: "Efstathios Iosifidis"
 ---

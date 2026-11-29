@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "desktop summit"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/DSCN1627.JPG"
 author: "Efstathios Iosifidis"
 ---

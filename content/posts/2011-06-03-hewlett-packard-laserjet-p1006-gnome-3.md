@@ -11,6 +11,7 @@ categories:
   - "opensuse-gr"
   - "P1006"
   - "Gnome"
+  - "openSUSE"
 featured_image: "http://di1.shopping.com/images1/pi/fd/72/6c/49445558-300x300-0-0_Hewlett+Packard+HP+LASERJET+P1006+PRINTER+266MHz+P.jpg"
 author: "Efstathios Iosifidis"
 ---

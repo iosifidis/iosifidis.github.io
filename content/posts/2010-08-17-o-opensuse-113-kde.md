@@ -6,6 +6,7 @@ slug: "o-opensuse-113-kde"
 categories:
   - "opensuse-gr"
   - "ελληνικά"
+  - "openSUSE"
 featured_image: "/images/opensuse/suse/11.3/42.jpg"
 author: "Efstathios Iosifidis"
 ---

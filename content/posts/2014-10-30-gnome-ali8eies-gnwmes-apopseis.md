@@ -8,6 +8,7 @@ categories:
   - "Gnome"
   - "αλήθειες"
   - "απόψεις"
+  - "openSUSE"
 featured_image: "http://owncloud.comuv.com/Upload/images/gnomer.jpg"
 author: "Efstathios Iosifidis"
 ---

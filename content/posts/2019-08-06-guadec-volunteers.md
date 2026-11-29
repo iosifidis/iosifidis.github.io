@@ -13,6 +13,7 @@ categories:
   - "Gnome"
   - "guadec"
   - "Volunteers"
+  - "openSUSE"
 featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---

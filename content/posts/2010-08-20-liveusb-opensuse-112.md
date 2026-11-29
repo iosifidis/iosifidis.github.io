@@ -6,6 +6,7 @@ slug: "liveusb-opensuse-112"
 categories:
   - "liveusb"
   - "opensuse-gr"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

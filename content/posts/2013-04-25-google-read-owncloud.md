@@ -8,6 +8,7 @@ categories:
   - "RSS"
   - "google reader"
   - "owncloud"
+  - "openSUSE"
 featured_image: "https://www.dropbox.com/s/j96y78xqqb7hljh/ownCloud-logo.jpg?raw=1"
 author: "Efstathios Iosifidis"
 ---

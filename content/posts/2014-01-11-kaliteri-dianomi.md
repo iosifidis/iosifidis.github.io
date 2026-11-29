@@ -15,6 +15,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "KDE"
+  - "openSUSE"
 featured_image: "/images/opensuse/linux-distro.png"
 author: "Efstathios Iosifidis"
 ---

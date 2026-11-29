@@ -16,6 +16,7 @@ categories:
   - "Dubrovnik"
   - "owncloud"
   - "Prague"
+  - "openSUSE"
 featured_image: "/images/nextcloud/stallman.jpg"
 author: "Efstathios Iosifidis"
 ---

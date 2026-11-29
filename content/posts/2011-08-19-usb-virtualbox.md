@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "VirtualBox"
   - "USB"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

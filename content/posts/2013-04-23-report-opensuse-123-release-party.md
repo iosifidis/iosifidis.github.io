@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "release party"
   - "party"
+  - "openSUSE"
 featured_image: "https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-ash3/524818_10201054119701015_58258448_n.jpg"
 author: "Efstathios Iosifidis"
 ---

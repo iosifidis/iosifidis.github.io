@@ -9,6 +9,7 @@ categories:
   - "empathy"
   - "IRC"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/gnome3/IRC/1.png"
 author: "Efstathios Iosifidis"
 ---

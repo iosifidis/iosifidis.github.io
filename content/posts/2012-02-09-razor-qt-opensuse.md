@@ -9,6 +9,7 @@ categories:
   - "repositories"
   - "desktop environment"
   - "razorqt"
+  - "openSUSE"
 featured_image: "http://razor-qt.org/imgs/logo.png"
 author: "Efstathios Iosifidis"
 ---

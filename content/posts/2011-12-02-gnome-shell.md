@@ -8,6 +8,7 @@ categories:
   - "GNOME Shell"
   - "gnome 3.2"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/gnome/gnome-shell.jpg"
 author: "Efstathios Iosifidis"
 ---

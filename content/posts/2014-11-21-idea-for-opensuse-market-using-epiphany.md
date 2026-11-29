@@ -8,6 +8,7 @@ categories:
   - "opensuse-gr"
   - "1 click install"
   - "epiphany"
+  - "openSUSE"
 featured_image: "/images/opensuse/market/1.png"
 author: "Efstathios Iosifidis"
 ---

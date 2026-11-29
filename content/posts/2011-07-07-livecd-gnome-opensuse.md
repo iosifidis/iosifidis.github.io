@@ -9,6 +9,7 @@ categories:
   - "11.4"
   - "Gnome"
   - "χρήση"
+  - "openSUSE"
 featured_image: "/images/opensuse/live/KDE/0.jpg"
 author: "Efstathios Iosifidis"
 ---

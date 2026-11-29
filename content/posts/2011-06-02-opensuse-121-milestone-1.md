@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "12.1"
   - "milestone"
+  - "openSUSE"
 featured_image: "http://news.opensuse.org/wp-content/uploads/2011/05/121.png"
 author: "Efstathios Iosifidis"
 ---

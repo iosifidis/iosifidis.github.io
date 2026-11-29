@@ -9,6 +9,7 @@ categories:
   - "owncube"
   - "cloud computing"
   - "owncloud"
+  - "openSUSE"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/logo.jpg"
 author: "Efstathios Iosifidis"
 ---

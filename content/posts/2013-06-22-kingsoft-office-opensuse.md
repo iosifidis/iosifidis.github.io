@@ -11,6 +11,7 @@ categories:
   - "office"
   - "Gnome"
   - "Kingsoft"
+  - "openSUSE"
 featured_image: "http://hacklog.in/wp-content/uploads/2013/06/kingsoft-apps-installed.jpg"
 author: "Efstathios Iosifidis"
 ---

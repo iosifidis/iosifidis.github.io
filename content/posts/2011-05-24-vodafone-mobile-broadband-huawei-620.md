@@ -11,6 +11,7 @@ categories:
   - "Huawei"
   - "vodafone"
   - "E620"
+  - "openSUSE"
 featured_image: "/images/opensuse/vodafone/vodafone_thumb.jpg"
 author: "Efstathios Iosifidis"
 ---

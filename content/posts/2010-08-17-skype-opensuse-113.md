@@ -6,6 +6,7 @@ slug: "skype-opensuse-113"
 categories:
   - "opensuse-gr"
   - "Skype"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

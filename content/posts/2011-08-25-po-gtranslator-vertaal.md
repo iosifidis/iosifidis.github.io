@@ -9,6 +9,7 @@ categories:
   - "Gnome"
   - "μετάφραση"
   - "vertaal"
+  - "openSUSE"
 featured_image: "http://www.vertaal.com.ar/media/images/opensuse/vertaal/project_list.png"
 author: "Efstathios Iosifidis"
 ---

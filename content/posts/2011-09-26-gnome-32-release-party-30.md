@@ -8,6 +8,7 @@ categories:
   - "gnome 3.2"
   - "Gnome"
   - "release party"
+  - "openSUSE"
 featured_image: "http://gnome.gr/wp-content/uploads/2011/09/thessaloniki-gnome-3-2-212x300.png"
 author: "Efstathios Iosifidis"
 ---

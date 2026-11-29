@@ -9,6 +9,7 @@ categories:
   - "MAC OSX"
   - "homebrew"
   - "MEGA cloud"
+  - "openSUSE"
 featured_image: "/images/opensuse/logos/mega.png"
 author: "Efstathios Iosifidis"
 ---

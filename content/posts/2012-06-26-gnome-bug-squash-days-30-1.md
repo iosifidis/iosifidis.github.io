@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "GNOME Bug Squash Days"
+  - "openSUSE"
 featured_image: "http://damienradtke.org/wp-content/uploads/2011/02/Gnome.png"
 author: "Efstathios Iosifidis"
 ---

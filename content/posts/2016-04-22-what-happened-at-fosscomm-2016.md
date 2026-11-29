@@ -10,6 +10,7 @@ categories:
   - "fosscomm"
   - "fosscomm 2016"
   - "tumbleweed"
+  - "openSUSE"
 featured_image: "/images/events/fosscomm/2016/fscm_banner_02b.jpg"
 author: "Efstathios Iosifidis"
 ---

@@ -9,6 +9,7 @@ categories:
   - "Greek openSUSE community"
   - "collaboration"
   - "camp"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

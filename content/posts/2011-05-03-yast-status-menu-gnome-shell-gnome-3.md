@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "gnome 3"
+  - "openSUSE"
 featured_image: "/images/opensuse/gnome3/yast.png"
 author: "Efstathios Iosifidis"
 ---

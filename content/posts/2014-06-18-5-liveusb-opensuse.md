@@ -9,6 +9,7 @@ categories:
   - "iqustin"
   - "liveusb"
   - "script"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

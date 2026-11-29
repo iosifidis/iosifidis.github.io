@@ -9,6 +9,7 @@ categories:
   - "13.1"
   - "evergreen"
   - "Firefox"
+  - "openSUSE"
 featured_image: "/images/opensuse/11_4_evergreen/terminal.png"
 author: "Efstathios Iosifidis"
 ---

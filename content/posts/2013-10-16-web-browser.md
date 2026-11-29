@@ -9,6 +9,7 @@ categories:
   - "opensuse-gr"
   - "Linux Mint"
   - "Arch Linux"
+  - "openSUSE"
 featured_image: "/images/opensuse/elinks/url.png"
 author: "Efstathios Iosifidis"
 ---

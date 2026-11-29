@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "hands free"
+  - "openSUSE"
 featured_image: "/images/opensuse/bluetooth_audio/h350.jpg"
 author: "Efstathios Iosifidis"
 ---

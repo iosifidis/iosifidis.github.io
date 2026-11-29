@@ -11,6 +11,7 @@ categories:
   - "opensuse-gr"
   - "onlyoffice"
   - "misc"
+  - "openSUSE"
 featured_image: "/images/onlyoffice/community-board.jpg"
 author: "Efstathios Iosifidis"
 ---

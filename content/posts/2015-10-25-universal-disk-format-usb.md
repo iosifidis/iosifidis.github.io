@@ -13,6 +13,7 @@ categories:
   - "Universal Disk Format"
   - "windows"
   - "filesystem"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

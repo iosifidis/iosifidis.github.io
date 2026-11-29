@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Raspberry Pi"
   - "ARM"
+  - "openSUSE"
 featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---

@@ -10,6 +10,7 @@ categories:
   - "events"
   - "summer"
   - "camp"
+  - "openSUSE"
 featured_image: "http://osarena.net/wp-content/uploads/2011/06/osarena.jpg"
 author: "Efstathios Iosifidis"
 ---

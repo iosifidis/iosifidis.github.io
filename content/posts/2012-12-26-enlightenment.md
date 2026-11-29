@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Enlightenment"
   - "e17"
+  - "openSUSE"
 featured_image: "https://connect.opensuse.org/pg/groupicon/42079/large/1353602288.jpg"
 author: "Efstathios Iosifidis"
 ---

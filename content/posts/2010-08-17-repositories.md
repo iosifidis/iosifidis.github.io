@@ -6,6 +6,7 @@ slug: "repositories"
 categories:
   - "opensuse-gr"
   - "repositories"
+  - "openSUSE"
 featured_image: "/images/opensuse/suse/repo/repo1_thumb.png"
 author: "Efstathios Iosifidis"
 ---

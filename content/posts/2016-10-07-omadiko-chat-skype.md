@@ -9,6 +9,7 @@ categories:
   - "Skype"
   - "Arch Linux"
   - "chat"
+  - "openSUSE"
 featured_image: "https://s0.wp.com/wp-content/themes/vip/skype-main/assets/images/logo.png"
 author: "Efstathios Iosifidis"
 ---

@@ -8,6 +8,7 @@ categories:
   - "πληκτρολόγιο"
   - "συντομεύσεις"
   - "Gnome"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

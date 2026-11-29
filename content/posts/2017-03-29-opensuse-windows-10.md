@@ -9,6 +9,7 @@ categories:
   - "dualboot"
   - "windows 10"
   - "tumbleweed"
+  - "openSUSE"
 featured_image: "https://www.dropbox.com/s/31608hwtdwselje/opensuse.png?raw=1"
 author: "Efstathios Iosifidis"
 ---

@@ -16,6 +16,7 @@ categories:
   - "βοήθεια"
   - "ερωτήσεις"
   - "onlyoffice"
+  - "openSUSE"
 featured_image: "/images/onlyoffice/sostes_erotisis_voitheias.jpg"
 author: "Efstathios Iosifidis"
 ---

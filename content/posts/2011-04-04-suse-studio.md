@@ -6,6 +6,7 @@ slug: "suse-studio"
 categories:
   - "opensuse-gr"
   - "SUSE studio"
+  - "openSUSE"
 featured_image: "/images/opensuse/susestudio/1.jpg"
 author: "Efstathios Iosifidis"
 ---

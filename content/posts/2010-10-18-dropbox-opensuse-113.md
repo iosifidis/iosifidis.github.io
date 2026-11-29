@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "11.3"
   - "dropbox"
+  - "openSUSE"
 featured_image: "/images/opensuse/dropbox/drop1.png"
 author: "Efstathios Iosifidis"
 ---

@@ -9,6 +9,7 @@ categories:
   - "fosscomm 2013"
   - "Gnome"
   - "owncloud"
+  - "openSUSE"
 featured_image: "/images/events/fosscomm/2013/fosscomm.jpg"
 author: "Efstathios Iosifidis"
 ---

@@ -10,6 +10,7 @@ categories:
   - "MATE"
   - "opensuse-gr"
   - "steam"
+  - "openSUSE"
 featured_image: "http://linuxfan.gr/wp-content/uploads/2012/12/open-suse-logo.png"
 author: "Efstathios Iosifidis"
 ---

@@ -11,6 +11,7 @@ categories:
   - "Gnome"
   - "KDE"
   - "camp"
+  - "openSUSE"
 featured_image: "/images/opensuse/collaboration_camp.jpg"
 author: "Efstathios Iosifidis"
 ---

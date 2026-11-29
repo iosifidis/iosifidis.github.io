@@ -6,6 +6,7 @@ slug: "opensuse-gnome-fosscomm-2011"
 categories:
   - "Gnome"
   - "opensuse-gr"
+  - "openSUSE"
 featured_image: "/images/events/banner-box.png"
 author: "Efstathios Iosifidis"
 ---

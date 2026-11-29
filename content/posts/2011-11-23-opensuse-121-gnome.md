@@ -8,6 +8,7 @@ categories:
   - "εγκατάσταση"
   - "12.1"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/12.1/gnome/1.png"
 author: "Efstathios Iosifidis"
 ---

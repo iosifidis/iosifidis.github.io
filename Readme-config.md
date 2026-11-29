@@ -296,6 +296,38 @@ communities:
 - **Αφαίρεση:** Διαγράψτε ολόκληρο το αντίστοιχο `<section class="widget"> ... </section>`.
 - **Αλλαγή σειράς:** Μετακινήστε το `<section class="widget"> ... </section>` πιο πάνω ή πιο κάτω μέσα στο `sidebar.html`.
 
+---
+
+## 10. Κατηγορίες στο Sidebar (`ΚΑΤΗΓΟΡΙΕΣ`)
+
+Το πλαίσιο **ΚΑΤΗΓΟΡΙΕΣ** στη δεξιά στήλη ρυθμίζεται στο `hugo.toml` κάτω από το `[params]`:
+
+```toml
+  sidebarCategoriesLimit = 15
+  sidebarCategories = [
+    "opensuse",
+    "gnome",
+    "ubuntu",
+    "arch-linux",
+    "nextcloud",
+    "raspberry-pi",
+    "owncloud",
+    "fedora",
+    "kde",
+    "pclinuxos",
+    "tutorial",
+    "onlyoffice",
+    "gnu-health",
+    "linux-mint",
+    "banana-pi"
+  ]
+```
+
+- **Αλλαγή πλήθους εμφανιζόμενων κατηγοριών:** Αλλάξτε το `sidebarCategoriesLimit` (π.χ. από `15` σε `10` ή `20`).
+- **Καρφωτές κατηγορίες (μόνο όσες θέλετε):** Βάλτε τα slugs τους (με πεζά γράμματα και παύλες, π.χ. `"arch-linux"`, `"gnu-health"`) μέσα στη λίστα `sidebarCategories`. Εμφανίζονται με τη σειρά που τα γράφετε, μαζί με τον ακριβή αριθμό άρθρων τους.
+- **Αυτόματη εμφάνιση των δημοφιλέστερων:** Αν αφήσετε τη λίστα κενή (`sidebarCategories = []`), εμφανίζονται αυτόματα οι `sidebarCategoriesLimit` κατηγορίες με τα περισσότερα άρθρα.
+
+
 
 
 

@@ -8,6 +8,7 @@ categories:
   - "novell"
   - "εξαγορά"
   - "attachmate"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

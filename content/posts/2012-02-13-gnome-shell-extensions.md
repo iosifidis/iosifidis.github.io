@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "gnome 3.2"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/extensions.jpg"
 author: "Efstathios Iosifidis"
 ---

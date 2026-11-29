@@ -8,6 +8,7 @@ categories:
   - "opensuse-gr"
   - "εγκατάσταση"
   - "1 click install"
+  - "openSUSE"
 featured_image: "https://lh3.googleusercontent.com/-OA2EI8w6h9w/VGcjYm0zutI/AAAAAAAACmo/TrVMgi7cahc/w531-h615-no/screenshot-www%2Bhipchat%2Bcom%2B2014-11-15%2B10-28-34.png"
 author: "Efstathios Iosifidis"
 ---

@@ -8,6 +8,7 @@ categories:
   - "firefox 15"
   - "12.1"
   - "Firefox"
+  - "openSUSE"
 featured_image: "http://www.unitedreporters.gr/clientfiles/October/mozilla_firefox.jpg"
 author: "Efstathios Iosifidis"
 ---

@@ -7,6 +7,7 @@ categories:
   - "Ubuntu"
   - "opensuse-gr"
   - "ΕΛΛΑΚ"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

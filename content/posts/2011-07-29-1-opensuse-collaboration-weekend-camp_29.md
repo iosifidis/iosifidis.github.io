@@ -8,6 +8,7 @@ categories:
   - "Gnome"
   - "collaboration"
   - "Greek openSUSE community"
+  - "openSUSE"
 featured_image: "/images/opensuse/DSCN1489.JPG"
 author: "Efstathios Iosifidis"
 ---

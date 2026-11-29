@@ -11,6 +11,7 @@ categories:
   - "τερματικό"
   - "1 click install"
   - "ymp"
+  - "openSUSE"
 featured_image: "/images/opensuse/install_software/yast.png"
 author: "Efstathios Iosifidis"
 ---

@@ -6,6 +6,7 @@ slug: "cinnamon-opensuse"
 categories:
   - "opensuse-gr"
   - "cinnamon"
+  - "openSUSE"
 featured_image: "/images/opensuse/cinnamon/1.png"
 author: "Efstathios Iosifidis"
 ---

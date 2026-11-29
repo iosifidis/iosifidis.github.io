@@ -13,6 +13,7 @@ categories:
   - "Gnome"
   - "guadec"
   - "t-shirts"
+  - "openSUSE"
 featured_image: "/images/events/Guadec%20t-shirts.jpg"
 author: "Efstathios Iosifidis"
 ---

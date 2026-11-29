@@ -6,6 +6,7 @@ slug: "spotify-opensuse"
 categories:
   - "Spotify"
   - "opensuse-gr"
+  - "openSUSE"
 featured_image: "/images/opensuse/spotify/spotify13-2.png"
 author: "Efstathios Iosifidis"
 ---

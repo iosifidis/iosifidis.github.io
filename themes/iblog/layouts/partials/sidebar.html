@@ -12,11 +12,25 @@
     <h2 class="widget-title">ΚΑΤΗΓΟΡΙΕΣ</h2>
     <div class="widget-body">
       <ul class="cat-count-list">
-        {{- range first 15 .Site.Taxonomies.categories.ByCount -}}
-          <li>
-            <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
-            <span class="count">({{ .Count }})</span>
-          </li>
+        {{- $limit := .Site.Params.sidebarCategoriesLimit | default 15 -}}
+        {{- $pinned := .Site.Params.sidebarCategories -}}
+        {{- if $pinned -}}
+          {{- range first $limit $pinned -}}
+            {{- $term := index $.Site.Taxonomies.categories . -}}
+            {{- if $term -}}
+              <li>
+                <a href="{{ $term.Page.RelPermalink }}">{{ $term.Page.LinkTitle }}</a>
+                <span class="count">({{ $term.Count }})</span>
+              </li>
+            {{- end -}}
+          {{- end -}}
+        {{- else -}}
+          {{- range first $limit .Site.Taxonomies.categories.ByCount -}}
+            <li>
+              <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
+              <span class="count">({{ .Count }})</span>
+            </li>
+          {{- end -}}
         {{- end -}}
       </ul>
     </div>

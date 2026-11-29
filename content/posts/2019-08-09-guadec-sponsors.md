@@ -16,6 +16,7 @@ categories:
   - "Gnome"
   - "red hat"
   - "guadec"
+  - "openSUSE"
 featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---

@@ -6,6 +6,7 @@ slug: "opensuse-android"
 categories:
   - "opensuse-gr"
   - "android"
+  - "openSUSE"
 featured_image: "/images/opensuse/android/1.png"
 author: "Efstathios Iosifidis"
 ---

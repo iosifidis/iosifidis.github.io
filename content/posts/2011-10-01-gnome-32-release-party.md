@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "release party"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/DSCN1898.JPG"
 author: "Efstathios Iosifidis"
 ---

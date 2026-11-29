@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "GNOME 3.16 nautilus"
+  - "openSUSE"
 featured_image: "/images/opensuse/gnome3/disk_analyzer.jpg"
 author: "Efstathios Iosifidis"
 ---

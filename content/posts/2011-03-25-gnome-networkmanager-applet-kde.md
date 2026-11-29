@@ -9,6 +9,7 @@ categories:
   - "nm-applet"
   - "KDE"
   - "network"
+  - "openSUSE"
 featured_image: "/images/opensuse/nm-applet1.png"
 author: "Efstathios Iosifidis"
 ---

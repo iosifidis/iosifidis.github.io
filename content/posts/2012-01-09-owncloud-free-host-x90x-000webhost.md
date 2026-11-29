@@ -9,6 +9,7 @@ categories:
   - "000webhost"
   - "owncloud"
   - "x90x"
+  - "openSUSE"
 featured_image: "http://owncloud.org/wp-content/uploads/2011/09/logo-wide.png"
 author: "Efstathios Iosifidis"
 ---

@@ -9,6 +9,7 @@ categories:
   - "GNOME Shell"
   - "extensions"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/gnome/weather2.png"
 author: "Efstathios Iosifidis"
 ---

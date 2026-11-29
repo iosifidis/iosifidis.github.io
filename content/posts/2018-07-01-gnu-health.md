@@ -9,6 +9,7 @@ categories:
   - "Health"
   - "opensuse-gr"
   - "EMR"
+  - "openSUSE"
 featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---

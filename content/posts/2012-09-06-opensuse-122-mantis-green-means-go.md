@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "12.2"
   - "Mantis"
+  - "openSUSE"
 featured_image: "http://diamond.vipfree.us/imageupload/images/opensuse12.jpg"
 author: "Efstathios Iosifidis"
 ---

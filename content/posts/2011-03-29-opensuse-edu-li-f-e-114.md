@@ -7,6 +7,7 @@ categories:
   - "LiFE"
   - "opensuse-gr"
   - "εκπαίδευση"
+  - "openSUSE"
 featured_image: "http://news.opensuse.org/wp-content/uploads/2011/03/edu-apps-300x168.png"
 author: "Efstathios Iosifidis"
 ---

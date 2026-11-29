@@ -10,6 +10,7 @@ categories:
   - "grub"
   - "dualboot"
   - "windows"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

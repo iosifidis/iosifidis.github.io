@@ -10,6 +10,7 @@ categories:
   - "χρήση"
   - "opensuse-gr"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/live/gnome3/1.jpg"
 author: "Efstathios Iosifidis"
 ---

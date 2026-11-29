@@ -8,6 +8,7 @@ categories:
   - "opensuse-gr"
   - "Ντουμπρόβνικ"
   - "Dubrovnic"
+  - "openSUSE"
 featured_image: "https://news.opensuse.org/wp-content/uploads/2014/01/Logo_Final.png"
 author: "Efstathios Iosifidis"
 ---

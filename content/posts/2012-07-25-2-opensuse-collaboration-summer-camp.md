@@ -18,6 +18,7 @@ categories:
   - "collaboration"
   - "opensuse-gr"
   - "Gnome"
+  - "openSUSE"
 featured_image: "https://www.dropbox.com/s/rtjepz4hr6fqoj3/family.jpg?raw=1"
 author: "Efstathios Iosifidis"
 ---

@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "cinnamon"
   - "12.2"
+  - "openSUSE"
 featured_image: "/images/opensuse/cinnamon12.2-2.png"
 author: "Efstathios Iosifidis"
 ---

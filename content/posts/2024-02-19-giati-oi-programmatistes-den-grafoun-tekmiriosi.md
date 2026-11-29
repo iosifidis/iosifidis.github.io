@@ -9,6 +9,7 @@ categories:
   - "gnome-gr"
   - "opensuse-gr"
   - "τεκμηρίωση"
+  - "openSUSE"
 featured_image: "/images/opensuse/Programmers-Hate-Writing-Documentation.png"
 author: "Efstathios Iosifidis"
 ---

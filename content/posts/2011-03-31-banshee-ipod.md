@@ -9,6 +9,7 @@ categories:
   - "Banshee"
   - "shuffle"
   - "ipod"
+  - "openSUSE"
 featured_image: "http://www.iknow2.net/wp-content/uploads/2009/11/ipod_shuffle.jpg"
 author: "Efstathios Iosifidis"
 ---

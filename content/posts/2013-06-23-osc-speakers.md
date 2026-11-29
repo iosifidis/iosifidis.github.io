@@ -8,6 +8,7 @@ categories:
   - "openSUSE conference"
   - "opensuse-gr"
   - "Thessaloniki"
+  - "openSUSE"
 featured_image: "http://conference.opensuse.org/images/osc13_logo.png"
 author: "Efstathios Iosifidis"
 ---

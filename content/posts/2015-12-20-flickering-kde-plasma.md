@@ -11,6 +11,7 @@ categories:
   - "plasma"
   - "KDE"
   - "kubuntu"
+  - "openSUSE"
 featured_image: "/images/opensuse/kde/kde-flickering.png"
 author: "Efstathios Iosifidis"
 ---

@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "nautilus"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/nextcloud/logos/yandex.png"
 author: "Efstathios Iosifidis"
 ---

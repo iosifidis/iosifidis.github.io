@@ -6,6 +6,7 @@ slug: "suse-studio"
 categories:
   - "opensuse-gr"
   - "SUSE studio"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

@@ -10,6 +10,7 @@ categories:
   - "Gnome"
   - "summer"
   - "camp"
+  - "openSUSE"
 featured_image: "http://www.os-el.gr/summercamp/data/openSUSE_SC_2012_Poster.png"
 author: "Efstathios Iosifidis"
 ---

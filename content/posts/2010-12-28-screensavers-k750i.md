@@ -9,6 +9,7 @@ categories:
   - "Ericsson"
   - "SUSE"
   - "k750i"
+  - "openSUSE"
 featured_image: "http://images.lasyk.net/96116.png"
 author: "Efstathios Iosifidis"
 ---

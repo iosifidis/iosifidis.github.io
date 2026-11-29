@@ -8,6 +8,7 @@ categories:
   - "GNOME Shell"
   - "extensions"
   - "Gnome"
+  - "openSUSE"
 featured_image: "https://extensions.gnome.org/static/extension-data/screenshots/screenshot_150_2.png"
 author: "Efstathios Iosifidis"
 ---

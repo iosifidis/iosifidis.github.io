@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "xariseto"
   - "Gnome"
+  - "openSUSE"
 featured_image: "http://www.xariseto.gr/styles/prosilver/imageset/logos/logo1_xariseto.gif"
 author: "Efstathios Iosifidis"
 ---

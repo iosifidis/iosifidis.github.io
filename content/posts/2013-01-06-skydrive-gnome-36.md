@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "Microsoft"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/gnome/skydrive/skydrive.jpg"
 author: "Efstathios Iosifidis"
 ---

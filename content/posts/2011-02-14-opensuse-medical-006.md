@@ -6,6 +6,7 @@ slug: "opensuse-medical-006"
 categories:
   - "opensuse-gr"
   - "medical"
+  - "openSUSE"
 featured_image: "/images/gnu-health/Opensuse_medical_logo11.png"
 author: "Efstathios Iosifidis"
 ---

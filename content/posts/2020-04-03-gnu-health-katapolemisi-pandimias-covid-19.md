@@ -9,6 +9,7 @@ categories:
   - "SARS-CoV-2"
   - "GNU Health"
   - "opensuse-gr"
+  - "openSUSE"
 featured_image: "/images/gnu-health/gnuhealth-covid-banner.png"
 author: "Efstathios Iosifidis"
 ---

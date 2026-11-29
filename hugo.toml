@@ -31,6 +31,25 @@ enableRobotsTXT = true
   licenseUrl = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
   # Cloudflare Worker URL for live page views (leave empty to use popular: true in frontmatter)
   viewsEndpoint = "https://github-page.eiosifidis.workers.dev"
+  # Sidebar categories: pinned slugs (leave [] for automatic top N by count)
+  sidebarCategoriesLimit = 15
+  sidebarCategories = [
+    "opensuse",
+    "gnome",
+    "ubuntu",
+    "arch-linux",
+    "nextcloud",
+    "raspberry-pi",
+    "owncloud",
+    "fedora",
+    "kde",
+    "pclinuxos",
+    "tutorial",
+    "onlyoffice",
+    "gnu-health",
+    "linux-mint",
+    "banana-pi"
+  ]
 
   # Social links shown in topbar
   [[params.social]]

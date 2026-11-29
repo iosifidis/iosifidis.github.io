@@ -6,6 +6,7 @@ slug: "launch-party-opensuse-114"
 categories:
   - "opensuse-gr"
   - "release party"
+  - "openSUSE"
 featured_image: "/images/opensuse/lizard_sl_background-middle.png"
 author: "Efstathios Iosifidis"
 ---

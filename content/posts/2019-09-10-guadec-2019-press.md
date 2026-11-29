@@ -12,6 +12,7 @@ categories:
   - "Gnome"
   - "guadec"
   - "aftermath"
+  - "openSUSE"
 featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---

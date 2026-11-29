@@ -6,6 +6,7 @@ slug: "origami-geeko"
 categories:
   - "opensuse-gr"
   - "origami"
+  - "openSUSE"
 featured_image: "/images/opensuse/Origami_Geeko_by_tora_no_andoresu.jpg"
 author: "Efstathios Iosifidis"
 ---

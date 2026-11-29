@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "windows"
   - "windows σε linux"
+  - "openSUSE"
 featured_image: "/images/opensuse/linux-distro.png"
 author: "Efstathios Iosifidis"
 ---

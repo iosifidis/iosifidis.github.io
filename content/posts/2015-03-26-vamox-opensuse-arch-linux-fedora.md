@@ -10,6 +10,7 @@ categories:
   - "MATE"
   - "opensuse-gr"
   - "Gnome"
+  - "openSUSE"
 featured_image: "http://paste.opensuse.org/images/20423431.jpg"
 author: "Efstathios Iosifidis"
 ---

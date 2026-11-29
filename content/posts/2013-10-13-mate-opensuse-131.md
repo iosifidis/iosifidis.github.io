@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "13.1"
   - "MATE"
+  - "openSUSE"
 featured_image: "/images/opensuse/mate/13.1/openSUSE_13.1_RC1-MATE.png"
 author: "Efstathios Iosifidis"
 ---

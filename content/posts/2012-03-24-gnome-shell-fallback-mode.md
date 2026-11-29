@@ -7,6 +7,7 @@ categories:
   - "opensuse-gr"
   - "Gnome"
   - "fallback"
+  - "openSUSE"
 featured_image: "/images/opensuse/fallback/1_thumb.png"
 author: "Efstathios Iosifidis"
 ---

@@ -8,6 +8,7 @@ categories:
   - "opensuse-gr"
   - "11.4"
   - "KDE"
+  - "openSUSE"
 featured_image: "/images/opensuse/live/KDE/0.jpg"
 author: "Efstathios Iosifidis"
 ---

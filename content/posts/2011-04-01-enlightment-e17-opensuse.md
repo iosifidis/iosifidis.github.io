@@ -9,6 +9,7 @@ categories:
   - "opensuse-gr"
   - "Enlightenment"
   - "e17"
+  - "openSUSE"
 featured_image: "http://images.maketecheasier.com/2010/01/e17karmic-logo.png"
 author: "Efstathios Iosifidis"
 ---

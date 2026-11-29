@@ -18,6 +18,7 @@ categories:
   - "opensuse-gr"
   - "προληπτική ιατρική"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---

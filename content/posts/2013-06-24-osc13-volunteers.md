@@ -10,6 +10,7 @@ categories:
   - "Thessaloniki"
   - "εθελοντής"
   - "opensuse-gr"
+  - "openSUSE"
 featured_image: "http://conference.opensuse.org/images/osc13_logo.png"
 author: "Efstathios Iosifidis"
 ---

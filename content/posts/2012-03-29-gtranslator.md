@@ -8,6 +8,7 @@ categories:
   - "gtranslator"
   - "Gnome"
   - "μετάφραση"
+  - "openSUSE"
 featured_image: "/images/opensuse/vertaal/mnimi.png"
 author: "Efstathios Iosifidis"
 ---

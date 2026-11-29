@@ -6,6 +6,7 @@ slug: "truetype-fonts"
 categories:
   - "opensuse-gr"
   - "true type fonts"
+  - "openSUSE"
 featured_image: "/images/opensuse/suse/fonts/1.png"
 author: "Efstathios Iosifidis"
 ---

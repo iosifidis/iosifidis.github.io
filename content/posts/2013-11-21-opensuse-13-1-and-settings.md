@@ -10,6 +10,7 @@ categories:
   - "opensuse-gr"
   - "εγκατάσταση"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/13.1/keep-calm-install_os.png"
 author: "Efstathios Iosifidis"
 ---

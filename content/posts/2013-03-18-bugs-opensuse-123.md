@@ -11,6 +11,7 @@ categories:
   - "opensuse-gr"
   - "yast-gtk"
   - "Gnome"
+  - "openSUSE"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/raspberry/opensuse.png"
 author: "Efstathios Iosifidis"
 ---

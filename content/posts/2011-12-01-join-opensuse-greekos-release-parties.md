@@ -16,6 +16,7 @@ categories:
   - "Αθήνα"
   - "Gnome"
   - "Λάρισα"
+  - "openSUSE"
 featured_image: "http://etern4l.files.wordpress.com/2011/11/12-1releaseparty.png"
 author: "Efstathios Iosifidis"
 ---

@@ -12,6 +12,7 @@ categories:
   - "registration"
   - "Gnome"
   - "guadec"
+  - "openSUSE"
 featured_image: "/images/events/guadec.jpg"
 author: "Efstathios Iosifidis"
 ---

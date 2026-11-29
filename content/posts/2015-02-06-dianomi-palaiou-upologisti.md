@@ -10,6 +10,7 @@ categories:
   - "MATE"
   - "opensuse-gr"
   - "Gnome"
+  - "openSUSE"
 featured_image: "/images/opensuse/articles/dianomi-dead/cmp-all4.png"
 author: "Efstathios Iosifidis"
 ---

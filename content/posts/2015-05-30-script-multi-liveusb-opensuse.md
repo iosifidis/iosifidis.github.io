@@ -10,6 +10,7 @@ categories:
   - "multisystem"
   - "multiboot"
   - "script"
+  - "openSUSE"
 featured_image: "https://www.dropbox.com/s/9mwva46cergyjq0/opensuse_usb.jpg?raw=1"
 author: "Efstathios Iosifidis"
 ---

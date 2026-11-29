@@ -8,6 +8,7 @@ categories:
   - "XFCE"
   - "openbox"
   - "LXDE"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

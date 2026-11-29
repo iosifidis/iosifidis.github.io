@@ -9,6 +9,7 @@ categories:
   - "Gnome"
   - "summer"
   - "collaboration"
+  - "openSUSE"
 featured_image: "http://www.os-el.gr/summercamp/data/banner_square.png"
 author: "Efstathios Iosifidis"
 ---

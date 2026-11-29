@@ -10,6 +10,7 @@ categories:
   - "bouncer"
   - "IRC"
   - "ZNC"
+  - "openSUSE"
 author: "Efstathios Iosifidis"
 ---
 

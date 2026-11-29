@@ -10,6 +10,7 @@ categories:
   - "live-fat-stick"
   - "Gnome"
   - "multiboot"
+  - "openSUSE"
 featured_image: "/images/opensuse/fallout.gif"
 author: "Efstathios Iosifidis"
 ---
