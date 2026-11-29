@@ -345,6 +345,69 @@ communities:
 - **Διαγραφή project:** Σβήστε ολόκληρο το `[[params.projects]]` block.
 - **Αλλαγή σειράς:** Μετακινήστε το block πιο πάνω ή πιο κάτω μέσα στο `hugo.toml`.
 
+---
+
+## 12. Οδηγός Συγγραφής Άρθρων & Ειδικές Περιπτώσεις
+
+### 12.1 Δημιουργία νέου άρθρου
+Δημιουργήστε ένα αρχείο Markdown στον φάκελο `content/posts/` με όνομα `YYYY-MM-DD-titlos-arthrou.md` (π.χ. `2026-11-29-odigos-opensuse.md`):
+
+```yaml
+---
+title: "Τίτλος του άρθρου"
+date: 2026-11-29T12:00:00+02:00
+slug: "odigos-opensuse"
+categories:
+  - "openSUSE"
+  - "tutorial"
+featured_image: "/images/opensuse/banner.webp"
+author: "Efstathios Iosifidis"
+---
+
+Κείμενο του άρθρου εδώ...
+```
+
+- Αν θέλετε να ετοιμάσετε ένα άρθρο χωρίς να δημοσιευτεί ακόμα, προσθέστε `draft: true` στο frontmatter.
+- Αποθηκεύετε τις εικόνες στον αντίστοιχο υποφάκελο του `static/images/` (π.χ. `static/images/opensuse/`) και τις καλείτε με `/images/...`.
+
+### 12.2 Κώδικας & εντολές τερματικού σε μαύρο box
+Για ολόκληρο block κώδικα ή εντολές τερματικού, βάλτε τρία backticks (` ``` `) πριν και μετά (προαιρετικά με τη γλώσσα, π.χ. `bash`, `yaml`, `python`):
+
+````markdown
+```bash
+sudo zypper refresh
+sudo zypper dup
+```
+````
+
+Το θέμα το εμφανίζει αυτόματα σε μαύρο πλαίσιο με κουμπί **Copy** κάτω δεξιά.
+Για μικρή εντολή μέσα σε πρόταση (inline), βάλτε μονά backticks: `` `sudo zypper dup` ``.
+
+### 12.3 Σύνδεσμοι (Links) σε νέα καρτέλα
+- **Εξωτερικοί σύνδεσμοι (`http://` ή `https://`):** Γράψτε κανονικό Markdown σύνδεσμο:
+  ```markdown
+  [Επίσημη σελίδα openSUSE](https://www.opensuse.org/)
+  ```
+  Ανοίγουν **αυτόματα σε νέα καρτέλα** (`target="_blank" rel="noopener noreferrer"`).
+- **Εσωτερικοί σύνδεσμοι (σε άλλο άρθρο ή σελίδα του site):** Γράψτε σχετική διαδρομή (π.χ. `[Communities](/p/communities.html)`), η οποία ανοίγει στην ίδια καρτέλα και παίρνει αυτόματα το σωστό prefix.
+- Αν θέλετε εξαιρετικά ένα εσωτερικό link να ανοίξει σε νέα καρτέλα, χρησιμοποιήστε HTML:
+  ```html
+  <a href="/iblog/p/communities.html" target="_blank" rel="noopener noreferrer">Communities</a>
+  ```
+
+### 12.4 Αλλαγή μεγέθους εικόνας (π.χ. `width=50%`)
+Για να μικρύνετε μια εικόνα μέσα στο άρθρο, προσθέστε `"width=50%"` (ή `"width=400px"`) αμέσως μετά τη διαδρομή της εικόνας:
+
+```markdown
+![Περιγραφή εικόνας](/images/opensuse/screenshot.png "width=50%")
+```
+
+### 12.5 Άλλα χρήσιμα για τη συγγραφή
+- **YouTube βίντεο:** Μπορείτε να επικολλήσετε απευθείας το `<iframe>` embed code του YouTube μέσα στο Markdown (το `unsafe = true` είναι ενεργό στο `hugo.toml`).
+- **Παραθέσεις / Σημειώσεις:** Ξεκινήστε τη γραμμή με `> Σημείωση...` για να εμφανιστεί με μπλε κάθετη γραμμή αριστερά.
+- **Κατηγορίες:** Χρησιμοποιείτε τα σταθερά ονόματα (π.χ. `openSUSE`, `Arch Linux`, `Raspberry Pi`, `Nextcloud`, `Fedora`, `Ubuntu`, `ONLYOFFICE`, `GNU Health`) ώστε τα άρθρα να ομαδοποιούνται σωστά στις ενότητες και στο Sidebar.
+
+
 
 
 

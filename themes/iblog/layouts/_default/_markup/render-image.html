@@ -2,4 +2,11 @@
 {{- if and (strings.HasPrefix $src "/") (not (strings.HasPrefix $src "//")) -}}
   {{- $src = strings.TrimPrefix "/" $src | relURL -}}
 {{- end -}}
-<img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" />
+{{- $title := .Title -}}
+{{- $style := "" -}}
+{{- if hasPrefix $title "width=" -}}
+  {{- $w := strings.TrimPrefix "width=" $title -}}
+  {{- $style = printf "width: %s; height: auto;" $w -}}
+  {{- $title = "" -}}
+{{- end -}}
+<img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with $title }} title="{{ . }}"{{ end }}{{ with $style }} style="{{ . | safeCSS }}"{{ end }} loading="lazy" />

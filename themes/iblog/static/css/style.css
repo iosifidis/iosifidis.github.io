@@ -1314,6 +1314,37 @@ a:hover {
   border-radius: var(--radius);
 }
 
+.code-block-wrap {
+  position: relative;
+  margin-block: 1rem;
+}
+
+.code-block-wrap pre {
+  margin: 0;
+  padding-block-end: 2.3rem;
+}
+
+.code-copy-btn {
+  position: absolute;
+  inset-block-end: 0.45rem;
+  inset-inline-end: 0.45rem;
+  padding: 0.22rem 0.6rem;
+  font: inherit;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #e6edf3;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 140ms ease;
+}
+
+.code-copy-btn:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
 .article-content pre {
   background: #1e242b;
   color: #e6edf3;
