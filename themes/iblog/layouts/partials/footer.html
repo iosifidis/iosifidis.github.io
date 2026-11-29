@@ -64,7 +64,7 @@
 
     <div class="footer-col">
       <h3 class="footer-heading">Δημοφιλείς αναρτήσεις</h3>
-      <ul class="footer-post-list">
+      <ul class="footer-post-list" id="footer-popular-list" data-views-endpoint="{{ .Site.Params.viewsEndpoint }}" data-index-url="{{ "index.json" | relURL }}">
         {{- $popular := where $allPosts "Params.popular" true -}}
         {{- range first 3 $popular -}}
           {{- $page := . -}}

@@ -1,7 +1,9 @@
 {{- define "main" -}}
 <div class="container site-shell">
   <div class="main-col">
-    <article class="single-article">
+    {{- $viewsEp := .Site.Params.viewsEndpoint -}}
+    {{- $homePrefix := strings.TrimSuffix "/" .Site.Home.RelPermalink -}}
+    <article class="single-article"{{ if and (eq .Section "posts") $viewsEp }} data-view-hit="{{ strings.TrimSuffix "/" $viewsEp }}/hit" data-view-slug="{{ strings.TrimPrefix $homePrefix .RelPermalink }}"{{ end }}>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
         <a href="{{ .Site.Home.RelPermalink }}">Αρχική</a>
         {{- with index (.GetTerms "categories") 0 -}}

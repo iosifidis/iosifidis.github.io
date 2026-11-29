@@ -197,5 +197,21 @@
 
 **Παράδειγμα:** Για να αλλάξετε την ενότητα `FEDORA` σε `ARCH LINUX`, αλλάζετε το `"slug" "fedora" "title" "FEDORA"` σε `"slug" "arch-linux" "title" "ARCH LINUX"`.
 
+---
+
+## 6. Δημοφιλείς Αναρτήσεις & Μετρητής Επισκέψεων (Cloudflare Worker)
+
+Η 3η στήλη του Footer (**«Δημοφιλείς αναρτήσεις»**) λειτουργεί με δύο τρόπους:
+1. **Χωρίς εξωτερικό server (fallback):** Εμφανίζει τα άρθρα που έχουν `popular: true` στο frontmatter τους.
+2. **Με live μετρητή επισκέψεων (Cloudflare Worker + KV):**
+   - Ακολουθήστε τις οδηγίες στο [`cloudflare-worker/README.md`](cloudflare-worker/README.md) για να ανεβάσετε το [`cloudflare-worker/worker.js`](cloudflare-worker/worker.js) στο δωρεάν πλάνο του Cloudflare.
+   - Βάλτε το URL του Worker στο `hugo.toml`:
+     ```toml
+     [params]
+       viewsEndpoint = "https://iblog-views.<το-subdomain-σας>.workers.dev"
+     ```
+   - Όταν αλλάξετε το repository σε `iosifidis.github.io`, **δεν χρειάζεται καμία αλλαγή** στον Cloudflare Worker.
+
+
 
 

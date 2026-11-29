@@ -1,10 +1,20 @@
 [
 {{- $posts := where .Site.RegularPages "Section" "posts" -}}
+{{- $homePrefix := strings.TrimSuffix "/" .Site.Home.RelPermalink -}}
 {{- range $i, $p := $posts -}}
   {{- if $i }},{{ end -}}
+  {{- $img := "" -}}
+  {{- with $p.Params.featured_image -}}
+    {{- $img = . -}}
+    {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
+      {{- $img = strings.TrimPrefix "/" $img | relURL -}}
+    {{- end -}}
+  {{- end -}}
   {
     "title": {{ $p.Title | jsonify }},
     "url": {{ $p.RelPermalink | jsonify }},
+    "slug": {{ (strings.TrimPrefix $homePrefix $p.RelPermalink) | jsonify }},
+    "image": {{ $img | jsonify }},
     "date": {{ $p.Date.Format "02 Jan 2006" | jsonify }},
     "summary": {{ $p.Summary | plainify | truncate 140 | jsonify }},
     "categories": {{ $p.Params.categories | default (slice) | jsonify }}

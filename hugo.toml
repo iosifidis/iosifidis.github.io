@@ -29,6 +29,8 @@ enableRobotsTXT = true
   youtubeEmbed = "https://www.youtube.com/embed/qk5bd7lHwj8"
   licenseText = "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
   licenseUrl = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  # Cloudflare Worker URL for live page views (leave empty to use popular: true in frontmatter)
+  viewsEndpoint = ""
 
   # Social links shown in topbar
   [[params.social]]
