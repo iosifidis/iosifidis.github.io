@@ -454,7 +454,7 @@ sudo zypper dup
 3. Όταν συμπληρωθεί, εμφανίζεται διακριτικό banner στο κάτω μέρος. Το GA4 φορτώνεται **μόνο** αν ο επισκέπτης πατήσει «Αποδοχή».
 
 ### 14.3 Google Search Console
-1. Στο [Google Search Console](https://search.google.com/search-console), πατήστε **Add property → URL prefix** (π.χ. `https://iosifidis.github.io/iblog/` ή αργότερα `https://iosifidis.github.io/`).
+1. Στο [Google Search Console](https://search.google.com/search-console), πατήστε **Add property → URL prefix** (π.χ. `https://iosifidis.github.io/` ή `https://iosifidis.gr/`).
 2. Στη μέθοδο επιβεβαίωσης επιλέξτε **HTML tag** (`<meta name="google-site-verification" content="ΚΩΔΙΚΟΣ" />`).
 3. Αντιγράψτε **μόνο** τον κωδικό μέσα στο `content="..."` και βάλτε τον στο `hugo.toml`:
    ```toml

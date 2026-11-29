@@ -25,4 +25,4 @@
 
 ## Κρυφό Dashboard Στατιστικών
 Μόλις συνδεθεί το D1, μπορείτε να βλέπετε τα στατιστικά σας στη σελίδα:
-- `https://iosifidis.github.io/iblog/p/stats-dashboard.html` (δεν υπάρχει link πουθενά στο μενού, είναι `noindex`).
+- `https://iosifidis.github.io/p/stats-dashboard.html` (δεν υπάρχει link πουθενά στο μενού, είναι `noindex`).
