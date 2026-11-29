@@ -349,11 +349,12 @@ a:hover {
   margin-inline: auto;
   padding: 1rem;
   background: #2b2b2b;
+  white-space: normal;
 }
 
 .mega-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -365,6 +366,8 @@ a:hover {
   color: #f0f0f0;
   font-size: 0.84rem;
   line-height: 1.35;
+  white-space: normal;
+  min-inline-size: 0;
 }
 
 .mega-card:hover {
@@ -384,7 +387,9 @@ a:hover {
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
-  overflow: clip;
+  overflow: hidden;
+  white-space: normal;
+  word-break: break-word;
 }
 
 .mega-footer {
@@ -478,14 +483,43 @@ a:hover {
   border-bottom: 1px solid rgba(255, 255, 255, 0.22);
 }
 
+.spotlight-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .spotlight-results li a {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: flex-start;
   gap: 1rem;
-  padding-block: 0.75rem;
+  padding: 0.75rem 0.5rem;
   color: #e2e8f0;
   font-size: 0.94rem;
+  border-radius: var(--radius);
+}
+
+.spotlight-res-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-inline-size: 0;
+}
+
+.spotlight-res-title {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.spotlight-res-summary {
+  font-size: 0.82rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+.spotlight-more-wrap {
+  margin-block-start: 1rem;
+  text-align: center;
 }
 
 .spotlight-results li a:hover {

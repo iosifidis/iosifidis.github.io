@@ -1,19 +1,22 @@
-<dialog id="search-dialog" class="spotlight-search" aria-label="Αναζήτηση άρθρων">
+<dialog id="search-dialog" class="spotlight-search" aria-label="Αναζήτηση άρθρων" data-search-index="{{ "index.json" | relURL }}">
   <div class="spotlight-search-inner">
     <div class="spotlight-input-row">
       <input
         type="search"
         id="search-input"
         class="spotlight-input"
-        placeholder="Search..."
+        placeholder="Αναζήτηση άρθρων..."
         aria-label="Αναζήτηση άρθρων"
         autocomplete="off"
       >
       <button type="button" class="spotlight-close" id="close-search-btn" aria-label="Κλείσιμο αναζήτησης">&times;</button>
     </div>
     <div id="search-results-wrap" class="spotlight-results-wrap" hidden>
-      <p class="spotlight-results-heading">Search Results:</p>
+      <p id="search-results-heading" class="spotlight-results-heading">Αποτελέσματα αναζήτησης:</p>
       <ul id="search-results" class="spotlight-results"></ul>
+      <div id="search-more-wrap" class="spotlight-more-wrap" hidden>
+        <button type="button" id="search-more-btn" class="btn-primary">Εμφάνιση περισσότερων</button>
+      </div>
     </div>
   </div>
 </dialog>

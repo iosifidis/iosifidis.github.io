@@ -158,21 +158,118 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
   const closeSearchBtn = document.getElementById("close-search-btn");
   const searchInput = document.getElementById("search-input");
   const searchResultsWrap = document.getElementById("search-results-wrap");
+  const searchResultsHeading = document.getElementById("search-results-heading");
   const searchResults = document.getElementById("search-results");
+  const searchMoreWrap = document.getElementById("search-more-wrap");
+  const searchMoreBtn = document.getElementById("search-more-btn");
+  const searchIndexUrl = searchDialog?.dataset.searchIndex || "/index.json";
   let searchIndex = null;
+  let searchIndexPromise = null;
+  let currentMatches = [];
+  let visibleCount = 20;
+
+  function loadSearchIndex() {
+    if (searchIndex) return Promise.resolve(searchIndex);
+    if (!searchIndexPromise) {
+      searchIndexPromise = fetch(searchIndexUrl)
+        .then((res) => (res.ok ? res.json() : []))
+        .then((data) => {
+          searchIndex = Array.isArray(data) ? data : [];
+          return searchIndex;
+        })
+        .catch(() => {
+          searchIndex = [];
+          return searchIndex;
+        });
+    }
+    return searchIndexPromise;
+  }
+
+  function renderSearchResults() {
+    searchResults.innerHTML = "";
+    if (!currentMatches.length) {
+      if (searchResultsHeading) searchResultsHeading.textContent = "Αποτελέσματα αναζήτησης (0)";
+      if (searchMoreWrap) searchMoreWrap.hidden = true;
+      const li = document.createElement("li");
+      li.style.paddingBlock = "0.75rem";
+      li.textContent = "Δεν βρέθηκαν αποτελέσματα.";
+      searchResults.appendChild(li);
+      return;
+    }
+
+    if (searchResultsHeading) {
+      searchResultsHeading.textContent = `Αποτελέσματα αναζήτησης (${currentMatches.length})`;
+    }
+
+    currentMatches.slice(0, visibleCount).forEach((item) => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = item.url;
+      a.addEventListener("click", () => searchDialog.close());
+
+      const mainDiv = document.createElement("div");
+      mainDiv.className = "spotlight-res-main";
+
+      const titleSpan = document.createElement("span");
+      titleSpan.className = "spotlight-res-title";
+      titleSpan.textContent = item.title;
+      mainDiv.appendChild(titleSpan);
+
+      if (item.summary) {
+        const sumSpan = document.createElement("span");
+        sumSpan.className = "spotlight-res-summary";
+        sumSpan.textContent = item.summary;
+        mainDiv.appendChild(sumSpan);
+      }
+
+      const dateSpan = document.createElement("span");
+      dateSpan.className = "spotlight-res-date";
+      dateSpan.textContent = item.date;
+
+      a.appendChild(mainDiv);
+      a.appendChild(dateSpan);
+      li.appendChild(a);
+      searchResults.appendChild(li);
+    });
+
+    if (searchMoreWrap && searchMoreBtn) {
+      const remaining = currentMatches.length - visibleCount;
+      if (remaining > 0) {
+        searchMoreWrap.hidden = false;
+        searchMoreBtn.textContent = `Εμφάνιση περισσότερων (+${Math.min(remaining, 20)} από ${remaining} ακόμα)`;
+      } else {
+        searchMoreWrap.hidden = true;
+      }
+    }
+  }
+
+  async function runSearch() {
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q) {
+      searchResultsWrap.hidden = true;
+      searchResults.innerHTML = "";
+      if (searchMoreWrap) searchMoreWrap.hidden = true;
+      return;
+    }
+    const index = await loadSearchIndex();
+    searchResultsWrap.hidden = false;
+    visibleCount = 20;
+    currentMatches = index.filter((item) => {
+      const cats = Array.isArray(item.categories) ? item.categories.join(" ").toLowerCase() : "";
+      return (
+        item.title.toLowerCase().includes(q) ||
+        item.summary.toLowerCase().includes(q) ||
+        cats.includes(q)
+      );
+    });
+    renderSearchResults();
+  }
 
   if (searchDialog && openSearchBtn && searchInput && searchResults && searchResultsWrap) {
-    openSearchBtn.addEventListener("click", async () => {
+    openSearchBtn.addEventListener("click", () => {
       searchDialog.showModal();
       searchInput.focus();
-      if (!searchIndex) {
-        try {
-          const res = await fetch("/index.json");
-          searchIndex = await res.json();
-        } catch (_) {
-          searchIndex = [];
-        }
-      }
+      loadSearchIndex();
     });
 
     closeSearchBtn?.addEventListener("click", () => searchDialog.close());
@@ -181,37 +278,21 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     });
 
     searchInput.addEventListener("input", () => {
-      const q = searchInput.value.trim().toLowerCase();
-      searchResults.innerHTML = "";
-      if (!q || !searchIndex) {
-        searchResultsWrap.hidden = true;
-        return;
+      runSearch();
+    });
+
+    searchInput.addEventListener("keydown", async (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        await runSearch();
+        const firstLink = searchResults.querySelector("a");
+        if (firstLink) firstLink.focus();
       }
-      searchResultsWrap.hidden = false;
-      const matches = searchIndex
-        .filter((item) => item.title.toLowerCase().includes(q) || item.summary.toLowerCase().includes(q))
-        .slice(0, 12);
-      if (!matches.length) {
-        const li = document.createElement("li");
-        li.style.paddingBlock = "0.75rem";
-        li.textContent = "Δεν βρέθηκαν αποτελέσματα.";
-        searchResults.appendChild(li);
-        return;
-      }
-      matches.forEach((item) => {
-        const li = document.createElement("li");
-        const a = document.createElement("a");
-        a.href = item.url;
-        const titleSpan = document.createElement("span");
-        titleSpan.textContent = item.title;
-        const dateSpan = document.createElement("span");
-        dateSpan.className = "spotlight-res-date";
-        dateSpan.textContent = item.date;
-        a.appendChild(titleSpan);
-        a.appendChild(dateSpan);
-        li.appendChild(a);
-        searchResults.appendChild(li);
-      });
+    });
+
+    searchMoreBtn?.addEventListener("click", () => {
+      visibleCount += 20;
+      renderSearchResults();
     });
   }
 
