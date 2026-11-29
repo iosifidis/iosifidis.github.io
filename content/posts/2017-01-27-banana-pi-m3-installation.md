@@ -52,17 +52,26 @@ fdisk -l
 /dev/mmcblk1  
 Switch to the path of images (copy the 7GB image to a USB. Plug it and mount it), and run the command  
   
-sudo dd if=bpi-m3-new-image-debian-8-jessie.img of=/dev/mmcblk1 bs=10MB  
+```bash
+sudo dd if=bpi-m3-new-image-debian-8-jessie.img of=/dev/mmcblk1 bs=10MB
+```
+
 When finish burning, remove the SD card, and restart the BPI-M3. Check if the system starts normally on the EMMC flash boot.  
   
 Now update and upgrade the system  
   
-apt-get update && apt-get upgrade  
+```bash
+apt-get update && apt-get upgrade
+```
+
 **SYSTEMD**  
   
 Something that bothered me was the fact that didnt' have systemd installed so I installed it myself. Some people hate it, I personally can use it easier than the systemv-init.  
   
-apt-get install systemd systemd-sysv  
+```bash
+apt-get install systemd systemd-sysv
+```
+
 reboot  
 ![](https://www.dropbox.com/s/nbop876wxx0idnq/bananapim3-terminal.png?raw=1)  
 It's Banana Pi M3 ;-)  
@@ -70,8 +79,11 @@ It's Banana Pi M3 ;-)
   
 Next step, I mounted a USB as storage for seedbox and save some files. I prefer NTFS as system files.  
   
-apt-get install ntfs-3g  
-mkdir /media/sd  
+```bash
+apt-get install ntfs-3g
+mkdir /media/sd
+```
+
 Then I edit fstab (_nano /etc/fstab_) and add the USB (named as sd) to mount it automatically after reboot.   
   
 # [file system] [dir] [type] [options] [dump] [pass]  
@@ -123,7 +135,9 @@ Edit to this:
 PermitRootLogin no  
 Restart the service  
   
-systemctl restart sshd  
+```bash
+systemctl restart sshd
+```
   
 **2\. Install freedns with Inadyn**  
   
@@ -131,7 +145,10 @@ I had to use a ddns service to update my external IP. My router doesn't have all
   
 First of all install **inadyn**.  
   
-apt-get install inadyn curl  
+```bash
+apt-get install inadyn curl
+```
+
 Then edit the conf file  
   
 nano /etc/inadyn.conf  
@@ -173,8 +190,11 @@ WantedBy=multi-user.target
   
 Now you can start the service.  
   
-systemctl start inadyn.service  
-systemctl enable inadyn.service  
+```bash
+systemctl start inadyn.service
+systemctl enable inadyn.service
+```
+
 Wait for couple of minutes until there's an update of the external IP.  
   
   
@@ -187,11 +207,16 @@ I can install ZNC from official repositories but it's old version. New versions 
   
 Let's start the procedure. First of all download the latest version.  
   
-wget http://znc.in/releases/znc-1.6.4.tar.gz  
+```bash
+wget http://znc.in/releases/znc-1.6.4.tar.gz
+```
   
 or  
   
-wget http://znc.in/releases/znc-latest.tar.gz  
+```bash
+wget http://znc.in/releases/znc-latest.tar.gz
+```
+
 then decompress and move to the folder  
   
 tar -xzvf znc-1.6.4.tar.gz  
@@ -221,7 +246,10 @@ You see that I promote [Nextcloud](</categories/nextcloud/>) as cloud solution. 
   
 Let's see how to install it. First of all, update and install the following  
   
-apt-get update && apt-get upgrade -y && apt-get install screen -y  
+```bash
+apt-get update && apt-get upgrade -y && apt-get install screen -y
+```
+
 Edit the sources list  
   
 nano /etc/apt/sources.list  
@@ -232,7 +260,10 @@ deb-src http://ftp.de.debian.org/debian/ unstable main non-free contrib
   
 then install megatools  
   
-apt-get update && apt-get install megatools -y  
+```bash
+apt-get update && apt-get install megatools -y
+```
+
 after you install megatools, edit the sources.list file and either delete the 2 repos or just add the # to comment them. You don't want to upgrade from those repositories.  
   
 Log off the administrator and log in as user. Create the file with your credentials.  
@@ -249,7 +280,10 @@ save the file and now you can upload the file you want.
   
 I have a folder in the SD card (created as root)  
   
-mkdir /media/sd/megatools  
+```bash
+mkdir /media/sd/megatools
+```
+
 to sync your files, use the command  
   
 megacopy --local megatools --remote /Root/Uploads  
@@ -262,7 +296,10 @@ I have a bitcoin miner on USB. It's not as profitable as I thought. But since I 
   
 There are 2 ways. I use the second one. First of all install bfgminer.  
   
-apt-get install bfgminer  
+```bash
+apt-get install bfgminer
+```
+
 From your registration on the service, you have credentials for your worker. Let's assume there are  
 **WORKER:** _username.worker1_  
 **PASSWORD:** _PASSWORD_  
@@ -276,7 +313,10 @@ and add the following (it depends on where you do the mining)
 bfgminer -o stratum+tcp://stratum.bitcoin.cz:3333 -u username.worker1 -p PASSWORD -S all  
 do it executable  
   
-chmod +x bitcoin.sh  
+```bash
+chmod +x bitcoin.sh
+```
+
 and then run it (**./bitcoin.sh**). You can add the sign "&" to run in the background. You have to run the same command after reboot.   
   
 I prefer **systemd**.  
@@ -317,8 +357,11 @@ WantedBy=network-online.target
   
 and start and enable the service.  
   
-systemctl start bitcoin.service  
-systemctl enable bitcoin.service  
+```bash
+systemctl start bitcoin.service
+systemctl enable bitcoin.service
+```
+
 See more information about the .service file, [here](<https://github.com/pgremo/piminer/blob/master/roles/miner/files/usr/lib/systemd/system/bfgminer.service>) and about the .conf file, [here](<https://github.com/lmacken/bfgminer-ansible/blob/master/bfgminer.conf>).  
   
 https://github.com/pgremo/piminer/blob/master/roles/miner/files/usr/lib/systemd/system/bfgminer.service  
@@ -333,12 +376,18 @@ I used the [tutorial for raspberry pi](<http://www.howtogeek.com/142044/how-to-t
   
 First of all, make sure you create the folders on the sd card, so everything will be saved there.  
   
-mkdir /media/sd/complete  
+```bash
+mkdir /media/sd/complete
+```
+
 you can create another folder to save the files during the download procedure.  
   
 Let's start setup deluge  
   
-apt-get install deluged deluge-console  
+```bash
+apt-get install deluged deluge-console
+```
+
 now run the daemon (create a configuration file) and then shut it down  
   
 deluged  
@@ -374,11 +423,16 @@ pkill deluged
 deluged  
 You can start and enable the service on systemd everytime you reboot.  
   
-systemctl start deluged  
-systemctl enable deluged  
+```bash
+systemctl start deluged
+systemctl enable deluged
+```
+
 Now you can connect with desktop client but I prefer the web interface although I'll have less features than the thinclient.  
   
-apt-get install python-mako deluge-web  
+```bash
+apt-get install python-mako deluge-web
+```
   
 now run the web UI  
   

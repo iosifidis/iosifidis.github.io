@@ -34,7 +34,10 @@ Include = /etc/pacman.d/mirrorlist
   
 Οπότε αυτό που [προτείνεται στο wiki](<https://wiki.archlinux.org/index.php/VirtualBox#Install_the_Guest_Additions>) είναι να εγκαταστήσετε το πακέτο:  
   
-pacman -S virtualbox-guest-utils virtualbox-guest-modules  
+```bash
+pacman -S virtualbox-guest-utils virtualbox-guest-modules
+```
+
 και να επανεκκινήσετε.  
   
 ΣΗΜΕΙΩΣΗ: Σε περίπτωση που έχετε εγκαταστήσει το προτεινόμενο ISO από το VirtualBox (με το μήνυμα Unable to determine your Linux distribution), θα πρέπει να αφαιρέσετε τα αρχεία ως εξής:  

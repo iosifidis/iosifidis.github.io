@@ -33,7 +33,10 @@ STOP_CHARGE_THRESH_BAT1="**85** "
 ### **Εγκατάσταση TPL**
 
 Βλέποντας στον επίσημο ιστότοπο TLP στον σύνδεσμο <https://linrunner.de/tlp/> , τα βήματα εγκατάστασης και η εκτέλεση του είναι αρκετά εύκολα. sudo zypper in tlp-rdw  
-sudo systemctl enable tlp   
+
+```bash
+sudo systemctl enable tlp
+```
 
 ### **Διαμόρφωση TLP**
 
@@ -84,7 +87,11 @@ sudo systemctl enable tlp
 ### **Εκτέλεση TLP**
 
 Αφού πραγματοποιήσετε τη ρύθμιση που θέλετε, το TLP είναι έτοιμο για εκτέλεση  
-sudo systemctl restart tlp  
+
+```bash
+sudo systemctl restart tlp
+```
+
 sudo tlp start #εκκίνηση tlp  
 sudo tlp-stat -s #προβολή κατάστασης tlp  
 sudo tlp-stat -c #για να δείτε ποια ρύθμιση εκτελείται   

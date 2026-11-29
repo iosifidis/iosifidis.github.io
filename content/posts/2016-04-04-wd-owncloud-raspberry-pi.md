@@ -59,5 +59,8 @@ Root password is **ubuntu**.
   
 And then update it:  
   
-sudo snappy update  
+```bash
+sudo snappy update
+```
+
 Next post will be about how to use Ubuntu Snappy and how to setup ownCloud.

@@ -55,7 +55,10 @@ H μόνη αρχιτεκτονική που θα υποστηρίζεται σ�
   
 Εάν εγκαθιστάτε από NET Install είστε εντάξει. Εάν εγκαθιστάτε από DVD πρέπει να κάνετε μια αναβάθμιση με την εντολή:  
   
-sudo zypper up  
+```bash
+sudo zypper up
+```
+
 **2\. Εγκατάσταση CODECS**  
   
 Αυτό γίνεται εύκολα με το 1-click-install (υπάρχει αντίστοιχο και σε KDE ενώ το παρακάτω ισχύει και για XFCE-MATE):  
@@ -93,7 +96,9 @@ nothing provides libcrypto.so.10()(64bit) needed by viber-6.0.1.5-2.x86_64
   
 Κατεβάστε το rpm και ανοίξτε το τερματικό στην τοποθεσία που το κατεβάσατε και δώστε την εντολή:  
   
-sudo rpm -ivh --nodeps viber.rpm  
+```bash
+sudo rpm -ivh --nodeps viber.rpm
+```
   
 Αν κατάλαβα καλά, ίσως χρειαστεί κάποια αλλαγή στα "-ivh" -> "-uvh".  
   
@@ -104,7 +109,10 @@ sudo rpm -ivh --nodeps viber.rpm
   
 Το Teamviewer τρέχει μια υπηρεσία μόνιμα. Επειδή δεν χρειάζεται, μπορείτε να την απενεργοποιήσετε με την εντολή:  
   
-sudo systemctl disable teamviewerd  
+```bash
+sudo systemctl disable teamviewerd
+```
+
 Την εντολή αυτήν, θα την προσθέσουμε στο bashrc μας (θα δείτε παρακάτω). Πριν τρέξετε το Teamviewer, θα εκτελέσετε το alias που έχετε εισάγει στο bashrc και μετά θα εκτελείτε το Teamviewer.  
   
 * [SmartGithg](<https://www.syntevo.com/smartgit/download/>)  
@@ -116,13 +124,19 @@ sudo systemctl disable teamviewerd
   
 Τα παρακάτω προγράμματα πιθανό τα χρησιμοποιώ προσωπικά. Πιθανό να μην σας χρειάζονται όλα (πιθανό να αλλάξω μερικά με τον καιρό). Οπότε πράξτε ανάλογα.  
   
-sudo zypper install audacity mc gtranslator poedit gnome-subtitles gparted meld git hplip youtube-dl smplayer easytag gnome-common dconf-editor gcc aria2 imagewriter gnome-boxes make sox htop megatools filezilla gnome-gmail-notifier photorec testdisk powertop typelib-1_0-Vte-2.91 alacare nano hexchat libfuse2 simplescreenrecorder epiphany vlc alpine menulibre live-fat-stick live-grub-stick live-usb-gui openjpeg openjpeg2 gimp-save-for-web aspell-el python3-tk  
+```bash
+sudo zypper install audacity mc gtranslator poedit gnome-subtitles gparted meld git hplip youtube-dl smplayer easytag gnome-common dconf-editor gcc aria2 imagewriter gnome-boxes make sox htop megatools filezilla gnome-gmail-notifier photorec testdisk powertop typelib-1_0-Vte-2.91 alacare nano hexchat libfuse2 simplescreenrecorder epiphany vlc alpine menulibre live-fat-stick live-grub-stick live-usb-gui openjpeg openjpeg2 gimp-save-for-web aspell-el python3-tk
+```
+
 Λάβετε ένα αρχείο με τα εγκατεστημένα προγράμματα με την εντολή:  
   
 rpm -qa > installed-software.bak  
 Και η εγκατάστασή τους γίνεται με την εντολή:  
   
-sudo zypper install $(cat installed-software.bak)  
+```bash
+sudo zypper install $(cat installed-software.bak)
+```
+
 **5\. Ρυθμίσεις δίσκου SSD**  
   
 Εάν διαθέτετε δίσκο SSD, τότε [δείτε αυτό το άρθρο](</2013/08/ssd.html>).  

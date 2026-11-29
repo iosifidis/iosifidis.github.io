@@ -112,7 +112,9 @@ curl -sSL https://raw.githubusercontent.com/nextcloud/nextcloudpi/master/install
 ![Nextcloud Pi web interface](https://camo.githubusercontent.com/313d3f465fd04a142f8308240e3d3e5a2eab7529/68747470733a2f2f6f776e796f7572626974732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30372f7765622d6c657473656e63727970742e6a7067)  
 ή μέσω τερματικού με την εντολή:   
   
-sudo ncp-config   
+```bash
+sudo ncp-config
+```
   
 ![Nextcloud Pi terminal](https://camo.githubusercontent.com/4b2c6bbb044a6bd59a01582017fa91ab85e023a5/68747470733a2f2f6f776e796f7572626974732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30332f6e63702d636f6e662d373030783435362e6a7067)  
   
@@ -131,11 +133,15 @@ sudo ncp-config
   
 Για υπολογιστή x86 χρησιμοποιείστε την εντολή (μία γραμμή):  
   
-docker run -d -p 4443:4443 -p 443:443 -p 80:80 -v ncdata:/data --name nextcloudpi ownyourbits/nextcloudpi-x86 $DOMAIN  
+```bash
+docker run -d -p 4443:4443 -p 443:443 -p 80:80 -v ncdata:/data --name nextcloudpi ownyourbits/nextcloudpi-x86 $DOMAIN
+```
   
 Ενώ για ARM την εντολή (μία γραμμή):  
   
-docker run -d -p 4443:4443 -p 443:443 -p 80:80 -v ncdata:/data --name nextcloudpi ownyourbits/nextcloudpi-armhf $DOMAIN  
+```bash
+docker run -d -p 4443:4443 -p 443:443 -p 80:80 -v ncdata:/data --name nextcloudpi ownyourbits/nextcloudpi-armhf $DOMAIN
+```
   
   
 

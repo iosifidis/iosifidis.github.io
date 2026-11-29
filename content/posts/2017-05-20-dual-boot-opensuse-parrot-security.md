@@ -56,11 +56,14 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
   
 Δίνω το σετ των εντολών:  
   
-sudo mount /dev/sdb3 /mnt  
-sudo mount --bind /dev /mnt/dev  
-sudo mount --bind /proc /mnt/proc  
-sudo mount --bind /sys /mnt/sys  
-sudo chroot /mnt  
+```bash
+sudo mount /dev/sdb3 /mnt
+sudo mount --bind /dev /mnt/dev
+sudo mount --bind /proc /mnt/proc
+sudo mount --bind /sys /mnt/sys
+sudo chroot /mnt
+```
+
 update-initramfs -u  
 grub-install --recheck /dev/sdb  
 update-grub  

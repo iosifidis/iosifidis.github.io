@@ -65,9 +65,15 @@ rdesktop -g 1024x768 -u Administrator IP
 **Flatpak**  
 Για όλες τις διανομές.  
 Αν δεν έχετε εγκατεστημένο το flatpak:  
-flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo  
+
+```bash
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
   
-flatpak install org.gnome.Connections   
+```bash
+flatpak install org.gnome.Connections
+```
+
 **Χρήση**  
 Από την υπηρεσία ~okeanos, έχουμε λάβει μια IP που ακούει το εικονικό μηχάνημα, ξέρουμε την πόρτα που ακούει, την _3389_ (αν και δεν θα χρειαστεί εδώ), ξέρουμε τον χρήστη που είναι ο **Administrator** καθώς και το συνθηματικό που μας έδωσε κατά την εγκατάσταση.  
   
@@ -89,12 +95,19 @@ flatpak install org.gnome.Connections
 **Flapak**  
 Για όλες τις διανομές.  
 Αν δεν έχετε εγκατεστημένο το flatpak:  
-flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo  
+
+```bash
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
   
 # Για να έχετε τα codecs H.264 flatpak install org.freedesktop.Platform  
-flatpak install org.freedesktop.Platform.openh264  
-flatpak install --user flathub org.remmina.Remmina  
-flatpak run --user org.remmina.Remmina   
+
+```bash
+flatpak install org.freedesktop.Platform.openh264
+flatpak install --user flathub org.remmina.Remmina
+flatpak run --user org.remmina.Remmina
+```
+
 **Snap**  
 Για διανομές Ubuntu based ή που χρησιμοποιούν snap.  
 # sudo snap install remmina   

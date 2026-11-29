@@ -28,7 +28,10 @@ author: "Efstathios Iosifidis"
   
 Καταρχήν εγκαταστήστε τα εργαλεία (εάν δεν είναι ήδη εγκατεστημένα).  
   
-sudo zypper in udftools  
+```bash
+sudo zypper in udftools
+```
+
 Στη συνέχεια βρείτε με ποιο χαρακτηριστικό γράμμα αναγνωρίζει το USB σας (πχ έστω sdb).   
 Μπορείτε να το βρείτε με την εντολή   
   
@@ -36,10 +39,16 @@ sudo zypper in udftools
   
 Ακολουθεί η διαγραφή του πίνακα κατατμήσεων. Έστω ότι το USB βρίσκεται στο /dev/sdb:  
   
-sudo dd if=/dev/zero of=/dev/sdb bs=1M count=1  
+```bash
+sudo dd if=/dev/zero of=/dev/sdb bs=1M count=1
+```
+
 Τέλος διαμορφώστε το USB με το UDF.  
   
-sudo mkudffs --media-type=hd --utf8 --lvid=DriveLabel --vid=DriveLabel --fsid=DriveLabel /dev/sdb  
+```bash
+sudo mkudffs --media-type=hd --utf8 --lvid=DriveLabel --vid=DriveLabel --fsid=DriveLabel /dev/sdb
+```
+
 Όπου **DriveLabel** αλλάξτε το με αυτό που θέλετε εσείς.  
 Εναλλακτικά μπορείτε να προσθέσετε **-b 512** ώστε το μέγεθος των μπλοκ του συστήματος αρχείων να είναι το ίδίο με του USB.  
   

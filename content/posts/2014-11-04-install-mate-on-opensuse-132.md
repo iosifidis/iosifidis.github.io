@@ -83,11 +83,15 @@ Here are some images from ncurses YaST.
 ![YaST MATE Install](/images/opensuse/13.2/MATE/24.png)  
 or better use **zypper**. Here what you have to install:  
   
-zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma   
+```bash
+zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma
+```
   
 According to Benjamin, it's easier to install it using pattern. There wasn't a pattern when I was installing MATE. It will be available soon. So use the following command to install basic system (you should install some extra applications).  
   
-zypper in -t pattern mate_basis  
+```bash
+zypper in -t pattern mate_basis
+```
   
 Setup Window Manager:  
   
@@ -99,7 +103,9 @@ Go to **Desktop-- >Window Manager-->DEFAULT_WM** and add **mate-session**.
 ![mate-session](/images/opensuse/13.2/MATE/mate-session.png)  
 Personally, I like **LightDM** as Displaymanager. So install it:  
   
-zypper in lightdm  
+```bash
+zypper in lightdm
+```
   
 Then set it up on YaST. Go to **Desktop-- >Display Manager-->DISPLAYMANAGER** and write **lightdm**.  
   

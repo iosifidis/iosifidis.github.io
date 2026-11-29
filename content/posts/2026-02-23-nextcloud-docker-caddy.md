@@ -72,7 +72,9 @@ Kopia | Κρυπτογραφημένα, αυτοματοποιημένα backups
 Για να επικοινωνούν τα containers μεταξύ τους (π.χ. Caddy με Nextcloud), χρειάζεστε ένα κοινό εξωτερικό δίκτυο. Εκτελέστε:
     
     
-    docker network create web
+```bash
+docker network create web
+```
 
 ### 1.4 Εκκίνηση και Ρύθμιση Δικαιωμάτων
 
@@ -80,14 +82,19 @@ Kopia | Κρυπτογραφημένα, αυτοματοποιημένα backups
     
     
     cd /data/nextcloud
-    docker compose up -d
+
+```bash
+docker compose up -d
+```
 
 Στη συνέχεια, ρυθμίστε τα απαραίτητα δικαιώματα στους φακέλους — το Nextcloud FPM εκτελείται ως χρήστης `82` και το PostgreSQL ως χρήστης `70`:
     
     
-    sudo chown -R 82:82 /data/nextcloud/app /data/nextcloud/nc_data
-    sudo chown -R 70:70 /data/nextcloud/db
-    sudo chmod 700 /data/nextcloud/db
+```bash
+sudo chown -R 82:82 /data/nextcloud/app /data/nextcloud/nc_data
+sudo chown -R 70:70 /data/nextcloud/db
+sudo chmod 700 /data/nextcloud/db
+```
 
 **⚠ Σημαντικό:** Κατά την πρώτη εγκατάσταση μέσω browser, στο πεδίο «Φάκελος δεδομένων», εισάγετε `/var/www/data` (η διαδρομή εντός του container, όχι του host). 
 
@@ -111,7 +118,10 @@ Kopia | Κρυπτογραφημένα, αυτοματοποιημένα backups
     
     
     cd /data/caddy
-    docker compose up -d
+
+```bash
+docker compose up -d
+```
 
 Μετά από λίγα δευτερόλεπτα, το Nextcloud σας θα είναι προσβάσιμο στο `https://cloud.example.gr` με έγκυρο πιστοποιητικό SSL.
 
@@ -153,10 +163,12 @@ Kopia | Κρυπτογραφημένα, αυτοματοποιημένα backups
 Δημιουργήστε τους φακέλους του Kopia και ρυθμίστε τα δικαιώματα πρόσβασης ώστε το container να μπορεί να διαβάζει τα δεδομένα του Nextcloud:
     
     
-    sudo chmod -R o+rx /data/nextcloud/nc_data
-    sudo chmod -R o+rx /data/nextcloud/app/config
-    sudo chmod -R o+rx /data/backups/databases
-    sudo chmod o+r /data/backups/databases/nextcloud_db.sql
+```bash
+sudo chmod -R o+rx /data/nextcloud/nc_data
+sudo chmod -R o+rx /data/nextcloud/app/config
+sudo chmod -R o+rx /data/backups/databases
+sudo chmod o+r /data/backups/databases/nextcloud_db.sql
+```
 
 ### 4.2 Αυτόματο Dump Βάσης Δεδομένων (Cron Job)
 
@@ -179,7 +191,10 @@ Kopia | Κρυπτογραφημένα, αυτοματοποιημένα backups
   4. Ορίστε **Scheduling** στις 03:00 για καθημερινό τοπικό backup.
   5. Για το **απομακρυσμένο backup μέσω SFTP** , εκτελέστε από το τερματικό του container: 
          
-         docker exec -it kopia /bin/sh
+```bash
+docker exec -it kopia /bin/sh
+```
+
          kopia repository connect sftp \
            --host=sftp.example.com \
            --port=22 \

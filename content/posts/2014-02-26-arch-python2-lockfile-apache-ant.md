@@ -15,7 +15,9 @@ author: "Efstathios Iosifidis"
 ![Σφάλματα στην ενημέρωση του Arch Linux και λύση τους \(python2-lockfile, apache-ant\)](/images/arch/Archlinux-logo.png) Σήμερα ξεκίνησα μια ενημέρωση των πακέτων σε Arch Linux συστήματα που έχω εγκαταστήσει.  
 Δίνω την εντολή για ενημέρωση:  
   
-pacman -Syu  
+```bash
+pacman -Syu
+```
   
 Κατεβάζει τα πακέτα προς ενημέρωση και κολλάει στο σημείο:  
   
@@ -37,7 +39,9 @@ pacman-key --refresh-keys
   
 και μετά κανονικά αναβάθμιση  
   
-pacman -Syu  
+```bash
+pacman -Syu
+```
   
 Περνάει αυτό το σημείο με τον έλεγχο των κλειδιών και μου βγάζει το εξής σφάλμα:  
   
@@ -49,8 +53,12 @@ Errors occurred, no packages were upgraded.
   
 Αν και όπως λένε, η --force δεν συνίσταται, εμένα μου έκανε την δουλειά:  
   
-pacman -S --force apache-ant  
+```bash
+pacman -S --force apache-ant
+```
   
 και στη συνέχεια κανονική ενημέρωση  
   
+```bash
 pacman -Syyu
+```

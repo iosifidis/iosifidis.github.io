@@ -11,7 +11,9 @@ author: "Efstathios Iosifidis"
 Πως μπορούμε να πούμε στο XSANE να χρησιμοποιήσει scanner που βρίσκεται σε παράλληλη πόρτα;  
 Βρήκα όμως λύση με την εντολή:  
   
-sudo usermod -a -G lp username  
+```bash
+sudo usermod -a -G lp username
+```
   
 η οποία λύση δίνεται [εδώ](<http://ubuntuforums.org/showthread.php?t=1008227>)  
   

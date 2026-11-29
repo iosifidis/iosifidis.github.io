@@ -30,7 +30,10 @@ author: "Efstathios Iosifidis"
   
 Εάν η εγκατάσταση είναι μεγάλη και για να αποφύγετε timeouts, χρησιμοποιήστε την εντολή occ upgrade. Πως να το κάνετε; Ανοίξτε τερματικό μέσα στον φάκελο που έχετε το ownCloud και δώστε την εντολή (για openSUSE. Εάν είστε σε Debian, αλλάξτε τον χρήστη wwwrun σε www-data).  
   
-sudo -u wwwrun php occ upgrade  
+```bash
+sudo -u wwwrun php occ upgrade
+```
+
 Για περισσότερες πληροφορίες, δείτε [εδώ](<https://doc.owncloud.org/server/7.0/admin_manual/maintenance/update.html>).  
   
   
@@ -43,7 +46,10 @@ sudo -u wwwrun php occ upgrade
 mv owncloud owncloud_bak  
 Στη συνέχεια μεταβείτε στην σελίδα του [ownCloud](<http://owncloud.org>) και αντιγράψτε τον σύνδεσμο της τρέχουσας έκδοσης. Εδώ έχουμε την 8.2.1  
   
-wget https://download.owncloud.org/community/owncloud-8.2.1.tar.bz2  
+```bash
+wget https://download.owncloud.org/community/owncloud-8.2.1.tar.bz2
+```
+
 Στην συνέχεια αποσυμπιέστε το αρχείο.  
   
 tar xjf owncloud-8.2.1.tar.bz2  
@@ -52,5 +58,8 @@ tar xjf owncloud-8.2.1.tar.bz2
 cp ./owncloud_bak/config/config.php ./owncloud/config/  
 Τέλος δώστε και τα δικαιώματα (αυτό είναι σε openSUSE).  
   
-chown -R wwwrun ./owncloud  
+```bash
+chown -R wwwrun ./owncloud
+```
+
 Δείτε ότι δουλεύουν όλα ρολόι και σβήστε το συμπιεσμένο αρχείο αλλά και τον φάκελο που κρατήσατε αντίγραφο ασφαλείας.

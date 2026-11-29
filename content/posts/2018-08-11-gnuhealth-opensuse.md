@@ -80,7 +80,10 @@ openSUSE-gnuhealth-setup setup
 Συνδεθείτε ως root και ξεκινήστε τη βάση δεδομένων  
   
 su  
-systemctl start postgresql  
+
+```bash
+systemctl start postgresql
+```
   
 Αλλάξτε τις παραμέτρους του postgres. Πρέπει να συνδεθείτε ως **χρήστης postgres** , για να αποφύγετε ζητήματα εξουσιοδότησης. Έχετε εγκαταστήσει το nano ως πρόγραμμα επεξεργασίας και εξακολουθείτε να είστε συνδεδεμένοι ως χρήστης '_root_ '  
   
@@ -113,7 +116,10 @@ createdb mydb --encoding='UTF-8' --owner=tryton
 Εξέλθετε ως χρήστης _postgres_ και κάντε επανεκκίνηση της βάσης δεδομένων.  
   
 exit  
-systemctl restart postgresql  
+
+```bash
+systemctl restart postgresql
+```
   
 Ένα ακόμα βήμα προτού μπορέσετε να χρησιμοποιήσετε τη βάση δεδομένων - πρέπει να την αρχικοποιήσετε. Αυτό πρέπει να συμβαίνει με το χρήστη '**tryton** '. Καθώς εξακολουθείτε να είστε συνδεδεμένοι ως "**root** ":  
   
@@ -124,7 +130,9 @@ su tryton -s /bin/bash
   
 Ξεκινήστε τον διακομιστή (ως _root_)  
   
-systemctl start gnuhealth  
+```bash
+systemctl start gnuhealth
+```
   
 Ως αποτέλεσμα θα έχετε μια κενή βάση δεδομένων για το GNU Health με τις εγκατεστημένες βασικές ενότητες.  
   
@@ -135,7 +143,9 @@ systemctl start gnuhealth
   
 Εγκαταστείστε τον πελάτη:  
   
-zypper in gnuhealth-client  
+```bash
+zypper in gnuhealth-client
+```
   
 Ανοίξτε το πρόγραμμα-πελάτη GNU Health είτε επιλέγοντας το εικονίδιο από το μενού είτε από την εντολή εντολών με την εντολή **gnuhealth-client**. Μετακινηθείτε σε  
   

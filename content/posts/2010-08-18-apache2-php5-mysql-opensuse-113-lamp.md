@@ -180,7 +180,9 @@ yast2 -i php5-mysql php5-bcmath php5-bz2 php5-calendar php5-ctype php5-curl php5
   
 Το phpMyAdmin μπορεί να εγκατασταθεί:  
   
-zypper install http://download.opensuse.org/repositories/server:/php:/applications/openSUSE_11.3/noarch/phpMyAdmin-3.3.4-1.1.noarch.rpm  
+```bash
+zypper install http://download.opensuse.org/repositories/server:/php:/applications/openSUSE_11.3/noarch/phpMyAdmin-3.3.4-1.1.noarch.rpm
+```
   
 Μετά, ανοίξτε το phpMyAdmin από την διεύθυνση <http://192.168.0.100/phpMyAdmin/>:  
   

@@ -207,7 +207,9 @@ In this tutorial, I will run nextcloud with a https connection for the client. Y
   
 Create a new directory for the SSL file.  
   
-mkdir -p /etc/nginx/cert/  
+```bash
+mkdir -p /etc/nginx/cert/
+```
   
 And generate a new SSL certificate file with the the openssl command below.  
   
@@ -215,8 +217,10 @@ openssl req -new -x509 -days 365 -nodes -out /etc/nginx/cert/nextcloud.crt -keyo
   
 Finally, change the permission of all certificate files to 600 with chmod.  
   
-chmod 700 /etc/nginx/cert  
-chmod 600 /etc/nginx/cert/*  
+```bash
+chmod 700 /etc/nginx/cert
+chmod 600 /etc/nginx/cert/*
+```
   
 **Install Nextcloud**  
   

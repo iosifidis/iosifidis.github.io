@@ -19,7 +19,10 @@ author: "Efstathios Iosifidis"
   
 Η εγκατάσταση είναι εύκολη, μέσα από την εντολή:  
   
-sudo zypper install i3 dmenu i3status  
+```bash
+sudo zypper install i3 dmenu i3status
+```
+
 ή από το 1-click-install (ανάλογα με την έκδοση που έχετε):  
   
 <https://software.opensuse.org/package/i3>  
@@ -72,7 +75,10 @@ $mod+shift+ \--> Μετακίνηση των παραθύρων στην κατ�
   
 Η πιο σωστή είναι να μπει στο Xorg. Ανοίξτε το αρχείο:  
   
-sudo nano /etc/X11/xorg.conf.d/10-keyboard.conf   
+```bash
+sudo nano /etc/X11/xorg.conf.d/10-keyboard.conf
+```
+
 Και φροντίστε να έχει τις παρακάτω γραμμές (αλλάζει με _alt+shift_. Προτιμήστε αυτό εάν έχετε βάλει ως mod πλήκτρο το SUPER/WIN):  
   
 Section "InputClass"  

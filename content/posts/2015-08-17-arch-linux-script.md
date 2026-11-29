@@ -16,11 +16,15 @@ author: "Efstathios Iosifidis"
   
 Αφού έχετε κατεβάσει το ISO και έχετε εκκινήσει, δώστε στο τερματικό την εντολή:  
   
-wget -O arch-installer.sh http://goo.gl/qW5gL3  
+```bash
+wget -O arch-installer.sh http://goo.gl/qW5gL3
+```
   
 Στη συνέχεια αλλάξτε το σε εκτελέσιμο.  
   
-chmod +x arch-installer.sh  
+```bash
+chmod +x arch-installer.sh
+```
   
 Και ακολουθεί η εκτέλεσή του.  
   

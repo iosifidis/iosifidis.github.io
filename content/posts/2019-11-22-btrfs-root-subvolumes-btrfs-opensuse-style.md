@@ -49,9 +49,17 @@ mount /dev/sda1 /mnt
   
 btrfs subvolume create /mnt/@  
 btrfs subvolume create /mnt/@/.snapshots  
-mkdir /mnt/@/.snapshots/1  
+
+```bash
+mkdir /mnt/@/.snapshots/1
+```
+
 btrfs subvolume create /mnt/@/.snapshots/1/snapshot  
-mkdir -p /mnt/@/boot/grub2/  
+
+```bash
+mkdir -p /mnt/@/boot/grub2/
+```
+
 btrfs subvolume create /mnt/@/boot/grub2/i386-pc  
 btrfs subvolume create /mnt/@/boot/grub2/x86_64-efi  
 btrfs subvolume create /mnt/@/home  
@@ -59,7 +67,11 @@ btrfs subvolume create /mnt/@/opt
 btrfs subvoulme create /mnt/@/root  
 btrfs subvolume create /mnt/@/srv  
 btrfs subvolume create /mnt/@/tmp  
-mkdir /mnt/@/usr/  
+
+```bash
+mkdir /mnt/@/usr/
+```
+
 btrfs subvolume create /mnt/@/usr/local  
 btrfs subvolume create /mnt/@/var  
   
@@ -96,16 +108,18 @@ btrfs subvolume set-default $(btrfs subvolume list /mnt | grep "@/.snapshots/1/s
   
 9\. Τώρα πρέπει να δημιουργήσετε ένα σκελετό του συστήματος αρχείων για να προσαρτήσετε όλους τους υποτόμους.  
   
-mkdir /mnt/.snapshots  
-mkdir -p /mnt/boot/grub2/i386-pc  
-mkdir -p /mnt/boot/grub2/x86_64-efi  
-mkdir /mnt/home  
-mkdir /mnt/opt  
-mkdir /mnt/root  
-mkdir /mnt/srv  
-mkdir /mnt/tmp  
-mkdir -p /mnt/usr/local  
-mkdir /mnt/var  
+```bash
+mkdir /mnt/.snapshots
+mkdir -p /mnt/boot/grub2/i386-pc
+mkdir -p /mnt/boot/grub2/x86_64-efi
+mkdir /mnt/home
+mkdir /mnt/opt
+mkdir /mnt/root
+mkdir /mnt/srv
+mkdir /mnt/tmp
+mkdir -p /mnt/usr/local
+mkdir /mnt/var
+```
   
 10\. Προσαρτήστε όλους τους υποτόμους.  
   

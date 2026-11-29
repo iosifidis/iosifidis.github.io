@@ -39,4 +39,6 @@ ntfsundelete /dev/sdX1 -u -i 60 -d ./
   
 5\. Τώρα πρέπει να αλλάξετε τα δικαιώματα των αρχείων.  
   
+```bash
 chmod 777 file.jpg
+```

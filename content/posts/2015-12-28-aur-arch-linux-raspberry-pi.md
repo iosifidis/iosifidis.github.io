@@ -39,6 +39,8 @@ Server = http://repo.archlinux.fr/arm
   
 και εγκαταστήστε  
   
-pacman -Sy yaourt  
+```bash
+pacman -Sy yaourt
+```
   
 τέλος απενεργοποιήστε το αποθετήριο **archlinuxfr** που προσθέσατε.

@@ -21,7 +21,10 @@ author: "Efstathios Iosifidis"
   
 1\. Πρώτο αρχείο είναι το εξής:  
   
-sudo nano /etc/sysconfig/network/ifcfg-eth0  
+```bash
+sudo nano /etc/sysconfig/network/ifcfg-eth0
+```
+
 Εδώ εάν η κάρτα δικτύου σας έχει άλλο όνομα, θα βάλετε το αντίστοιχο όνομα (αντί για eth0). Συνήθως υπάρχει μέσα στον κατάλογο network. Το αρχείο σας πρέπει να το αλλάξετε και να είναι όπως το παρακάτω:  
   
 BOOTPROTO='static'  
@@ -39,13 +42,19 @@ USERCONTROL='no'
   
 2\. Επόμενο αρχείο που πρέπει να αλλάξετε είναι:  
   
-sudo nano /etc/sysconfig/network/routes  
+```bash
+sudo nano /etc/sysconfig/network/routes
+```
+
 και να γράψετε την IP του router σας.  
   
 default 192.168.1.1 - -   
 3\. Τέλος ελέξτε και το   
   
-sudo nano /etc/resolv.conf  
+```bash
+sudo nano /etc/resolv.conf
+```
+
 και εδώ εισάγετε την IP του router σας. Λογικά θα την έχει πάρει αυτόματα, αλλά για να είστε σίγουροι, τσεκάρετε το αρχείο αν την έχει.  
   
 nameserver 192.168.1.1

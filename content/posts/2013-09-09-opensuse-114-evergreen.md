@@ -21,7 +21,10 @@ author: "Efstathios Iosifidis"
 **ΤΕΡΜΑΤΙΚΟ**  
   
 Ίσως είναι ο πιο εύκολος τρόπος. Ανοίξτε τερματικό και δώστε την εντολή:  
-sudo zypper ar --refresh -r http://download.opensuse.org/evergreen/11.4/openSUSE:Evergreen:11.4.repo   
+
+```bash
+sudo zypper ar --refresh -r http://download.opensuse.org/evergreen/11.4/openSUSE:Evergreen:11.4.repo
+```
   
 ![](/images/opensuse/11_4_evergreen/terminal.png)  
   
@@ -29,7 +32,10 @@ sudo zypper ar --refresh -r http://download.opensuse.org/evergreen/11.4/openSUSE
 <!--more-->
 
 Η επόμενη αναβάθμιση, θα γίνει από το evergreen. Εσείς μπορείτε ανά τακτά χρονικά διαστήματα να ενημερώνετε το σύστημά σας ως root στο τερματικό:  
-zypper patch   
+
+```bash
+zypper patch
+```
   
 **ΜΕΣΩ YaST**  
   

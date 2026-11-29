@@ -65,6 +65,8 @@ author: "Efstathios Iosifidis"
   
 Ένας πιο σύντομος τρόπος είναι να δώσετε στο τερματικό την εντολή:  
   
-sudo /Applications/Install\ OS\ X\ Mavericks.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Mavericks.app --nointeraction  
+```bash
+sudo /Applications/Install\ OS\ X\ Mavericks.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Mavericks.app --nointeraction
+```
   
 Αφού δώσετε το συνθηματικό σας, θα περιμένετε μέχρι να γραφτεί στο USB.

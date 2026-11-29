@@ -18,16 +18,25 @@ author: "Efstathios Iosifidis"
 Είδαμε την πλήρη [εγκατάσταση του Arch Linux](</2013/09/arch-linux-egatastasi.html>). Προσωπικά έχω και τον εκτυπωτή HP LaserJet P1006. Πως θα τον κάνω να δουλέψει; Ακολούθησα κάποια βήματα που βρήκα αρχικά στο [link](<https://bbs.archlinux.org/viewtopic.php?id=163680>) αλλά νομίζω την πλήρη λύση δώθηκε στο [link](<http://superuser.com/questions/490713/arch-linux-cannot-start-cups-service-with-systemd>) σχετικά με το systemd.  
   
 1\. Αρχικά εγκαταστήστε τα _hplip_ και _hplip-plugin_ από το AUR.  
-yaourt -S hplip hplip-plugin   
+
+```bash
+yaourt -S hplip hplip-plugin
+```
   
 
 <!--more-->
 
 2\. Στη συνέχεια εκκινήστε το CUPS ως υπηρεσία.  
-systemctl start cups   
+
+```bash
+systemctl start cups
+```
   
 Ανοίξτε τους εκτυπωτές (στο System Menu του GNOME). Εάν μπορείτε να προσθέσετε κάποιον εκτυπωτή είστε ΟΚ. Μπορείτε να το ενεργοποιήσετε να εκτελείται κατά την εκκίνηση. Για σιγουριά, τσεκάρετε εάν υπάρχει το αρχείο **/usr/lib/systemd/system/cups.socket**  
-systemctl enable cups   
+
+```bash
+systemctl enable cups
+```
   
 Εάν δεν μπορείτε να προσθέσετε εκτυπωτή, τότε θα χρειαστεί να δημιουργήσετε το αρχείο που αναφέρθηκε παραπάνω ως εξής:  
 nano /etc/systemd/system/cups.socket   

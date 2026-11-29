@@ -49,8 +49,11 @@ author: "Efstathios Iosifidis"
 Εναλλακτικά με τερματικό, μπορείτε να χρησιμοποιήσετε τις εντολές:  
   
 \- Για openSUSE Leap 15.2: su -  
-zypper ar http://download.opensuse.org/repositories/devel:/tools:/ide/openSUSE_Leap_15.2/ devel:tools:ide  
-zypper in codeblocks   
+
+```bash
+zypper ar http://download.opensuse.org/repositories/devel:/tools:/ide/openSUSE_Leap_15.2/ devel:tools:ide
+zypper in codeblocks
+```
 
 ### Εγκατάσταση σε Arch Linux
 
@@ -61,8 +64,11 @@ zypper in codeblocks
 Σε Ubuntu, θα βρείτε τα πάντα στην διεύθυνση <https://launchpad.net/~codeblocks-devs>. Μάλιστα εντύπωση που έκανε που το διατηρεί Ελληνας.  
   
 Εδώ θα πρέπει να προσθέσετε το αποθετήριο και μετά να κάνετε μια ενημέρωση των αποθετηρίων, καταλήγοντας στην εγκατάσταση με τις παρακάτω εντολές: sudo add-apt-repository ppa:codeblocks-devs/release  
-sudo apt-get update  
-sudo apt-get install codeblocks codeblocks-contrib   
+
+```bash
+sudo apt-get update
+sudo apt-get install codeblocks codeblocks-contrib
+```
   
 Ελπίζουμε να μην βρήκατε ιδιαίτερα δύσκολη την εγκατάσταση του Code::Blocks.  
 ![Code::Blocks](/images/opensuse/codeblocks.png) Αφού εγκαταστήσαμε το Code::Blocks και γράψαμε τους πρώτους κώδικες σε C, επόμενη κίνηση ήταν να βρούμε ένα όμορφο χρώμα για τα παράθυρά μας, που να ταιριάζει και να μην κουράζει το μάτι. Δυστυχώς από τα υπάρχοντα, δεν μου άρεσε κάποιο, οπότε ξεκίνησε το ψάξιμο για αλλαγή του θέματος.  

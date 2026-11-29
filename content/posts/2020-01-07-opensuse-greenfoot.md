@@ -35,7 +35,9 @@ author: "Efstathios Iosifidis"
   
 Εγκατάσταση του πακέτου **java-1_8_0-openjdk-devel** (πιθανό να θέλει και άλλα πακέτα. Εγώ εγκατέστησα java develipement pattern από το Yast).  
   
-sudo zypper in java-1_8_0-openjdk-devel  
+```bash
+sudo zypper in java-1_8_0-openjdk-devel
+```
   
 Στη συνέχεια ελέξτε την έκδοση της java με την εντολή:  
   
@@ -49,7 +51,9 @@ OpenJDK 64-Bit Server VM (build 25.232-b09, mixed mode)
   
 Με την εντολή θα χρειαστεί να επιλέξετε πως θα εκτελείται η Java:  
   
-sudo update-alternatives --config java  
+```bash
+sudo update-alternatives --config java
+```
   
 τσεκάρετε την επιλογή:  
   

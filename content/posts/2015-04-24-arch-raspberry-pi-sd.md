@@ -23,7 +23,9 @@ cat /proc/partitions
   
 2\. Πάμε τώρα να φτιάξουμε τις κατατμήσεις με την εντολή (μπορείτε να φτιάξετε κατατμήσεις και γραφικά με το gparted):  
   
-sudo fdisk /dev/mmcblk0  
+```bash
+sudo fdisk /dev/mmcblk0
+```
   
 Διαγράψτε όλες τις κατατμήσεις και δημιουργήστε νέες:  
   
@@ -51,33 +53,49 @@ sudo fdisk /dev/mmcblk0
   
 * Για την κατάτμηση /boot σε FAT  
   
-sudo mkfs.vfat /dev/mmcblk0p1  
-mkdir boot  
-sudo mount /dev/mmcblk0p1 boot  
+```bash
+sudo mkfs.vfat /dev/mmcblk0p1
+mkdir boot
+sudo mount /dev/mmcblk0p1 boot
+```
+
 * Για την κατάτμηση /root σε ext4  
   
-sudo mkfs.ext4 /dev/mmcblk0p2  
-mkdir root  
-sudo mount /dev/mmcblk0p2 root  
+```bash
+sudo mkfs.ext4 /dev/mmcblk0p2
+mkdir root
+sudo mount /dev/mmcblk0p2 root
+```
   
 4\. Κατεβάστε το τελευταίο στιγμιότυπο:  
   
-wget http://archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz  
+```bash
+wget http://archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz
+```
   
 5\. Αποσυμπιέστε το ως root (σε μερικές διανομές καλύτερα είναι να μπείτε ως su -)  
   
-sudo bsdtar -xpf ArchLinuxARM-rpi-latest.tar.gz -C root  
+```bash
+sudo bsdtar -xpf ArchLinuxARM-rpi-latest.tar.gz -C root
+```
+
 Και συγχρονίστε  
   
-sudo sync  
+```bash
+sudo sync
+```
   
 6\. Μετακινείστε τα αρχεία boot στην κατάτμηση  
   
-sudo mv root/boot/* boot  
+```bash
+sudo mv root/boot/* boot
+```
   
 7\. Αποπροσαρτήστε τις κατατμήσεις:  
   
-sudo umount boot root  
+```bash
+sudo umount boot root
+```
   
 8\. Εισάγετε την κάρτα στο Raspberry Pi και εκκινείστε το. Για να εισέλθετε, δείτε ποια IP έχει το Raspberry και ανοίξτε τερματικό:  
   
@@ -88,4 +106,6 @@ User: root
 Password: root  
 αφού μπείτε, κάντε μια ενημέρωση με  
   
+```bash
 pacman -Syu
+```

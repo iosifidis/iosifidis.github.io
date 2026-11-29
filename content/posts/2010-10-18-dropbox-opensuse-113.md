@@ -30,7 +30,9 @@ http://download.opensuse.org/repositories/openSUSE:/11.2:/Contrib/standard/
   
 2\. Ανοίξτε το τερματικό και δώστε την εντολή ως root (su):  
   
-zypper in dropbox nautilus-dropbox  
+```bash
+zypper in dropbox nautilus-dropbox
+```
   
 3\. Κλείστε το τερματικό ως root και μπείτε ξανά ως απλοί χρήστες:  
   

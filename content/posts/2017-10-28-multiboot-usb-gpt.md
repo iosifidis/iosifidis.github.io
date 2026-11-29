@@ -20,7 +20,10 @@ author: "Efstathios Iosifidis"
   
 Καταρχήν, πρέπει να γίνετε root.  
   
-sudo su  
+```bash
+sudo su
+```
+
 Στην συνέχεια, πρέπει να δούμε σε ποιο σημείο έχει γίνει προσάρτηση. Υπάρχουν πολλοί τρόποι, αλλά εδώ θα χρησιμοποιήσετε τον παρακάτω:  
   
 fdisk -l  
@@ -170,15 +173,23 @@ mkfs.ext4 -L ISO /dev/sdb3
   
 Στην συνέχεια, φτιάξτε 2 φακέλους μέσα στον mnt, για να προσαρτήσετε τις κατατμήσεις.   
   
-mkdir /mnt/efi  
-mkdir /mnt/data  
+```bash
+mkdir /mnt/efi
+mkdir /mnt/data
+```
+
 mount /dev/sdb2 /mnt/efi/  
 mount /dev/sdb3 /mnt/data/  
-mkdir /mnt/data/boot  
+
+```bash
+mkdir /mnt/data/boot
+```
   
 Η δοκιμή έγινε σε 32bit σύστημα με βάση το Ubuntu. Οπότε έπρεπε να εγκαταστήσω και το παρακάτω πακέτο.  
   
-apt-get install grub-efi-amd64  
+```bash
+apt-get install grub-efi-amd64
+```
   
 Εσείς εάν έχετε 64bit λειτουργικό σύστημα, ίσως διαφέρει το πακέτο, ίσως να μην σας χρειάζεται.  
   

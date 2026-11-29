@@ -20,7 +20,10 @@ author: "Efstathios Iosifidis"
 Αρχικά κάντε μια ενημέρωση. Πως μπορείτε να το κάνετε αυτό; Ανοίξτε το YaST και πατήστε το εικονίδιο **Online Update**.  
 Αν είστε του τερματικού, δώστε την εντολή:  
   
-zypper up   
+```bash
+zypper up
+```
+
 **2\. Εγκατάσταση CODECS**  
   
 Αυτό γίνεται εύκολα με το 1-click-install:  
@@ -29,11 +32,16 @@ zypper up
   
 Εάν ενδιαφέρεστε να το κάνετε χειροκίνητα, πρέπει να εκτελέσετε τις παρακάτω εντολές:  
   
-zypper ar -f -n packman-essentials http://packman.inode.at/suse/openSUSE_13.2/Essentials/ packman-essentials  
-zypper ar -f -n packman-multimedia http://packman.inode.at/suse/openSUSE_13.2/Multimedia/ packman-multimedia  
+```bash
+zypper ar -f -n packman-essentials http://packman.inode.at/suse/openSUSE_13.2/Essentials/ packman-essentials
+zypper ar -f -n packman-multimedia http://packman.inode.at/suse/openSUSE_13.2/Multimedia/ packman-multimedia
+```
   
 και στη συνέχεια:   
-zypper install libxine2-codecs k3b-codecs ffmpeg lame gstreamer-plugins-bad gstreamer-plugins-ugly gstreamer-plugins-ugly-orig-addon gstreamer-plugins-libav gstreamer-0_10-plugins-bad gstreamer-0_10-plugins-ugly gstreamer-0_10-plugins-ugly-orig-addon gstreamer-0_10-plugins-ffmpeg libdvdcss2 w32codec-all  
+
+```bash
+zypper install libxine2-codecs k3b-codecs ffmpeg lame gstreamer-plugins-bad gstreamer-plugins-ugly gstreamer-plugins-ugly-orig-addon gstreamer-plugins-libav gstreamer-0_10-plugins-bad gstreamer-0_10-plugins-ugly gstreamer-0_10-plugins-ugly-orig-addon gstreamer-0_10-plugins-ffmpeg libdvdcss2 w32codec-all
+```
 
 <!--more-->
 
@@ -49,7 +57,10 @@ zypper install libxine2-codecs k3b-codecs ffmpeg lame gstreamer-plugins-bad gstr
   
 * [Skype](<http://www.skype.com/en/download-skype/skype-for-computer/>): Για 64bit συστήματα, εγκαταστήστε τα παρακάτω  
   
-zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontrol libv4l libv4l-32bit libv4l1-0 libv4l1-0-32bit libv4l2-0 libv4l2-0-32bit libv4lconvert0 libv4lconvert0-32bit libqt4 libqt4-x11 libqt4-dbus-1 libsigc++2 libpng12-0  
+```bash
+zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontrol libv4l libv4l-32bit libv4l1-0 libv4l1-0-32bit libv4l2-0 libv4l2-0-32bit libv4lconvert0 libv4lconvert0-32bit libqt4 libqt4-x11 libqt4-dbus-1 libsigc++2 libpng12-0
+```
+
 και στη συνέχεια εγκαταστήστε το 32bit αρχείο που παρέχεται.  
   
 * [Teamviewer](<http://www.teamviewer.com/el/download/linux.aspx>)  
@@ -65,7 +76,11 @@ zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontro
   
   
 Τα παρακάτω προγράμματα πιθανό τα χρησιμοποιώ προσωπικά. Πιθανό να μην σας χρειάζονται όλα. Οπότε πράξτε ανάλογα.  
-zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles powertop gparted meld git hplip youtube-dl smplayer easytag gnome-common dconf-editor gcc aria2 imagewriter gnome-boxes make sox htop pv gnome-weather gnome-gmail gnome-gmail-notifier simplescreenrecorder photorec  
+
+```bash
+zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles powertop gparted meld git hplip youtube-dl smplayer easytag gnome-common dconf-editor gcc aria2 imagewriter gnome-boxes make sox htop pv gnome-weather gnome-gmail gnome-gmail-notifier simplescreenrecorder photorec
+```
+
 Για το πως μπορείτε να κάνετε εγκατάσταση προγραμμάτων, δείτε το βίντεο:  
   
 

@@ -31,7 +31,10 @@ author: "Efstathios Iosifidis"
 ## ΕΓΚΑΤΑΣΤΑΣΗ autoyast
 
 Πρώτα πρέπει να εγκαταστήσουμε το module.  
-sudo zypper in autoyast2 autoyast2-installation   
+
+```bash
+sudo zypper in autoyast2 autoyast2-installation
+```
 
 ## ΔΗΜΙΟΥΡΓΙΑ ΑΡΧΕΙΟΥ autoinst.xml
 

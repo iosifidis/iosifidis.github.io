@@ -30,11 +30,15 @@ _Διαχειριστής πακέτων_
   
 **Εντολή Ubuntu/Debian** | **Εντολή openSUSE**  
 ---|---  
-apt-get update | zypper refresh  
-apt-get -u upgrade | zypper update  
-apt-get -u dist-upgrade | zypper dist-upgrade  
-apt-get install clementine | zypper install clementine  
-apt-get remove clementine | zypper remove clementine  
+
+```bash
+apt-get update | zypper refresh
+apt-get -u upgrade | zypper update
+apt-get -u dist-upgrade | zypper dist-upgrade
+apt-get install clementine | zypper install clementine
+apt-get remove clementine | zypper remove clementine
+```
+
 apt-cache search clementine | zypper search clementine  
 apt-cache showpkg clementine | zypper info clementine  
 dpkg -l | rpm -qa  
@@ -42,7 +46,10 @@ dpkg -L | rpm -ql
 dpkg -s | rpm -qi  
 dpkg -S | rpm -qf  
 adding apt repository in /etc/apt/sources.list | zypper addrepo _repository_ _name_  
-apt-get moo | zypper moo  
+
+```bash
+apt-get moo | zypper moo
+```
   
 
 <!--more-->
@@ -54,11 +61,19 @@ apt-get moo | zypper moo
 ---|---  
 apt-file search | zypper se  
 apt-get autoremove | zypper rm –clean-deps package (καθαρίζει μόνο τις εξαρτήσεις καθορισμένου πακέτου)  
-apt-get clean | zypper clean  
+
+```bash
+apt-get clean | zypper clean
+```
+
 apt-get source package | zypper source-install package (εγκαθιστά και τις εξαρτήσεις)  
 (χρήση chroot) | zypper –root location – λειτουργεί σε διαφορετικό root  
 cat /var/log/dpkg.log | cat /var/log/zypp/history  
-apt package locks | zypper addlock/listlocks/removelock  
+
+```bash
+apt package locks | zypper addlock/listlocks/removelock
+```
+
 Εγκατάσταση συνιστώμενων πακέτων | zypper install-new-recommends  
   
 ΣΗΜΕΙΩΣΗ: Οι τελευταίες εκδόσεις του Debian αλλά και του Ubuntu έχουν περάσει στο systemd, οπότε δεν έχει νόημα να αναφέρω τις εντολές εδώ.  
@@ -73,12 +88,15 @@ _Διαχειριστής πακέτων_
   
 **Εντολή Fedora** | **Εντολή openSUSE**  
 ---|---  
-yum makecache | zypper refresh  
-yum update | zypper update  
-yum install clementine | zypper install clementine  
-yum remove clementine | zypper remove clementine  
-yum search clementine | zypper search clementine  
-yum clean all | zypper clean  
+
+```bash
+yum makecache | zypper refresh
+yum update | zypper update
+yum install clementine | zypper install clementine
+yum remove clementine | zypper remove clementine
+yum search clementine | zypper search clementine
+yum clean all | zypper clean
+```
   
   
 **Arch Linux**  
@@ -91,13 +109,17 @@ _Διαχειριστής πακέτων_
   
 **Εντολή Arch** | **Εντολή openSUSE**  
 ---|---  
-pacman -Syy | zypper refresh  
-pacman -Syu | zypper dist-upgrade  
-pacman -S clementine | zypper install clementine  
-pacman -R clementine | zypper remove clementine  
-pacman -Rsnc clementine | zypper remove –clean-deps clementine  
-pacman -S clementine (force reinstall) | zypper install –force clementine  
-pacman -Ss clementine | zypper search clementine  
+
+```bash
+pacman -Syy | zypper refresh
+pacman -Syu | zypper dist-upgrade
+pacman -S clementine | zypper install clementine
+pacman -R clementine | zypper remove clementine
+pacman -Rsnc clementine | zypper remove –clean-deps clementine
+pacman -S clementine (force reinstall) | zypper install –force clementine
+pacman -Ss clementine | zypper search clementine
+```
+
 pacman -Sw | zypper source-install (εγκατάσταση πηγαίου αρχείου με τις εξαρτήσεις του)  
 layman -a _repository_ | zypper ar _repository_ _name_  
 Εγκατάσταση συνιστώμενων πακέτων | zypper install-new-recommends

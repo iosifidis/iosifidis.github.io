@@ -78,16 +78,27 @@ author: "Efstathios Iosifidis"
   
 Εκκίνηση.   
   
-systemctl start gnuhealth  
+```bash
+systemctl start gnuhealth
+```
+
 Επανεκκίνηση του διακομιστή.  
   
-systemctl restart gnuhealth  
+```bash
+systemctl restart gnuhealth
+```
+
 Παύση και τερματισμός διακομιστή.  
   
-systemctl stop gnuhealth  
+```bash
+systemctl stop gnuhealth
+```
+
 Έλεγχος κατάστασης.  
   
-systemctl status gnuhealth  
+```bash
+systemctl status gnuhealth
+```
   
 
 ### **Ενεργοποίηση γραφικής διεπαφής**
@@ -95,7 +106,10 @@ systemctl status gnuhealth
   
 Το GNU Health μπορεί να τρέξει τόσο ως διακομιστής όσο και με γραφική διεπαφή. Προκειμένου να εξοικονομήσετε πόρους, ειδικά μνήμη, η γραφική διεπαφή είναι απενεργοποιημένη από προεπιλογή. Εάν θέλετε να το ενεργοποιήσετε, μπορείτε να το κάνετε ως root.  
   
-systemctl start display-manager  
+```bash
+systemctl start display-manager
+```
+
 ![GNU Health σε Raspberry Pi3 με γραφική διεπαφή XFCE σε openSUSE Tumbleweed](/images/raspberry-pi/GNU_Health_embedded_on_a_Raspberry_Pi3_-_using_XFCE_on_OpenSUSE.png)  
   
 

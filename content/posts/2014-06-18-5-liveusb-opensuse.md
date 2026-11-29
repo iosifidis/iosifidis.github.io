@@ -18,7 +18,9 @@ author: "Efstathios Iosifidis"
   
 Το script το είδα στο συνέδριο του openSUSE στο Dubrovnik. Μπορείτε να το δείτε στην [διεύθυνση csc](<https://github.com/igustin/csc>). Πως εκτελείται; Το λέει και στις οδηγίες:  
   
-sudo csc.sh  
+```bash
+sudo csc.sh
+```
   
 Φροντίστε να έχετε τα ISO και το script στον ίδιο φάκελο.  
   

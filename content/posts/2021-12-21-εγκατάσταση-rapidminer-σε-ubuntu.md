@@ -37,4 +37,6 @@ Use openjdk-8. Rapidminer runs on only openjdk 8 so if you have java 11 installe
     Java8 Activated.
     
 
+```bash
 chmod +x RapidMiner-Studio.sh sh RapidMiner-Studio.sh
+```

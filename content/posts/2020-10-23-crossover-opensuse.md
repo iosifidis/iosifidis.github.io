@@ -13,15 +13,21 @@ author: "Efstathios Iosifidis"
 
 Αυτές οι οδηγίες προορίζονται ως οδηγός για όσους επιθυμούν να εγκαταστήσουν το Crossover στο [openSUSE](<https://www.opensuse.org/>) Leap 15.2. Αυτά τα βήματα ακολουθήθηκαν σε μια νέα εγκατάσταση του Leap χρησιμοποιώντας τη μέθοδο εγκατάστασης με DVD. 1\. Ενημερώστε το σύστημά σας:  
   
-sudo zypper update   
+```bash
+sudo zypper update
+```
   
 2\. Εγκαταστήστε το Crossover.  
   
-sudo zypper install http://crossover.codeweavers.com/redirect/crossover.rpm   
+```bash
+sudo zypper install http://crossover.codeweavers.com/redirect/crossover.rpm
+```
   
 3\. Εγκαταστήστε μερικές εξαρτήσεις:  
   
-sudo zypper install python-xml libcapi20-3-32bit fontconfig-32bit libgphoto2-6-32bit libgsm1-32bit liblcms2-2-32bit libopenal1-32bit libOSMesa9-32bit sane-backends-32bit libXcomposite1-32bit libXinerama1-32bit libxslt1-32bit libXxf86vm1-32bit   
+```bash
+sudo zypper install python-xml libcapi20-3-32bit fontconfig-32bit libgphoto2-6-32bit libgsm1-32bit liblcms2-2-32bit libopenal1-32bit libOSMesa9-32bit sane-backends-32bit libXcomposite1-32bit libXinerama1-32bit libxslt1-32bit libXxf86vm1-32bit
+```
   
 4\. Διορθώστε μερικά σφάλματα εξαρτήσεων.  
   
@@ -33,8 +39,10 @@ sudo zypper install python-xml libcapi20-3-32bit fontconfig-32bit libgphoto2-6-3
 
   
   
-sudo zypper install libgnutls28-32bit   
-sudo ln -s /usr/lib/libgnutls.so.28.30.6 /usr/lib/libgnutls.so   
+```bash
+sudo zypper install libgnutls28-32bit
+sudo ln -s /usr/lib/libgnutls.so.28.30.6 /usr/lib/libgnutls.so
+```
   
 
 > [[MissingLibMpg123](<https://www.codeweavers.com/support/wiki/Diag/MissingLibMpg123>)]  
@@ -44,6 +52,8 @@ sudo ln -s /usr/lib/libgnutls.so.28.30.6 /usr/lib/libgnutls.so
 
   
   
-sudo zypper install http://download.opensuse.org/repositories/home:/giordanoboschetti/openSUSE_Tumbleweed/i586/libmpg123-0-1.22.1-4.7.i586.rpm   
+```bash
+sudo zypper install http://download.opensuse.org/repositories/home:/giordanoboschetti/openSUSE_Tumbleweed/i586/libmpg123-0-1.22.1-4.7.i586.rpm
+```
   
 https://www.codeweavers.com/support/wiki/linux/faq/OpenSUSE

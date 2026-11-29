@@ -39,8 +39,12 @@ DNS=('8.8.8.8' '8.8.4.4' '194.168.1.1')
 netctl enable my_network  
 Εμένα μια φορά το έκανε μια όχι, το ενεργοποίησα και στο systemd και δουλεύει καμπάνα.  
   
-systemctl disable dhcpcd  
+```bash
+systemctl disable dhcpcd
+```
   
 # και ενεργοποιείστε  
   
+```bash
 systemctl enable netctl
+```

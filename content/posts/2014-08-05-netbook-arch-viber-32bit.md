@@ -46,14 +46,18 @@ Tην λύση την βρήκα στο [forum](<https://bbs.archlinux.org/viewt
   
 Αν και στο [post](<https://bbs.archlinux.org/viewtopic.php?pid=886464#p886464>) έλεγε να απεγκαταστήσω τον driver, εγώ δεν τον είχα εγκατεστημένο καν. Οπότε τον εγκατέστησα:  
   
-yaourt -S broadcom-wl  
+```bash
+yaourt -S broadcom-wl
+```
   
 Κάνω επανεκκίνηση και εξαφανίστηκαν τα μηνύματα.  
 Σε όλη αυτή την περιπλάνηση, το ασύρματο δούλευε κανονικά.  
   
 Επόμενη κίνηση που ήθελα να κάνω ήταν να εγκαταστήσω το viber. Υπάρχει στο AUR.  
   
-yaourt -S viber  
+```bash
+yaourt -S viber
+```
   
 μου βγάζει σφάλμα όμως. Υπάρχει μόνο για συστήματα 64bit.  
   
@@ -61,11 +65,15 @@ yaourt -S viber
   
 1\. Εγκατάσταση του wine.  
   
-pacman -S wine  
+```bash
+pacman -S wine
+```
   
 2\. Κατέβασα το viber για windows.  
   
-wget http://download.cdn.viber.com/cdn/desktop/windows/ViberSetup.exe  
+```bash
+wget http://download.cdn.viber.com/cdn/desktop/windows/ViberSetup.exe
+```
   
 3\. Προσπάθησα να το εγκαταστήσω μέσω του wine  
   

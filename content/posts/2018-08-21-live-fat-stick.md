@@ -44,11 +44,17 @@ author: "Efstathios Iosifidis"
   
 4\. Αντιγράψτε τα αρχεία στον κατάλογο **/usr/bin/**   
   
-sudo cp live-fat-stick /usr/bin/  
+```bash
+sudo cp live-fat-stick /usr/bin/
+```
   
-sudo cp live-grub-stick /usr/bin/  
+```bash
+sudo cp live-grub-stick /usr/bin/
+```
   
-sudo cp live-usb-gui /usr/bin/  
+```bash
+sudo cp live-usb-gui /usr/bin/
+```
   
 Στο openSUSE μπορούν να εγκατασταθούν με την τεχνολογία του 1-click-install.  
   
@@ -60,17 +66,27 @@ sudo cp live-usb-gui /usr/bin/
   
 5\. Αφού τα αντιγράψετε, χρειάζεται να τα κάνετε εκτελέσιμα.  
   
-sudo chmod +x /usr/bin/live-fat-stick  
+```bash
+sudo chmod +x /usr/bin/live-fat-stick
+```
   
-sudo chmod +x /usr/bin/live-grub-stick  
+```bash
+sudo chmod +x /usr/bin/live-grub-stick
+```
   
-sudo chmod +x /usr/bin/live-usb-gui  
+```bash
+sudo chmod +x /usr/bin/live-usb-gui
+```
   
 6\. Αντιγράψτε το live-usb-gui.desktop στον φάκελο /usr/share/applications/ και ενημερώστε την βάση δεδομεων:  
   
-sudo cp live-usb.gui.desktop /usr/share/applications/  
+```bash
+sudo cp live-usb.gui.desktop /usr/share/applications/
+```
   
-sudo update-desktop-database -q  
+```bash
+sudo update-desktop-database -q
+```
   
   
 και έτσι θα φαίνεται στο μενού.  

@@ -32,7 +32,9 @@ author: "Efstathios Iosifidis"
   
 εγκαταστήστε όλα τα παρακάτω (μερικά μπορεί να είναι με ενημερωμένες εκδόσεις):  
   
-apt-get install -y build-essential openssh-server apache2 mysql-server mysql-client bison flex php5 php5-curl php5-cli php5-mysql php-pear php5-gd curl sox libncurses5-dev libssl-dev libmysqlclient-dev mpg123 libxml2-dev libnewt-dev sqlite3 libsqlite3-dev pkg-config automake libtool autoconf git unixodbc-dev uuid uuid-dev libasound2-dev libogg-dev libvorbis-dev libcurl4-openssl-dev libical-dev libneon27-dev libsrtp0-dev libspandsp-dev libmyodbc python-dev linux-headers-`uname -r`  
+```bash
+apt-get install -y build-essential openssh-server apache2 mysql-server mysql-client bison flex php5 php5-curl php5-cli php5-mysql php-pear php5-gd curl sox libncurses5-dev libssl-dev libmysqlclient-dev mpg123 libxml2-dev libnewt-dev sqlite3 libsqlite3-dev pkg-config automake libtool autoconf git unixodbc-dev uuid uuid-dev libasound2-dev libogg-dev libvorbis-dev libcurl4-openssl-dev libical-dev libneon27-dev libsrtp0-dev libspandsp-dev libmyodbc python-dev linux-headers-`uname -r`
+```
   
 **MHN** ορίσετε κωδικό sql, κάντε μια επανεκκίνηση.  
   
@@ -54,7 +56,11 @@ pear install Console_Getopt
 Εγκατάσταση εξαρτήσεων εάν θέλετε να χρησιμοποιήσετε Google Voice (εάν απαιτείται). Μπορεί να παραλείψετε αυτό το βήμα εάν δεν θέλετε υποστήριξη για Google Voice.  
 Install iksemel  
 cd /usr/src  
-wget /files/freepbx/files/iksemel-1.4.tar.gz  
+
+```bash
+wget /files/freepbx/files/iksemel-1.4.tar.gz
+```
+
 tar xf iksemel-1.4.tar.gz  
 cd iksemel-*  
 ./configure  
@@ -65,11 +71,14 @@ make install
   
 Λήψη των αρχείων:  
 cd /usr/src  
-wget http://downloads.asterisk.org/pub/telephony/dahdi-linux-complete/dahdi-linux-complete-current.tar.gz  
-wget http://downloads.asterisk.org/pub/telephony/libpri/libpri-current.tar.gz  
-wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-13-current.tar.gz  
-wget -O jansson.tar.gz https://github.com/akheron/jansson/archive/v2.7.tar.gz  
-wget http://www.pjsip.org/release/2.4/pjproject-2.4.tar.bz2  
+
+```bash
+wget http://downloads.asterisk.org/pub/telephony/dahdi-linux-complete/dahdi-linux-complete-current.tar.gz
+wget http://downloads.asterisk.org/pub/telephony/libpri/libpri-current.tar.gz
+wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-13-current.tar.gz
+wget -O jansson.tar.gz https://github.com/akheron/jansson/archive/v2.7.tar.gz
+wget http://www.pjsip.org/release/2.4/pjproject-2.4.tar.bz2
+```
   
   
 _Μεταγλώττιση και εγκατάσταση DAHDI._  
@@ -134,15 +143,23 @@ update-rc.d -f asterisk remove
 Εγκατάσταση αρχείων ήχου του Asterisk.  
 Η παραπάνω εντολή '_make install_ ' εγκαθιστά τα αρχεία χαμηλής ποιότητας ήχου. Αυτό είναι αρκετό εάν χρησιμοποιείτε ένα σύστημα μικρών δυνατοτήτων (όπως είναι το Rasberry Pi), αλλά σε μεγαλύτερα συστήματα πρέπει να εγκαταστήσετε αρχεία ήχου ψηλότερης ποιότητας. Εδώ εγκαθιστούμε τα αρχεία ήχου (8khz) 'wav' και ήχο G722 (High Definition 'Wideband').  
 cd /var/lib/asterisk/sounds  
-wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-core-sounds-en-wav-current.tar.gz  
-wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-extra-sounds-en-wav-current.tar.gz  
+
+```bash
+wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-core-sounds-en-wav-current.tar.gz
+wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-extra-sounds-en-wav-current.tar.gz
+```
+
 tar xvf asterisk-core-sounds-en-wav-current.tar.gz  
 rm -f asterisk-core-sounds-en-wav-current.tar.gz  
 tar xfz asterisk-extra-sounds-en-wav-current.tar.gz  
 rm -f asterisk-extra-sounds-en-wav-current.tar.gz  
 # Wideband Audio download  
-wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-core-sounds-en-g722-current.tar.gz  
-wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-extra-sounds-en-g722-current.tar.gz  
+
+```bash
+wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-core-sounds-en-g722-current.tar.gz
+wget http://downloads.asterisk.org/pub/telephony/sounds/asterisk-extra-sounds-en-g722-current.tar.gz
+```
+
 tar xfz asterisk-extra-sounds-en-g722-current.tar.gz  
 rm -f asterisk-extra-sounds-en-g722-current.tar.gz  
 tar xfz asterisk-core-sounds-en-g722-current.tar.gz  
@@ -152,10 +169,14 @@ rm -f asterisk-core-sounds-en-g722-current.tar.gz
 **ΕΓΚΑΤΑΣΤΑΣΗ ΚΑΙ ΡΥΘΜΙΣΗ FreePBX**  
 Δημιουργήστε ένα χρήστη asterisk και ορίστε του τα δικαιώματα.  
 useradd -m asterisk  
-chown asterisk. /var/run/asterisk  
-chown -R asterisk. /etc/asterisk  
-chown -R asterisk. /var/{lib,log,spool}/asterisk  
-chown -R asterisk. /usr/lib/asterisk  
+
+```bash
+chown asterisk. /var/run/asterisk
+chown -R asterisk. /etc/asterisk
+chown -R asterisk. /var/{lib,log,spool}/asterisk
+chown -R asterisk. /usr/lib/asterisk
+```
+
 rm -rf /var/www/html  
   
 Κάντε μερικές μικρές διορθώσεις στον Apache.  
@@ -194,7 +215,11 @@ option=3
   
 **Λήψη και εγκατάσταση του FreePBX.**  
 cd /usr/src  
-wget http://mirror.freepbx.org/modules/packages/freepbx/freepbx-13.0-latest.tgz  
+
+```bash
+wget http://mirror.freepbx.org/modules/packages/freepbx/freepbx-13.0-latest.tgz
+```
+
 tar vxfz freepbx-13.0-latest.tgz  
 rm -f freepbx-13.0-latest.tgz  
 cd freepbx  

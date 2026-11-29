@@ -19,26 +19,37 @@ author: "Efstathios Iosifidis"
 Ας ξεκινήσουμε λοιπόν:  
   
 1\. Φτάξτε ένα χρήστη etherpad.  
-sudo adduser --system --home=/opt/etherpad --group etherpad   
+
+```bash
+sudo adduser --system --home=/opt/etherpad --group etherpad
+```
   
 
 <!--more-->
 
 2\. Εγκαταστήστε τα απαραίτητα για να εγκαταστήσετε το etherpad.  
   
-sudo apt-get install gzip git-core curl python libssl-dev build-essential abiword python-software-properties   
+```bash
+sudo apt-get install gzip git-core curl python libssl-dev build-essential abiword python-software-properties
+```
   
 3\. Πρέπει να εγκαταστήσετε τα **node.js** και **npm**. Υπάρχει ο εύκολος τρόπος (να προσθέσετε το αποθετήριο) ή ο δύσκολος τρόπος (από το πηγαίο αρχείο). Εγώ προσωπικά δεν κατάφερα να το κάνω μέσω αποθετηρίου, οπότε θα σας δούμε από πηγαίο αρχείο.  
   
 Θα εγκαταστήσετε το **node.js**. Κατεβάστε την τελευταία έκδοση από την διεύθυνση <http://nodejs.org/>. Δώστε τις παρακάτω εντολές:  
   
-sudo su - etherpad -s /bin/bash   
+```bash
+sudo su - etherpad -s /bin/bash
+```
   
-mkdir ~/local  
+```bash
+mkdir ~/local
+```
   
 cd ~/local  
   
-wget http://nodejs.org/dist/v0.10.8/node-v0.10.8.tar.gz  
+```bash
+wget http://nodejs.org/dist/v0.10.8/node-v0.10.8.tar.gz
+```
   
 tar -zxvf node-v0.10.8.tar.gz  
   
@@ -64,19 +75,29 @@ source ~/.profile
   
 4\. Τώρα σειρά παίρνει το **NPM**. Σε τερματικό δώστε την εντολή:  
   
-curl -s https://npmjs.org/install.sh > npm-install-$$.sh   
+```bash
+curl -s https://npmjs.org/install.sh > npm-install-$$.sh
+```
   
 5\. Εγκαταστείστε το **Etherpad Lite**. Σε νέο τερματικό, δώστε τις εντολές:  
   
-sudo su - etherpad -s /bin/bash  
+```bash
+sudo su - etherpad -s /bin/bash
+```
   
-mkdir ~/local  
+```bash
+mkdir ~/local
+```
   
-mkdir ~/local/etherpad  
+```bash
+mkdir ~/local/etherpad
+```
   
 cd ~/local/etherpad  
   
-git clone git://github.com/ether/etherpad-lite.git  
+```bash
+git clone git://github.com/ether/etherpad-lite.git
+```
   
 cd etherpad-lite  
   
@@ -90,13 +111,21 @@ bin/run.sh
   
 Σε νέο τερματικό, δώστε τις εντολές.  
   
-sudo mkdir /var/log/etherpad-lite  
+```bash
+sudo mkdir /var/log/etherpad-lite
+```
   
-sudo chown etherpad /var/log/etherpad-lite  
+```bash
+sudo chown etherpad /var/log/etherpad-lite
+```
   
-sudo chown -R etherpad /var/log/etherpad-lite  
+```bash
+sudo chown -R etherpad /var/log/etherpad-lite
+```
   
-sudo nano /etc/init/etherpad-lite.conf   
+```bash
+sudo nano /etc/init/etherpad-lite.conf
+```
   
 Στον editor, γράψτε τα παρακάτω: description "etherpad-lite"  
   
@@ -111,10 +140,14 @@ env EPUSER=etherpad
   
 pre-start script  
 cd $EPHOME  
-mkdir $EPLOGS ||true  
-chown $EPUSER:admin $EPLOGS ||true  
-chmod 0755 $EPLOGS ||true  
-chown -R $EPUSER:admin $EPHOME/var ||true  
+
+```bash
+mkdir $EPLOGS ||true
+chown $EPUSER:admin $EPLOGS ||true
+chmod 0755 $EPLOGS ||true
+chown -R $EPUSER:admin $EPHOME/var ||true
+```
+
 $EPHOME/bin/installDeps.sh >> $EPLOGS/error.log || { stop; exit 1; }  
 end script  
   
@@ -127,6 +160,8 @@ end script
   
 Αφού αποθηκεύσετε, εκτελέστε σε τερματικό την εντολή:  
   
-sudo start etherpad-lite   
+```bash
+sudo start etherpad-lite
+```
   
 Είστε έτοιμοι. Μπορείτε να εγκαταστήσετε και διάφορα πρόσθετα. Μπορείτε να δείτε περισσότερες πληροφορίες στην ιστοσελίδα [Etherpad-liteInstallation](<https://help.ubuntu.com/community/Etherpad-liteInstallation>)

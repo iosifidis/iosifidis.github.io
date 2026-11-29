@@ -18,11 +18,17 @@ author: "Efstathios Iosifidis"
   
 su -l  
   
-zypper ar http://download.opensuse.org/repositories/home:/please_try_again/openSUSE_12.1/ PTA  
+```bash
+zypper ar http://download.opensuse.org/repositories/home:/please_try_again/openSUSE_12.1/ PTA
+```
   
-zypper refresh -r PTA  
+```bash
+zypper refresh -r PTA
+```
   
-zypper in updategrub  
+```bash
+zypper in updategrub
+```
   
 updategrub -i  
   

@@ -24,31 +24,43 @@ author: "Efstathios Iosifidis"
 Το Ollama παρέχει μια απλή εντολή μιας γραμμής για την εγκατάσταση. Ανοίξτε το τερματικό σας και εκτελέστε την ακόλουθη εντολή:
     
     
-    curl -fsSL https://ollama.com/install.sh | sh
+```bash
+curl -fsSL https://ollama.com/install.sh | sh
+```
 
 Αυτό το σενάριο θα κατεβάσει και θα ρυθμίσει το Ollama στο σύστημά σας. Θα ανιχνεύσει επίσης αν έχετε υποστηριζόμενη GPU και θα διαμορφωθεί ανάλογα.
 
 Αν προτιμάτε να χρησιμοποιήσετε το zypper, μπορείτε να εγκαταστήσετε το Ollama απευθείας από το αποθετήριο:
     
     
-    sudo zypper install ollama
+```bash
+sudo zypper install ollama
+```
 
 Αυτή η εντολή θα εγκαταστήσει το Ollama και όλες τις εξαρτήσεις του. Αν αντιμετωπίσετε προβλήματα, βεβαιωθείτε ότι το σύστημά σας είναι ενημερωμένο:
     
     
-    sudo zypper refresh
+```bash
+sudo zypper refresh
+```
             
-    sudo zypper update
+```bash
+sudo zypper update
+```
 
 Μόλις ολοκληρωθεί η εγκατάσταση, μπορείτε να ξεκινήσετε την υπηρεσία Ollama:
     
     
-    sudo systemctl start ollama
+```bash
+sudo systemctl start ollama
+```
 
 Για να ξεκινάει αυτόματα κατά την εκκίνηση του συστήματος:
     
     
-    sudo systemctl enable ollama
+```bash
+sudo systemctl enable ollama
+```
 
   
 

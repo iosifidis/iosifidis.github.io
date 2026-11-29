@@ -36,12 +36,16 @@ author: "Efstathios Iosifidis"
   
 Πρώτα, χρησιμοποιήστε την εντολή _fdisk_ με δικαιώματα superuser για να εμφανίσετε πληροφορίες σχετικά με όλες τις μονάδες δίσκου μαζί με τις κατατμήσεις τους:  
   
-sudo fdisk -l  
+```bash
+sudo fdisk -l
+```
   
 Έστω ότι ο δίσκος με Linux είναι ο _/dev/sda5_.  
 Στη συνέχεια, σαρώστε τη μονάδα δίσκου του Linux για να ελέγξετε για bad sectors/blocks πληκτρολογώντας:  
   
-sudo badblocks -v /dev/sda5 > badsectors.txt  
+```bash
+sudo badblocks -v /dev/sda5 > badsectors.txt
+```
   
 Στην παραπάνω εντολή, η badblocks σαρώνει τη συσκευή **/dev/sda5** , το **-v** της επιτρέπει να εμφανίζει λεπτομέρειες. Επιπλέον, τα αποτελέσματα της εντολής αποθηκεύονται στο αρχείο **badsectors.txt**.  
   
@@ -52,12 +56,18 @@ sudo badblocks -v /dev/sda5 > badsectors.txt
 Η επιλογή **-l** λέει στην εντολή να προσθέσει τους αριθμούς block που παρατίθενται στο αρχείο που καθορίζεται από το όνομα αρχείου (_badsectors.txt_) στη λίστα bad blocks.  
   
 \------------ Για συστήματα αρχείων ext2/ext3/ext4 ------------   
-sudo e2fsck -l badsectors.txt /dev/sda5  
+
+```bash
+sudo e2fsck -l badsectors.txt /dev/sda5
+```
   
 ή  
   
 \------------ Για άλλα συστήματα αρχείων ------------   
-sudo fsck -l badsectors.txt /dev/sda5  
+
+```bash
+sudo fsck -l badsectors.txt /dev/sda5
+```
   
   
   
@@ -72,13 +82,22 @@ sudo fsck -l badsectors.txt /dev/sda5
 Μπορείτε να εγκαταστήσετε το **smartmontools** εκτελώντας την εντολή:  
   
 \------------ Σε συστήματα Debian/Ubuntu ------------   
-sudo apt-get install smartmontools  
+
+```bash
+sudo apt-get install smartmontools
+```
   
 \------------ Σε συστήματα SUSE/openSUSE ------------   
-sudo zypper install smartmontools  
+
+```bash
+sudo zypper install smartmontools
+```
   
 \------------ Σε συστήματα RHEL/Fedora/CentOS ------------   
-sudo yum install smartmontools  
+
+```bash
+sudo yum install smartmontools
+```
   
 Μόλις ολοκληρωθεί η εγκατάσταση, χρησιμοποιήστε το **smartctl** που ελέγχει το σύστημα S.M.A.R.T που είναι ενσωματωμένο στο δίσκο. Μπορείτε να δείτε τη σελίδα βοήθειας ως εξής:  
   
@@ -90,6 +109,8 @@ smartctl -h
   
 Τώρα εκτελέστε την εντολή **smartctrl** και ονομάστε τη συγκεκριμένη συσκευή σας ως όρισμα όπως στην ακόλουθη εντολή, η σημαία **-H ή --health** περιλαμβάνεται για να εμφανιστεί το συνολικό αποτέλεσμα της δοκιμής αυτοαξιολόγησης υγείας SMART.  
   
-sudo smartctl -H /dev/sda5  
+```bash
+sudo smartctl -H /dev/sda5
+```
   
 Για μια επισκόπηση των πληροφοριών δίσκου, χρησιμοποιήστε την επιλογή **-a ή -all** για να εμφανίσετε όλες τις πληροφορίες SMART που αφορούν δίσκο και **-x ή -xall** που εμφανίζει όλες τις πληροφορίες SMART και μη SMART σχετικά με ένα δίσκο.

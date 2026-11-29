@@ -20,7 +20,10 @@ author: "Efstathios Iosifidis"
 Πρώτα τερματίστε την υπηρεσία:  
   
 **systemctl is-active network.service && \  
-systemctl stop network.service**  
+
+```bash
+systemctl stop network.service**
+```
   
 Στη συνέχεια ενεργοποιείστε το NetworkManager  
   

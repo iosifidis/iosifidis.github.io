@@ -44,17 +44,27 @@ pass: linux
 * You have to replace the repositories of the image (Bernhard didn't have time to do it, so do it manually):  
   
 Remove the repo:  
-zypper removerepo 1 Add new repo:  
-zypper ar \  
+
+```bash
+zypper removerepo 1 Add new repo:
+zypper ar \
+```
+
 http://download.opensuse.org/ports/armv5tel/factory/repo/oss/ oss   
   
 * Do an update:  
-zypper up   
+
+```bash
+zypper up
+```
   
 2\. Installing the Software:  
   
 I installed gdm as display manager (according to Nelson's tutorial, not sure if I needed it) and e17 (NOTE: There are 2 repos. One is for higher ARM processors. So just Abord everytime you prompted).  
-zypper install gdm e17   
+
+```bash
+zypper install gdm e17
+```
   
 3\. Configuration   
   

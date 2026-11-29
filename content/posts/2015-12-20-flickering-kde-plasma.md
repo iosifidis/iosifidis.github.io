@@ -30,7 +30,10 @@ author: "Efstathios Iosifidis"
   
 Δημιουργήστε ένα αρχείο script στο /etc/profile.d με όνομα kwin.sh (οποιοδήποτε όνομα να είναι δεν μας πειράζει)  
   
-sudo nano /etc/profile.d/kwin.sh  
+```bash
+sudo nano /etc/profile.d/kwin.sh
+```
+
 και εισάγετε την μεταβλητή:  
   
 export KWIN_TRIPLE_BUFFER=1  

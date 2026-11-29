@@ -37,26 +37,45 @@ author: "Efstathios Iosifidis"
 Για διανομές όπως είναι η openSUSE, Fedora, Red Hat, Ubuntu, Debian και παράγωγά τους, μπορείτε να κατεβάσετε το αντίστοιχο αρχείο για τη διανομή σας (rpm για τις 3 πρώτες και deb για τις άλλες 2). Κάντε την λήψη των αρχείων από εδώ:  
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZT3bDwN3E50C_vdOsxut2NivMGsH-xacWobupSOoxno1ZXVzvVcCL9NZRxvPgIlgM23arzY88J2OaqoD3lok5l38j26MOv5KZwAj_Ftj5U2xCDWucNuXsR1H2KZz2q0uyIAiUVXIcmstN/s200/%25CE%25BB%25CE%25AE%25CF%2588%25CE%25B7.png)](<https://code.visualstudio.com/Download>) Η εγκατάσταση είναι απλή. Μπορείτε με διπλό κλικ πάνω στο αρχείο, οπότε θα ανοίξει ο διαχειριστής αρχείων εγκατάστασης της διανομής σας και στη συνεχεια θα πατήσετε το κουμπί εγκατάστασης. Εναλλακτικά μπορείτε να το εγκαταστήσετε με τερματικό με τις εντολές:  
 **Για Ubuntu, Debian:**  
-sudo dpkg -i code*.deb  
+
+```bash
+sudo dpkg -i code*.deb
+```
   
 **Για Fedora, Red Hat, openSUSE:**  
-sudo rpm -i code*.rpm   
+
+```bash
+sudo rpm -i code*.rpm
+```
+
 Σε [Arch Linux](<https://wiki.archlinux.org/title/Visual_Studio_Code>) θα βρείτε πολλές εκδόσεις. Προτιμήστε την έκδοση **visual-studio-code-bin** που θα την βρείτε από το αποθετήριο AUR (ανάλογα με ποιον AUR helper χρησιμοποιείτε, αλλάξτε την εντολή).  
-yay -S visual-studio-code-bin   
+
+```bash
+yay -S visual-studio-code-bin
+```
+
 Υπάρχουν περισσότερες πληροφορίες πως μπορείτε να προσθέσετε αποθετήριο και να το κάνετε εγκατάσταση χειροκίνητα για όλες τις διανομές στην [επίσημη τεκμηρίωση εδώ](<https://code.visualstudio.com/docs/setup/linux>).   
   
 
 ### ΕΓΚΑΤΑΣΤΑΣΗ με flatpak
 
 Εάν έχετε εγκατεστημένο το flatpak στον υπολογιστή σας ([δείτε πως γίνεται αυτό](</2019/12/opensuse-flatpak.html>)), μπορείτε να εγκαταστήσετε το Visual Studio Code με την παρακάτω εντολή:  
-flatpak install com.visualstudio.code   
+
+```bash
+flatpak install com.visualstudio.code
+```
+
 Αν και έχει άλλες δυο εκδόσεις του Visual Studio Code (vscodium και code-OSS), επιλέξτε την παραπάνω έκδοση.   
   
 
 ### ΕΓΚΑΤΑΣΤΑΣΗ με snap
 
 Οι διανομές που χρησιμοποιούν τα πακέτα snap (Ubuntu κυρίως), μπορείτε να το εγκαταστήσετε είτε από την [σελίδα snapcraft](<https://snapcraft.io/code>) είτε με την παρακάτω εντολή:  
-sudo snap install --classic code   
+
+```bash
+sudo snap install --classic code
+```
+
 Εάν δεν έχετε snap εγκατεστημένο, δείτε στην διανομή σας πως εγκαθίσταται. Παράδειγμα, δείτε στην [openSUSE εδώ](<https://iosifidis.github.io/energopoiisi-flatpak-snap-opensuse/>).   
   
 
@@ -81,13 +100,23 @@ pip3 list --outdated --format=freeze | grep -v '^\\-e' | cut -d = -f 1 | xargs -
 ### ΕΓΚΑΤΑΣΤΑΣΗ για C
 
 Και εδώ δεν θα χρειαστούν πολλά γιατί είναι ήδη εγκατεστημένη στον υπολογιστή σας. Πρέπει να είναι εγκατεστημένο το πακέτο **gcc**. Αυτό βρίσκεται στο build-essential **Για Ubuntu/Debian:**  
-sudo apt install build-essential  
+
+```bash
+sudo apt install build-essential
+```
   
 **Για openSUSE:**  
-sudo zypper in gcc  
+
+```bash
+sudo zypper in gcc
+```
   
 **Για Arch Linux:**  
-sudo packam -S gcc   
+
+```bash
+sudo packam -S gcc
+```
+
 Για να δείτε ποιά έκδοση μεταγλωττιστή έχετε, μπορείτε να χρησιμοποιήσετε την εντολή:  
 gcc --version   
 Δοκιμάστε το κλασικό Hello world. Γράψτε στο τερματικό **nano hello.c** και [εισάγετε τον κώδικα για την C](<https://www.programiz.com/c-programming/examples/print-sentence>). Στη συνέχεια εκτελέστε τις εντολές:  
@@ -121,28 +150,45 @@ Try: sudo apt-get install
 #### Εγκατάσταση JRE
 
 Για εγκατάσταση του Java Runtime Environment  
-sudo apt install default-jre   
+
+```bash
+sudo apt install default-jre
+```
 
 #### Εγκατάσταση OpenJDK
 
 Για εγκατάσταση του OpenJDK  
-sudo apt install default-jdk   
+
+```bash
+sudo apt install default-jdk
+```
 
 #### Εγκατάσταση openSUSE
 
 Στο openSUSE να έχετε εγκατεστημένα τα παρακάτω:  
-sudo zypper in java-11-openjdk-devel java-11-openjdk java-11-openjdk-headless   
+
+```bash
+sudo zypper in java-11-openjdk-devel java-11-openjdk java-11-openjdk-headless
+```
 
 #### Εγκατάσταση Oracle JDK 
 
 Για εγκατάσταση του [Oracle JDK](<https://www.oracle.com/java/technologies/javase-downloads.html>), κατεβάστε και εγκαταστείστε το αντίστοιχο αρχείο για την διανομή σας.   
   
 Εναλλακτικά σε Ubuntu based διανομές, μπορείτε να εισάγετε το αποθετήριο:  
-sudo add-apt-repository ppa:webupd8team/java  
-sudo apt-get update   
+
+```bash
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+```
+
 Και στη συνέχεια για την java έκδοση 16 (αυτή κυκλοφορεί τελευταία. Αν θέλετε να αλλάξετε έκδοση, απλά αλλάξτε το νούμερο), μπορείτε να την εγκαταστήσετε με τις παρακάτω εντολές:  
-sudo apt install oracle-java16-installer  
-sudo apt install oracle-java16-set-default   
+
+```bash
+sudo apt install oracle-java16-installer
+sudo apt install oracle-java16-set-default
+```
+
 Για [openSUSE, υπάρχει διαθέσιμη τεκμηρίωση](<https://en.opensuse.org/SDB:Installing_Java>).  
   
 Για Arch Linux, υπάρχει και [τεκμηρίωση στο wiki](<https://wiki.archlinux.org/title/java>).   

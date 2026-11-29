@@ -37,11 +37,21 @@ author: "Efstathios Iosifidis"
 Τελευταία, όλο και πιο πολύ διαδίδονται οι εγκαταστάσεις μέσω λύσεων flatpak/snap. Προσωπικά προτιμώ το flatpak. Στην λύση αυτή βλέπουμε να κατεβαίνει η έκδοση java που θα συνεργαστεί με το Eclipse. Δεν θα χρειαστεί να ρυθμίσετε τίποτα. Μπορείτε να βρείτε [περισσότερα στην ιστοσελίδα](<https://flathub.org/apps/details/org.eclipse.Java>).   
   
 Η εγκατάσταση γίνεται με την παρακάτω εντολή:  
-flatpak install flathub org.eclipse.Java   
+
+```bash
+flatpak install flathub org.eclipse.Java
+```
+
 Σε Ubuntu 20.04.x, η έκδοση Flatpak είναι παλιά και δεν μπορείτε να εγκαταστήσετε το Eclipse. Οπότε πρέπει να το αναβαθμίσετε, [προσθέτοντας το παρακάτω αποθετήριο](<https://launchpad.net/~alexlarsson/+archive/ubuntu/flatpak>).  
-sudo add-apt-repository ppa:alexlarsson/flatpak  
+
+```bash
+sudo add-apt-repository ppa:alexlarsson/flatpak
+```
   
-sudo apt-get update   
+```bash
+sudo apt-get update
+```
+
 Είστε έτοιμοι. Απλά ανοίξτε το Eclipse και χρησιμοποιήστε το.  
   
 
@@ -50,7 +60,11 @@ sudo apt-get update
 Άλλη μια επιλογή, native για Ubuntu είναι η εγκατάσταση snap πακέτου. Για περισσότερες πληροφορίες, [δείτε στην ιστοσελίδα](<https://snapcraft.io/eclipse>).   
   
 Η εγκατάσταση γίνεται με την παρακάτω εντολή:  
-sudo snap install eclipse --classic   
+
+```bash
+sudo snap install eclipse --classic
+```
+
 Είστε έτοιμοι. Απλά ανοίξτε το Eclipse και χρησιμοποιήστε το.  
   
 
@@ -84,28 +98,45 @@ Try: sudo apt-get install
 #### Εγκατάσταση JRE σε Debian/Ubuntu
 
 Για εγκατάσταση του Java Runtime Environment  
-sudo apt install default-jre   
+
+```bash
+sudo apt install default-jre
+```
 
 #### Εγκατάσταση OpenJDK σε Debian/Ubuntu
 
 Για εγκατάσταση του OpenJDK  
-sudo apt install default-jdk   
+
+```bash
+sudo apt install default-jdk
+```
 
 #### Εγκατάσταση openSUSE
 
 Στο openSUSE να έχετε εγκατεστημένα τα παρακάτω (έκδοση Java 11):  
-sudo zypper in java-11-openjdk-devel java-11-openjdk java-11-openjdk-headless   
+
+```bash
+sudo zypper in java-11-openjdk-devel java-11-openjdk java-11-openjdk-headless
+```
 
 #### Εγκατάσταση Oracle JDK 
 
 Για εγκατάσταση του [Oracle JDK](<https://www.oracle.com/java/technologies/javase-downloads.html>), κατεβάστε και εγκαταστείστε το αντίστοιχο αρχείο για την διανομή σας.   
   
 Εναλλακτικά σε Ubuntu based διανομές, μπορείτε να εισάγετε το αποθετήριο:  
-sudo add-apt-repository ppa:webupd8team/java  
-sudo apt-get update   
+
+```bash
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+```
+
 Και στη συνέχεια για την java έκδοση 16 (αυτή κυκλοφορεί τελευταία. Αν θέλετε να αλλάξετε έκδοση, απλά αλλάξτε το νούμερο), μπορείτε να την εγκαταστήσετε με τις παρακάτω εντολές:  
-sudo apt install oracle-java16-installer  
-sudo apt install oracle-java16-set-default   
+
+```bash
+sudo apt install oracle-java16-installer
+sudo apt install oracle-java16-set-default
+```
+
 Γενικά σε [openSUSE, υπάρχει διαθέσιμη τεκμηρίωση](<https://en.opensuse.org/SDB:Installing_Java>).  
   
 Για Arch Linux, υπάρχει και [τεκμηρίωση στο wiki](<https://wiki.archlinux.org/title/java>).   

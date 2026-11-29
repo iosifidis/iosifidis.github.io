@@ -18,11 +18,15 @@ author: "Efstathios Iosifidis"
   
 2\. Το Movie Thumbnailer εξαρτάται από τα προγράμματα MPlayer και ImageMagick. Για να τα εγκαταστήσετε σε debian (Ubuntu) γράψτε:  
   
-sudo apt-get install mplayer imagemagick  
+```bash
+sudo apt-get install mplayer imagemagick
+```
   
 3\. Μετατρέψτε σε εκτελέσιμο το αρχείο shot.sh με την εντολή:  
   
-chmod +x shot.sh  
+```bash
+chmod +x shot.sh
+```
   
 4\. Μπορείτε να φτιάξετε το πολλαπλό screenshot με την εντολή:  
   

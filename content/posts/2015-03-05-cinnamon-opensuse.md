@@ -23,9 +23,11 @@ author: "Efstathios Iosifidis"
   
 Για την 13.2, μπορείτε να χρησιμοποιήσετε τις παρακάτω εντολές:  
   
-sudo zypper ar http://download.opensuse.org/repositories/X11:/Cinnamon:/Current/openSUSE_13.2 Cinnamon  
-sudo zypper ref Cinnamon  
+```bash
+sudo zypper ar http://download.opensuse.org/repositories/X11:/Cinnamon:/Current/openSUSE_13.2 Cinnamon
+sudo zypper ref Cinnamon
 sudo zypper in patterns-openSUSE-cinnamon
+```
 
 <!--more-->
 

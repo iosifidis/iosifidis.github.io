@@ -22,16 +22,28 @@ Broadcom Corporation BCM4311 802.11b/g WLAN [14e4:4311] (rev 01)
 
   
 1\. Δείτε εάν έχετε εγκατεστημένο το dkms  
-sudo apt-get install dkms  
+
+```bash
+sudo apt-get install dkms
+```
   
 2\. Εάν έχετε εγκαταστήσει το πακέτο bcmwl-kernel-source, αφαιρέστε το.  
-sudo apt-get purge bcmwl-kernel-source  
+
+```bash
+sudo apt-get purge bcmwl-kernel-source
+```
   
 3\. Εγκαταστήστε το πακέτο firmware-b43-installer.   
-sudo apt-get install firmware-b43-installer  
+
+```bash
+sudo apt-get install firmware-b43-installer
+```
   
 4\. Εγκαταστήστε το πακέτο b43-fwcutter (εμένα το είχε εγκατεστημένο).  
-sudo apt-get install b43-fwcutter  
+
+```bash
+sudo apt-get install b43-fwcutter
+```
   
 5\. Μετά έδωσα την παρακάτω εντολή (μια σειρά):  
 cat /etc/modprobe.d/* | egrep '8180|acx|at76|ath|b43|bcm|CX|eth|ipw|irmware|isl| lbtf|orinoco|ndiswrapper|NPE|p54|prism|rtl|rt2|rt3 |rt6|rt7|witch|wl'  

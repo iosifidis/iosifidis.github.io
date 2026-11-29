@@ -36,7 +36,9 @@ This post has 2 sections. The first is how to create the SD card and the next on
   
 1\. Create a folder where you're going to work (download the nessesary files).  
   
-mkdir WORKSPACE  
+```bash
+mkdir WORKSPACE
+```
   
 cd WORKSPACE  
   
@@ -50,7 +52,10 @@ Download also the rootfs openSUSE image file.
   
 3\. Create the folder with the ROOTFS_DIR  
   
-mkdir ROOTFS_DIR  
+```bash
+mkdir ROOTFS_DIR
+```
+
 4\. Decompress the file to ROOTFS_DIR  
   
 [openSUSE-Tumbleweed-ARM-JeOS.armv7-rootfs.armv7l-Current.tbz](<http://download.opensuse.org/ports/armv7hl/tumbleweed/images/openSUSE-Tumbleweed-ARM-JeOS.armv7-rootfs.armv7l-Current.tbz>)  
@@ -85,15 +90,23 @@ cp -r rootfs/* ROOTFS_DIR
   
 7\. Now prepare the SD. Format the sdcard (assume the sdcard mounted at /dev/sdb. You can find it with the command **cat /proc/partitions**)   
   
-sudo umount /dev/sdb1  
+```bash
+sudo umount /dev/sdb1
+```
   
-sudo dd if=/dev/zero of=/dev/sdb bs=1k count=1024  
+```bash
+sudo dd if=/dev/zero of=/dev/sdb bs=1k count=1024
+```
   
-sudo dd if=bootloader/u-boot-sunxi-with-spl.bin of=/dev/sdb bs=1024 seek=8  
+```bash
+sudo dd if=bootloader/u-boot-sunxi-with-spl.bin of=/dev/sdb bs=1024 seek=8
+```
   
 Create partition (you can do it using gparted too)  
   
-sudo fdisk /dev/sdb  
+```bash
+sudo fdisk /dev/sdb
+```
   
 * Delete partitions: o  
 * List partitions: p  
@@ -105,15 +118,19 @@ sudo fdisk /dev/sdb
   
 Format the parititon  
   
-sudo mkfs.ext4 /dev/sdb1  
+```bash
+sudo mkfs.ext4 /dev/sdb1
+```
   
 8\. Copy ROOTFS_DIR into sdcard  
   
-mkdir mnt  
-sudo mount /dev/sdb1 mnt  
-sudo cp -a ROOTFS_DIR/* mnt  
-sudo sync  
-sudo umount mnt  
+```bash
+mkdir mnt
+sudo mount /dev/sdb1 mnt
+sudo cp -a ROOTFS_DIR/* mnt
+sudo sync
+sudo umount mnt
+```
   
 Now boot the card. The default username/password are:  
   
@@ -133,7 +150,9 @@ PermitRootlogin yes
   
 Then I used the command  
   
-chown -R root /var/lib/empty  
+```bash
+chown -R root /var/lib/empty
+```
   
 Rebooted and all set.  
   

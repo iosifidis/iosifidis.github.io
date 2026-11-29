@@ -18,7 +18,10 @@ author: "Efstathios Iosifidis"
 <!--more-->
 
 1\. Εγκατάσταση του Unity:  
-sudo apt-get install unity gnome-session   
+
+```bash
+sudo apt-get install unity gnome-session
+```
   
 2\. Μετακίνηση των κουμπιών ελαχιστοποίηση, μεγιστοποίηση, κλείσιμο στα αριστερά.  
 Στο Ubuntu, όλα τα κουμπιά έχουν μετακινηθεί στα αριστερά. Όταν εγκαταστήσετε το Unity στο Linux Mint, τα κουμπιά μένουν στα δεξιά και μετακινούνται στα αριστερά μόνο όταν έχουμε μεγιστοποίηση. Για να μην μπερδεύεστε, πρέπει να κάνετε μια αλλαγή στο **dconf-editor**. Ποια είναι αυτή; Ακολουθήστε την σειρά:  
@@ -42,13 +45,17 @@ sudo apt-get install unity gnome-session
 5\. Αντικατάσταση του Mint Display Manager (MDM) με το LightDM.  
 Ίσως ο κύριος λόγος που το έκανα αυτό είναι γιατί στο LightDM υπάρχει η συνεδρία επισκέπτη έτοιμη (φαντάζομαι υπάρχει τρόπος να στηθεί και με το MDM). Πως γίνεται αυτό; Με εκτέλεση στο τερματικό τις παρακάτω εντολές (μια γραμμή):  
   
-sudo apt-get install lightdm gnome-settings-daemon indicator-session-gtk2 unity-greeter ubuntu-mono light-themes   
+```bash
+sudo apt-get install lightdm gnome-settings-daemon indicator-session-gtk2 unity-greeter ubuntu-mono light-themes
+```
   
 Ενδιάμεσα θα σας ρωτήσει αν θέλετε να έχετε ως default το LightDM ή το MDM. Επιλέξτε το LightDM. Υπράρχουν και extra ρυθμίσεις που μπορούν να γίνουν για να αφαιρεθούν λογότυπα του Ubuntu κλπ αλλά μόνο για να είναι οπτικά πιο όμορφο (με λογότυπα του Mint).   
   
 Σε περίπτωση που δεν σας αρέσει το LightDM και θέλετε να επιστρέψετε πίσω στο MDM, απλά εκτελέστε την εντολή:  
   
-sudo dpkg-reconfigure mdm   
+```bash
+sudo dpkg-reconfigure mdm
+```
   
 6\. Εμφάνιση του Pidgin στις επιλογές στο System Tray.  
 Επειδή δεν είναι εγκατεστημένο το Empathy, προσωπικά χρησιμοποιώ Pidgin. Όμως πως μπορώ να το ενσωματώσω στο Unity; Πολύ εύκολα. Ακολουθήστε τις παρακάτω κινήσεις:  

@@ -30,7 +30,10 @@ usually it's going to be _/dev/mmcblk0_.
   
 and create the card (as root)  
   
-sudo dd if=openSUSE-13.1*.raw.xz of=/dev/mmcblk0 bs=4M;sync  
+```bash
+sudo dd if=openSUSE-13.1*.raw.xz of=/dev/mmcblk0 bs=4M;sync
+```
+
 3\. Since I didn't use a monitor (HDMI or DVI), I had to do some extra steps before boot my raspberry pi.  
   
 a. Delete the file **/var/lib/YaST2/reconfig_system** to start headless.  
@@ -44,7 +47,12 @@ user: root
 password: linux  
 Now the first command will be  
   
-zypper ref  
+```bash
+zypper ref
+```
+
 and then update  
   
+```bash
 zypper up
+```

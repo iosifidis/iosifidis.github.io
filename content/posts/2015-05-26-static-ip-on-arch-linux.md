@@ -55,7 +55,9 @@ Replace enp1s0 with your actual network interface name or another name that desc
   
 Edit the newly copied profile to match your configuration.  
   
-sudo nano /etc/netctl/enp1s0  
+```bash
+sudo nano /etc/netctl/enp1s0
+```
   
 Change the Interface value from eth0 to your actual network interface name. Modify the Address value to the desired static IP address followed by the netmask written in slash notation. Swap out the Gateway value with your actual gateway address. Add a primary DNS address and optionally secondary and tertiary addresses.  
   
@@ -71,10 +73,14 @@ DNS=('192.168.0.1' '8.8.8.8' '8.8.4.4')
   
 Start netctl profile manually.  
   
-sudo netctl start enp1s0  
+```bash
+sudo netctl start enp1s0
+```
   
 This is useful to verify the profile is working before enabling it.  
   
 Enable netctl profile to allow automatic start at boot time.  
   
+```bash
 sudo netctl enable enp1s0
+```

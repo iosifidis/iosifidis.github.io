@@ -62,7 +62,10 @@ author: "Efstathios Iosifidis"
 Ανοίξτε το Terminal και εκτελέστε την ακόλουθη εντολή για να ξεκινήσετε το AIO container: 
     
     
-    sudo docker run \
+```bash
+sudo docker run \
+```
+
     --sig-proxy=false \
     --name nextcloud-aio-mastercontainer \
     --restart always \

@@ -59,7 +59,9 @@ reboot Η ελάχιστη εγκατάσταση είναι έτοιμη. Τώ�
   
 Οι εντολές στο τερματικό για την εγκατάσταση/ρύθμιση του RPMFusion είναι: sudo dnf update --refresh  
   
-sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm  
+```bash
+sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm
+```
   
 sudo dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm Στη συνέχεια μπορούμε να εγκαταστήσουμε όλα τα απαραίτητα multimedia codecs με την εντολή: sudo dnf install gstreamer-plugins-base gstreamer1-plugins-base gstreamer-plugins-bad gstreamer-plugins-ugly gstreamer1-plugins-ugly gstreamer-plugins-good-extras gstreamer1-plugins-good gstreamer1-plugins-good-extras gstreamer1-plugins-bad-freeworld vlc Για περισσότερες πληροφορίες για το αποθετήριο RPM Fusion επισκεφθείτε την διεύθυνση <https://rpmfusion.org/Configuration>.  
   

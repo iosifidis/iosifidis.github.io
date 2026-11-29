@@ -47,21 +47,35 @@ If you cannot find the files, you can search for the [packages here](<https://so
 Here is how you can install the client  
   
 # If you have GNOME  
-zypper in nautilus-extension-nextcloud nextcloud-client  
+
+```bash
+zypper in nautilus-extension-nextcloud nextcloud-client
+```
   
 # If you have MATE  
-zypper in caja-extension-nextcloud nextcloud-client  
+
+```bash
+zypper in caja-extension-nextcloud nextcloud-client
+```
   
 # If you have Cinnamon  
-zypper in nemo-extension-nextcloud nextcloud-client  
+
+```bash
+zypper in nemo-extension-nextcloud nextcloud-client
+```
   
 # If you have KDE  
-zypper in nextcloud-client-dolphin nextcloud-client  
+
+```bash
+zypper in nextcloud-client-dolphin nextcloud-client
+```
   
 **Arch Linux**  
 The client package is in [AUR repository](<https://aur.archlinux.org/packages/nextcloud-client/>). You can read [Arch Wiki](<https://wiki.archlinux.org/index.php/Nextcloud#Desktop>) for more information.  
   
-yaourt -S nextcloud-client  
+```bash
+yaourt -S nextcloud-client
+```
   
 **Fedora**  
 The client is available for all versions and architectures. You can find more about the package here:  
@@ -70,7 +84,9 @@ The client is available for all versions and architectures. You can find more ab
   
 You can install it using the command  
   
-dnf install nextcloud-client  
+```bash
+dnf install nextcloud-client
+```
   
 or download the rpm and install it.  
   
@@ -79,10 +95,16 @@ The client is available in [Launchpad](<https://launchpad.net/~nextcloud-devs/+a
   
 To install it, open your terminal and use the following commands:  
   
-sudo -s  
+```bash
+sudo -s
+```
+
 add-apt-repository ppa:nextcloud-devs/client  
-apt update  
-apt install nextcloud-client  
+
+```bash
+apt update
+apt install nextcloud-client
+```
   
 **Debian**  
 You need to add to sources.list (**nano /etc/apt/sources.list**) one of the source lines below corresponding to your Debian version:  
@@ -94,14 +116,19 @@ deb http://download.opensuse.org/repositories/home:/ivaradi/Debian_7.0/ /
   
 Before installing, you also need to add the respository's key to the list of trusted APT keys with a command line:  
   
-wget -q -O - /Release.key | apt-key add -y  
+```bash
+wget -q -O - /Release.key | apt-key add -y
+```
   
 For example (as root):  
   
 echo 'deb http://download.opensuse.org/repositories/home:/ivaradi/Debian_9.0/ /' > /etc/apt/sources.list.d/nextcloud-client.list  
-wget -q -O - http://download.opensuse.org/repositories/home:/ivaradi/Debian_9.0/Release.key | apt-key add -  
-apt-get update  
-apt-get install nextcloud-client  
+
+```bash
+wget -q -O - http://download.opensuse.org/repositories/home:/ivaradi/Debian_9.0/Release.key | apt-key add -
+apt-get update
+apt-get install nextcloud-client
+```
   
 **SETUP THE CLIENT**  
 Next step is to configure the client. It's very easy.  

@@ -37,7 +37,9 @@ author: "Efstathios Iosifidis"
 
 cd /tmp   
   
-wget -O armbian_bookworm_xfce.img.xz https://fi.mirror.armbian.de/dl/bananapim5/archive/Armbian_25.2.1_Bananapim5_bookworm_current_6.12.13_xfce_desktop.img.xz 
+```bash
+wget -O armbian_bookworm_xfce.img.xz https://fi.mirror.armbian.de/dl/bananapim5/archive/Armbian_25.2.1_Bananapim5_bookworm_current_6.12.13_xfce_desktop.img.xz
+```
 
 Αυτό θα αποθηκεύσει την εικόνα στο /tmp με όνομα, **armbian_bookworm_cinnamon.img.xz** . Προσοχή όμως το /tmp είναι tempfs που σημαίνει ότι η εικόνα θα διαγραφεί μόλις γίνει επανεκκίνηση του BPi-M5. Εάν η εικόνα διατηρείται, αποθηκεύστε την εικόνα σε διαφορετική τοποθεσία. 
 
@@ -47,14 +49,18 @@ xz -d -v armbian_bookworm_xfce.img.xz
 
 Μόλις αποσυμπιεστεί η εικόνα, πρέπει να βρεθεί το **_eMMC_**. Αυτό μπορεί να γίνει εκτελώντας το fdisk και βλέποντας στην λίστα τον χώρο αποθήκευσης, εάν δεν επιλεγεί ο σωστός χώρος αποθήκευσης, η κάρτα SD μπορεί να γραφτεί, διαγράφοντας όλα τα περιεχόμενα. Στην παρακάτω εικόνα, δείξτε ότι η κάρτα SD βρίσκεται στο _mmcblk0_ και το **_eMMC_** είναι _mmcblk1_. Αυτό είναι σημαντικό γιατί η επόμενη εντολή θα ξαναγράψει 
 
-sudo fdisk -l 
+```bash
+sudo fdisk -l
+```
 
 Χρησιμοποιήστε την εντολή **dd** για την εγγραφή της εικόνας στο χώρο αποθήκευσης **eMMC**. Εδώ είναι μερικά πράγματα που πρέπει να καταλάβετε: 
 
   * if = το αρχείο εικόνας που θα χρησιμοποιηθεί
   * of = ο αποθηκευτικός χώρος για να γράψετε και την εικόνα
 
-sudo dd if=armbian_bookworm_xfce.img of=mmcblk1 bs=10M status=noxfer 
+```bash
+sudo dd if=armbian_bookworm_xfce.img of=mmcblk1 bs=10M status=noxfer
+```
 
 Αυτό θα διαγράψει όλα τα δεδομένα σας στο χώρο αποθήκευσης **eMMC** για να εγγραφεί η νέα εικόνα. Θα χρειαστούν μερικά λεπτά, οπότε περιμένετε να επιστρέψει η γραμμή εντολών. 
 

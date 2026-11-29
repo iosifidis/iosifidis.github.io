@@ -21,10 +21,16 @@ author: "Efstathios Iosifidis"
   
 1\. Φτιάξτε τον κατάλογο:  
   
-sudo mkdir /etc/systemd/system/getty@tty1.service.d  
+```bash
+sudo mkdir /etc/systemd/system/getty@tty1.service.d
+```
+
 2\. Δημιουργήστε το αρχείο _autologin.conf_.  
   
-sudo nano /etc/systemd/system/getty@tty1.service.d/autologin.conf  
+```bash
+sudo nano /etc/systemd/system/getty@tty1.service.d/autologin.conf
+```
+
 3\. Το αρχείο να έχει το περιεχόμενο:  
   
 [Service]  

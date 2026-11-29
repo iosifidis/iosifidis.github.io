@@ -27,7 +27,10 @@ author: "Efstathios Iosifidis"
 <!--more-->
 
 1\. Μια πλήρη ενημέρωση του συστήματος. Αυτό μπορείτε να το κάνετε είτε όταν σας εμφανίσει ειδοποίηση, είτε ανοίγοντας το τερματικό και εκτελώντας την εντολή ως διαχειριστής:  
-zypper up   
+
+```bash
+zypper up
+```
   
 **2\. ΕΓΚΑΤΑΣΤΑΣΗ CODECS**  
   
@@ -37,14 +40,19 @@ zypper up
   
 Εάν ενδιαφέρεστε να το κάνετε χειροκίνητα, πρέπει να εκτελέσετε τις παρακάτω εντολές:  
   
-zypper addrepo -f http://ftp.gwdg.de/pub/linux/packman/suse/13.1/ packman   
+```bash
+zypper addrepo -f http://ftp.gwdg.de/pub/linux/packman/suse/13.1/ packman
+```
   
 και στη συνέχεια: zypper install libxine2-codecs k3b-codecs ffmpeg lame gstreamer-0_10-plugins-bad gstreamer-0_10-plugins-ugly gstreamer-0_10-plugins-ugly-orig-addon gstreamer-0_10-plugins-ffmpeg libdvdcss2   
   
 **3\. ΕΓΚΑΤΑΣΤΑΣΗ ΠΡΟΓΡΑΜΜΑΤΩΝ**  
   
 Τα παρακάτω προγράμματα πιθανό τα χρησιμοποιώ προσωπικά. Πιθανό να μην σας χρειάζονται όλα. Οπότε πράξτε ανάλογα.  
-zypper install mencoder pidgin thunderbird audacity chmsee mc filezilla gtranslator gnome-subtitles powertop gparted meld git guake hplip dropbox youtube-dl smplayer easytag epiphany gnome-common dconf-editor gcc aria2 imagewriter gnome-boxes make sox htop pv gnome-weather w32codec-all nspluginwrapper gnome-gmail gnome-gmail-notifier simplescreenrecorder  
+
+```bash
+zypper install mencoder pidgin thunderbird audacity chmsee mc filezilla gtranslator gnome-subtitles powertop gparted meld git guake hplip dropbox youtube-dl smplayer easytag epiphany gnome-common dconf-editor gcc aria2 imagewriter gnome-boxes make sox htop pv gnome-weather w32codec-all nspluginwrapper gnome-gmail gnome-gmail-notifier simplescreenrecorder
+```
   
 Επίσης προσθέτω το αποθετήριο **openSUSE BuildService - GNOME:Apps**. Ανοίξτε το YaST και επιλέξτε να ανοίξετε την λίστα των αποθετηρίων. Εκεί επιλέξτε το κουμπί _Προσθήκη_. Στο παράθυρο διαλόγου επιλέξτε _Κοινοτικά Αποθετήρια_ και εκεί επιλέξτε να προθέσετε το αποθετήριο του GNOME (ή όποιο άλλο επιθυμείτε εσείς).  
   

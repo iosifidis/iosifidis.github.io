@@ -21,15 +21,26 @@ author: "Efstathios Iosifidis"
 
 ## ΕΓΚΑΤΑΣΤΑΣΗ ΑΠΟ ΤΟ ΑΡΧΕΙΟ BINARY
 
-curl -s https://api.github.com/repos/docker/compose/releases/latest \  
+```bash
+curl -s https://api.github.com/repos/docker/compose/releases/latest \
+```
+
 | grep browser_download_url \  
 | grep docker-compose-linux-x86_64 \  
 | cut -d '"' -f 4 \  
 | wget -qi -   
 Μετατρέψτε το σε εκτελέσιμο αρχείο:  
-chmod +x docker-compose-linux-x86_64   
+
+```bash
+chmod +x docker-compose-linux-x86_64
+```
+
 Μετακινήστε το στο PATH σας.  
-sudo mv docker-compose-linux-x86_64 /usr/local/bin/docker-compose   
+
+```bash
+sudo mv docker-compose-linux-x86_64 /usr/local/bin/docker-compose
+```
+
 Τσεκάρετε την έκδοση:  
 $ docker-compose --version  
 Docker Compose version v2.6.1   
@@ -37,9 +48,17 @@ Docker Compose version v2.6.1
 ## ΕΓΚΑΤΑΣΤΑΣΗ ΑΠΟ ΑΠΟΘΕΤΗΡΙΟ ΣΤΟ openSUSE
 
 Στο opeNSUSE μπορείτε να εγκαταστήσετε το docker και το docker compose με την παρακάτω εντολή:  
-sudo zypper install docker python3-docker-compose   
+
+```bash
+sudo zypper install docker python3-docker-compose
+```
+
 Προσθέστε τον χρήστη ώστε να μπορεί να χρησιμοποιεί την υπηρεσία docker.  
-sudo usermod -G docker -a $USER   
+
+```bash
+sudo usermod -G docker -a $USER
+```
+
 Περισσότερες πληροφορίες μπορείτε να δείτε στο [wiki του openSUSE](<https://en.opensuse.org/Docker>).  
 
 ## ΕΓΚΑΤΑΣΤΑΣΗ ΑΠΟ ΑΠΟΘΕΤΗΡΙΟ ΣΤΟ FEDORA
@@ -47,7 +66,11 @@ sudo usermod -G docker -a $USER
 Με αυτόν τον τρόπο δεν θα εγκαταστήσετε την τελευταία έκδοση του docker compose στο σύστημά σας.  
   
 Για εγκατάσταση, χρησιμοποιήστε την εντολή:  
-sudo dnf install docker-compose   
+
+```bash
+sudo dnf install docker-compose
+```
+
 Αυτό όπως είπαμε, δεν θα εγκαταστήσει την τελευταία έκδοση του docker compose. Ελέξτε την έκδοση με την εντολή: 
     
     
@@ -77,7 +100,11 @@ sudo dnf install docker-compose
 ### Διαμόρφωση γραμμής εντολών Docker Compose
 
 **Για χρήστες Bash** Εισάγετε το script στο αρχείο **/etc/bash_completion.d/**  
-sudo curl -L https://raw.githubusercontent.com/docker/compose/master/contrib/completion/bash/docker-compose -o /etc/bash_completion.d/docker-compose   
+
+```bash
+sudo curl -L https://raw.githubusercontent.com/docker/compose/master/contrib/completion/bash/docker-compose -o /etc/bash_completion.d/docker-compose
+```
+
 source /etc/bash_completion.d/docker-compose   
 Τώρα είστε έτοιμοι να χρησιμοποιήσετε το Docker compose.  
 Θα σας λύσει τα χέρια, ειδικά όταν χρησιμοποιείτε πολύ το Docker. Προσωπικά δεν γνώριζα πως να το εγκαταστήσω στο openSUSE αλλά πλέον είναι όλα ξεκάθαρα.

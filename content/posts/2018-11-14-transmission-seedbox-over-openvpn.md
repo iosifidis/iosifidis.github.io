@@ -26,12 +26,18 @@ In this tutorial we'll setup Transmission to only route our torrent traffic thro
   
 First of all, let's install OpenVPN.  
   
-sudo apt-get update && sudo apt-get install openvpn  
+```bash
+sudo apt-get update && sudo apt-get install openvpn
+```
   
 Create a directory in your home directory and download the OpenVPN files from your provider.  
   
 cd ~/  
-mkdir vpn  
+
+```bash
+mkdir vpn
+```
+
 cd vpn  
   
 We will test with [VPNbook](<https://www.vpnbook.com/>). But there are plenty of great providers you can choose.  
@@ -75,13 +81,18 @@ That way you don't need to type the username and password every time you run the
 Then, create a script to start your vpn connection and make it executable:  
   
 touch vpn.sh  
-chmod +x vpn.sh  
+
+```bash
+chmod +x vpn.sh
+```
   
 Now edit your vpn.sh script to look like this:  
   
 #!/bin/sh  
   
-sudo openvpn --config /home/USER/vpn/vpnbook-pl226-udp25000.ovpn --script-security 2  
+```bash
+sudo openvpn --config /home/USER/vpn/vpnbook-pl226-udp25000.ovpn --script-security 2
+```
   
 The name of the ovpn file might be different for you.  
   
@@ -93,7 +104,9 @@ Now you are connected to the VPN and all of your traffic should tunnel through t
   
 You can check your ip.  
   
-curl ipinfo.io/ip  
+```bash
+curl ipinfo.io/ip
+```
   
   
 Sources  
@@ -111,7 +124,9 @@ Sources
   
 We need to create a template of our transmission-daemon setting.json file so that we can update the ip address that we download torrents through every time the VPN connects:  
   
-sudo cp /etc/transmission-daemon/settings.json /etc/transmission-daemon/settings_template.json  
+```bash
+sudo cp /etc/transmission-daemon/settings.json /etc/transmission-daemon/settings_template.json
+```
   
 Open **/etc/transmission-daemon/settings_template.json** :  
   
@@ -127,8 +142,10 @@ And change the following value:
   
 Now setup a new script that OpenVPN will call when a VPN connection is successfully established.  
   
-sudo touch /etc/openvpn/up.sh  
-sudo chmod +x /etc/openvpn/up.sh  
+```bash
+sudo touch /etc/openvpn/up.sh
+sudo chmod +x /etc/openvpn/up.sh
+```
   
 Open **/etc/openvpn/up.sh** (as superuser):  
   
@@ -146,7 +163,9 @@ Now edit your vpn.sh script from the OpenVPN tutorial and update it to look like
   
 #!/bin/sh  
   
-sudo openvpn --config /home/USER/vpn/vpnbook-pl226-udp25000.ovpn --script-security 2 --up /etc/openvpn/up.sh  
+```bash
+sudo openvpn --config /home/USER/vpn/vpnbook-pl226-udp25000.ovpn --script-security 2 --up /etc/openvpn/up.sh
+```
   
 From now on, when you connect to the VPN it will force your torrent traffic to use the VPN connection, and if you get disconnected it should stop torrenting until you reconnect.   
   

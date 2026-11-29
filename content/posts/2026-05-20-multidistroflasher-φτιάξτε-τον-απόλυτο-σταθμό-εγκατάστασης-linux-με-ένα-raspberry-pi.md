@@ -64,7 +64,10 @@ Open Source & DIY Hardware
 Ανοίξτε το τερματικό στο Raspberry Pi σας και κατεβάστε τον κώδικα της εφαρμογής απευθείας από το αποθετήριο: 
 
 # Κλωνοποίηση του αποθετηρίου στο Raspberry Pi  
-git clone https://github.com/yourusername/MultiDistroFlasher.git  
+
+```bash
+git clone https://github.com/yourusername/MultiDistroFlasher.git
+```
   
 # Μετάβαση στον φάκελο του project  
 cd MultiDistroFlasher 
@@ -79,7 +82,10 @@ cp ~/Downloads/*.iso isos/
 Τώρα μπορείτε να "σηκώσετε" το Docker Container. Η εντολή αυτή θα κατεβάσει όλες τις απαραίτητες εξαρτήσεις, θα χτίσει το image, θα ρυθμίσει το FastAPI backend και το Vanilla JS frontend, και θα ξεκινήσει την εφαρμογή στο παρασκήνιο (detached mode): 
 
 # Εκκίνηση και "χτίσιμο" του container  
-docker compose up -d --build 
+
+```bash
+docker compose up -d --build
+```
 
 Επειδή η εφαρμογή πρέπει να αλληλεπιδράσει άμεσα με τα USB στικάκια που συνδέονται φυσικά στο Raspberry Pi, το container εκτελείται με αυξημένα δικαιώματα (privileged mode) και έχει άμεση πρόσβαση στους κατάλληλους καταλόγους συστήματος του host λειτουργικού συστήματος. 
 

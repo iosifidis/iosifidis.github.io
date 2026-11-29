@@ -24,7 +24,9 @@ author: "Efstathios Iosifidis"
 Το UxPlay είναι διαθέσιμο στα επίσημα αποθετήρια (repositories) των περισσότερων διανομών Linux, συμπεριλαμβανομένου του Ubuntu. Για να το εγκαταστήσετε, ανοίξτε ένα τερματικό (συντόμευση: `Ctrl+Alt+T`) και εκτελέστε την παρακάτω εντολή:
     
     
-    sudo apt install uxplay
+```bash
+sudo apt install uxplay
+```
 
   
 
@@ -58,12 +60,16 @@ author: "Efstathios Iosifidis"
 1\. Αρχικά, αντιγράψτε το αρχείο της υπηρεσίας στον κατάλληλο φάκελο χρήστη με την εντολή:
     
     
-    sudo cp /usr/share/doc/uxplay/systemd/uxplay.service /etc/systemd/user/
+```bash
+sudo cp /usr/share/doc/uxplay/systemd/uxplay.service /etc/systemd/user/
+```
 
 2\. Στη συνέχεια, ενεργοποιήστε και ξεκινήστε την υπηρεσία για τον τρέχοντα χρήστη:
     
     
-    systemctl --user enable --now uxplay.service
+```bash
+systemctl --user enable --now uxplay.service
+```
 
 Μπορείτε να ελέγξετε την κατάσταση της υπηρεσίας ανά πάσα στιγμή με την εντολή `systemctl --user status uxplay.service`.
 

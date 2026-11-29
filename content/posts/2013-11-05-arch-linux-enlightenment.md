@@ -15,10 +15,16 @@ author: "Efstathios Iosifidis"
   
 1\. Εγκατάσταση βασικού συστήματος όπως περιγράφεται σε [προηγούμενη ανάρτηση](</2013/09/arch-linux-egatastasi.html>). Σταματάμε στο σημείο που έχουμε εγκαταστήσει την κάρτα γραφικών μας.  
 ΠΡΟΟΧΗ: Για δίκτυο χρησιμοποιούμε το Network Manager (οπως περιγράφεται στον οδηγό). Εάν δεν είναι εγκατεστημένο, το εγκαθιστούμε με την εντολή:  
-pacman -S networkmanager network-manager-applet   
+
+```bash
+pacman -S networkmanager network-manager-applet
+```
   
 2\. Εγκατάσταση του Enlightenment  
-pacman -S enlightenment17   
+
+```bash
+pacman -S enlightenment17
+```
   
 Πρέπει να εγκαταστήσετε και μια γραμματοσειρά True Type. 
 
@@ -41,10 +47,16 @@ nano ~/.bash_profile
 [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && exec startx   
   
 Στη συνέχεια δημιούργησα ένα φάκελο:  
-sudo mkdir /etc/systemd/system/getty@tty1.service.d   
+
+```bash
+sudo mkdir /etc/systemd/system/getty@tty1.service.d
+```
   
 Μετά δημιούργησα ένα αρχείο **autologin.conf**.  
-sudo nano /etc/systemd/system/getty@tty1.service.d/autologin.conf   
+
+```bash
+sudo nano /etc/systemd/system/getty@tty1.service.d/autologin.conf
+```
   
 Στο οποίο πρόσθεσα:  
 [Service]  
@@ -56,7 +68,10 @@ ExecStart=-/usr/bin/agetty --autologin (username) --noclear %I 38400 linux
 4\. Ακολουθούμε τις οδηγίες που περιγράφονται [εδώ](</2013/09/arch-linux-egatastasi.html>), από το σημείο 6 (που περιγράφει για linux-headers). Στην εγκατάσταση προγραμμάτων, μην επιέγετε αυτά που υποπτεύεστε ότι θα εγκαταστήσουν πχ όλο το GNOME. ΠΧ τερματικό έκανα εγκατάσταση το **terminology** (_yaourt -S terminology_).  
   
 5\. Στον υπολογιστή που το έκανα εγκατάσταση, αρνιόταν να παίξει ήχος. Την λύση την βρήκα στο [forum του Arch Linux](<https://bbs.archlinux.org/viewtopic.php?id=155804>). Απεγκατέστησα το alsa.  
-pacman -R alsa-utils alsa-oss pulseaudio-alsa   
+
+```bash
+pacman -R alsa-utils alsa-oss pulseaudio-alsa
+```
   
 Έκανα επανεκκίνηση. Στη συνέχεια διέγραψα το αρχείο:  
 /var/lib/alsa/asound.state   

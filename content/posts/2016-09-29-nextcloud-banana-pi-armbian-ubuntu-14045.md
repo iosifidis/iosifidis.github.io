@@ -33,7 +33,10 @@ author: "Efstathios Iosifidis"
   
 Για είσοδο στο banana pi θα δώσετε σε τερματικό _ssh root@IP_ και κωδικό **1234**. Μόλις μπείτε, θα σας ζητηθεί να αλλάξετε τον κωδικό σε αυτόν που θέλετε. Αφού μπήκατε, κάντε την πρώτη αναβάθμιση με την εντολή:  
   
-apt-get update && apt-get upgrade  
+```bash
+apt-get update && apt-get upgrade
+```
+
 Κάντε μια επανεκκίνηση (γράψτε **reboot**).  
   
 Καλό θα ήταν να βάλετε στατική IP. Επεξεργαστείτε το αρχείο **/etc/network/interfaces** από  
@@ -80,7 +83,10 @@ PermitRootLogin no
   
 Εγκαταστήστε τα παρακάτω (σε μια γραμμή):  
   
-apt-get install apache2 mariadb-server libapache2-mod-php php-dev php-gd php-json php-mysql php-curl php-intl php-imagick php-cli php-zip php-xml php-mbstring php-fpm php-bz2 php-ldap php-dompdf php-apcu imagemagick php-smbclient redis-server php-redis unzip  
+```bash
+apt-get install apache2 mariadb-server libapache2-mod-php php-dev php-gd php-json php-mysql php-curl php-intl php-imagick php-cli php-zip php-xml php-mbstring php-fpm php-bz2 php-ldap php-dompdf php-apcu imagemagick php-smbclient redis-server php-redis unzip
+```
+
 Θα εγκατασταθούν πολλά πακέτα. Θα ερωτηθείτε και για το συνθηματικό που θέλετε για τον root της βάσης δεδομένων mariadb. Πάμε να φτιάξουμε την βάση δεδομένων που θα χρησιμοποιήσουμε.  
   
 mysql -u root -p  
@@ -126,19 +132,25 @@ ln -s /etc/apache2/sites-available/nextcloud.conf /etc/apache2/sites-enabled/nex
   
 Πάμε τώρα να κατεβάσουμε, θα αποσυμπιέσουμε και να στείλουμε στον κατάλογο του διακομιστή το nextcloud. Στις παρακάτω εντολές θα διαφέρει η έκδοση Nextcloud.  
   
-wget https://download.nextcloud.com/server/releases/latest.zip  
+```bash
+wget https://download.nextcloud.com/server/releases/latest.zip
+```
   
 unzip latest.zip  
   
 mv nextcloud /var/www/nextcloud  
   
-chown -R www-data:www-data /var/www/nextcloud/  
+```bash
+chown -R www-data:www-data /var/www/nextcloud/
+```
   
 Επόμενο βήμα είναι να δούμε που θα αποθηκεύουμε τα δεδομένα. Προτείνεται να είναι εκτός του φακέλου nextcloud. Οπότε καλό θα ήταν να φτιάξετε έναν φάκελο και να δώσετε τα δικαιώματα. Εναλλακτικά μπορείτε να προσαρτήσετε έναν δίσκο και να αποθηκεύετε εκεί τα δεδομένα. Τέλος μπορείτε να χρησιμοποιήσετε όσο χώρο έχει η κάρτα σας και να κάνετε προσάρτηση του δίσκου, και να το εισάγετε μέσα από το nextcloud. Σε όλες τις περιπτώσεις πρέπει να δώσετε τα κατάλληλα δικαιώματα, ενώ στις 2 τελευταίες περιπτώσεις πρέπει να εισάγετε τον δίσκο στο fstab.  
   
-mkdir /mnt/nextcloud_data  
-chmod -R 0770 /mnt/nextcloud_data  
-chown www-data /mnt/nextcloud_data  
+```bash
+mkdir /mnt/nextcloud_data
+chmod -R 0770 /mnt/nextcloud_data
+chown www-data /mnt/nextcloud_data
+```
   
 Τώρα ανοίξτε τον browser στην σελίδα <http://192.168.1.100/nextcloud> (εκτός εάν έχετε βάλει άλλη IP). Θα δείτε την εικόνα:  
   

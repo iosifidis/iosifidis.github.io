@@ -23,11 +23,15 @@ author: "Efstathios Iosifidis"
   
 1\. Εγκατάσταση του flatpak.  
   
-sudo zypper install flatpak  
+```bash
+sudo zypper install flatpak
+```
   
 2\. Εισαγωγή του αποθετηρίου flatpak.  
   
-sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo  
+```bash
+sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
   
 3\. Επανεκκίνηση του συστήματος  
   
@@ -44,7 +48,9 @@ sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub
   
 **Αναζήτηση**  
   
-flatpak search  
+```bash
+flatpak search
+```
   
 "Δυστυχώς" το όνομα της εφαρμογής πρέπει να είναι ακριβές. Θα σας επιστρέψει τα αποτελέσματα που ταιριάζουν στο ερώτημά σας.  
   
@@ -58,22 +64,30 @@ flatpak search
   
 Η γενική εντολή για να εγκαταστήσετε κάποιο πρόγραμμα είναι η εξής:  
   
-sudo flatpak install  
+```bash
+sudo flatpak install
+```
   
 Για παράδειγμα στην προηγούμενη εντολή αναζήτησης, θα λάβατε το ID της εφαρμογής και το όνομα του αποθετηρίου. Μπορείτε να χρησιμοποιήσετε αυτή την πληροφορία για να εγκαταστήσετε την εφαρμογή με την παρακάτω εντολή:  
   
-sudo flatpak install flathub org.libreoffice.LibreOffice  
+```bash
+sudo flatpak install flathub org.libreoffice.LibreOffice
+```
   
 Μερικοί προγραμματιστές παρέχουν το δικό τους αποθετήριο. Έτσι πρέπει να χρησιμοποιήσετε την ακριβή διαδρομή για το αρχείο flatpakref και να εγκαταστήσετε την εφαρμογή (πχ το _Spotify_).  
   
-sudo flatpak install --from https://flathub.org/repo/appstream/com.spotify.Client.flatpakref  
+```bash
+sudo flatpak install --from https://flathub.org/repo/appstream/com.spotify.Client.flatpakref
+```
   
   
 **Εγκατάσταση από ένα αρχείο flatpakref**  
   
 Εάν κατεβάσατε το αρχείο _.flatpakref_ από το Flathub ή από αποθετήριο προγραμματιστή, μπορείτε να εγκαταστήσετε την εφαρμογή με την ακόλουθη εντολή:  
   
-sudo flatpak install file.flatpakref  
+```bash
+sudo flatpak install file.flatpakref
+```
   
 Πρέπει να είστε στον ίδιο κατάλογο που έχετε κατεβάσει το αρχείο file.fltapakref (λογικά ο φάκελος των λήψεων), και χρειάζεται να εισάγετε το ακριβές όνομα του αρχείου flatpakref, μετά την λέξη install.  
   
@@ -82,39 +96,51 @@ sudo flatpak install file.flatpakref
   
 Για να εκτελέσετε μια εφαρμογή Flatpak, μπορείτε να χρησιμοποιήσετε την παρακάτω εντολή:  
   
-sudo flatpak run  
+```bash
+sudo flatpak run
+```
   
   
 **Εμφάνιση λίστας των εγκατεστημένων εφαρμογών Flatpak**  
   
 Μπορείτε να δείτε όλες τις εγκατεστημένες εφαρμογές Flatpak στο σύστημά σας με την εντολή:  
   
-flatpak list  
+```bash
+flatpak list
+```
   
   
 **Απεγκατάσταση εφαρμογής Flatpak**  
   
 Μπορείτε να απεγκαταστήσετε μια εφαρμογή κάνοντας χρήση του id που είναι εγκατεστημένη, με την χρήση της εντολής:  
   
-sudo flatpak uninstall  
+```bash
+sudo flatpak uninstall
+```
   
   
 **Ενημερώστε τις εφαρμογές Flatpak με την μια**  
   
 Χρήση της παρακάτω εντολής:  
   
-sudo flatpak update  
+```bash
+sudo flatpak update
+```
   
 Ενώ μπορείτε να κάνετε και αναβάθμιση μια-μια, πχ  
   
-sudo flatpak update org.gimp.GIMP  
+```bash
+sudo flatpak update org.gimp.GIMP
+```
   
   
 **Ελευθερώστε χώρο, αφαιρώντας Flatpak που δεν χρησιμοποιείτε**  
   
 Είναι σοφό να καθαρίσετε το σύστημά σας από καιρό σε καιρό. Αυτό μπορείτε να το κάνετε αφαιρώντας Flatpak που δεν χρησιμοποιείτε με την εντολή:  
   
-sudo flatpak uninstall --unused  
+```bash
+sudo flatpak uninstall --unused
+```
   
 Η παραπάνω εντολή δημιουργεί μια λίστα με αχρησιμοποίητα προγράμματα και σας δίνει την επιλογή να τα αφαιρέσετε.  
   
@@ -131,6 +157,8 @@ error: runtime/org.freedesktop.Platform/x86_64/1.6 not installed
   
 Μπορείτε πολύ εύκολα να το διορθώσετε ως εξής:  
   
-flatpak update -v  
+```bash
+flatpak update -v
+```
   
 Επίσης μπορεί να λάβετε κάποιο σφάλμα κατά την εγκατάσταση εάν πχ έχετε χάλια σύνδεση στο διαδίκτυο ή έχει τερματίσει ο υπολογιστής κατά την εγκατάσταση. Μια απλή ενημέρωση των αποθετηρίων Flatpak συνήθως διορθώνει το σφάλμα.

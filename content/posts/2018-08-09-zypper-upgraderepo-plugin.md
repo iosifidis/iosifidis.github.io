@@ -31,10 +31,15 @@ author: "Efstathios Iosifidis"
   
 Για προσθήκη του αποθετηρίου:  
   
-sudo zypper ar https://download.opensuse.org/repositories/home:/FabioMux/openSUSE_Leap_42.3/home:FabioMux.repo  
+```bash
+sudo zypper ar https://download.opensuse.org/repositories/home:/FabioMux/openSUSE_Leap_42.3/home:FabioMux.repo
+```
   
 Και εγκατάσταση του πακέτου:  
-sudo zypper in zypper-upgraderepo-plugin  
+
+```bash
+sudo zypper in zypper-upgraderepo-plugin
+```
   
   
 
@@ -44,12 +49,16 @@ sudo zypper in zypper-upgraderepo-plugin
 Ορισμένες φορές θέλουμε να γνωρίζουμε την κατάσταση των αποθετηρίων που έχουμε ενεργοποιημένα. Η εντολή _zypper ref_ κάνει μια παρόμοια δουλειά αλλά προορίζεται κυρίως να ενημερώσει τα δεδομένα του αποθετηρίου και αυτό επιβραδύνει λίγο ολόκληρη τη διαδικασία.  
 Αντ 'αυτού μπορούμε να πληκτρολογήσουμε:  
   
-zypper upgraderepo --check-current  
+```bash
+zypper upgraderepo --check-current
+```
   
 ![zypper --check-current](/images/opensuse/zypper-upgraderepo-plugin/check_current.png)  
 Για να μάθετε αν όλα τα διαθέσιμα αποθετήρια είναι έτοιμα για αναβάθμιση ή όχι, χρησιμοποιείστε την εντολή:  
   
-zypper upgraderepo --check-next  
+```bash
+zypper upgraderepo --check-next
+```
   
 ![zypper --check-next](/images/opensuse/zypper-upgraderepo-plugin/check_next.png)  
 Όπως μπορείτε να δείτε από το παραπάνω παράδειγμα, όλα τα ενεργοποιημένα αποθετήρια είναι έτοιμα να αναβαθμιστούν εκτός από το OSS repo που έχει μια ελαφρώς διαφορετική διεύθυνση URL.  
@@ -62,15 +71,21 @@ _http://download.opensuse.org/distribution/leap/15.0/repo/oss/_
   
 Ας προσπαθήσουμε ξανά να παρακάμψουμε τη διεύθυνση URL χωρίς να κάνουμε πραγματική αλλαγή:  
   
-zypper upgraderepo --check-next --override-url 8,http://download.opensuse.org/distribution/leap/15.0/repo/oss/  
+```bash
+zypper upgraderepo --check-next --override-url 8,http://download.opensuse.org/distribution/leap/15.0/repo/oss/
+```
   
 ![zypper --check-current](/images/opensuse/zypper-upgraderepo-plugin/check_next_override.png)  
 Αφού όλα είναι εντάξει, και αφού δημιουργήσετε ένα αντίγραφο ασφαλείας που περιλαμβάνει όλα τα αποθετήρια, ήρθε η ώρα να αναβαθμίσετε όλα τα αποθετήρια ταυτόχρονα:  
   
-zypper upgraderepo --upgrade --override-url 8,http://download.opensuse.org/distribution/leap/15.0/repo/oss/  
+```bash
+zypper upgraderepo --upgrade --override-url 8,http://download.opensuse.org/distribution/leap/15.0/repo/oss/
+```
   
 Αυτό είναι όλο με τις βασικές εντολές, περισσότερες πληροφορίες είναι διαθέσιμες στη σελίδα wiki του [zypper-upgraderepo](<https://github.com/fabiomux/zypper-upgraderepo/wiki>), επίσης μια σελίδα χρήσhw είναι διαθέσιμη με την εντολή:  
   
-zypper help upgraderepo  
+```bash
+zypper help upgraderepo
+```
   
 Πηγή [Lizards](<https://lizards.opensuse.org/2018/08/07/zypper-upgraderepo-plugin-is-here/>)

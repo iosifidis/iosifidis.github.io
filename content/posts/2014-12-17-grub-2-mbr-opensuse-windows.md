@@ -21,7 +21,9 @@ author: "Efstathios Iosifidis"
   
 Αρχικά ανακτήστε δικαιώματα (δεν απαιτείται για το δισκάκι Rescue System):  
   
-sudo -i  
+```bash
+sudo -i
+```
   
 Βρείτε σε ποια κατάτμηση έχετε το κυρίως linux σύστημα εγκατεστημένο πχ /dev/sda3:  
   

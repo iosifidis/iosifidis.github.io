@@ -18,7 +18,9 @@ Yesterday I was called by a friend to #debian-gr IRC channel to help someone wit
   
 This was the first time someone asks me this. I find the size of the icons very good. I mean the icons are big and I cann read-watch them very easy. Anyway, I started searching how to do that (if I can do that). I came up that if someone wants to do that, he/she has to change the following css file:  
   
-sudo gedit /usr/share/gnome-shell/theme/gnome-shell.css   
+```bash
+sudo gedit /usr/share/gnome-shell/theme/gnome-shell.css
+```
   
 Personally I don't have a clue about css but it's quite easy I think to do that.  
   

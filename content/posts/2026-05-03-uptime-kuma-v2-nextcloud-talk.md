@@ -89,12 +89,18 @@ https://cloud.example.com/call/**abcd1234**
 
 Για το Uptime Kuma, αρκεί η `talk:bot:create`, γιατί το bot μόνο **αποστέλλει** ειδοποιήσεις — δεν χρειάζεται να λαμβάνει ή να απαντά σε μηνύματα. Εκτελέστε την παρακάτω εντολή:
 
-sudo docker exec -it nextcloud-aio-nextcloud \  
+```bash
+sudo docker exec -it nextcloud-aio-nextcloud \
+```
+
 php occ talk:bot:create "Uptime Kuma Bot" 
 
 Μπορείτε επίσης να ορίσετε εσείς το secret (πρέπει να είναι μεταξύ 40 και 128 χαρακτήρων) χρησιμοποιώντας την παράμετρο `--secret`:
 
-sudo docker exec -it nextcloud-aio-nextcloud \  
+```bash
+sudo docker exec -it nextcloud-aio-nextcloud \
+```
+
 php occ talk:bot:create "Uptime Kuma Bot" --secret YOUR_SECRET_HERE 
 
 Αν _δεν_ ορίσετε secret, το Nextcloud θα δημιουργήσει αυτόματα ένα τυχαίο string 64 χαρακτήρων. Το αποτέλεσμα θα μοιάζει κάπως έτσι:
@@ -107,7 +113,10 @@ Secret: 3cfa8b8c5e4e1f7b7d2c2a0c0a9c0e4f7c8a3b9e2d1c6f5a4b3c2d1e0f9a8b7 **✅ Σ
 
 Το bot δημιουργήθηκε στο σύστημα, αλλά δεν έχει ακόμα πρόσβαση σε καμία συνομιλία. Πρέπει να το «συνδέσουμε» με τη συνομιλία που δημιουργήσαμε. Αυτό γίνεται με την εντολή `talk:bot:setup`, η οποία δέχεται το **Bot ID** και το **Conversation Token** :
 
-sudo docker exec -it nextcloud-aio-nextcloud \  
+```bash
+sudo docker exec -it nextcloud-aio-nextcloud \
+```
+
 php occ talk:bot:setup 16 abcd1234 
 
 Αντικαταστήστε `16` με το πραγματικό Bot ID σας και `abcd1234` με το Conversation Token της συνομιλίας σας. Αν η εντολή εκτελεστεί σωστά, θα δείτε:
@@ -120,7 +129,10 @@ Successfully set up for conversation abcd1234
 
 Για να επιβεβαιώσουμε ότι το bot εγκαταστάθηκε σωστά, μπορούμε να εκτελέσουμε την εντολή `talk:bot:list` που εμφανίζει όλα τα bots του συστήματος:
 
-sudo docker exec -it nextcloud-aio-nextcloud \  
+```bash
+sudo docker exec -it nextcloud-aio-nextcloud \
+```
+
 php occ talk:bot:list 
 
 Παράδειγμα εξόδου:

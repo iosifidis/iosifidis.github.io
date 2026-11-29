@@ -25,7 +25,10 @@ Advanced Micro Devices, Inc. [AMD/ATI] Wrestler [Radeon HD 7340] [1002:9808]
   
 Αναφέρει ότι μπορείτε να το εισάγετε στο αρχείο **/etc/modprobe.d/blacklist.conf** ή καλύτερα να το εισάγετε στον πυρήνα στον boot loader δηλαδή δώστε την εντολή:  
   
-sudo nano /boot/grub/grub.cfg  
+```bash
+sudo nano /boot/grub/grub.cfg
+```
+
 και εισάγετε στο τέλος του πυρήνα το εξής:  
   
 modprobe.blacklist=sp5100_tco  

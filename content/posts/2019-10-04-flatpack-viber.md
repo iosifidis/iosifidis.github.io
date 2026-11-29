@@ -19,11 +19,15 @@ author: "Efstathios Iosifidis"
   
 1\. Εγκατάσταση του flatpak.  
   
-sudo zypper install flatpak  
+```bash
+sudo zypper install flatpak
+```
   
 2\. Εισαγωγή του αποθετηρίου flatpak.  
   
-sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo  
+```bash
+sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
   
 3\. Επανεκκίνηση του συστήματος  
   

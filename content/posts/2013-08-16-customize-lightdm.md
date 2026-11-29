@@ -17,7 +17,9 @@ author: "Efstathios Iosifidis"
   
 Εγκαταστήστε με την εντολή:  
   
-sudo apt-get install lightdm gnome-settings-daemon indicator-session unity-greeter ubuntu-mono light-themes   
+```bash
+sudo apt-get install lightdm gnome-settings-daemon indicator-session unity-greeter ubuntu-mono light-themes
+```
   
 Κατά την εγκατάσταση θα σας ζητηθεί να επιλέξετε τον lightDM ως προεπιλογή.  
   
@@ -28,14 +30,20 @@ sudo apt-get install lightdm gnome-settings-daemon indicator-session unity-greet
 
 1\. Βγάλτε τις άσπρες βούλες, δίνοντας τις παρακάτω εντολές:  
   
-sudo xhost +SI:localuser:lightdm  
-sudo su lightdm -s /bin/bash  
+```bash
+sudo xhost +SI:localuser:lightdm
+sudo su lightdm -s /bin/bash
+```
+
 gsettings set com.canonical.unity-greeter draw-grid false   
   
 2\. Πως θα αλλάξετε background και logo. Ο τρόπος που ακολουθεί εφαρμόστηκε στην έκδοση 13. Δοκιμάστηκαν και άλλες μέθοδοι αλλά με αποτυχία.  
   
 * Αλλάξτε σε διαχειριστή.  
-sudo -i   
+
+```bash
+sudo -i
+```
   
 * Δώστε στον χρήστη lightdm πρόσβαση στον X server.  
 xhost +SI:localuser:lightdm   

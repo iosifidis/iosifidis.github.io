@@ -21,7 +21,9 @@ author: "Efstathios Iosifidis"
   
 Εγκαταστήστε το πακέτο torbrowser-launcher  
   
-sudo zypper -n in torbrowser-launcher  
+```bash
+sudo zypper -n in torbrowser-launcher
+```
   
 Εάν εκτελέσετε το Tor Browser Launcher θα σας βγάλει το σφάλμα "[SIGNATURE VERIFICATION FAILED](<https://github.com/micahflee/torbrowser-launcher/issues/263>)". Θα πρέπει να εισάγετε χειροκίνητα το κλειδί GPG για να αποφύγετε αυτό το σφάλμα. Αυτό το σφάλμα ίσως διορθωθεί στον τελευταίο Tor Browser Launcher. When wget is failed, please change VERSION.  
 > mkdir -p ~/.local/share/torbrowser/gnupg_homedir  

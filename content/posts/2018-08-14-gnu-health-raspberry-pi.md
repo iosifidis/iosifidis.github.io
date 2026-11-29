@@ -22,25 +22,35 @@ author: "Efstathios Iosifidis"
   
 Ανοίξτε το raspi-config για να επεκτείνετε το σύστημα αρχείων:  
   
-sudo raspi-config  
+```bash
+sudo raspi-config
+```
   
 Επιλέξτε την επιλογή 1. Στη συνέχεια ολοκληρώστε και επανεκκινήστε το σύστημά σας.  
   
 Αφού γίνει επανεκκίνηση, εκτελέστε τις εντολές ενημέρωσης και αναβάθμισης για να βεβαιωθείτε ότι το σύστημα είναι ενημερωμένο:  
   
-sudo rpi-update  
+```bash
+sudo rpi-update
+```
   
-sudo apt-get update && sudo apt-get upgrade -y  
+```bash
+sudo apt-get update && sudo apt-get upgrade -y
+```
   
 Τώρα εγκαταστήστε τα προαπαιτούμενα:  
   
-sudo apt-get install build-essential python-dev python-pip libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev python-ldap bsdtar python-imaging python2.7-cracklib postgresql postgresql-server-dev-all libjpeg-dev -y  
+```bash
+sudo apt-get install build-essential python-dev python-pip libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev python-ldap bsdtar python-imaging python2.7-cracklib postgresql postgresql-server-dev-all libjpeg-dev -y
+```
   
 Όταν εκτελείται το script εγκατάστασης του GNU Health, προσπαθεί να απεγκαταστήσει μια σειρά πακέτων, αλλά για κάποιο λόγο αποτυγχάνει να το διαχειριστεί. Διαπιστώσαμε, ωστόσο, ότι εάν εγκαταστήσετε αυτά τα πακέτα τώρα και τα καταργήσετε από το τελευταίο script, τρέχει εντάξει.  
   
 pip install --upgrade pip  
   
-sudo pip install lxml==3.5.0 relatorio==0.6.2 python-dateutil==2.4.2 psycopg2==2.6.1 pytz==2015.7 python-ldap==2.4.20 vobject==0.8.2 PyWebDAV==0.9.8 qrcode==5.1 six==1.10.0 Pillow==3.0.0 caldav==0.4.0 polib==1.0.7 python-sql==0.8 python-stdnum==1.2 simpleeval==0.8.7  
+```bash
+sudo pip install lxml==3.5.0 relatorio==0.6.2 python-dateutil==2.4.2 psycopg2==2.6.1 pytz==2015.7 python-ldap==2.4.20 vobject==0.8.2 PyWebDAV==0.9.8 qrcode==5.1 six==1.10.0 Pillow==3.0.0 caldav==0.4.0 polib==1.0.7 python-sql==0.8 python-stdnum==1.2 simpleeval==0.8.7
+```
   
 ΠΗΓΗ:  
 [GNU Health/RPi](<https://en.wikibooks.org/wiki/GNU_Health/RPi>)

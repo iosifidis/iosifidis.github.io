@@ -47,31 +47,49 @@ author: "Efstathios Iosifidis"
 
   
 Για να τα αφαιρέσετε, θα πρέπει να εκτελέσετε την εντολή:  
-sudo snap remove package   
+
+```bash
+sudo snap remove package
+```
+
 Εκτελέστε τις παρακάτω εντολές για να αφαιρέσετε όλα:  
-sudo snap remove snap-store  
-sudo snap remove gtk-common-themes  
-sudo snap remove gnome-3-34-1804  
-sudo snap remove core18   
+
+```bash
+sudo snap remove snap-store
+sudo snap remove gtk-common-themes
+sudo snap remove gnome-3-34-1804
+sudo snap remove core18
+```
+
 Μια εύλογη ερώτηση είναι γιατί δεν αφαίρεσα το **core snap**. Δεν μπορεί να αφαιρεθεί τώρα αλλά θα το αφαιρέσουμε σε επόμενο βήμα.  
   
 
 ### **2\. Αποπροσάρτηση της υπηρεσίας snap core**
 
 Στην παρακάτω εντολή, θα πρέπει να αντικαταστήσετε το **xxxx** με το δικό σας ID μέσα στον κατάλογο του συστήματός σας. Μπορείτε να την βρείτε εκτελώντας την εντολή **df**.  
-sudo umount /snap/core/**xxxx**   
+
+```bash
+sudo umount /snap/core/**xxxx**
+```
 
 ### **3\. Αφαίρεση του πακέτου snapd**
 
 Τώρα, πρέπει να αφαιρεθεί το πακέτο **snapd** και όλες οι συγγενείς υπηρεσίες. Εκτελέστε την εντολή:  
-sudo apt purge snapd   
+
+```bash
+sudo apt purge snapd
+```
 
 ### **4\. Αφαίρεση όλων των καταλόγων των σχετικών με snap**
 
 Τέλος, πρέπει να αφαιρέσετε τους καταλόγους που σχετίζονται με τα snap πακέτα που βρίσκονται στο σύστμά σας. Μπορεί να μην τους έχετε μετά το βήμα 3. Αν δεν τους έχετε τότε είστε ΟΚ. Αν τους έχετε, τότε τους αφαιρείτε με τις παρακάτω εντολές. rm -rf ~/snap  
-sudo rm -rf /snap  
-sudo rm -rf /var/snap  
-sudo rm -rf /var/lib/snapd   
+
+```bash
+sudo rm -rf /snap
+sudo rm -rf /var/snap
+sudo rm -rf /var/lib/snapd
+```
+
 Τα καταφέρατε. Το σύστημά σας δεν εχει snap.  
 Εάν θέλετε να εγκαταστήσετε τα flatpak τότε δείτε εδώ πως μπορείτε να το κάνετε...  
 [Εγκατάσταση και χρήση flatpak στο openSUSE](</2019/12/opensuse-flatpak.html>)

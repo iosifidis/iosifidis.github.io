@@ -29,13 +29,22 @@ author: "Efstathios Iosifidis"
 # zypper install ‘oxygen-gtk>=1.0.3′`  
   
 2) Εγκαταστήστε το nm-applet:  
-`# zypper install NetworkManager-gnome`  
+
+```bash
+# zypper install NetworkManager-gnome
+```
   
 3) Απεγκαταστήστε την εφαρμογή KDE:  
-`# zypper remove NetworkManager-kde4-libs`  
+
+```bash
+# zypper remove NetworkManager-kde4-libs
+```
   
 4) Κάντε την εφαρμογή nm-applet να τρέχει αυτόματα κατά την είσοδο στο σύστημα:  
-`$ ln -s /usr/bin/nm-applet ~/.kde4/Autostart/nm-applet-link`  
+
+```bash
+$ ln -s /usr/bin/nm-applet ~/.kde4/Autostart/nm-applet-link
+```
   
 5) Επανεκκινήστε  
   

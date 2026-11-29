@@ -31,11 +31,15 @@ author: "Efstathios Iosifidis"
   
 Κάντε λήψη της τελευταίας έκδοσης docker-onlyoffice-nextcloud από το αποθετήριο με τις ακόλουθες εντολές:  
   
-git clone --recursive https://github.com/ONLYOFFICE/docker-onlyoffice-nextcloud  
+```bash
+git clone --recursive https://github.com/ONLYOFFICE/docker-onlyoffice-nextcloud
+```
   
 cd docker-onlyoffice-nextcloud  
   
-git submodule update --remote  
+```bash
+git submodule update --remote
+```
   
 Εκτελέστε το Docker Compose:  
   

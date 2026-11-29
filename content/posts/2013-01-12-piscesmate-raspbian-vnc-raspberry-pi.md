@@ -32,16 +32,28 @@ user: root pass: raspbian user: raspbian pass: raspbian
 dpkg-reconfigure tzdata   
   
 Ρύθμιση εντοπιότητας:  
-apt-get install locales dpkg-reconfigure locales   
+
+```bash
+apt-get install locales dpkg-reconfigure locales
+```
   
 Ρύθμιση πληκτρολογίου:  
-apt-get install keyboard-configuration dpkg-reconfigure keyboard-configuration   
+
+```bash
+apt-get install keyboard-configuration dpkg-reconfigure keyboard-configuration
+```
   
 Εγκατάσταση Gnu C/C++ compiler και εργαλείων:  
-apt-get install build-essential   
+
+```bash
+apt-get install build-essential
+```
   
 4\. Ακολούθησε μια γενναία αναβάθμιση (κράτησε ώρα):  
-apt-get update && apt-get dist-upgrade   
+
+```bash
+apt-get update && apt-get dist-upgrade
+```
   
 καθώς και έλεγχος ημερομηνίας-ώρας firmware κλπ:  
 rpi-update   
@@ -50,7 +62,10 @@ rpi-update
 Λαμπρά, τώρα έπρεπε να εγκατασταθεί το VNC.  
   
 1\. Δίνουμε την εντολή για να εγκατασταθεί ο server:  
-apt-get install tightvncserver   
+
+```bash
+apt-get install tightvncserver
+```
   
 2\. Στη συνέχεια εκκινούμε τον VNC:  
 vncserver :1 -geometry 1024x600 -depth 16 -pixelformat rgb565   

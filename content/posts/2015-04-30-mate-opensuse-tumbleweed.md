@@ -31,11 +31,15 @@ author: "Efstathios Iosifidis"
   
 Κατεβάστε το script  
   
-wget </files/opensuse/mate/script/mate.sh>  
+```bash
+wget </files/opensuse/mate/script/mate.sh>
+```
   
 Μετατρέψτε το σε εκτελέσιμο  
   
-chmod +x mate.sh  
+```bash
+chmod +x mate.sh
+```
   
 και εκτελέστε το script  
   
@@ -43,13 +47,19 @@ chmod +x mate.sh
   
 Αυτό που θα κάνει θα είναι να εγκαταστήσει τα  
   
-sudo zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma lightdm git  
+```bash
+sudo zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma lightdm git
+```
+
 και να γράψει το displaymanager για να μπείτε με lightdm.  
   
 3\. Ενημέρωση. Εάν χρησιμοποιήσατε το DVD, θα χρειαστείτε μια ενημέρωση. Πως μπορείτε να το κάνετε αυτό; Ανοίξτε το YaST και πατήστε το εικονίδιο **Online Update**.  
 Αν είστε του τερματικού, δώστε την εντολή:  
   
-zypper up   
+```bash
+zypper up
+```
+
 4\. Εγκατάσταση Ελληνικού περιβάλλοντος.  
   
 Αυτό γίνεται μέσα από το YaST. Όμως καλύτερα να το κάνετε τελευταίο, ώστε να γυρίσουν στα Ελληνικά, όλα τα προγράμματα που έχετε εγκαταστήσει.  
@@ -68,21 +78,31 @@ zypper up
   
 Σε περίπτωση 32bit ακολουθούμε τα εξής βήματα:  
   
-sudo zypper install wine  
+```bash
+sudo zypper install wine
+```
   
-wget http://download.cdn.viber.com/cdn/desktop/windows/ViberSetup.exe  
+```bash
+wget http://download.cdn.viber.com/cdn/desktop/windows/ViberSetup.exe
+```
   
 wine ViberSetup.exe  
 \- [Skype](<http://www.skype.com/en/download-skype/skype-for-computer/>): Για 64bit συστήματα, εγκαταστήστε τα παρακάτω  
   
-sudo zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontrol libv4l libv4l-32bit libv4l1-0 libv4l1-0-32bit libv4l2-0 libv4l2-0-32bit libv4lconvert0 libv4lconvert0-32bit libqt4 libqt4-x11 libqt4-dbus-1 libsigc++2 libpng12-0  
+```bash
+sudo zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontrol libv4l libv4l-32bit libv4l1-0 libv4l1-0-32bit libv4l2-0 libv4l2-0-32bit libv4lconvert0 libv4lconvert0-32bit libqt4 libqt4-x11 libqt4-dbus-1 libsigc++2 libpng12-0
+```
+
 και στη συνέχεια εγκαταστήστε το 32bit αρχείο που παρέχεται.  
   
 \- [Teamviewer](<http://www.teamviewer.com/el/download/linux.aspx>): Για απομακρυσμένη πρόσβαση σε άλλους υπολογιστές.  
   
 Το Teamviewer τρέχει μια υπηρεσία μόνιμα. Επειδή δεν χρειάζεται, μπορείτε να την απενεργοποιήσετε με την εντολή:  
   
-sudo systemctl disable teamviewerd  
+```bash
+sudo systemctl disable teamviewerd
+```
+
 Την εντολή αυτήν, θα την προσθέσουμε στο bashrc μας (θα δείτε παρακάτω). Πριν τρέξετε το Teamviewer, θα εκτελέσετε το alias που έχετε εισάγει στο bashrc και μετά θα εκτελείτε το Teamviewer.  
   
 \- [Popcorntime](<https://popcorntime.io/>) ([32bit](<https://get.popcorntime.io/build/Popcorn-Time-0.3.7.2-Linux32.tar.xz>) ή [64bit](<https://get.popcorntime.io/build/Popcorn-Time-0.3.7.2-Linux64.tar.xz>)): είναι το γνωστό πρόγραμμα προβολής έργων-σειρών που παίζονται στην τηλεόραση.  
@@ -126,7 +146,10 @@ sudo systemctl disable teamviewerd
   
 Τα παρακάτω προγράμματα τα χρησιμοποιώ προσωπικά. Πιθανό να μην σας χρειάζονται όλα. Οπότε πράξτε ανάλογα.  
   
-sudo zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles powertop gparted meld git youtube-dl smplayer smtube easytag dconf-editor gcc aria2 imagewriter make sox htop pv simplescreenrecorder photorec epiphany nano  
+```bash
+sudo zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles powertop gparted meld git youtube-dl smplayer smtube easytag dconf-editor gcc aria2 imagewriter make sox htop pv simplescreenrecorder photorec epiphany nano
+```
+
 Επειδή κατά καιρούς έχω βάλει πολλά προγράμματα, αλλά και επειδή το MATE έτσι όπως εγκαταστάθηκε λείπουν αρκετά βασικά προγράμματα όπως είναι το LibreOffice, εγώ ακολουθώ τον εξής δρόμο:  
   
 Έχω ανεβάσει κάποια αρχεία στο [github](<https://github.com/iosifidis/dot-files>).  
@@ -135,7 +158,10 @@ sudo zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles pow
 rpm -qa > ΜΑΤΕ-installed-software.bak  
 Και εγκαθιστώ τα προγράμματα με την εντολή:  
   
-sudo zypper install $(cat MATE-installed-software.bak)  
+```bash
+sudo zypper install $(cat MATE-installed-software.bak)
+```
+
 9\. Επεξεργασία του bashrc  
   
 Δώστε την εντολή:  

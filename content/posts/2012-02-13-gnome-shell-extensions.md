@@ -56,7 +56,9 @@ author: "Efstathios Iosifidis"
   
 13\. [Pidgin Integration](<https://extensions.gnome.org/extension/123/pidgin-integration/>): Το Gnome Shell χρησιμοποιεί σαν προεπιλεγμένο πρόγραμμα IM στο Empathy. Μπορείτε να ενσωματώσετε το Pidgin. Για να ολοκληρωθεί, πρέπει να κατεβάσετε και να αποσυμπιέσετε το [αρχείο](<https://github.com/kagesenshi/gnome-shell-extensions-pidgin/tarball/master>). Στη συνέχεια ανοίξτε ένα τερματικό μέσα στον φάκελο αυτό και δώστε τις εντολές:  
   
-mkdir -p ~/.local/share/gnome-shell/extensions/pidgin@gnome-shell-extensions.gnome.org  
+```bash
+mkdir -p ~/.local/share/gnome-shell/extensions/pidgin@gnome-shell-extensions.gnome.org
+```
   
 και  
   

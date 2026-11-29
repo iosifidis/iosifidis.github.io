@@ -22,7 +22,9 @@ author: "Efstathios Iosifidis"
   
 Η εγκατάσταση είναι πολύ απλή. Ανοίγετε ένα τερματικό και δίνετε τις εντολές:  
   
-sudo zypper -n in patterns-openSUSE-xfce  
+```bash
+sudo zypper -n in patterns-openSUSE-xfce
+```
   
 Επανεκκινήστε με **sudo reboot**  
   
@@ -43,4 +45,6 @@ sudo zypper -n in patterns-openSUSE-xfce
   
 Τώρα, σε περίπτωση που δεν σας άρεσε και θέλετε να το απεγκαταστήσετε, μπορείτε να εισέλθετε με το άλλο γραφικό περιβάλλον που έχετε εγκατεστημένο και να δώσετε την εντολή:  
   
+```bash
 sudo zypper -n rm patterns-openSUSE-xfce xfce4-* libxfce4*
+```

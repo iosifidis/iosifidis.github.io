@@ -55,7 +55,9 @@ http://download.opensuse.org/repositories/openSUSE:/Tumbleweed/standard/
   
 Αφού τα κάνετε όλα αυτά, τρέξτε την εντολή (σαν root):  
   
-zypper dup -D  
+```bash
+zypper dup -D
+```
   
 ΣΗΜΑΝΤΙΚΟ:  
 Αν το κάνετε για πρώτη φορά, καλό θα ήταν να κάνετε αντίγραφο ασφαλείας της κατάτμησης root. Αυτό γίνεται με την εντολή:  

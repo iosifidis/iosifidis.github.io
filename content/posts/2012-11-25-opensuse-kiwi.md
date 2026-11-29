@@ -170,7 +170,10 @@ author: "Efstathios Iosifidis"
 Καταρχήν δημιουργήστε τους 2 καταλόγους εργασίας με τις παρακάτω εντολές (ως υπερχρήστες)  
   
 **mkdir -p /tmp/myiso  
-mkdir -p /tmp/myiso-result**  
+
+```bash
+mkdir -p /tmp/myiso-result**
+```
   
 Επόμενο και τελευταίο βήμα είναι να δώσετε τις εντολές:  
   

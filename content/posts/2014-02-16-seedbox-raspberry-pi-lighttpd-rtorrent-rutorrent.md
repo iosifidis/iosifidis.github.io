@@ -57,7 +57,9 @@ ssh root@RASPI_IP
   
 2\. Boot your device, and first thing is to update Arch Linux  
   
-pacman -Syu  
+```bash
+pacman -Syu
+```
   
 3\. Then create a new partition (it's very close to GUI)  
   
@@ -71,7 +73,9 @@ NOTE: Usually it's **mmcblk0p3**. If you're not sure, see it with the command **
   
 Create a directory to mount the partition (we'll use this partition to save the downloads):  
   
-mkdir /media/data  
+```bash
+mkdir /media/data
+```
   
 Now add partition to fstab to automount everytime you reboot.   
   
@@ -89,16 +93,22 @@ You can use apache as alternative.
   
 Install Lighttpd:  
   
-pacman -S lighttpd  
+```bash
+pacman -S lighttpd
+```
   
 Start the Lighttpd service  
   
-systemctl start lighttpd  
+```bash
+systemctl start lighttpd
+```
   
 If you open your web browser on the Raspberry Pi IP, you'll see the service running.  
 Systemd's way to check if the service is running, is the command  
   
-systemctl status lighttpd  
+```bash
+systemctl status lighttpd
+```
   
   
 
@@ -107,7 +117,9 @@ systemctl status lighttpd
   
 1\. Install rTorrent  
   
-pacman -S rtorrent  
+```bash
+pacman -S rtorrent
+```
   
 Now, let's configure it.  
   
@@ -117,7 +129,9 @@ cp /usr/share/doc/rtorrent/rtorrent.rc ~/.rtorrent.rc
   
 Now create 2 directories under the partition **/media/data** (we created above)  
   
-mkdir /media/data/Torrents && mkdir /media/data/.session  
+```bash
+mkdir /media/data/Torrents && mkdir /media/data/.session
+```
   
 If this command fails, run it one by one (before and after &&).  
   
@@ -168,7 +182,9 @@ rtorrent
   
 Finally, install _screen_ so you'll hide the cli interface of rTorrent.  
   
-pacman -S screen  
+```bash
+pacman -S screen
+```
   
 Now create a systemd service for rTorrent.  
   
@@ -191,13 +207,21 @@ WantedBy=multi-user.target
   
 Finally run the service:  
   
-systemctl start rtorrent@root  
+```bash
+systemctl start rtorrent@root
+```
   
 The commands to stop and see the status of the service are:  
   
-systemctl stop rtorrent@root  
+```bash
+systemctl stop rtorrent@root
+```
+
 # and  
-systemctl status rtorrent@root  
+
+```bash
+systemctl status rtorrent@root
+```
   
 Now we need the web interface.  
   
@@ -225,7 +249,9 @@ Alternative URL to download ([Github](<https://github.com/Novik/ruTorrent>)):
   
 2\. Install _ruTorrent_. Add --noconfirm at the end, so it won't ask you for verification for PKGBUILD etc.  
   
-pacman -S mod_fastcgi php-cgi  
+```bash
+pacman -S mod_fastcgi php-cgi
+```
   
 3\. Not it's time to edit the file _/etc/lighttpd/lighttpd.conf_  
   
@@ -323,7 +349,9 @@ open_basedir = /srv/http/:/home/:/tmp/:/usr/share/pear/:/usr/share/webapps/:/etc
   
 5\. Restard the web server  
   
-systemctl restart lighttpd  
+```bash
+systemctl restart lighttpd
+```
   
 6\. Open with your browser your Raspberry's IP.   
   
@@ -373,12 +401,16 @@ scgi.server = (
   
 4\. Now it's time to change the permissions so you won't have any problems.  
   
-chown -R http /srv/http/rutorrent  
-chown -R http /srv/http/rutorrent  
+```bash
+chown -R http /srv/http/rutorrent
+chown -R http /srv/http/rutorrent
+```
   
 You have to create a folder in the tmp folder and change the persmissions.  
   
-mkdir /tmp/rutorrent && chmod 777 /tmp/rutorrent  
+```bash
+mkdir /tmp/rutorrent && chmod 777 /tmp/rutorrent
+```
   
 Now edid the file _/usr/share/webapps/rutorrent/conf/config.php_  
   
@@ -390,8 +422,10 @@ $tempDirectory = "/tmp/rutorrent/";
   
 Finally, restart the services _rtorrent_ and _lighttpd_  
   
-systemctl restart rtorrent@root  
-systemctl restart lighttpd  
+```bash
+systemctl restart rtorrent@root
+systemctl restart lighttpd
+```
   
 Open your browser to your Raspberry IP and you'll all set.  
   
@@ -416,15 +450,23 @@ PrivateTmp=false
   
 and restart services  
   
-systemctl --system daemon-reload  
+```bash
+systemctl --system daemon-reload
+```
+
 # and  
-systemctl restart lighttpd  
+
+```bash
+systemctl restart lighttpd
+```
   
 **Problem:** Webserver cannot have access to program _‘mediainfo/ffmpeg’ + Error rutracker_check_  
   
 **Solution:** Install the programs.  
   
-pacman -S ffmpeg mediainfo  
+```bash
+pacman -S ffmpeg mediainfo
+```
   
 If you use them, you can disable them.  
   
@@ -443,7 +485,9 @@ enabled = no
   
 **Solution:** Install them.  
   
-pacman -S unzip unrar  
+```bash
+pacman -S unzip unrar
+```
   
   
 
@@ -454,7 +498,9 @@ You can use your seedbox. Now you'll have a user name/password, SSL authenticati
   
 1\. You have to install _Apache_. Although we use another webserver, we'll use the tool **htdigest**.  
   
-pacman -S apache  
+```bash
+pacman -S apache
+```
   
 2\. Create the file that contains the username and the password.  
   
@@ -488,7 +534,9 @@ auth.require = ( "/" => (
   
 Restart the service  
   
-systemctl restart lighttpd  
+```bash
+systemctl restart lighttpd
+```
   
 Now if you open the web browser, you'll be asked for a username (root) and password (the one you just gave).  
   
@@ -496,11 +544,15 @@ Next step is to have the SSL authentication and encryption between your computer
   
 4\. Check if you have installed the package ca-certificates. If not, then install it.  
   
-pacman -S ca-certificates  
+```bash
+pacman -S ca-certificates
+```
   
 Create the folder for certifications.  
   
-mkdir /etc/lighttpd/certs  
+```bash
+mkdir /etc/lighttpd/certs
+```
   
 and create the certification.  
   
@@ -524,7 +576,9 @@ server.port = 443
   
 7\. Restart the service.  
   
-systemctl restart lighttpd  
+```bash
+systemctl restart lighttpd
+```
   
 Now open your web browser to your Raspberry Pi IP. You'll be asked to accept the certification.  
   

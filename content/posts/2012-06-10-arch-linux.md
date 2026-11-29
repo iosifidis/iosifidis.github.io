@@ -62,7 +62,10 @@ $ nvidia-xconfig
   
 Για κάρτες Intel :  
   
-pacman -S xf86-video-intel  
+```bash
+pacman -S xf86-video-intel
+```
+
 Σημείωση: Το πακέτο xf86-video-intel είναι για chipsets i810/i830/i9xx για το 740 υπάρχει το xf86-video-i740.  
   
 Ο κλειστός της NVIDIA στα επίσημα repo  
@@ -131,12 +134,24 @@ $ pacman -Sy yaourt
 **ΜΕΡΙΚΑ ΧΡΗΣΙΜΑ ΠΡΟΓΡΑΜΜΑΤΑ**  
   
 _LibreOffice_  
-pacman -S libreoffice-base libreoffice-calc libreoffice-common libreoffice-draw libreoffice-gnome libreoffice-impress libreoffice-math libreoffice-postgresql-connector libreoffice-sdk libreoffice-sdk-doc libreoffice-writer libreoffice-el libreoffice-extension-pdfimport phonon-gstreamer phonon-vlc jdk7-openjdk jre7-openjdk  
+
+```bash
+pacman -S libreoffice-base libreoffice-calc libreoffice-common libreoffice-draw libreoffice-gnome libreoffice-impress libreoffice-math libreoffice-postgresql-connector libreoffice-sdk libreoffice-sdk-doc libreoffice-writer libreoffice-el libreoffice-extension-pdfimport phonon-gstreamer phonon-vlc jdk7-openjdk jre7-openjdk
+```
+
 _Codecs_  
 **pacman -S gstreamer0.10-plugins gstreamer0.10-ffmpeg**  
   
 _Διάφορα προγράμματα_  
-pacman -S deluge ffmpeg v4l-utils x264 skype hplip cups rapidsvn audacious audacious-plugins vlc dvdrip inkscape numlockx mc firefox firefox-i18n-el flashplugin mplayer thunderbird thunderbird-i18n-el subversion git lha unzip acpid htop lsof chkrootkit libdvdcss libdvdnav libdvdread libdca timidity++ x264 ogmtools audacity gimp gutenprint gphoto2 f-spot mcomix evince gftp xchat pidgin mencoder devede chromium pdfedit subtitleeditor chmsee xchm sound-juicer easytag davfs2 guake devede gnome-commander wammu filezilla gsmartcontrol gtranslator poedit eog ubuntuone-client ubuntuone-client-gnome ubuntuone-control-panel gparted virtualbox openshot asunder giggle youtube-dl dosbox stardict gnome-settings-daemon  
+
+```bash
+pacman -S deluge ffmpeg v4l-utils x264 skype hplip cups rapidsvn audacious audacious-plugins vlc dvdrip inkscape numlockx mc firefox firefox-i18n-el flashplugin mplayer thunderbird thunderbird-i18n-el subversion git lha unzip acpid htop lsof chkrootkit libdvdcss libdvdnav libdvdread libdca timidity++ x264 ogmtools audacity gimp gutenprint gphoto2 f-spot mcomix evince gftp xchat pidgin mencoder devede chromium pdfedit subtitleeditor chmsee xchm sound-juicer easytag davfs2 guake devede gnome-commander wammu filezilla gsmartcontrol gtranslator poedit eog ubuntuone-client ubuntuone-client-gnome ubuntuone-control-panel gparted virtualbox openshot asunder giggle youtube-dl dosbox stardict gnome-settings-daemon
+```
+
 _Προγράμματα από το AUR_  
-yaourt -S teamviewer dropbox nautilus-dropbox google-talkplugin spideroak gnomebaker winff pdfcrack pdfshuffler playonlinux pdfsam alacarte luckybackup rabbitvcs rabbitvcs-nautilus rabbitvcs-gedit umplayer cdw burn git-cola python2-ubuntuone-couch  
+
+```bash
+yaourt -S teamviewer dropbox nautilus-dropbox google-talkplugin spideroak gnomebaker winff pdfcrack pdfshuffler playonlinux pdfsam alacarte luckybackup rabbitvcs rabbitvcs-nautilus rabbitvcs-gedit umplayer cdw burn git-cola python2-ubuntuone-couch
+```
+
 ![](https://www.dropbox.com/s/dawyhsjeaxrmkij/45.jpg?raw=1)

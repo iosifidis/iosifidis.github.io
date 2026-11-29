@@ -30,8 +30,11 @@ cat /etc/machine-id
 Αν δείτε ότι τα IDs είναι διαφορετικά, τότε  
   
 2) Δώστε τις δυο παρακάτω εντολές  
-sudo rm /var/lib/dbus/machine-id  
-sudo ln -s /etc/machine-id /var/lib/dbus/machine-id   
+
+```bash
+sudo rm /var/lib/dbus/machine-id
+sudo ln -s /etc/machine-id /var/lib/dbus/machine-id
+```
   
 Κάντε μια επανεκκίνηση και πιθανότατα θα έχει γίνει αποκατάσταση του ήχου στα παιχνίδια σας.  
   

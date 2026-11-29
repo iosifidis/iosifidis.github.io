@@ -24,11 +24,17 @@ Let's start with the procedure.
   
 1\. Install ownCloud from the repository. Choose the repository because you can have automatic updates.  
   
-zypper addrepo http://download.opensuse.org/repositories/isv:ownCloud:community/openSUSE_Factory_ARM/isv:ownCloud:community.repo  
+```bash
+zypper addrepo http://download.opensuse.org/repositories/isv:ownCloud:community/openSUSE_Factory_ARM/isv:ownCloud:community.repo
+```
   
-zypper refresh  
+```bash
+zypper refresh
+```
   
+```bash
 zypper install owncloud
+```
 
 <!--more-->
 
@@ -81,17 +87,23 @@ session.gc_maxlifetime = 3600
 memory_limit = 512M  
 3\. Start the webserver.  
   
-systemctl start apache2.service  
-systemctl enable apache2.service  
+```bash
+systemctl start apache2.service
+systemctl enable apache2.service
+```
+
 4\. Create the data directory  
   
 It is recommended to use a data directory located on another partition of your SD card or a USB stick. The image requires minimum 2GB SD card, so you won't have enough storage to save your data.  
   
 Let's say you have a USB and you mounted under /mnt/USB folder. Create a directory and also give the right permissions.  
   
-mkdir /mnt/USB/owncloud_data  
-chmod -R 0770 /mnt/USB/owncloud_data  
-chown wwwrun /mnt/USB/owncloud_data   
+```bash
+mkdir /mnt/USB/owncloud_data
+chmod -R 0770 /mnt/USB/owncloud_data
+chown wwwrun /mnt/USB/owncloud_data
+```
+
 5\. Final ownCloud installation.  
   
 Open your browser to the IP of your Banana Pi  

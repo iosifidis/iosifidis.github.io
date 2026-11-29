@@ -36,7 +36,10 @@ author: "Efstathios Iosifidis"
 Πριν ξεκινήσετε την αναβάθμιση, φροντίστε να έχετε ενημερωμένο σύστημα. Παρακάτω ακολουθεί η διαδικασία:  
   
 1\. Ελέγξτε εάν το αποθετήριο update είναι ενεργοποιημένο.  
-zypper repos --uri   
+
+```bash
+zypper repos --uri
+```
   
 
 <!--more-->
@@ -47,17 +50,28 @@ zypper repos --uri
 1 | repo-update| repo-update| Yes | Yes | http://download.opensuse.org/update/12.3/   
   
 Εάν στην στήλη _Enabled_ λέει _No_ , ενεργοποιήστε το με την εντολή:  
-zypper modifyrepo --enable repo-update   
+
+```bash
+zypper modifyrepo --enable repo-update
+```
   
 ΕΑΝ ΥΠΑΡΧΕΙ ΚΑΙ ΕΙΝΑΙ ΕΝΕΡΓΟΠΟΙΗΜΕΝΟ, ΠΡΟΧΩΡΗΣΤΕ ΣΤΟ ΒΗΜΑ 3.  
   
 2\. Προσθέστε το αποθετήριο **repo-update**  
-zypper addrepo --check --refresh --name 'openSUSE-12.3-Update' http://download.opensuse.org/update/12.3/ repo-update   
+
+```bash
+zypper addrepo --check --refresh --name 'openSUSE-12.3-Update' http://download.opensuse.org/update/12.3/ repo-update
+```
   
 3\. Κάντε ενημέρωση του συστήματος στα τελευταία πακέτα.  
-zypper refresh   
+
+```bash
+zypper refresh
+```
   
-zypper update   
+```bash
+zypper update
+```
   
 **ΑΝΑΒΑΘΜΙΣΤΕ ΤΟ ΣΥΣΤΗΜΑ ΣΑΣ**  
   
@@ -65,7 +79,10 @@ zypper update
 Αρχικά πρέπει να απενεργοποιήσετε (ή και να διαγράψετε) τα αποθετήρια που πιθανό να έχετε προσθέσει από το OBS.  
   
 Δείτε την λίστα των αποθετηρίων που έχετε ενεργοποιημένα.  
-zypper lr   
+
+```bash
+zypper lr
+```
   
 Σβήστε τα αποθετήρια τρίτων με την εντολή:  
 # zypper rr _alias_   
@@ -110,9 +127,14 @@ zypper lr
 # zypper ar _url.repo_   
   
 Στην περίπτωσή μου έδωσα τις εντολές (για το γραφικό [MATE](<https://en.opensuse.org/Portal:MATE>) και το [Steam](<https://en.opensuse.org/Steam>)):  
-zypper addrepo --name MATE http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_13.1/ MATE  
+
+```bash
+zypper addrepo --name MATE http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_13.1/ MATE
+```
   
-zypper addrepo --name Games http://download.opensuse.org/repositories/games:/tools/openSUSE_13.1/ Games   
+```bash
+zypper addrepo --name Games http://download.opensuse.org/repositories/games:/tools/openSUSE_13.1/ Games
+```
   
 Εκτελέστε την εντολή  
 # zypper up   

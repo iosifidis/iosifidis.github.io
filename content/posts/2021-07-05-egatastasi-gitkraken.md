@@ -51,7 +51,11 @@ author: "Efstathios Iosifidis"
 ### FLATPAK
 
 Αφού έχετε εγκαταστήσει το [Flatpak](</2019/12/opensuse-flatpak.html>) στον υπολογιστή σας, μπορείτε να το εγκαταστήσετε εύκολα με την εντολή:  
-flatpak install com.axosoft.GitKraken   
+
+```bash
+flatpak install com.axosoft.GitKraken
+```
+
 Αν παλι είστε οπτικοί τύποι, μπορείτε να το εγκαταστήσετε από το αποθετήριο του [flathub (εδώ)](<https://flathub.org/apps/details/com.axosoft.GitKraken>). Πατήστε απλά Install και θα εγκατασταθεί (αφού έχετε εγκαταστήσει το flatpak μαζί με το αποθετήριο στον υπολογιστή σας).   
   
 

@@ -23,15 +23,24 @@ author: "Efstathios Iosifidis"
   
 Επειδή μου εμφάνισε ένα σφάλμα κατά την εγκατάσταση του προαπαιτουμένου dnsmasq-2.77-1-armv7h.pkg.tar.xz, αυτό που έκανα είναι να κάνω μια αναζήτηση για το πακέτο αυτό. Το πρώτο που βρήκα ήταν η διεύθυνση <http://tardis.tiny-vps.com/aarm/packages/d/dnsmasq/> όπου κατέβασα το αρχείο από εκεί με την εντολή:  
   
-wget http://tardis.tiny-vps.com/aarm/packages/d/dnsmasq/dnsmasq-2.77-1-armv7h.pkg.tar.xz  
+```bash
+wget http://tardis.tiny-vps.com/aarm/packages/d/dnsmasq/dnsmasq-2.77-1-armv7h.pkg.tar.xz
+```
+
 Όταν ολοκληρώθηκε η λήψη, έπρεπε να το εγκαταστήσω. Αυτό γίνεται με την εντολή:  
   
-pacman -U /home/username/dnsmasq-2.77-1-armv7h.pkg.tar.xz  
+```bash
+pacman -U /home/username/dnsmasq-2.77-1-armv7h.pkg.tar.xz
+```
+
 * Το κατέβασα στον κατάλογο όπου έχω τον χρήστη.  
   
 Και τώρα απομένει η εγκατάσταση του προγράμματος.  
   
-yaourt -S pi-hole-ftl pi-hole-server  
+```bash
+yaourt -S pi-hole-ftl pi-hole-server
+```
+
 Επόμενη κίνηση να γίνει μια αλλαγή στο αρχείο dnsmasq.cong  
   
 nano /etc/dnsmasq.conf  
@@ -41,13 +50,17 @@ nano /etc/dnsmasq.conf
 conf-dir=/etc/dnsmasq.d/,*.conf  
   
   
-systemctl enable dnsmasq.service  
-systemctl restart dnsmasq.service  
+```bash
+systemctl enable dnsmasq.service
+systemctl restart dnsmasq.service
+```
   
 Βεβαιωθείτε ότι έχετε εκκινήσει και την υπηρεσία:  
   
-systemctl enable pi-hole-ftl.service  
-systemctl restart pi-hole-ftl.service  
+```bash
+systemctl enable pi-hole-ftl.service
+systemctl restart pi-hole-ftl.service
+```
   
 Επόμενη κίνηση είναι να βάλετε την στατική IP από το odroid (ή όποια πλακέτα έχετε) στο DNS στο router σας. [Δείτε πως γίνεται κάτι τέτοιο εδώ](<https://discourse.pi-hole.net/t/how-do-i-configure-my-devices-to-use-pi-hole-as-their-dns-server/245>). Εναλλακτικά μπορείτε να το εισάγετε στον υπολογιστή σας ή σε όποια άλλη συσκευή έχετε.  
   

@@ -33,7 +33,10 @@ author: "Efstathios Iosifidis"
   
 1\. Εφόσων έχετε εγκατεστημένη την python (προφανώς και θα την έχετε), εγκαταστήστε το πακέτο:  
   
-sudo pip install nbmerge   
+```bash
+sudo pip install nbmerge
+```
+
 2\. Μεταβείτε στον φάκελο που έχετε αποθηκευμένα τα αρχεία .ipynb και εκτελέστε την παρακάτω εντολή:  
   
 nbmerge file_1.ipynb file_2.ipynb file_3.ipynb > merged.ipynb   

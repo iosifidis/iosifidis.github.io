@@ -31,31 +31,51 @@ author: "Efstathios Iosifidis"
 3\. Αφού ολοκληρωθεί η εγκατάσταση, μπείτε κανονικά στον user σας (δείτε αν δουλεύει το δίκτυο και ενεργοποιήστε το. Στην 13.1 δώστε την εντολή **sudo /usr/sbin/ifconfig** και δείτε πως αναγνωρίζεται το δίκτυό σας. Αν αναγνωρίζεται ως _ens1_ τότε πρέπει να δώσετε την εντολή **sudo /usr/sbin/dhcpcd ens1**).  
 Εδώ θα πρέπει να προσθέσετε το αποθετήριο και να κάνετε την εγκατάσταση.  
 **ΓΙΑ ΤΗΝ 12.2**  
-sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_12.2/ MATE  
+
+```bash
+sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_12.2/ MATE
+```
   
-sudo zypper ref MATE  
-sudo zypper in -t pattern mate-desktop-environment  
+```bash
+sudo zypper ref MATE
+sudo zypper in -t pattern mate-desktop-environment
+```
   
   
 **ΓΙΑ ΤΗΝ 12.3**  
-sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_12.3/ MATE  
+
+```bash
+sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_12.3/ MATE
+```
   
-sudo zypper ref MATE  
-sudo zypper in -t pattern mate-desktop-environment  
+```bash
+sudo zypper ref MATE
+sudo zypper in -t pattern mate-desktop-environment
+```
   
   
 **ΓΙΑ ΤΗΝ 13.1**  
-sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_13.1/ MATE  
+
+```bash
+sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_13.1/ MATE
+```
   
-sudo zypper ref MATE  
-sudo zypper in -t pattern mate-desktop-environment  
+```bash
+sudo zypper ref MATE
+sudo zypper in -t pattern mate-desktop-environment
+```
   
   
 **ΓΙΑ ΤΗΝ Tumbleweed**  
-sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_Tumbleweed/ MATE  
+
+```bash
+sudo zypper ar http://download.opensuse.org/repositories/X11:/MATE:/STABLE:/1.6/openSUSE_Tumbleweed/ MATE
+```
   
-sudo zypper ref MATE  
-sudo zypper in -t pattern mate-desktop-environment  
+```bash
+sudo zypper ref MATE
+sudo zypper in -t pattern mate-desktop-environment
+```
   
   
 4\. Θα κατεβάσει περίπου 120.7M από 220 πακέτα. Μετά που θα τελειώσει, ανοίξτε το _~/.xinitrc_ (πχ **nano ~/.xinitrc**) και επεξεργαστείτε τα εξής:  

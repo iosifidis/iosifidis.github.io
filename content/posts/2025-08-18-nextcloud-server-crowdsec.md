@@ -53,7 +53,10 @@ author: "Efstathios Iosifidis"
     passwd bob
     
     # Εγκατάσταση του sudo
-    apt-get -y install sudo
+
+```bash
+apt-get -y install sudo
+```
     
     # Άνοιγμα αρχείου sudoers
     nano /etc/sudoers
@@ -68,7 +71,10 @@ author: "Efstathios Iosifidis"
     
     
     # Άνοιγμα αρχείου ρυθμίσεων SSH
-    sudo nano /etc/ssh/sshd_config
+
+```bash
+sudo nano /etc/ssh/sshd_config
+```
     
 
 Τροποποιήστε ή προσθέστε τις παρακάτω γραμμές:
@@ -84,18 +90,26 @@ author: "Efstathios Iosifidis"
 Επανεκκίνηση υπηρεσίας SSH:
     
     
-    sudo systemctl restart sshd.service
+```bash
+sudo systemctl restart sshd.service
+```
     
 
 ### 3\. Ενημέρωση συστήματος & Firewall
     
     
     # Ενημέρωση πακέτων
-    sudo apt-get update
-    sudo apt-get -y dist-upgrade
+
+```bash
+sudo apt-get update
+sudo apt-get -y dist-upgrade
+```
     
     # Εγκατάσταση firewall (ufw)
-    sudo apt-get install -y iptables iptables-persistent ufw
+
+```bash
+sudo apt-get install -y iptables iptables-persistent ufw
+```
     
 
   
@@ -104,22 +118,34 @@ author: "Efstathios Iosifidis"
     
     
     # Άνοιγμα των απαραίτητων θυρών
-    sudo ufw allow ssh
-    sudo ufw allow http
-    sudo ufw allow https
+
+```bash
+sudo ufw allow ssh
+sudo ufw allow http
+sudo ufw allow https
+```
     
     # Ενεργοποίηση του firewall
-    sudo ufw enable
+
+```bash
+sudo ufw enable
+```
     
 
 ### 4\. Εγκατάσταση Docker και Docker Compose
     
     
     # Εγκατάσταση απαραίτητων πακέτων
-    sudo apt-get install -y ca-certificates curl gnupg lsb-release
+
+```bash
+sudo apt-get install -y ca-certificates curl gnupg lsb-release
+```
     
     # Προσθήκη του GPG κλειδιού του Docker
-    curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+```bash
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+```
     
     # Προσθήκη του αποθετηρίου του Docker
     echo \
@@ -127,53 +153,78 @@ author: "Efstathios Iosifidis"
       $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
     
     # Εγκατάσταση Docker Engine
-    sudo apt-get update
-    sudo apt-get install -y docker-ce docker-ce-cli containerd.io
+
+```bash
+sudo apt-get update
+sudo apt-get install -y docker-ce docker-ce-cli containerd.io
+```
     
     # Εγκατάσταση του Docker Compose
-    mkdir -p ~/.docker/cli-plugins/
-    curl -SL https://github.com/docker/compose/releases/download/v2.2.3/docker-compose-linux-x86_64 -o ~/.docker/cli-plugins/docker-compose
-    chmod +x ~/.docker/cli-plugins/docker-compose
+
+```bash
+mkdir -p ~/.docker/cli-plugins/
+curl -SL https://github.com/docker/compose/releases/download/v2.2.3/docker-compose-linux-x86_64 -o ~/.docker/cli-plugins/docker-compose
+chmod +x ~/.docker/cli-plugins/docker-compose
+```
     
 
 ### 5\. Εγκατάσταση και Εκκίνηση των Nextcloud & CrowdSec
     
     
     # Εγκατάσταση git
-    sudo apt install -y git
+
+```bash
+sudo apt install -y git
+```
     
     # Κάνουμε clone το αποθετήριο
-    git clone https://github.com/Sykursen/crowdsec-nextcloud.git
+
+```bash
+git clone https://github.com/Sykursen/crowdsec-nextcloud.git
+```
     
 
 Μεταβείτε στον φάκελο `crowdsec-nextcloud`. Επεξεργαστείτε τα αρχεία ρυθμίσεων αντικαθιστώντας το `example.org` με το domain σας και ορίζοντας ισχυρούς κωδικούς στο αρχείο `.env`.
     
     
-    sudo docker compose up -d
+```bash
+sudo docker compose up -d
+```
 
 ### 6\. Προσθήκη του Bouncer στο CrowdSec
     
     
     # Δημιουργία ενός νέου bouncer key
-    sudo docker exec nextcloud-crowdsec-1 cscli bouncers add openresty-nextcloud
+
+```bash
+sudo docker exec nextcloud-crowdsec-1 cscli bouncers add openresty-nextcloud
+```
     
 
 Αντιγράψτε το API key που θα εμφανιστεί. Τώρα, επεξεργαστείτε το αρχείο ρυθμίσεων του bouncer και προσθέστε το κλειδί.
 
-`/crowdsec/crowdsec-openresty-bouncer.conf.yaml`
+```bash
+/crowdsec/crowdsec-openresty-bouncer.conf.yaml
+```
     
     
     API_KEY: <Εδώ_το_κλειδί_που_αντιγράψατε>
     
     # Επανεκκίνηση του bouncer για να εφαρμοστούν οι αλλαγές
-    sudo docker compose restart openresty
+
+```bash
+sudo docker compose restart openresty
+```
     
 
 ### 7\. Ενεργοποίηση HTTPS με Let's Encrypt
     
     
     # Αντικαταστήστε το example.com με το δικό σας domain
-    sudo docker compose run --rm certbot certonly --webroot --webroot-path /var/www/certbot/ -d example.com
+
+```bash
+sudo docker compose run --rm certbot certonly --webroot --webroot-path /var/www/certbot/ -d example.com
+```
     
 
 Μόλις εκδοθεί το πιστοποιητικό, επεξεργαστείτε το αρχείο ρυθμίσεων του Openresty (`.conf`) και προσθέστε το μπλοκ server για την θύρα 443, όπως φαίνεται στον οδηγό. Θυμηθείτε να βάλετε τη σωστή διαδρομή για τα αρχεία του πιστοποιητικού σας.
@@ -188,7 +239,9 @@ author: "Efstathios Iosifidis"
 Επανεκκινήστε για τελευταία φορά:
     
     
-    sudo docker compose restart openresty
+```bash
+sudo docker compose restart openresty
+```
     
 
 ## Συμπέρασμα: Τι πετύχαμε;
@@ -200,7 +253,9 @@ author: "Efstathios Iosifidis"
 Μην ξεχνάτε ότι τα πιστοποιητικά Let's Encrypt λήγουν κάθε 3 μήνες. Μπορείτε να τα ανανεώσετε με την εντολή:
     
     
-    sudo docker compose run --rm certbot renew
+```bash
+sudo docker compose run --rm certbot renew
+```
 
   
   

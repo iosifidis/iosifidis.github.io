@@ -37,7 +37,9 @@ author: "Efstathios Iosifidis"
 
 **Εγκατάσταση του Steam:**
 
-sudo zypper install steam 
+```bash
+sudo zypper install steam
+```
 
 **Εκκινήστε το Steam, συνδεθείτε και ενεργοποιήστε το Steam Play:**
 
@@ -51,7 +53,9 @@ sudo zypper install steam
 
 Το Lutris είναι ένας διαχειριστής παιχνιδιών που απλοποιεί την εγκατάσταση και τη ρύθμιση παιχνιδιών από πηγές όπως το GOG, το Epic Games, ακόμα και εξομοιωτές. Εγκαταστήστε το Lutris μέσω του terminal:
 
-sudo zypper install lutris 
+```bash
+sudo zypper install lutris
+```
 
   * Ανοίξτε το Lutris και συνδεθείτε στον λογαριασμό σας. Χρησιμοποιήστε τη βιβλιοθήκη του Lutris για να εγκαταστήσετε και να διαχειριστείτε τα παιχνίδια σας. Παρέχει προ-ρυθμισμένες ρυθμίσεις για πολλά δημοφιλή παιχνίδια, κάνοντας τη διαδικασία απλή.
 
@@ -63,17 +67,23 @@ sudo zypper install lutris
 
 Προσθέστε το αποθετήριο NVIDIA:
 
-sudo zypper addrepo --refresh https://download.nvidia.com/opensuse/tumbleweed NVIDIA 
+```bash
+sudo zypper addrepo --refresh https://download.nvidia.com/opensuse/tumbleweed NVIDIA
+```
 
 **Εγκατάσταση των Drivers NVIDIA:**
 
-sudo zypper search nvidia (package) sudo zypper install (package) 
+```bash
+sudo zypper search nvidia (package) sudo zypper install (package)
+```
 
 **Για κάρτες γραφικών AMD:**
 
 Οι κάρτες γραφικών AMD λειτουργούν αμέσως με τους ανοιχτού κώδικα drivers Mesa. Για βέλτιστη απόδοση, ενημερώστε το σύστημά σας:
 
-sudo zypper dup 
+```bash
+sudo zypper dup
+```
 
 Δείτε το [GPU Switching](<https://news.opensuse.org/2024/12/09/gpu-switching-game-changing/>) αν χρησιμοποιείτε πολλαπλές κάρτες γραφικών.
 
@@ -81,11 +91,15 @@ sudo zypper dup
 
 Εγκαταστήστε το MangoHud: Παρακολουθήστε τα FPS και την απόδοση του συστήματος στα παιχνίδια.
 
-sudo zypper install mangohud 
+```bash
+sudo zypper install mangohud
+```
 
 Χρησιμοποιήστε το GameMode: Βελτιστοποιήστε τους πόρους του συστήματος για απόδοση στα παιχνίδια.
 
-sudo zypper install gamemode 
+```bash
+sudo zypper install gamemode
+```
 
 **Δημοφιλή Παιχνίδια στο openSUSE**
 

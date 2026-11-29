@@ -26,17 +26,26 @@ fdisk -l
 /dev/mmcblk1  
 Switch to the path of images (copy the 7GB image to a USB. Plug it and mount it), and run the command  
   
-sudo dd if=bpi-m3-new-image-debian-8-jessie.img of=/dev/mmcblk1 bs=10MB  
+```bash
+sudo dd if=bpi-m3-new-image-debian-8-jessie.img of=/dev/mmcblk1 bs=10MB
+```
+
 When finish burning, remove the SD card and restart the BPI-M3. Check if the system starts normally on the EMMC flash boot.  
   
 Now update and upgrade the system  
   
-apt-get update && apt-get upgrade  
+```bash
+apt-get update && apt-get upgrade
+```
+
 **SYSTEMD**  
   
 Something that bothered me was the fact that didn't' have systemd installed so I installed it myself. Some people hate it, I personally can use it easier than the systemv-init.  
   
-apt-get install systemd systemd-sysv  
+```bash
+apt-get install systemd systemd-sysv
+```
+
 reboot  
 ![](https://www.dropbox.com/s/nbop876wxx0idnq/bananapim3-terminal.png?raw=1)  
 It's Banana Pi M3 ;-)  
@@ -44,8 +53,11 @@ It's Banana Pi M3 ;-)
   
 Next step, I mounted a USB as storage for seedbox and save some files. I prefer NTFS as system files.  
   
-apt-get install ntfs-3g  
-mkdir /media/sd  
+```bash
+apt-get install ntfs-3g
+mkdir /media/sd
+```
+
 Then I edit fstab (_nano /etc/fstab_) and add the USB (named as sd) to mount it automatically after reboot.   
   
 # [file system] [dir] [type] [options] [dump] [pass]  
@@ -97,23 +109,48 @@ Edit to this:
 PermitRootLogin no  
 Restart the service  
   
-systemctl restart sshd  
+```bash
+systemctl restart sshd
+```
   
 **2\. Docker install**  
   
 Install docker.  
-curl -sSL https://get.docker.com | sh  
+
+```bash
+curl -sSL https://get.docker.com | sh
+```
+
 Add permission to User to run Docker Commands  
-sudo usermod -aG docker pi  
+
+```bash
+sudo usermod -aG docker pi
+```
+
 Reboot here or run the next commands with a sudo  
   
 Test Docker installation  
-docker run hello-world  
+
+```bash
+docker run hello-world
+```
+
 IMPORTANT! Install proper dependencies  
-sudo apt-get install libffi-dev libssl-dev  
+
+```bash
+sudo apt-get install libffi-dev libssl-dev
+```
   
-sudo apt-get install -y python3 python3-pip python3-dev  
+```bash
+sudo apt-get install -y python3 python3-pip python3-dev
+```
   
-sudo apt-get remove python-configparser  
+```bash
+sudo apt-get remove python-configparser
+```
+
 Install Docker Compose  
+
+```bash
 sudo pip3 install docker-compose
+```

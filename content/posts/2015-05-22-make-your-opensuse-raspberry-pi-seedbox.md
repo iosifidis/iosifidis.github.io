@@ -132,10 +132,16 @@ You're done. All you have to do is to open your browser to **http://RASPI.IP.ADD
 **[INSTALL FTP SERVER](<http://www.unixmen.com/setup-ftp-server-opensuse-13-213-1/>)**  
 Let's say that the file is i your pi disk. You're not at home. How can you check it? Maybe the easiest way is to setup an FTP server. Maybe the best program is vsftpd. You can install it:  
   
-zypper in ftp vsftpd   
+```bash
+zypper in ftp vsftpd
+```
+
 Create a folder for ftp users (if it's not there).  
   
-mkdir /srv/ftp  
+```bash
+mkdir /srv/ftp
+```
+
 Create a group called ftp-users.  
   
 groupadd ftp-users  
@@ -162,7 +168,11 @@ Personally I use the program [filezilla](<https://filezilla-project.org/>) but y
 OK, you installed torrent server. How can you access the downloaded files from your computer? Well it's easy. Just install SAMBA. For that reason, I followed the tutorial [here](<http://www.megaleecher.net/Adding_External_USB_Disk_Drive_Storage_On_RasPi>).  
   
 First of all, install SAMBA.  
-zypper in samba  
+
+```bash
+zypper in samba
+```
+
 Then all you have to do is to change SAMBA configuration file.  
 $ cp /etc/samba/smb.conf /etc/samba/smb.cnf  
 $ nano /etc/samba/smb.cnf  

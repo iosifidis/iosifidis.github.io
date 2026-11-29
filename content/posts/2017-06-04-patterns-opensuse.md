@@ -16,7 +16,9 @@ author: "Efstathios Iosifidis"
   
 Ένα παράδειγμα για να εξηγήσουμε την έννοια του pattern είναι η εγκατάσταση του LAMP server. Στο Ubuntu η εγκατάσταση γίνεται με την εντολή:  
   
-sudo apt-get install lamp_server^  
+```bash
+sudo apt-get install lamp_server^
+```
   
 Όταν τελειώσει η εγκατάσταση, θα έχετε ένα πλήρες διακομιστή LAMP.  
   
@@ -31,17 +33,23 @@ sudo apt-get install lamp_server^
 **Η δομή της εντολής**  
 Ο τρόπος εγκατάστασης των patterns είναι πολύ απλός. Η δομή της εντολής είναι κάπως έτσι:  
   
-zypper in -t pattern PATTERN  
+```bash
+zypper in -t pattern PATTERN
+```
   
 Όπου PATTERN είναι το pattern που θα εγκατασταθεί. Στο παράδειγμά μας για τον διακομιστή LAMP, θα εκτελέσουμε την εντολή:  
   
-zypper in -t pattern lamp_server  
+```bash
+zypper in -t pattern lamp_server
+```
   
 Η παραπάνω εντολή θα εγκαταστήσει όλα τα πακέτα που χρειάζεται να λειτουργήσει ο διακομιστής LAMP.  
   
 Τι συμβαίνει όμως με άλλα pattern; Σίγουρα δεν θέλετε να μαντεύετε εάν υπάρχει το pattern του χαρακτηριστικού ή προγράμματος που θέλετε. Για να δείτε τα διαθέσιμα pattern μπορείτε να εκτελέσετε την εντολή:  
   
-zypper search -t pattern  
+```bash
+zypper search -t pattern
+```
   
 Η λίστα που θα δώσει είναι μεγάλη:  
   

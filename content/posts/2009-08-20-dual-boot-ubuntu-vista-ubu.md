@@ -27,7 +27,9 @@ author: "Efstathios Iosifidis"
 Ανοίξτε το τερματικό (ΕΦΑΡΜΟΓΕΣ>ΒΟΗΘΗΜΑΤΑ>ΤΕΡΜΑΤΙΚΟ).  
 Γράψτε την εντολή   
   
-sudo gedit /boot/grub/menu.lst  
+```bash
+sudo gedit /boot/grub/menu.lst
+```
   
 Το GRUB μοιάζει κάπως έτσι:  
   
@@ -108,7 +110,11 @@ ACTIVE
 ![Τερματικό](http://diamond.fileave.com/ubuntu_vista/9.jpg)  
   
 Γράψτε την εντολή   
-sudo grub  
+
+```bash
+sudo grub
+```
+
 και θα μπορέσετε να τροποποιήσετε το GRUB  
   
 ![GRUB](http://diamond.fileave.com/ubuntu_vista/10.jpg)  
@@ -124,7 +130,9 @@ exit
   
 Αφού ανοίξει το Ubuntu, ανοίξτε (όπως παραπάνω) το τερματικό και δώστε την εντολή:  
   
-sudo gedit /boot/grub/menu.lst  
+```bash
+sudo gedit /boot/grub/menu.lst
+```
   
 Πάντε στο τέλος και γράψτε τα ακόλουθα:  
   

@@ -23,7 +23,9 @@ author: "Efstathios Iosifidis"
   
 Η εγκατάσταση είναι πολύ απλή. Ανοίγετε ένα τερματικό και δίνετε τις εντολές:  
   
-sudo zypper -n in patterns-openSUSE-mate  
+```bash
+sudo zypper -n in patterns-openSUSE-mate
+```
   
 Επανεκκινήστε με **sudo reboot**  
   
@@ -44,4 +46,6 @@ sudo zypper -n in patterns-openSUSE-mate
   
 Τώρα, σε περίπτωση που δεν σας άρεσε και θέλετε να το απεγκαταστήσετε, μπορείτε να εισέλθετε με το άλλο γραφικό περιβάλλον που έχετε εγκατεστημένο και να δώσετε την εντολή:  
   
+```bash
 sudo zypper -n rm patterns-openSUSE-mate mate-* libmate*
+```

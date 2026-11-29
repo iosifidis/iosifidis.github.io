@@ -30,12 +30,17 @@ Make sure that ssh (sshd) is enabled and also the firewall either is disabled or
   
 First of all, let's install the required and recommended modules for a typical Nextcloud installation, using Apache and MariaDB, by issuing the following commands in a terminal:  
   
-zypper in apache2 mariadb apache2-mod_php5 php5-gd php5-json php5-fpm php5-mysql php5-curl php5-intl php5-mcrypt php5-zip php5-mbstring php5-zlib  
+```bash
+zypper in apache2 mariadb apache2-mod_php5 php5-gd php5-json php5-fpm php5-mysql php5-curl php5-intl php5-mcrypt php5-zip php5-mbstring php5-zlib
+```
+
 **Create Database (optional since it'll create eveything automatically)**  
 Next step, create a database. First of all start the service.  
   
-systemctl start mysql.service  
-systemctl enable mysql.service  
+```bash
+systemctl start mysql.service
+systemctl enable mysql.service
+```
   
 The root password is empty by default. That means that you can press enter and you can use your root user. That's not safe at all. So you can set a password using the command:  
   
@@ -89,23 +94,33 @@ a2enmod mime
   
 Now start the apache service.  
   
-systemctl start apache2.service  
-systemctl enable apache2.service  
+```bash
+systemctl start apache2.service
+systemctl enable apache2.service
+```
   
   
 **Install Nextcloud**  
 Before the installation, create the data folder and give the right permissions (preferably outside the server directory for security reasons). I created a directory in the _/mnt_ directory. You can mount a USB disk, add it to fstab and save your data there. The commands are:  
   
-mkdir /mnt/nextcloud_data  
-chmod -R 0770 /mnt/nextcloud_data  
-chown wwwrun /mnt/nextcloud_data  
+```bash
+mkdir /mnt/nextcloud_data
+chmod -R 0770 /mnt/nextcloud_data
+chown wwwrun /mnt/nextcloud_data
+```
   
 Now download Nextcloud (find the latest version at <https://nextcloud.com/install/>). Then unzip and move the folder to the server directory.  
   
-wget https://download.nextcloud.com/server/releases/nextcloud-12.0.0.zip  
+```bash
+wget https://download.nextcloud.com/server/releases/nextcloud-12.0.0.zip
+```
+
 unzip nextcloud-12.0.0.zip  
 cp -r nextcloud /srv/www/  
-chown -R wwwrun /srv/www/htdocs/nextcloud/  
+
+```bash
+chown -R wwwrun /srv/www/htdocs/nextcloud/
+```
   
 Make sure that everything is OK and then delete the folder nextcloud and nextcloud-12.0.0.zip from the root (user) directory.  
   

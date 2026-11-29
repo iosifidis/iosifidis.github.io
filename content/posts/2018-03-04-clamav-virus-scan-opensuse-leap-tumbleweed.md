@@ -24,7 +24,9 @@ author: "Efstathios Iosifidis"
   
 Καταρχήν, εγκαταστήστε τα πακέτα **clamav** και το **clamav-database**.  
   
-sudo zypper -n in clamav clamav-database  
+```bash
+sudo zypper -n in clamav clamav-database
+```
   
 Τώρα θα πρέπει να κάνετε μια σάρωση του σκληρού δίσκου σας (/home). Οι επιλογές στην εντολή είναι  
   
@@ -34,7 +36,10 @@ sudo zypper -n in clamav clamav-database
   
 Φτιάξτε ένα φάκελο για να μετακινείτε τα μολυσμένα αρχεία και ξεκινήστε την σάρωση.  
   
-mkdir ~/virus  
+```bash
+mkdir ~/virus
+```
+
 clamscan -r -i --move=$HOME/virus .  
   
   
@@ -44,7 +49,9 @@ clamscan -r -i --move=$HOME/virus .
   
 Η εντολή **freshclam** θα ενημερώσει την βάση δεδομένων. Συμπεριλαμβάνεται στο πακέτο clamav.  
   
-sudo freshclam  
+```bash
+sudo freshclam
+```
   
   
 
@@ -53,8 +60,10 @@ sudo freshclam
   
 Ενεργοποιόντας την υπηρεσία **freshclam.service** θα εκτελείται η εντολή _freshclam_ 12 φορές την ημέρα.  
   
-sudo systemctl enable freshclam  
-sudo systemctl start freshclam  
+```bash
+sudo systemctl enable freshclam
+sudo systemctl start freshclam
+```
   
 Για να αλλάξετε το πόσες φορές θα ελέγχει για ενημέρωση, πρέπει να τροποποιήσετε το παρακάτω αρχείο.  
   
@@ -70,12 +79,16 @@ grep Checks /etc/freshclam.conf
 Η υπηρεσία **clamd** καταναλώνει πάντα μνήμη για την βάση δεδομένων αλλά η **clamdscan** είναι ταχύτερη από την _clamscan_. Η συμπεριφορά της **clamdscan** εξαρτάται από την **clamd** ενώ η συμπεριφορά της **clamscan** εξαρτάται από τις επιλογές της **clamscan**.  
 Αλλάξτε το χρήστη της _clamd_ σε root.  
   
-sudo sed -e 's/^User.*/User root/g' -i /etc/clamd.conf  
+```bash
+sudo sed -e 's/^User.*/User root/g' -i /etc/clamd.conf
+```
   
 Ενεργοποιήστε την υπηρεσία **clamd.service**.  
   
-sudo systemctl enable clamd  
-sudo systemctl start clamd  
+```bash
+sudo systemctl enable clamd
+sudo systemctl start clamd
+```
   
 Εκτελέστε την **clamdscan**.  
   
@@ -103,9 +116,12 @@ clamdscan <αρχείο-ή-φάκελος>
 Εγκαταστήστε το στην openSUSE Leap 42.3 (για άλλες εκδόσεις, απλά αλλάξτε την διεύθυνση)  
   
 S=http://download.opensuse.org/repositories/security/openSUSE_Leap_42.3  
-sudo zypper ar -f -n Security ${S} Security  
-sudo zypper -n --gpg-auto-import-keys ref  
-sudo zypper -n in clamtk  
+
+```bash
+sudo zypper ar -f -n Security ${S} Security
+sudo zypper -n --gpg-auto-import-keys ref
+sudo zypper -n in clamtk
+```
   
 Το _clamtk_ μοιάζει με το παρακάτω.  
   

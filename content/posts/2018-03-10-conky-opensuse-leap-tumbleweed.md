@@ -23,7 +23,9 @@ author: "Efstathios Iosifidis"
   
 Εγκαταστήστε το πακέτο conky.  
   
-sudo zypper -n in conky  
+```bash
+sudo zypper -n in conky
+```
   
   
 

@@ -39,7 +39,10 @@ author: "Efstathios Iosifidis"
 * Εάν χρησιμοποιήσατε το DVD, θα χρειαστείτε μια ενημέρωση. Πως μπορείτε να το κάνετε αυτό; Ανοίξτε το YaST και πατήστε το εικονίδιο **Online Update**.  
 Αν είστε του τερματικού, δώστε την εντολή:  
   
-zypper up   
+```bash
+zypper up
+```
+
 * Εγκατάσταση Ελληνικού περιβάλλοντος.  
   
 Αυτό γίνεται μέσα από το YaST. Όμως καλύτερα να το κάνετε τελευταίο, ώστε να γυρίσουν στα Ελληνικά, όλα τα προγράμματα που έχετε εγκαταστήσει.  
@@ -61,21 +64,31 @@ zypper up
   
 Σε περίπτωση 32bit ακολουθούμε τα εξής βήματα:  
   
-sudo zypper install wine  
+```bash
+sudo zypper install wine
+```
   
-wget http://download.cdn.viber.com/cdn/desktop/windows/ViberSetup.exe  
+```bash
+wget http://download.cdn.viber.com/cdn/desktop/windows/ViberSetup.exe
+```
   
 wine ViberSetup.exe  
 \- [Skype](<http://www.skype.com/en/download-skype/skype-for-computer/>): Για 64bit συστήματα, εγκαταστήστε τα παρακάτω  
   
-zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontrol libv4l libv4l-32bit libv4l1-0 libv4l1-0-32bit libv4l2-0 libv4l2-0-32bit libv4lconvert0 libv4lconvert0-32bit libqt4 libqt4-x11 libqt4-dbus-1 libsigc++2 libpng12-0  
+```bash
+zypper install pulseaudio alsa-plugins-pulse alsa-plugins-pulse-32bit pavucontrol libv4l libv4l-32bit libv4l1-0 libv4l1-0-32bit libv4l2-0 libv4l2-0-32bit libv4lconvert0 libv4lconvert0-32bit libqt4 libqt4-x11 libqt4-dbus-1 libsigc++2 libpng12-0
+```
+
 και στη συνέχεια εγκαταστήστε το 32bit αρχείο που παρέχεται.  
   
 \- [Teamviewer](<http://www.teamviewer.com/el/download/linux.aspx>): Για απομακρυσμένη πρόσβαση σε άλλους υπολογιστές.  
   
 Το Teamviewer τρέχει μια υπηρεσία μόνιμα. Επειδή δεν χρειάζεται, μπορείτε να την απενεργοποιήσετε με την εντολή:  
   
-sudo systemctl disable teamviewerd  
+```bash
+sudo systemctl disable teamviewerd
+```
+
 Την εντολή αυτήν, θα την προσθέσουμε στο bashrc μας (θα δείτε παρακάτω). Πριν τρέξετε το Teamviewer, θα εκτελέσετε το alias που έχετε εισάγει στο bashrc και μετά θα εκτελείτε το Teamviewer.  
   
 \- [Popcorntime](<https://popcorntime.io/>) ([32bit](<https://get.popcorntime.io/build/Popcorn-Time-0.3.7.2-Linux32.tar.xz>) ή [64bit](<https://get.popcorntime.io/build/Popcorn-Time-0.3.7.2-Linux64.tar.xz>)): είναι το γνωστό πρόγραμμα προβολής έργων-σειρών που παίζονται στην τηλεόραση.  
@@ -91,7 +104,10 @@ sudo systemctl disable teamviewerd
   
 Τα παρακάτω προγράμματα τα χρησιμοποιώ προσωπικά. Πιθανό να μην σας χρειάζονται όλα. Οπότε πράξτε ανάλογα.  
   
-zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles powertop gparted meld git youtube-dl smplayer smtube easytag dconf-editor gcc aria2 imagewriter make sox htop pv simplescreenrecorder photorec xfce4-panel-plugin-weather xfce4-panel-plugin-whiskermenu epiphany nano  
+```bash
+zypper install pidgin audacity mc filezilla gtranslator gnome-subtitles powertop gparted meld git youtube-dl smplayer smtube easytag dconf-editor gcc aria2 imagewriter make sox htop pv simplescreenrecorder photorec xfce4-panel-plugin-weather xfce4-panel-plugin-whiskermenu epiphany nano
+```
+
 * Διάφορα από το obs και όχι μόνο (σημειώστε ότι το σύστημα φαίνεται ομορφότερο αλλά βαραίνει σε μνήμη).  
   
 Μπορείτε να βρείτε λογισμικό από τα αποθετήρια μέσω της αναζήτησης:  

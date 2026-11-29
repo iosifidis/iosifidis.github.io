@@ -16,15 +16,21 @@ author: "Efstathios Iosifidis"
   
 1\. Αφού εκκινήσετε το σύστημα με ένα livecd ή liveusb, αναβαθμίστε με την εντολή:  
   
-pacman -Syu  
+```bash
+pacman -Syu
+```
   
 2\. Εγκαταστήστε το git.  
   
-pacman -S git  
+```bash
+pacman -S git
+```
   
 3\. Κατεβάστε το script με το git.  
   
-git clone git://github.com/helmuthdu/aui  
+```bash
+git clone git://github.com/helmuthdu/aui
+```
   
 4\. Μπείτε στον φάκελο.  
   

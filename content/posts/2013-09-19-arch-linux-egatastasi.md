@@ -48,7 +48,11 @@ mkfs.ext4 /dev/sda4 _(είναι το /home)_
   
 mount /dev/sda2 /mnt  
 swapon /dev/sda3  
-mkdir /mnt/home  
+
+```bash
+mkdir /mnt/home
+```
+
 mount /dev/sda4 /mnt/home   
   
 Αν υποθέσουμε ότι δεν θέλετε να κάνετε format το _/home_ σας (ή αν έχετε έναν άλλο δίσκο) και έστω ότι είναι το **/dev/sda4** , τότε **ΠΑΡΑΛΕΙΠΕΤΕ** την εντολή _mkfs.ext4 /dev/sda4_. Να έχετε υπόψιν σας ότι πρέπει να χρησιμοποιήσετε τον ίδιο χρήστη και συνθηματικό (θα δείτε παρακάτω πως δημιουργείται).  
@@ -61,7 +65,11 @@ Include = /etc/pacman.d/mirrorlist
 Σε περίπτωση που θέλουμε να διατηρήσουμε και τα ξένα, μπορούμε να βρούμε το πιο γρήγορο.  
   
 Κάντε μια ενημέρωση με την εντολή:  
-pacman -Sy  
+
+```bash
+pacman -Sy
+```
+
 Μετά εγκαταστήστε το _reflector_. pacman -S reflector  
   
 Και δώστε την παρακάτω εντολή ώστε να αποθηκευτεί η σειρά με τα πιο γρήγορα mirrors.  
@@ -104,12 +112,20 @@ locale-gen
 12\. Αν και το προσθέσαμε νωρίτερα, ήταν για την live εγκατάσταση. Τώρα πρέπει να το ενεργοποιήσουμε και στο εγκατεστημένο σύστημα. Επομένως ανοίξτε το αρχείο **pacman.conf** (_nano /etc/pacman.conf_) και αφαιρέστε τα σχόλια: [multilib]  
 Include = /etc/pacman.d/mirrorlist  
 Κάντε και μια ενημέρωση:  
-pacman -Syu  
+
+```bash
+pacman -Syu
+```
+
 13\. Ρύθμιση Initramfs με την εντολή.  
 mkinitcpio -P   
 14\. Ρυθμίζουμε το Grub bootloader.  
-pacman -S grub efibootmgr dosfstools os-prober mtools  
-mkdir /boot/efi  
+
+```bash
+pacman -S grub efibootmgr dosfstools os-prober mtools
+mkdir /boot/efi
+```
+
 mount /dev/sda1 /boot/efi _#Προσάρτηση κατάτμησης FAT32 EFI_  
 grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi --recheck  
   
@@ -119,7 +135,11 @@ grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi 
 grub-mkconfig -o /boot/grub/grub.cfg  
   
 Αν έχετε BIOS τότε οι εντολές που θα χρησιμοποιήστε είναι οι παρακάτω:  
-pacman -S grub  
+
+```bash
+pacman -S grub
+```
+
 grub-install /dev/sda --recheck  
 grub-mkconfig -o /boot/grub/grub.cfg  
 15\. Αλλάζουμε το συνθηματικό του root.  
@@ -143,39 +163,91 @@ perl -i -pe 's/# (%wheel ALL=\\(ALL\\) ALL)/$1/' /etc/sudoers
 1\. Εγκατάσταση γραφικών-κάρτας γραφικών.  
   
 _X install_  
-pacman -S xorg xorg-server xorg-apps xorg-xinit xorg-twm xorg-xclock xterm   
+
+```bash
+pacman -S xorg xorg-server xorg-apps xorg-xinit xorg-twm xorg-xclock xterm
+```
+
 _Wayland install_  
-pacman -S wayland   
+
+```bash
+pacman -S wayland
+```
+
 _Τώρα είναι η ώρα να εγκαταστήσετε τους drivers της κάρτας γραφικών σας._ Περισσότερες πληροφορίες δείτε στην ιστοσελίδα του [wiki](<https://wiki.archlinux.org/index.php/Installation_Guide#Video_driver>).  
   
 **Για κάρτες Nvidia**  
 Εγκαταστήστε τον ανοικτό driver  
-pacman -S xf86-video-nouveau   
+
+```bash
+pacman -S xf86-video-nouveau
+```
+
 Εγκαταστήστε τον κλειστό driver  
-pacman -S nvidia   
+
+```bash
+pacman -S nvidia
+```
+
 **Για κάρτες ΑΤΙ**  
 Εγκαταστήστε τον ανοικτό driver  
-pacman -S xf86-video-ati   
+
+```bash
+pacman -S xf86-video-ati
+```
+
 **Για κάρτες Intel**  
 Εγκαταστήστε τον ανοικτό driver  
-pacman -S xf86-video-intel   
+
+```bash
+pacman -S xf86-video-intel
+```
+
 Σημείωση: Το πακέτο **xf86-video-intel** είναι για chipsets _i810/i830/i9xx_ για το _740_ υπάρχει το **xf86-video-i740**.  
   
 2\. Εγκατάσταση ήχου.  
-pacman -S alsa-utils alsa-oss pulseaudio pulseaudio-alsa   
+
+```bash
+pacman -S alsa-utils alsa-oss pulseaudio pulseaudio-alsa
+```
+
 3\. Εγκατάσταση ποντικιού κλπ.  
-pacman -S xf86-input-synaptics xf86-input-evdev  
+
+```bash
+pacman -S xf86-input-synaptics xf86-input-evdev
+```
+
 4\. Εγκατάσταση Gnome desktop:  
-pacman -S gdm gnome gnome-extra   
+
+```bash
+pacman -S gdm gnome gnome-extra
+```
+
 Ενεργοποιήστε το GDM να ξεκινάει αυτόματα.  
-systemctl enable gdm.service  
+
+```bash
+systemctl enable gdm.service
+```
+
 Ενεργοποιήστε και το NetworkManager και το ssh για να υπάρχει δίκτυο.  
-systemctl enable NetworkManager.service  
-systemctl enable sshd   
+
+```bash
+systemctl enable NetworkManager.service
+systemctl enable sshd
+```
+
 5\. Εγκατάσταση headers.  
-pacman -S linux-headers   
+
+```bash
+pacman -S linux-headers
+```
+
 6\. Αποθήκευση του .bashrc από το github.  
-wget https://raw.githubusercontent.com/iosifidis/dot-files/master/Arch/.bashrc -O .bachrc  
+
+```bash
+wget https://raw.githubusercontent.com/iosifidis/dot-files/master/Arch/.bashrc -O .bachrc
+```
+
 Αφού ολοκληρώθηκε και η εγκατάσταση γραφικών και του περιβάλλοντος, μπορείτε να βγείτε από το chroot και να κλείσετε τον υπολογιστή σας.   
 exit  
   
@@ -190,15 +262,28 @@ shutdown now
 cd yay  
 makepkg -si   
 2\. Εγκατάσταση fonts κλπ.  
-pacman -S font-bh-ttf ttf-dejavu ttf-bitstream-vera   
+
+```bash
+pacman -S font-bh-ttf ttf-dejavu ttf-bitstream-vera
+```
+
 3\. Εγκατάσταση [LibreOffice](<https://wiki.archlinux.org/index.php/LibreOffice>).  
   
-pacman -S libreoffice-still libreoffice-still-sdk libreoffice-still-el jdk7-openjdk jre7-openjdk   
+```bash
+pacman -S libreoffice-still libreoffice-still-sdk libreoffice-still-el jdk7-openjdk jre7-openjdk
+```
+
 Σε περίπτωση που θέλετε τη νεότερη έκδοση, μπορείτε να εκγαταστήσετε τα  
   
-pacman -S libreoffice-fresh libreoffice-fresh-sdk libreoffice-fresh-el jdk7-openjdk jre7-openjdk   
+```bash
+pacman -S libreoffice-fresh libreoffice-fresh-sdk libreoffice-fresh-el jdk7-openjdk jre7-openjdk
+```
+
 4\. Εγκατάσταση διαφόρων προγραμμάτων που χρησιμοποιώ προσωπικά. Σβήστε ότι δεν χρειάζεστε.  
-pacman -S cups transmission-gtk subdownloader subtitleeditor gnome-subtitles audacity audacious audacious-plugins smplayer smtube mplayer asunder openshot devede mencoder sound-juicer youtube-dl easytag inkscape gimp gimp-help-el aspell-el gutenprint gphoto2 numlockx mc davfs2 aria2 filezilla firefox firefox-i18n-el thunderbird thunderbird-i18n-el sox subversion meld poedit gtranslator acpid htop glances lsof powertop testdisk deja-dup libdvdcss ogmtools xchm gparted stardict gnome-common alacarte seahorse virtualbox virtualbox-host-dkms net-tools bchunk gst-libav simplescreenrecorder docker docker-compose hplip pdfcrack pkgfile telegram-desktop poppler pdftk texlive-latexextra  
+
+```bash
+pacman -S cups transmission-gtk subdownloader subtitleeditor gnome-subtitles audacity audacious audacious-plugins smplayer smtube mplayer asunder openshot devede mencoder sound-juicer youtube-dl easytag inkscape gimp gimp-help-el aspell-el gutenprint gphoto2 numlockx mc davfs2 aria2 filezilla firefox firefox-i18n-el thunderbird thunderbird-i18n-el sox subversion meld poedit gtranslator acpid htop glances lsof powertop testdisk deja-dup libdvdcss ogmtools xchm gparted stardict gnome-common alacarte seahorse virtualbox virtualbox-host-dkms net-tools bchunk gst-libav simplescreenrecorder docker docker-compose hplip pdfcrack pkgfile telegram-desktop poppler pdftk texlive-latexextra
+```
   
 5\. Προγράμματα από το AUR.  
 Εγκαταστήσαμε το yay για το AUR (εσείς επιλέξτε όποιον AUR helper [θέλετε από εδώ](<https://wiki.archlinux.org/index.php/AUR_helpers>)) και στη συνέχεια εγκαταστήστε τα παρακάτω:  
@@ -210,8 +295,11 @@ pacman -S cups transmission-gtk subdownloader subtitleeditor gnome-subtitles aud
 yay και pacaur  
   
 Όταν τελειώσει η εγκατάσταση των παραπάνω, όσον αφορά το teamviewer, πρέπει να δώσετε τις εντολές:  
-systemctl start teamviewerd  
-systemctl enable teamviewerd   
+
+```bash
+systemctl start teamviewerd
+systemctl enable teamviewerd
+```
   
 Eπίσης, όσον αφορά το Virtual Box, πρέπει να βάλετε τον χρήστη στην ομάδα vboxusers (δείτε περισσότερες πληροφορίες στο [wiki](<https://wiki.archlinux.org/index.php/VirtualBox>)):  
 gpasswd -a yourusername vboxusers   

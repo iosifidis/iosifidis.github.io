@@ -21,7 +21,10 @@ author: "Efstathios Iosifidis"
 1\. Καταρχήν πρέπει να αποκτήσουμε λογαριασμό από το [Yandex](<https://disk.yandex.com/invite/?hash=8CKSUBTG>).  
   
 2\. Κάντε εγκατάσταση (ως root):  
-yaourt -S yandex-disk   
+
+```bash
+yaourt -S yandex-disk
+```
   
 3\. Ως απλός χρήστης, δώστε στο τερματικό την εντολή:  
 yandex-disk setup   

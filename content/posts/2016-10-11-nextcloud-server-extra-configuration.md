@@ -41,7 +41,9 @@ AH00558: apache2: Could not reliably determine the server's fully qualified doma
   
 echo "ServerName localhost" | sudo tee /etc/apache2/conf-available/fqdn.conf  
   
-sudo a2enconf fqdn  
+```bash
+sudo a2enconf fqdn
+```
   
 και θα είστε ΟΚ.  
 
@@ -57,7 +59,9 @@ sudo a2enconf fqdn
   
 Στην έκδοση PHP 5.5 και νεότερη συμπεριλαμβάνεται το Zend OPcache, και στις περισσότερες διανομές Linux είναι ενεργοποιημένο ως προεπιλογή. Ωστόσο δεν χρησιμοποιούμε το APCu ως cache δεδομένων, και είναι διαθέσιμο σε όλες τις διανομές Linux. Στα συστήματα με Debian/Ubuntu/Mint εγκαθιστάτε το πακέτο **php5-apcu**. Στο Ubuntu 14.04LTS, το APCu βρίσκεται στην έκδοση 4.0.2, η οποία είναι πολύ παλιά για να χρησιμοποιηθεί στο Nextcloud. Το Nextcloud απαιτεί έκδοση 4.0.6+. Πρέπει να εγκαταστήσετε την 4.0.7 από τα Ubuntu backports με την εντολή:  
   
-apt-get install php5-apcu/trusty-backports  
+```bash
+apt-get install php5-apcu/trusty-backports
+```
   
 και επανεκκινήστε τον apache.  
   
@@ -101,7 +105,10 @@ nano /var/www/html/index.html
 Έχει καθαρά κοσμητικό ρόλο.   
   
 Δείτε εάν έχετε εγκατεστημένο το πακέτο  
-apt-get install php5-cli  
+
+```bash
+apt-get install php5-cli
+```
   
 Πρέπει να έχετε ενεργοποιήσει τα _mod_env_ και _mod_rewrite_. Ανοίξτε το αρχείο _config.php_ :  
 nano /var/www/html/nextcloud/config/config.php  
@@ -110,7 +117,10 @@ nano /var/www/html/nextcloud/config/config.php
 'htaccess.RewriteBase' => '/nextcloud',  
   
 Μέσα στον φάκελο _/var/www/html/nextcloud_ , εκτελέστε:  
-sudo -u www-data php occ maintenance:update:htaccess  
+
+```bash
+sudo -u www-data php occ maintenance:update:htaccess
+```
   
 Κάντε και μια επανεκκίνηση τον apache. Αν είχατε μια διεύθυνση ανοικτή, σβήστε το index.php και δοκιμάστε να δείτε.  
   
@@ -119,8 +129,11 @@ sudo -u www-data php occ maintenance:update:htaccess
   
 **Αυτόματη εγκατάσταση**  
   
-wget https://dl.eff.org/certbot-auto  
-chmod a+x certbot-auto  
+```bash
+wget https://dl.eff.org/certbot-auto
+chmod a+x certbot-auto
+```
+
 $ ./certbot-auto  
   
 **Αυτόματη εκκίνηση**  
@@ -154,7 +167,9 @@ array (
 **Ενεργοποίηση προσθέτων (εξωτερικές πηγές)**  
 Μπορείτε να ενεργοποιήσετε κάποια πρόσθετα. Αυτό που έχει ιδιαίτερο ενδιαφέρον είναι οι εξωτερικές πηγές (είτε sites είτε μέσα). Για τα εξωτερικά μέσα, πρέπει να κάνετε εγκατάσταση και το παρακάτω.  
   
-apt-get install smbclient  
+```bash
+apt-get install smbclient
+```
   
   
 Για περισσότερες πληροφορίες-ρυθμίσεις, δείτε τους παρακάτω οδηγούς:  

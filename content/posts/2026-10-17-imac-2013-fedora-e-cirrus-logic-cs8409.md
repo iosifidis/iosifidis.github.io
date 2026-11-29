@@ -55,7 +55,9 @@ author: "Efstathios Iosifidis"
 Το πρώτο βήμα είναι να ενημερώσουμε πλήρως το Fedora. 
     
     
-    sudo dnf upgrade --refresh -y
+```bash
+sudo dnf upgrade --refresh -y
+```
 
 Ο λόγος δεν είναι απλώς ότι είναι καλή πρακτική να ξεκινάμε με ένα ενημερωμένο σύστημα. Ο custom driver πρέπει να μεταγλωττιστεί για τον kernel που πραγματικά χρησιμοποιούμε. 
 
@@ -66,7 +68,9 @@ author: "Efstathios Iosifidis"
 Αν το προηγούμενο βήμα εγκατέστησε νέο kernel, κάνουμε επανεκκίνηση: 
     
     
-    sudo reboot
+```bash
+sudo reboot
+```
 
 Μετά την επανεκκίνηση μπορούμε να επιβεβαιώσουμε ποιον kernel χρησιμοποιούμε: 
     
@@ -80,7 +84,9 @@ author: "Efstathios Iosifidis"
 Χρειαζόμαστε τα εργαλεία που απαιτούνται για να δημιουργηθεί το kernel module. 
     
     
-    sudo dnf install -y kernel-devel kernel-headers git make gcc dkms
+```bash
+sudo dnf install -y kernel-devel kernel-headers git make gcc dkms
+```
 
 Τα σημαντικότερα πακέτα είναι: 
 
@@ -106,13 +112,19 @@ author: "Efstathios Iosifidis"
 Δημιουργούμε έναν κατάλογο στον προσωπικό μας φάκελο για τα σχετικά αρχεία: 
     
     
-    mkdir -p ~/setup-files/audio-driver
+```bash
+mkdir -p ~/setup-files/audio-driver
+```
+
     cd ~/setup-files/audio-driver
 
 Στη συνέχεια κατεβάζουμε το repository: 
     
     
-    git clone https://github.com/davidjo/snd_hda_macbookpro.git
+```bash
+git clone https://github.com/davidjo/snd_hda_macbookpro.git
+```
+
     cd snd_hda_macbookpro/
 
 Το repository περιέχει τον κώδικα, τα patches, τα scripts εγκατάστασης και τα αρχεία που απαιτούνται για την κατασκευή του module. 
@@ -122,7 +134,9 @@ author: "Efstathios Iosifidis"
 Από τον κατάλογο του repository εκτελούμε: 
     
     
-    sudo ./install.cirrus.driver.sh -i
+```bash
+sudo ./install.cirrus.driver.sh -i
+```
 
 Η παράμετρος `-i` ζητά από το installer να χρησιμοποιήσει DKMS. 
 
@@ -145,7 +159,9 @@ author: "Efstathios Iosifidis"
 Μετά την επιτυχή εγκατάσταση του module κάνουμε επανεκκίνηση: 
     
     
-    sudo reboot
+```bash
+sudo reboot
+```
 
 Μετά την επανεκκίνηση το Fedora θα πρέπει να φορτώσει το module και το ALSA να δημιουργήσει την αντίστοιχη συσκευή ήχου. 
 
@@ -169,7 +185,9 @@ Hardware → Kernel driver → ALSA
 Μπορούμε να ελέγξουμε την κατάσταση του WirePlumber με: 
     
     
-    systemctl --user status wireplumber
+```bash
+systemctl --user status wireplumber
+```
 
 Η υπηρεσία θα πρέπει να βρίσκεται σε κατάσταση `active (running)`. 
 
@@ -225,18 +243,25 @@ Analogue Stereo Duplex
 Πρώτα ενημερώνουμε τα metadata και το σύστημα: 
     
     
-    sudo dnf upgrade --refresh -y
+```bash
+sudo dnf upgrade --refresh -y
+```
 
 και στη συνέχεια επανεκκινούμε ώστε να εκτελούμε τον πιο πρόσφατο διαθέσιμο kernel: 
     
     
-    sudo reboot
+```bash
+sudo reboot
+```
 
 Έπειτα ελέγχουμε: 
     
     
     uname -r
-    dnf list installed kernel-devel
+
+```bash
+dnf list installed kernel-devel
+```
 
 ### Σφάλματα C κατά τη μεταγλώττιση
 
@@ -291,7 +316,9 @@ Analogue Stereo Duplex
 Το ίδιο repository παρέχει και διαδικασία αφαίρεσης της εγκατάστασης DKMS: 
     
     
-    sudo ./install.cirrus.driver.sh -r
+```bash
+sudo ./install.cirrus.driver.sh -r
+```
 
 Μετά την αφαίρεση είναι καλό να γίνει επανεκκίνηση ώστε να φορτωθεί ξανά η έκδοση του kernel module που παρέχει το Fedora, εφόσον υπάρχει διαθέσιμη υποστήριξη για το συγκεκριμένο hardware. 
 
@@ -306,7 +333,10 @@ Analogue Stereo Duplex
     dkms status
     aplay -l
     pactl list short sinks
-    systemctl --user status wireplumber
+
+```bash
+systemctl --user status wireplumber
+```
 
 Αν μετά από μια kernel αναβάθμιση χαθεί ο ήχος, δεν χρειάζεται να θεωρήσουμε αμέσως ότι χάλασε το hardware. Το πρώτο πράγμα που πρέπει να ελεγχθεί είναι αν το DKMS module κατασκευάστηκε και εγκαταστάθηκε επιτυχώς για τον νέο kernel. 
 

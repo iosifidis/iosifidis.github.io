@@ -109,7 +109,10 @@ patching ... (long list of files)
   
 Αυτό γίνεται πολύ εύκολα με μια εντολή:  
   
-sudo docker ps | grep sagemath | awk '{print $1}' | xargs docker stop   
+```bash
+sudo docker ps | grep sagemath | awk '{print $1}' | xargs docker stop
+```
+
 Εάν παρόλα αυτά δεν δουλέψει, μπορείτε να τερματίσετε το container με την παρακάτω διαδικασία.  
 Θα βρείτε το CONTAINER_ID με την εντολή: sudo docker container ps   
   

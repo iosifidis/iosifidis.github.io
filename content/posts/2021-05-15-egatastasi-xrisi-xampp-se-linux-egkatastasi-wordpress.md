@@ -43,7 +43,11 @@ author: "Efstathios Iosifidis"
 1\. Καταρχήν μεταβείτε στην [σελίδα των λήψεων](<https://www.apachefriends.org/download.html>) και κατεβάστε το αρχείο που είναι για το λειτουργικό Linux. Θα είναι ένα αρχείο με κατάληξη .run (έστω είναι το [xampp-linux-x64-8.2.4-0-installer.run](<https://sourceforge.net/projects/xampp/files/XAMPP%20Linux/8.2.4/xampp-linux-x64-8.2.4-0-installer.run>)).   
   
 2\. Αφού κατέβει, μετακινηθείτε στον κατάλογο που έγινε η λήψη. Στη συνέχεια αλλάξτε τα δικαιώματα με την παρακάτω εντολή:  
-chmod a+x xampp-linux-x64-*-installer.run   
+
+```bash
+chmod a+x xampp-linux-x64-*-installer.run
+```
+
 3\. Στη συνέχεια εισάγετε την παρακάτω εντολή, ώστε να εκκινήσει η εγκατάσταση: sudo ./xampp-linux-x64-*-installer.run   
 4\. Πατήστε **Next** και περιμένετε:  
 ![Εγκατάσταση XAMPP](/images/opensuse/xampp-install-1.png) ![Εγκατάσταση XAMPP](/images/opensuse/xampp-install-2.png) 5\. Όταν τελειώσει η εγκατάσταση, πατήστε το κουμπί **Finish**.  
@@ -63,14 +67,22 @@ chmod a+x xampp-linux-x64-*-installer.run
   
 ΤΕΡΜΑΤΙΣΜΟΣ: sudo /opt/lampp/xampp stop   
 **2\. Τερματικό + Γραφικό:** Εδώ ανοίγετε το τερματικό και γράφετε την παρακάτω εντολή:  
-sudo /opt/lampp/manager-linux-x64.run   
+
+```bash
+sudo /opt/lampp/manager-linux-x64.run
+```
+
 Το ίδιο και εδώ, μπορείτε να προσθέσετε την εντολή αυτή ως alias στο .bashrc.   
   
 **3\. Προσθήκη εκκινητή στο menu:** Μετακινηθείτε στον παρακάτω κατάλογο:  
 cd /usr/share/applications   
 Πρέπει να δημιουργήσετε ένα αρχείο xampp.desktop και να το επεξεργαστείτε.   
-sudo touch xampp.desktop  
-sudo gedit xampp.desktop   
+
+```bash
+sudo touch xampp.desktop
+sudo gedit xampp.desktop
+```
+
 Προσθέστε μέσα τα παρακάτω:   
 [Desktop Entry]  
 Encoding=UTF-8  
@@ -89,9 +101,17 @@ Terminal=true
 1\. Κατεβάστε το wordpress από την ιστοσελίδα <https://el.wordpress.org/>   
   
 2\. Αποσυμπιέστε το αρχείο και μετακινήστε το στον φάκελο που "σερβίρει" το XAMPP.  
-sudo mv wordpress /opt/lampp/htdocs/   
+
+```bash
+sudo mv wordpress /opt/lampp/htdocs/
+```
+
 3\. Αλλάξτε τα δικαιώματα με την εντολή:  
-sudo chown -R daemon /opt/lampp/htdocs/wordpress   
+
+```bash
+sudo chown -R daemon /opt/lampp/htdocs/wordpress
+```
+
 4\. Δημιουργήστε μια βάση δεδομένων. Αφού έχετε εκκινήσει το XAMPP, πρέπει να μετακινηθείτε στην διεύθυνση **http://localhost/phpmyadmin** και πατήστε στην καρτέλα **Βάσεις δεδομένων**. Πχ ονομάστε την wordpress (τι πρωτότυπο) και ως κωδικοποίηση (το ονομάζει Σύνθεση ή Coalition) επιλέξτε είτε **utf8_general_ci** είτε **utf8_unicode_ci** , όπως φαίνεται στην εικόνα.  
 ![XAMPP δημιουργία βάσης δεδομένων](/images/opensuse/xampp-database.png) 5\. Εγκαταστήστε το wordpress (http://localhost/wordpress). Στο σημείο που θα χρειαστεί να εισάγετε τα δεδομένα της βάσης, θα χρησιμοποιήσετε τα παρακάτω.  
 **Database** – wordpress  

@@ -18,15 +18,22 @@ author: "Efstathios Iosifidis"
   
 1\. Προσθέστε το αποθετήριο.  
   
-sudo zypper ar http://download.opensuse.org/repositories/Kernel:/stable/standard/ kernel_4  
+```bash
+sudo zypper ar http://download.opensuse.org/repositories/Kernel:/stable/standard/ kernel_4
+```
   
 2\. Κάντε μια ανανέωση και αποδεχτείτε το κλειδί.  
   
-sudo zypper ref  
+```bash
+sudo zypper ref
+```
   
 3\. Εάν είστε του τερματικού, δώστε την εντολή:  
   
-sudo zypper in --repo kernel_4 kernel-default  
+```bash
+sudo zypper in --repo kernel_4 kernel-default
+```
+
 θα εγκατασταθούν και άλλα πακέτα (εγώ το έκανα μέσω του YaST. Το K3B είναι άσχετο)  
   
 ![](/images/opensuse/tumbleweed/kernel4/1.png)

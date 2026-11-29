@@ -81,7 +81,9 @@ umount /dev/sdg1
   
 Εφόσον υπάρχουν νούμερα δίπλα στο γράμμα που αναγνωρίζει την συσκευή.  
   
-sudo dd if=2013-12-20-wheezy-raspbian.img of=/dev/sdg bs=4M;sync  
+```bash
+sudo dd if=2013-12-20-wheezy-raspbian.img of=/dev/sdg bs=4M;sync
+```
   
 Προσοχή στην παραπάνω εντολή:  
 \- Πρέπει να είστε στον ίδιο κατάλογο που βρίσκεται το αποσυμπιεσμένο αρχείο που κατεβάσατε. Αλλιώς πρέπει να δώσετε πλήρη διαδρομή. Επίσης η έκδοση που έχετε κατεβάσει, μπορεί να διαφέρει, οπότε αλλάζει η "ημερομηνία".  
@@ -109,11 +111,15 @@ ssh pi@192.168.1.65
   
 3\. Κάντε μια αναβάθμιση.  
   
-sudo apt-get update && sudo apt-get upgrade  
+```bash
+sudo apt-get update && sudo apt-get upgrade
+```
   
 4\. Δώστε στατική IP στο raspberry. Αυτό θεωρητικά δεν είναι απαραίτητο. Εάν όμως κλείσει το ρεύμα και εκκινήσουν όλα εκ νέου, πιθανό το raspberry να πάρει άλλη IP, οπότε θα ψάχνεστε. Γι'αυτό δώστε την εντολή.  
   
-sudo nano /etc/network/interfaces  
+```bash
+sudo nano /etc/network/interfaces
+```
   
 Και μετά επεξεργαστείτε και δώστε τα εξής  
   
@@ -131,11 +137,15 @@ gateway 192.168.1.1
   
 Κατεβάστε το πρόγραμμα με την χρήση τερματικού  
   
-wget https://downloads.sourceforge.net/project/sheltermanager/sheltermanager/3.3.0/sheltermanager3_3.3.0_all.deb  
+```bash
+wget https://downloads.sourceforge.net/project/sheltermanager/sheltermanager/3.3.0/sheltermanager3_3.3.0_all.deb
+```
   
 Και εγκαταστήστε το με το τερματικό  
   
-sudo dpkg -i sheltermanager3_3.3.0_all.deb  
+```bash
+sudo dpkg -i sheltermanager3_3.3.0_all.deb
+```
   
 Πιθανό να εμφανίσει κάποια λάθη (εμένα τελευταία εμφάνισε τα εξής:  
   
@@ -159,13 +169,17 @@ sheltermanager3
   
 Οπότε εκτέλεσα την εντολή:  
   
-sudo apt-get -f install  
+```bash
+sudo apt-get -f install
+```
   
 Και μου εγκατέστησε ότι χρειάστηκε.  
   
 6\. Στο αρχείο [README](</files/asm/version3/README>), μας λέει να πειράξουμε ένα αρχείο. Δώστε την εντολη:  
   
-sudo nano /usr/lib/sheltermanager3/sitedefs.py  
+```bash
+sudo nano /usr/lib/sheltermanager3/sitedefs.py
+```
   
 Εκεί άλλαξα την γραμμή  
   
@@ -175,7 +189,9 @@ ASM3_DBTYPE (POSTGRESQL, MYSQL or SQLITE)
   
 Αφού ολοκληρωθεί η εγκατάσταση, πιθανό να χρειαστεί μια επανεκκίνηση (συνήθως δεν χρειάζεται). Δώστε την εντολή  
   
-sudo reboot  
+```bash
+sudo reboot
+```
   
 7\. Λογικά τώρα είναι όλα έτοιμα. Ανοίξτε την διεύθυνση **http://192.168.1.65:5000/database** (η IP είναι αυτή που δώσατε στο Raspberry Pi. Επίσης η πόρτα 5000 είναι η προεπιλεγμένη. Μπορείτε να την αλλάξετε στο παραπάνω αρχείο που αλλάξαμε σε SLQITE), και θα δείτε  
   
@@ -223,11 +239,15 @@ sudo reboot
   
 1\. Αφού το Raspberry Pi θα χρησιμοποιηθεί ως "server", καλό θα ήταν να σβήσετε το γραφικό περιβάλλον που έχει εγκατεστημένο (LXDE). Αυτό μπορεί να γίνει με τις εντολές (αφού έχετε μπει με ssh):  
   
-sudo apt-get remove libx11-6 libgtk-3-common xkb-data lxde-icon-theme raspberrypi-artwork penguinspuzzle  
+```bash
+sudo apt-get remove libx11-6 libgtk-3-common xkb-data lxde-icon-theme raspberrypi-artwork penguinspuzzle
+```
   
 και μετά  
   
-sudo apt-get autoremove  
+```bash
+sudo apt-get autoremove
+```
   
 2\. Το λειτουργικό σύστημα συνήθως πιάνει 2GB. Οπότε εάν έχετε κάρτα 8GB, τα υπόλοιπα 6GB θα είναι αδιάθετα. Σε περίπτωση που χρησιμοποιήσετε το εργαλείο NOOBS, σας δημιουργεί τα υπόλοιπα ως αποθηκευτικό χώρο (απ'όσο βλέπω στα βίντεο). Σε περίπτωση που το κάνετε με το χέρι, η διαδικασία που πρέπει να ακολουθήσετε είναι:  
   
@@ -243,7 +263,11 @@ major minor #blocks name
 179 3 5867520 mmcblk0p3  
   
 Χρησιμοποιήστε το fdisk για να δημιουργήσετε το parititon.   
-sudo fdisk /dev/mmcblk0p3  
+
+```bash
+sudo fdisk /dev/mmcblk0p3
+```
+
 πατήστε n  
 πατήστε p  
 πατήστε enter  
@@ -251,14 +275,22 @@ sudo fdisk /dev/mmcblk0p3
 πατήστε w  
   
 Διαμορφώστε το partition:  
-sudo mkfs.ext4 /dev/mmcblk0p3  
+
+```bash
+sudo mkfs.ext4 /dev/mmcblk0p3
+```
   
 Ξεκινήστε για να γίνεται προσάρτηση του partition:  
-sudo mkdir /media/data  
+
+```bash
+sudo mkdir /media/data
+```
   
 Και προσθέστε το στο fstab για αυτόματη προσάρτηση κάθε φορά που γίνεται reboot.  
   
-sudo nano /etc/fstab  
+```bash
+sudo nano /etc/fstab
+```
   
 # προσθέστε την παρακάτω γραμμή  
 /dev/mmcblk0p3 /media/data defaults 1 0

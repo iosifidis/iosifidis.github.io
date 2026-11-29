@@ -24,7 +24,9 @@ author: "Efstathios Iosifidis"
   
 **1\. Εγκατάσταση SAMBA**  
   
-zypper install cups-libs samba   
+```bash
+zypper install cups-libs samba
+```
   
 Δυστυχώς υπάρχουν συγκρούσεις πακέτων του _SAMBA_ με το _patterns-openSUSE-minimal_base-conflicts_. Γι' αυτό πρέπει να απεγκαταστήσετε το πακέτο. Θα σας βγάλει το μήνυμα (θα διαφέρει η έκδοση του SAMBA):  
   
@@ -50,16 +52,22 @@ passdb backend = tdbsam
 [...]   
   
 Και ενεργοποιήστε να εκτελείται ο SAMBA κατά την έναρξη του υπολογιστή:  
-systemctl enable smb.service  
-systemctl start smb.service   
+
+```bash
+systemctl enable smb.service
+systemctl start smb.service
+```
   
 **2\. Δημιουργία κοινόχρηστων φακέλων**  
   
 Συνέχεια έχει η προσθήκη κοινόχρηστων φακέλων, προσβάσιμων από όλους τους χρήστες.  
 Δημιουργήστε ένα φάκελο και ορίστε τα δικαιώματα όπως φαίνεται παρακάτω:  
-mkdir -p /home/shares/allusers  
-chown -R root:users /home/shares/allusers/  
-chmod -R ug+rwx,o+rx-w /home/shares/allusers/   
+
+```bash
+mkdir -p /home/shares/allusers
+chown -R root:users /home/shares/allusers/
+chmod -R ug+rwx,o+rx-w /home/shares/allusers/
+```
   
 Ανοίξτε για επεξεργασία το αρχείο:  
 nano /etc/samba/smb.conf   
@@ -86,7 +94,10 @@ create mask = 0700
 directory mask = 0700   
   
 Επανεκκινήστε τον **SAMBA** :  
-systemctl restart smb.service   
+
+```bash
+systemctl restart smb.service
+```
   
 **3\. Προσθήκη και διαχείριση χρηστών**  
   

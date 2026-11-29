@@ -44,7 +44,11 @@ convert: attempt to perform an operation not allowed by the security policy `PDF
 ## **Η ΛΥΣΗ**
 
 Ουσιαστικά έπρεπε να δικαιώματα εγγραφής στο ImageMagick.  
-sudo nano /etc/ImageMagick-6/policy.xml   
+
+```bash
+sudo nano /etc/ImageMagick-6/policy.xml
+```
+
 Στην περίπτωσή σας μπορεί να είναι το αρχείο _/etc/ImageMagick-7/policy.xml_ , ανάλογα με την έκδοση του ImageMagick που έχετε.  
   
 Ουσιαστικά πρέπει να σβήσετε ένα κομμάτι και να προσθέσετε μια γραμμή. Προσωπικά κράτησα με σχόλιο όπως βλέπετε παρακάτω: 

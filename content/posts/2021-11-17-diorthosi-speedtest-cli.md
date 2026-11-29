@@ -57,10 +57,16 @@ speedtest-cli
 
 1\. Αφαιρέστε το πρόγραμμα που έχετε εγκαταστήσει   
 **Για Ubuntu:**  
-sudo apt remove speedtest-cli  
+
+```bash
+sudo apt remove speedtest-cli
+```
   
 Για openSUSE:  
-sudo zypper rm speedtest-cli   
+
+```bash
+sudo zypper rm speedtest-cli
+```
   
 2\. Στο τερματικό εκτελέστε την εντολή:  
 pip3 install speedtest_cli   

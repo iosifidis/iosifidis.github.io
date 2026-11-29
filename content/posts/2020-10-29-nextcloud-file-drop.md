@@ -36,7 +36,10 @@ author: "Efstathios Iosifidis"
     
     FILE = "[ReplaceWithFileInCurrentDir]"
     
-    curl "https://yourdomain.com/public.php/webdav/$FILE" \
+```bash
+curl "https://yourdomain.com/public.php/webdav/$FILE" \
+```
+
         -u "xxxxxxx:" \
         --compressed \
         -X PUT \

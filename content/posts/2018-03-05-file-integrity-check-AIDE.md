@@ -23,28 +23,40 @@ author: "Efstathios Iosifidis"
 **2 Εγκαταστήστε το AIDE**  
 Εγκαταστήστε το πακέτο aide.  
   
-sudo zypper -n in aide  
-sudo sed -e 's/^verbose=.*/verbose=5/g' -i /etc/aide.conf  
+```bash
+sudo zypper -n in aide
+sudo sed -e 's/^verbose=.*/verbose=5/g' -i /etc/aide.conf
+```
   
 **3 Δημιουργία βάσης δεδομένων**  
 Εκτελώντας την εντολή "**aide –init** " θα δημιουργηθεί μια νέα βάση δεδομένων _aide.db.new_. Χρειάζεται να το αντιγράψετε στο _aide.db_.  
   
-sudo aide --init.  
-sudo cp /var/lib/aide/aide.db.new /var/lib/aide/aide.db  
+```bash
+sudo aide --init.
+sudo cp /var/lib/aide/aide.db.new /var/lib/aide/aide.db
+```
   
 **4 Έλεγχος ακεραιότητας αρχείου**  
 Ο έλεγχος γίνεται με την εντολή **aide –check**. Η εντολή **aide –update** ελέγχει την ακεραιότητα του αρχείου και δημιουργεί μια νέα βάση δεδομένων **aide.db.new**. Πρέπει να ξαναγίνει η διαδικασία αντιγραφής της βάσης δεδομένων στην **aide.db**.  
   
-sudo aide --check  
+```bash
+sudo aide --check
+```
   
 echo $?  
 0  
   
 Εάν κάτι έχει αλλάξει, το aide θα επιστρέψει τιμή που δεν είναι 0.  
   
-sudo mv /usr/sbin/ip /usr/sbin/ip.orig  
+```bash
+sudo mv /usr/sbin/ip /usr/sbin/ip.orig
+```
+
 echo "modified" | sudo tee /usr/sbin/ip  
-sudo aide --check  
+
+```bash
+sudo aide --check
+```
   
 echo $?  
 4  
@@ -52,8 +64,10 @@ echo $?
 **5 Cron job που εκτελεί το aide**  
 Χρειάζεται να δημιουργήσετε ένα cron job. Εδώ θα δημιουργήσουμε μια ημερήσια cron job που θα εκτελεί την εντολή "**aide –update** " και θα στέλνει mail.  
   
-sudo zypper -n in mailx procmail  
-sudo nano /etc/cron.daily/aide  
+```bash
+sudo zypper -n in mailx procmail
+sudo nano /etc/cron.daily/aide
+```
   
 
     
@@ -88,7 +102,9 @@ sudo nano /etc/cron.daily/aide
   
 Αλλάξτε τα δικαιώματα του αρχείου.  
   
-sudo chmod a+x /etc/cron.daily/aide  
+```bash
+sudo chmod a+x /etc/cron.daily/aide
+```
   
 Πιθανά αποτελέσματα από την εκτέλεσή του μπορεί να είναι τα παρακάτω.  
   

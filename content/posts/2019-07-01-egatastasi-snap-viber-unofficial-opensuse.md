@@ -26,38 +26,56 @@ author: "Efstathios Iosifidis"
 Πρέπει πρώτα να προσθέσετε το εύχρηστο αποθετήριο από το τερματικό. Οι άλλοι 15 χρήστες, για παράδειγμα, μπορούν να το κάνουν με την ακόλουθη εντολή:  
   
 **Για openSUSE Leap 15.1 (μια γραμμή)**  
-sudo zypper addrepo --refresh https://download.opensuse.org/repositories/system:/snappy/openSUSE_Leap_15.1 snappy  
+
+```bash
+sudo zypper addrepo --refresh https://download.opensuse.org/repositories/system:/snappy/openSUSE_Leap_15.1 snappy
+```
   
 **Για openSUSE Tumbleweed (μια γραμμή)**  
-sudo zypper addrepo --refresh https://download.opensuse.org/repositories/system:/snappy/openSUSE_Tumbleweed/ snappy  
+
+```bash
+sudo zypper addrepo --refresh https://download.opensuse.org/repositories/system:/snappy/openSUSE_Tumbleweed/ snappy
+```
   
 Με το αποθετήριο, εισαγάγετε το κλειδί GPG:  
   
-sudo zypper --gpg-auto-import-keys refresh  
+```bash
+sudo zypper --gpg-auto-import-keys refresh
+```
   
 Τέλος, αναβαθμίστε την προσωρινή μνήμη του πακέτου για να συμπεριλάβετε το νέο αποθετήριο _snappy_ :  
   
-sudo zypper dup --from snappy  
+```bash
+sudo zypper dup --from snappy
+```
   
 Το Snap μπορεί τώρα να εγκατασταθεί με τα εξής:  
   
-sudo zypper install snapd  
+```bash
+sudo zypper install snapd
+```
   
 Στη συνέχεια, χρειάζεται είτε να κάνετε επανεκκίνηση, αποσύνδεση/σύνδεση ή _source /etc/profile_ για να προσθέσετε _/snap/bin_ στο PATH. Επιπλέον, ενεργοποιήστε και ξεκινήστε τις υπηρεσίες _snapd_ και _snapd.apparmor_ με τις ακόλουθες εντολές:  
   
-sudo systemctl enable snapd  
-sudo systemctl start snapd  
+```bash
+sudo systemctl enable snapd
+sudo systemctl start snapd
+```
   
 Οι χρήστες Tumbleweed πρέπει επίσης να εκτελέσουν τα εξής:  
   
-sudo systemctl enable snapd.apparmor  
-sudo systemctl start snapd.apparmor  
+```bash
+sudo systemctl enable snapd.apparmor
+sudo systemctl start snapd.apparmor
+```
   
 **2\. Εγκατάσταση viber-unofficial**  
   
 Για να εγκαταστήσετε το viber-unofficial, απλά χρησιμοποιήστε την ακόλουθη εντολή:  
   
-sudo snap install viber-unofficial  
+```bash
+sudo snap install viber-unofficial
+```
   
   
 Πηγή:  

@@ -20,10 +20,17 @@ author: "Efstathios Iosifidis"
 Ο λόγος λοιπόν για το [Nextcloud ALL IN ONE!](<https://github.com/nextcloud/all-in-one>). Το κλειδί είναι το docker. Ας ξεκινήσουμε λοιπόν.  
   
 1\. Εγκατάσταση docker (αν δεν το έχετε κάνει ήδη).  
-curl -fsSL get.docker.com | sudo sh   
+
+```bash
+curl -fsSL get.docker.com | sudo sh
+```
   
 2\. Για x64 εκτελέστε την εντολή:  
-sudo docker run \  
+
+```bash
+sudo docker run \
+```
+
 \--sig-proxy=false \  
 \--name nextcloud-aio-mastercontainer \  
 \--restart always \  
@@ -34,7 +41,11 @@ sudo docker run \
 \--volume /var/run/docker.sock:/var/run/docker.sock:ro \  
 nextcloud/all-in-one:latest   
 Ενώ για arm64 CPUs όπως είναι το Raspberry Pi 4  
-sudo docker run \  
+
+```bash
+sudo docker run \
+```
+
 \--sig-proxy=false \  
 \--name nextcloud-aio-mastercontainer \  
 \--restart always \  

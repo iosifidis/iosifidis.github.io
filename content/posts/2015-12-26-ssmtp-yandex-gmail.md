@@ -22,7 +22,10 @@ author: "Efstathios Iosifidis"
   
 Αρχικά χρειάζεται ρύθμιση το αρχείο  
   
-sudo nano /etc/ssmtp/ssmtp.conf  
+```bash
+sudo nano /etc/ssmtp/ssmtp.conf
+```
+
 Το περιεχόμενό του να είναι (αλλάξτε το όνομα_χρήστη και τον κωδικό):  
 
 <!--more-->
@@ -55,7 +58,10 @@ AuthUser=όνομα_χρήστη
 AuthPass=κωδικός   
 Επόμενο αλλαγή στο αρχείο  
   
-sudo nano /etc/ssmtp/revaliases  
+```bash
+sudo nano /etc/ssmtp/revaliases
+```
+
 Και να περιέχει  
   
 # sSMTP aliases  
@@ -72,7 +78,10 @@ mainuser:όνομα_χρήστη@yandex.com:smtp.yandex.com:465
   
 Αρχικά χρειάζεται ρύθμιση το αρχείο  
   
-sudo nano /etc/ssmtp/ssmtp.conf  
+```bash
+sudo nano /etc/ssmtp/ssmtp.conf
+```
+
 Το περιεχόμενό του να είναι (αλλάξτε το όνομα_χρήστη και τον κωδικό):  
   
 #  
@@ -103,7 +112,10 @@ AuthUser=όνομα_χρήστη
 AuthPass=κωδικός   
 Επόμενο αλλαγή στο αρχείο  
   
-sudo nano /etc/ssmtp/revaliases  
+```bash
+sudo nano /etc/ssmtp/revaliases
+```
+
 Και να περιέχει  
   
 # sSMTP aliases  

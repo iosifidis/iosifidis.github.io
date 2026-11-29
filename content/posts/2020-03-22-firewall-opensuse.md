@@ -21,7 +21,10 @@ Many of the common services can be enabled (permitted) in the GUI (firewall-conf
   
 The CLI command to allow port 5000 TCP would be  
 Code:  
-sudo firewall-cmd --zone=public --add-port=5000/tcp  
+
+```bash
+sudo firewall-cmd --zone=public --add-port=5000/tcp
+```
   
 https://firewalld.org/documentation/  
   
@@ -29,6 +32,9 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-
   
 One more thing to be aware of - The running firewall can be examined and configured on the fly, but you must remember to apply it to the permanent configuration so that the changes are not lost...  
 Code:  
-sudo firewall-cmd --runtime-to-permanent  
+
+```bash
+sudo firewall-cmd --runtime-to-permanent
+```
   
 https://firewalld.org/documentation/configuration/runtime-versus-permanent.html

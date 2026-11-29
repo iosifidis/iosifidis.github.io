@@ -51,7 +51,9 @@ Germany Factory: http://packman.jacobs-university.de/suse/factory/
   
 ή απλά δώστε την εντολή:  
   
-zypper ar -r http://r.opensu.se/packman.repo  
+```bash
+zypper ar -r http://r.opensu.se/packman.repo
+```
   
 
 <!--more-->
@@ -59,7 +61,9 @@ zypper ar -r http://r.opensu.se/packman.repo
   
 Για audio-video codecs δώστε την εντολή:  
   
-zypper in libxine1 libxine1-codecs win32codecs  
+```bash
+zypper in libxine1 libxine1-codecs win32codecs
+```
   
 **VLC VideoLan client**  
 http://download.videolan.org/pub/vlc/SuSE/11.3  

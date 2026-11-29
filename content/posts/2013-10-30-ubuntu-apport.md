@@ -20,7 +20,10 @@ gksu gedit /etc/default/apport
 ή  
   
 # Με γραμμή εντολών  
-sudo nano /etc/default/apport   
+
+```bash
+sudo nano /etc/default/apport
+```
   
 
 <!--more-->
@@ -33,7 +36,10 @@ enabled=1
 enabled=0   
   
 Και μετά κλείστε το με την εντολή:  
-sudo service apport stop   
+
+```bash
+sudo service apport stop
+```
   
 Στο Unity είναι πιο εύκολο. Μπορείτε να τα απενεργοποιήσετε πηγαίνοντας  
   

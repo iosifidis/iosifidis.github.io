@@ -29,7 +29,9 @@ author: "Efstathios Iosifidis"
   
 Εγκατάσταση το blueproximity, το οποίο βρίσκεται στα universe αποθετήρια  
   
-sudo apt-get install blueproximity  
+```bash
+sudo apt-get install blueproximity
+```
   
 Διαδικασία σύνδεσης του κινητού με τον υπολογιστή μέσω bluetooth σε περιβάλλον gnome  
   
@@ -102,7 +104,9 @@ local 7
 Όπως θα έχετε καταλάβει ήδη με την χρήση bash scripts μπορούμε να κάνουμε πολλά περισσότερα από το να κλειδώνουμε την οθόνη.  
 Για παράδειγμα για να θέσουμε το pidgin σε "away mode" πρέπει να κάνουμε εγκατάσταση το παρακάτω  
   
-sudo apt-get install libpurple-bin  
+```bash
+sudo apt-get install libpurple-bin
+```
   
 και να γράψουμε ένα script σαν αυτό  
   
@@ -110,7 +114,9 @@ sudo apt-get install libpurple-bin
 #pidgin away script  
 #you need libpurple-bin -- sudo apt-get install libpurple-bin  
   
-`purple-remote "setstatus?status=away&message=αντίο"`  
+```bash
+purple-remote "setstatus?status=away&message=αντίο"
+```
   
   
 Ή μπορούμε αν τρέχουν να πατήσουμε pause στο vlc ή στο rhythmbox κτλ.  

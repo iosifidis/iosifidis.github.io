@@ -19,7 +19,10 @@ author: "Efstathios Iosifidis"
   
 1\. Καταρχήν προσθέστε τα αποθετήρια. Δεν υπάρχει στο AUR (ίσως στο μέλλον να μπει).  
   
-sudo nano /etc/pacman.conf  
+```bash
+sudo nano /etc/pacman.conf
+```
+
 και προσθέστε τις γραμμές.  
   
 [Unity-for-Arch]  
@@ -35,27 +38,42 @@ Server = http://dl.dropbox.com/u/486665/Repos/$repo/$arch
   
 2\. Ενημερώστε τα αποθετήρια και εκτελέστε αναβάθμιση  
   
-pacman -Syy  
+```bash
+pacman -Syy
+```
   
-pacman -Syu  
+```bash
+pacman -Syu
+```
+
 3\. Εγκαταστήστε το Unity  
   
-pacman -S $(pacman -Slq Unity-for-Arch)  
+```bash
+pacman -S $(pacman -Slq Unity-for-Arch)
+```
+
 και στη συνέχεια τα extra  
   
-pacman -S $(pacman -Slq Unity-for-Arch-Extra)  
+```bash
+pacman -S $(pacman -Slq Unity-for-Arch-Extra)
+```
+
 4\. Σε περίπτωση που υπάρξει σύγκρουση πακέτων (προαιρετικό βήμα), μπορείτε να προχωρήσετε σε επίλυση με τις εντολές:  
   
 pacman -S $(pacman -Slq Unity-for-Arch | grep -v 'πακέτο1' | grep -v 'πακέτο2')  
   
 πχ  
   
-pacman -S $(pacman -Slq Unity-for-Arch | grep -v 'unity-control-center' | grep -v 'upower-compat')  
+```bash
+pacman -S $(pacman -Slq Unity-for-Arch | grep -v 'unity-control-center' | grep -v 'upower-compat')
+```
   
 5\. Εκκινήστε τις υπηρεσίες  
   
-systemctl enable lightdm  
-systemctl enable NetworkManager.service  
+```bash
+systemctl enable lightdm
+systemctl enable NetworkManager.service
+```
   
 Και κάντε μια επανεκκίνηση.  
   
@@ -67,7 +85,9 @@ systemctl enable NetworkManager.service
   
 Στο βίντεο αναφέρει πως να διορθώσετε το UNITY TWEAK TOOL.  
   
-sudo -H gedit /usr/lib/python3.4/site-packages/UnityTw­eakTool/section/system.py  
+```bash
+sudo -H gedit /usr/lib/python3.4/site-packages/UnityTw­eakTool/section/system.py
+```
   
 Αλλάξτε τις παρακάτω γραμμές:  
   
@@ -77,7 +97,9 @@ sudo -H gedit /usr/lib/python3.4/site-packages/UnityTw­eakTool/section/system.p
   
 Αποθηκεύστε, κλείστε το gedit και γράψτε στο τερματικό:  
   
-sudo -H gedit /usr/lib/python3.4/site-packages/UnityTw­eakTool/section/spaghetti/gsettings.py  
+```bash
+sudo -H gedit /usr/lib/python3.4/site-packages/UnityTw­eakTool/section/spaghetti/gsettings.py
+```
   
 Αλλάξτε την γραμμή:  
   

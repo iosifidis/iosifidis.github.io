@@ -136,7 +136,9 @@ author: "Efstathios Iosifidis"
 ### Κύριος φάκελος
     
     
-    mkdir ~/onlyoffice_repos
+```bash
+mkdir ~/onlyoffice_repos
+```
 
 ### Κλώνος του δικού σας αποθετηρίου unlimited-onlyoffice-package-builder
 
@@ -144,7 +146,10 @@ author: "Efstathios Iosifidis"
     
     
     cd ~/onlyoffice_repos
-    git clone git@github.com:@@ACMEOO@@/unlimited-onlyoffice-package-builder.git
+
+```bash
+git clone git@github.com:@@ACMEOO@@/unlimited-onlyoffice-package-builder.git
+```
 
   
 
@@ -152,7 +157,10 @@ author: "Efstathios Iosifidis"
     
     
     cd ~/onlyoffice_repos
-    git clone git@github.com:@@ACMEOO@@/build_tools.git
+
+```bash
+git clone git@github.com:@@ACMEOO@@/build_tools.git
+```
 
   
 
@@ -160,7 +168,10 @@ author: "Efstathios Iosifidis"
     
     
     cd ~/onlyoffice_repos
-    git clone git@github.com:@@ACMEOO@@/server.git
+
+```bash
+git clone git@github.com:@@ACMEOO@@/server.git
+```
 
   
 
@@ -168,7 +179,10 @@ author: "Efstathios Iosifidis"
     
     
     cd ~/onlyoffice_repos
-    git clone git@github.com:@@ACMEOO@@/web-apps.git
+
+```bash
+git clone git@github.com:@@ACMEOO@@/web-apps.git
+```
 
   
 
@@ -180,16 +194,25 @@ author: "Efstathios Iosifidis"
     
     
     cd ~/onlyoffice_repos/build_tools
-    git remote add upstream-origin git@github.com:ONLYOFFICE/build_tools.git
-    git remote add btactic-origin git@github.com:btactic-oo/build_tools.git
+
+```bash
+git remote add upstream-origin git@github.com:ONLYOFFICE/build_tools.git
+git remote add btactic-origin git@github.com:btactic-oo/build_tools.git
+```
     
     cd ~/onlyoffice_repos/server
-    git remote add upstream-origin git@github.com:ONLYOFFICE/server.git
-    git remote add btactic-origin git@github.com:btactic-oo/server.git
+
+```bash
+git remote add upstream-origin git@github.com:ONLYOFFICE/server.git
+git remote add btactic-origin git@github.com:btactic-oo/server.git
+```
     
     cd ~/onlyoffice_repos/web-apps
-    git remote add upstream-origin git@github.com:ONLYOFFICE/web-apps.git
-    git remote add btactic-origin git@github.com:btactic-oo/web-apps.git
+
+```bash
+git remote add upstream-origin git@github.com:ONLYOFFICE/web-apps.git
+git remote add btactic-origin git@github.com:btactic-oo/web-apps.git
+```
 
   
 
@@ -199,19 +222,28 @@ author: "Efstathios Iosifidis"
     
     
     cd ~/onlyoffice_repos/build_tools
-    git checkout master
-    git pull upstream-origin master
-    git fetch --all --tags
+
+```bash
+git checkout master
+git pull upstream-origin master
+git fetch --all --tags
+```
     
     cd ~/onlyoffice_repos/server
-    git checkout master
-    git pull upstream-origin master
-    git fetch --all --tags
+
+```bash
+git checkout master
+git pull upstream-origin master
+git fetch --all --tags
+```
     
     cd ~/onlyoffice_repos/web-apps
-    git checkout master
-    git pull upstream-origin master
-    git fetch --all --tags
+
+```bash
+git checkout master
+git pull upstream-origin master
+git fetch --all --tags
+```
 
   
 
@@ -224,8 +256,10 @@ author: "Efstathios Iosifidis"
 Η εικονική μηχανή ONLYOFFICE μας θα πρέπει να έχει ήδη εγκατεστημένο το πακέτο Debian σε αυτήν. Οι προγραμματιστές του ONLYOFFICE δεν ενημερώνουν ποτέ την προεπιλεγμένη έκδοση, οπότε μην μπείτε στον κόπο να την ενημερώσετε ή οποιονδήποτε από τους φακέλους που χρησιμοποιεί.
     
     
-    sudo apt update
-    sudo apt-cache show onlyoffice-documentserver | less
+```bash
+sudo apt update
+sudo apt-cache show onlyoffice-documentserver | less
+```
 
 Η πιο πρόσφατη έκδοση @@VERSION-X.Y.Z@@ είναι:
 
@@ -247,13 +281,17 @@ author: "Efstathios Iosifidis"
     
     cd ~/onlyoffice_repos/build_tools
         
-    git checkout tags/v@@VERSION-X.Y.Z@@.@@VERSION-T@@ -b @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git checkout tags/v@@VERSION-X.Y.Z@@.@@VERSION-T@@ -b @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
 
 Κάντε cherry-pick ό,τι είχαμε ήδη:
     
     
-    git cherry-pick 7ce465ecb177fd20ebf2b459a69f98312f7a8d3d
-    git cherry-pick 7da607da885285fe3cfc9feaf37b1608666039eb
+```bash
+git cherry-pick 7ce465ecb177fd20ebf2b459a69f98312f7a8d3d
+git cherry-pick 7da607da885285fe3cfc9feaf37b1608666039eb
+```
 
 Βρείτε και αντικαταστήστε τον οργανισμό btactic και το επίθημά του με το δικό μας:
     
@@ -265,19 +303,27 @@ author: "Efstathios Iosifidis"
 Τροποποιήστε το τελευταίο commit για να χρησιμοποιήσει τα δικά μας tags.
     
     
-    git add scripts/base.py
-    git commit --amend --no-edit
+```bash
+git add scripts/base.py
+git commit --amend --no-edit
+```
 
 Ας κάνουμε push και ας δημιουργήσουμε τα κατάλληλα tags:
     
     
-    git push origin @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@  
+```bash
+git push origin @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
       
     
-    git tag -a 'v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@' -m '@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@'  
+```bash
+git tag -a 'v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@' -m '@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@'
+```
       
     
-    git push origin v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git push origin v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
 
   
 
@@ -292,21 +338,31 @@ author: "Efstathios Iosifidis"
     
     cd ~/onlyoffice_repos/server
         
-    git checkout tags/v@@VERSION-X.Y.Z@@.@@VERSION-T@@ -b @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git checkout tags/v@@VERSION-X.Y.Z@@.@@VERSION-T@@ -b @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
 
 Κάντε cherry-pick ό,τι είχαμε ήδη:
     
     
-    git cherry-pick cb6100664657bc91a8bae82d005f00dcc0092a9c
+```bash
+git cherry-pick cb6100664657bc91a8bae82d005f00dcc0092a9c
+```
 
 Ας κάνουμε push και ας δημιουργήσουμε τα κατάλληλα tags:
     
     
-    git push origin @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git push origin @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
         
-    git tag -a 'v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@' -m '@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@'
+```bash
+git tag -a 'v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@' -m '@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@'
+```
     
-    git push origin v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git push origin v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
 
   
 
@@ -321,21 +377,31 @@ author: "Efstathios Iosifidis"
     
     cd ~/onlyoffice_repos/web-apps
          
-    git checkout tags/v@@VERSION-X.Y.Z@@.@@VERSION-T@@ -b @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git checkout tags/v@@VERSION-X.Y.Z@@.@@VERSION-T@@ -b @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
 
 Κάντε cherry-pick ό,τι είχαμε ήδη:
     
     
-    git cherry-pick 2d186b887bd1f445ec038bd9586ba7da3471ba05
+```bash
+git cherry-pick 2d186b887bd1f445ec038bd9586ba7da3471ba05
+```
 
 Ας κάνουμε push και ας δημιουργήσουμε τα κατάλληλα tags:
     
     
-    git push origin @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git push origin @@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
          
-    git tag -a 'v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@' -m '@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@'
+```bash
+git tag -a 'v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@' -m '@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@'
+```
     
-    git push origin v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```bash
+git push origin v@@VERSION-X.Y.Z@@.@@VERSION-T@@-@@ACME@@
+```
 
   
 
@@ -378,37 +444,50 @@ _Σημείωση: Οι εντολές για αυτή τη ρύθμιση Docke
 #### Εγκατάσταση προαπαιτούμενων docker
     
     
-    sudo apt-get update
-    sudo apt-get remove docker docker-engine docker.io
-    sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual
-    sudo apt-get install apt-transport-https ca-certificates curl software-properties-common 
+```bash
+sudo apt-get update
+sudo apt-get remove docker docker-engine docker.io
+sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual
+sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
+```
 
   
 
 #### Ρύθμιση του αποθετηρίου apt του docker
     
     
-    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```bash
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
     
-    sudo tee /etc/apt/sources.list.d/docker.list <<EOM
+```bash
+sudo tee /etc/apt/sources.list.d/docker.list <<EOM
+```
+
     deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable
     EOM
     
-    sudo apt-get update
+```bash
+sudo apt-get update
+```
 
   
 
 #### Εγκατάσταση docker
     
     
-    sudo apt-get install docker-ce
+```bash
+sudo apt-get install docker-ce
+```
 
   
 
 ### Χρήστης Docker - Δημιουργία
     
     
-    sudo usermod -a -G docker @@OOBUILDER@@
+```bash
+sudo usermod -a -G docker @@OOBUILDER@@
+```
 
   
 
@@ -438,7 +517,9 @@ _Σημείωση: Οι παρακάτω εντολές πρέπει να εκτ
 ### Λογισμικό Git
     
     
-    apt install git
+```bash
+apt install git
+```
 
 θα πρέπει να αρκεί στα περισσότερα συστήματα Debian/Ubuntu ώστε να μπορείτε αργότερα να χρησιμοποιήσετε το Git.
 
@@ -449,15 +530,21 @@ _Σημείωση: Οι παρακάτω εντολές πρέπει να εκτ
 Ως ο χρήστης `@@OOBUILDER@@` εκτελέστε:
     
     
-    mkdir ~/build-oo
+```bash
+mkdir ~/build-oo
+```
         
     cd ~/build-oo
     
-    git clone https://github.com/@@ACMEOO@@/unlimited-onlyoffice-package-builder
+```bash
+git clone https://github.com/@@ACMEOO@@/unlimited-onlyoffice-package-builder
+```
     
     cd unlimited-onlyoffice-package-builder
     
-    git checkout v0.0.1
+```bash
+git checkout v0.0.1
+```
           
     # Αγνοήστε το μήνυμα detached HEAD
     ./onlyoffice-package-builder.sh --product-version=@@VERSION-X.Y.Z@@ --build-number=@@VERSION-T@@ --unlimited-organization=@@ACMEOO@@ --tag-suffix=-@@ACME@@ --debian-package-suffix=-@@ACME@@
@@ -482,17 +569,26 @@ _Σημείωση: Οι παρακάτω εντολές πρέπει να εκτ
     
     
     cd ~/onlyoffice_repos/unlimited-onlyoffice-package-builder
-    git checkout main
+
+```bash
+git checkout main
+```
           
     sed -i 's/DEBIAN_PACKAGE_SUFFIX: -btactic/DEBIAN_PACKAGE_SUFFIX: -@@ACME@@/g' .github/workflows/build-release-debian-11.yml
     
     sed -i 's/TAG_SUFFIX: -btactic/TAG_SUFFIX: -@@ACME@@/g' .github/workflows/build-release-debian-11.yml
     
-    git add .github/workflows/build-release-debian-11.yml
+```bash
+git add .github/workflows/build-release-debian-11.yml
+```
           
-    git commit -m 'Use @@ACME@@ as a suffix in Github Actions'
+```bash
+git commit -m 'Use @@ACME@@ as a suffix in Github Actions'
+```
     
-    git push origin main
+```bash
+git push origin main
+```
 
   
 
@@ -501,14 +597,23 @@ _Σημείωση: Οι παρακάτω εντολές πρέπει να εκτ
     
     cd ~/onlyoffice_repos/unlimited-onlyoffice-package-builder
           
-    git checkout main
+```bash
+git checkout main
+```
           
     # Μόνο για ασφάλεια
-    git push origin main
+
+```bash
+git push origin main
+```
           
-    git tag -a 'builds-debian-11/@@VERSION-X.Y.Z@@.@@VERSION-T@@' -m 'builds-debian-11/@@VERSION-X.Y.Z@@.@@VERSION-T@@'
+```bash
+git tag -a 'builds-debian-11/@@VERSION-X.Y.Z@@.@@VERSION-T@@' -m 'builds-debian-11/@@VERSION-X.Y.Z@@.@@VERSION-T@@'
+```
           
-    git push origin 'builds-debian-11/@@VERSION-X.Y.Z@@.@@VERSION-T@@'
+```bash
+git push origin 'builds-debian-11/@@VERSION-X.Y.Z@@.@@VERSION-T@@'
+```
 
 Η κυκλοφορία (Release) βάσει Github Actions, την οποία μπορείτε να ελέγξετε στη διεύθυνση: <https://github.com/@@ACMEOO@@/unlimited-onlyoffice-package-builder/actions> θα πρέπει να ολοκληρωθεί επιτυχώς μετά από περίπου 2 ώρες και 30 λεπτά χρόνου build.
 

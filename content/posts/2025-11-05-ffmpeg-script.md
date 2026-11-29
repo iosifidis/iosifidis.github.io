@@ -29,7 +29,9 @@ author: "Efstathios Iosifidis"
 Αν δεν το έχετε ήδη, το πρώτο βήμα είναι να το εγκαταστήσετε. Σε ένα σύστημα Fedora, για παράδειγμα, η εντολή είναι:
     
     
-    sudo dnf install ffmpeg
+```bash
+sudo dnf install ffmpeg
+```
 
 Για άλλα συστήματα, οι εντολές είναι αντίστοιχες (`sudo apt install ffmpeg` για Debian/Ubuntu, `brew install ffmpeg` για macOS).
 
@@ -103,12 +105,16 @@ author: "Efstathios Iosifidis"
 
   1. **Κατεβάστε το script** από το αποθετήριο: 
          
-         wget https://raw.githubusercontent.com/iosifidis/myScripts/refs/heads/main/ffmpeg_script/cut_video.sh
+```bash
+wget https://raw.githubusercontent.com/iosifidis/myScripts/refs/heads/main/ffmpeg_script/cut_video.sh
+```
                      
 
   2. **Δώστε του δικαιώματα εκτέλεσης:**
          
-         chmod +x cut_video.sh
+```bash
+chmod +x cut_video.sh
+```
 
   3. **Εκτελέστε το:**
          

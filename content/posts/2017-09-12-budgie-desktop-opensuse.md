@@ -25,7 +25,10 @@ author: "Efstathios Iosifidis"
 ![](/images/opensuse/budgie/osb2.png)  
 Η εγκατάσταση στο openSUSE Tumbleweed είναι απλή. Μπορείτε να το εγκαταστήσετε πάνω από το GNOME και να το έχετε ως εναλλακτικό γραφικό περιβάλλον είτε να κάνετε εγκατάσταση minimal γραφικού περιβάλλοντος και στη συνέχεια να το ενεργοποιήσετε ως κύριο γραφικό περιβάλλον. Η εγκατάσταση γίνεται με την εντολή:  
   
-zypper install budgie-desktop  
+```bash
+zypper install budgie-desktop
+```
+
 Εναλλακτικά μπορείτε να επισκεφθείτε την διεύθυνση  
   
 <https://geckolinux.github.io/>  

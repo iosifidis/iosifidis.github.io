@@ -20,14 +20,19 @@ author: "Efstathios Iosifidis"
   
 Αρχικά εγκαταστήστε τα παρακάτω:  
   
+```bash
 zypper in gcc-c++ gcc git libopenssl-devel make
+```
 
 <!--more-->
 
   
 Πάμε τώρα να κατεβάζουμε την [τελευταία έκδοση](<http://znc.in/releases/>) (θα την βρίσκετε στην [επίσημη σελίδα](<http://wiki.znc.in/Installation#Source_Tarball>)):  
   
-wget http://znc.in/releases/znc-latest.tar.gz  
+```bash
+wget http://znc.in/releases/znc-latest.tar.gz
+```
+
 Μετά αποσυμπιέστε το αρχείο:  
   
 tar -xzvf znc*.*gz  

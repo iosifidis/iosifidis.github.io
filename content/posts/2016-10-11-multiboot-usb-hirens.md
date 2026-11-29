@@ -24,7 +24,9 @@ author: "Efstathios Iosifidis"
   
 1\. Κατεβάστε το ISO (προς το παρόν αυτή είναι η έκδοση).  
   
-wget http://www.hirensbootcd.org/files/Hirens.BootCD.15.2.zip   
+```bash
+wget http://www.hirensbootcd.org/files/Hirens.BootCD.15.2.zip
+```
   
 2\. Αποσυμπιέστε το αρχείο **Hirens.BootCD.15.2.zip**.  
   

@@ -31,11 +31,15 @@ author: "Efstathios Iosifidis"
 
 1\. Κλωνοποιήστε το αποθετήριο GIT στον υπολογιστή σας:  
   
-git clone --recurse-submodules -j8 git://github.com/Stremio/stremio-shell.git  
+```bash
+git clone --recurse-submodules -j8 git://github.com/Stremio/stremio-shell.git
+```
   
 2\. Εγκαταστήστε τις εξαρτήσεις με την παρακάτω εντολή:  
   
-zypper install libqt5-creator mpv-devel libcaca-devel ncurses5-devel libQt5WebView5 libSDL2-devel qconf messagelib-devel libqt5-qtwebengine-devel libopenssl-devel rpmdevtools nodejs8 libQt5WebChannel5-imports libqt5-qtwebengine libQt5QuickControls2-5 libqt5-qtquickcontrols libqt5-qtquickcontrols2  
+```bash
+zypper install libqt5-creator mpv-devel libcaca-devel ncurses5-devel libQt5WebView5 libSDL2-devel qconf messagelib-devel libqt5-qtwebengine-devel libopenssl-devel rpmdevtools nodejs8 libQt5WebChannel5-imports libqt5-qtwebengine libQt5QuickControls2-5 libqt5-qtquickcontrols libqt5-qtquickcontrols2
+```
   
 3\. Μεταγλωττίστε το Stremio με τις παρακάτω εντολές (θα πάρει λίγη ώρα, ανάλογα με τον υπολογιστή σας):  
   
@@ -48,7 +52,10 @@ make
   
 Κατά την εκκίνηση με την εκτέλεση του αρχείου **./stremio** , το stremio πρέπει να ανοίξει, όμως δεν εκκινήσει ο διακομιστής streaming. Γι 'αυτό πρέπει να έχετε εγκαταστήσει το NodeJS και τα server.js, stremio.asar στον κατάλογο. Για να γίνει αυτό, εκτελέστε την παρακάτω εντολή (μια γραμμή):  
   
-wget https://dl.strem.io/four/v4.4.25/server.js ; wget https://dl.strem.io/four/v4.4.25/stremio.asar  
+```bash
+wget https://dl.strem.io/four/v4.4.25/server.js ; wget https://dl.strem.io/four/v4.4.25/stremio.asar
+```
+
 5\. Εκκινήστε τον διακομιστή με την εντολή:  
   
 node server.js  
@@ -63,7 +70,10 @@ node server.js
   
 1\. Εγκαταστήστε το OBS Package Installer (CLI)  
   
-sudo zypper in opi  
+```bash
+sudo zypper in opi
+```
+
 2\. Στη συνέχεια με την εντολή:  
   
 opi stremio  
@@ -78,17 +88,29 @@ opi stremio
   
 2 - Προσθέστε το Flathub remote  
   
-flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo  
+```bash
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+```
+
 3 - Εγκαταστήστε το εκτελέσιμο του freedesktop  
   
-flatpak install flathub org.freedesktop.Platform//18.08  
-flatpak install flathub org.freedesktop.Sdk//18.08  
+```bash
+flatpak install flathub org.freedesktop.Platform//18.08
+flatpak install flathub org.freedesktop.Sdk//18.08
+```
+
 4 - Εγκαταστήστε την Electron BaseApp  
   
-flatpak install flathub org.electronjs.Electron2.BaseApp//stable  
+```bash
+flatpak install flathub org.electronjs.Electron2.BaseApp//stable
+```
+
 5 - Κλωνοποιήστε το αποθετήριο  
   
-git clone --recurse-submodules https://github.com/bilelmoussaoui/stremio-flatpak/  
+```bash
+git clone --recurse-submodules https://github.com/bilelmoussaoui/stremio-flatpak/
+```
+
 cd ./stremio-flatpak  
 6 - Χτίστε και εγκαταστήστε το πακέτο Flatpak  
   

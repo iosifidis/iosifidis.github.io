@@ -50,16 +50,24 @@ Now it's time to install the client. I've found it from <https://github.com/trog
   
 1\. First of all, install the needed programs to build the service.  
   
-zypper in gcc-c++ gcc git libopenssl-devel make nano  
+```bash
+zypper in gcc-c++ gcc git libopenssl-devel make nano
+```
+
 2\. Then  
   
-mkdir inadyn  
+```bash
+mkdir inadyn
+```
   
 cd inadyn  
   
 3\. Download the program from <ftp://troglobit.com/inadyn/>  
   
-wget <ftp://troglobit.com/inadyn/inadyn-1.99.9.tar.xz>  
+```bash
+wget <ftp://troglobit.com/inadyn/inadyn-1.99.9.tar.xz>
+```
+
 and decompress it  
   
 tar xvfJ inadyn-1.99.9.tar.xz  
@@ -107,11 +115,15 @@ WantedBy=multi-user.target
   
 9\. Start the service  
   
-systemctl start inadyn.service  
+```bash
+systemctl start inadyn.service
+```
   
 and enable the service  
   
-systemctl enable inadyn.service  
+```bash
+systemctl enable inadyn.service
+```
   
 10\. Reboot and check if the service is running.  
   

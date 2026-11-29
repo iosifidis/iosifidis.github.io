@@ -29,7 +29,10 @@ author: "Efstathios Iosifidis"
 ## Εγκατάσταση TigerVNC
 
 Στο τερματικό εγκαταστήστε τα παρακάτω:  
-sudo apt install tigervnc-standalone-server tigervnc-xorg-extension tigervnc-viewer   
+
+```bash
+sudo apt install tigervnc-standalone-server tigervnc-xorg-extension tigervnc-viewer
+```
   
 
 ## Ρύθμιση TigerVNC
@@ -59,10 +62,17 @@ vncserver -depth {8|16|24|32} -geometry {width}x{height}
 **ΠΑΡΑΔΕΙΓΜΑ**  
 vncserver -depth 32 -geometry 1680x1050   
 Εάν θέλετε να εκτελείται πάντα κατά την εκκίνηση, επεξεργαστείτε το αρχείο **/etc/default/vncserver** και προσθέστε τον αριθμό εμφάνισης και τον χρήστη για να ξεκινήσετε ως εξής:  
-sudo nano /etc/default/vncserver  
+
+```bash
+sudo nano /etc/default/vncserver
+```
   
 VNCSERVERS="1:myusername" Στη συνέχεια, ενεργοποιήστε την υπηρεσία κατά την εκκίνηση με την εντολή:  
-sudo update-rc.d vncserver defaults   
+
+```bash
+sudo update-rc.d vncserver defaults
+```
+
 Επαληθεύστε ότι εκτελούνται με την εντολή ss και την εντολή pgrep:  
 pgrep Xtigervnc  
   

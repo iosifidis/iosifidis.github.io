@@ -38,7 +38,9 @@ password: **piCore**
   
 Εκτελέστε:  
   
-sudo fdisk -u /dev/mmcblk0  
+```bash
+sudo fdisk -u /dev/mmcblk0
+```
   
 Η εντολή fdisk θα σας εισάγει σε ένα πρόγραμμα της γραμμής εντολών όπου θα εισάγετε γράμματα για να κάνετε κάποιες εργασίες. Πρώτα εισάγετε το γράμμα “p“ για να σας επιστρέψει το αποτέλεσμα σαν το παρακάτω:  
   
@@ -94,11 +96,15 @@ sudo fdisk -u /dev/mmcblk0
   
 Και κάντε επανεκκίνηση το raspberry:  
   
-sudo reboot  
+```bash
+sudo reboot
+```
   
 Όταν εκκινήσει, συνδεθείτε με SSH και εισάγετε την εντολή:  
   
-sudo resize2fs /dev/mmcblk0p2  
+```bash
+sudo resize2fs /dev/mmcblk0p2
+```
   
 Τώρα η 2η κατάτμηση έχει δημιουργηθεί στην κάρτα SD.  
   
@@ -138,7 +144,9 @@ tce-load -wi nano.tcz
   
 Κάντε επανεκκίνηση ξανά  
   
-sudo reboot  
+```bash
+sudo reboot
+```
   
 **ΣΗΜΕΙΩΣΗ:** Στο image αυτό υπάρχει ένα εργαλείο που λέγεται MidnightCommander. Αυτό το εργαλείο είναι παρόμοιο με τον παλιό διαχειριστή αρχείων “Norton Commander”. Μπορεί να χρησιμοποιηθεί και εδώ ως διαχειριστής αρχείων αλλά και ως επεξεργαστής κειμένου. Το εργαλείο αυτό εκκινεί με την εντολή “mc“.  
   
@@ -167,7 +175,9 @@ filetool.sh -b
   
 Ανοίξτε το με το nano:  
   
-sudo nano /opt/.filetool.lst  
+```bash
+sudo nano /opt/.filetool.lst
+```
   
 Και θα βρείτε τα αρχεία στην λίστα:  
   
@@ -190,7 +200,9 @@ sudo nano /opt/.filetool.lst
 **Αλλαγή του Hostname**  
 Καλό είναι να αλλάξετε το hostname του Raspberry Pi σε κάτι που είναι πιο εύκολο για εσάς να το εντοπίσετε στην λίστα DHCP του royter σας. Ανοίξτε το αρχείο:  
   
-sudo nano /opt/bootsync.sh  
+```bash
+sudo nano /opt/bootsync.sh
+```
   
 Και αλλάξτε την γραμμή “box” στο όνομα που θέλετε (πχ "raspberrypi"):  
   
@@ -214,9 +226,13 @@ filetool.sh -b
 Για σύνδεση με το ασύρματο δίκτυο πρέπει να εγκαταστήσετε το πρόσθετο για το wifi.  
   
 tce-load -wi wifi.tcz  
-sudo wget -P /usr/local/bin http://www.gerrelt.nl/RaspberryPi/tinycore/wifi_g.sh  
-sudo chmod a+x /usr/local/bin/wifi_g.sh  
-sudo echo usr/local/bin/wifi_g.sh >> /opt/.filetool.lst  
+
+```bash
+sudo wget -P /usr/local/bin http://www.gerrelt.nl/RaspberryPi/tinycore/wifi_g.sh
+sudo chmod a+x /usr/local/bin/wifi_g.sh
+sudo echo usr/local/bin/wifi_g.sh >> /opt/.filetool.lst
+```
+
 filetool.sh -b  
 tce-load -wi usbutils.tcz  
 tce-load -wi firmware-ralinkwifi.tcz  
@@ -224,7 +240,9 @@ tce-load -wi firmware-rtlwifi.tcz
   
 Τα τελευταία 3 ίσως να μην είναι απαραίτητα αλλά δεν θα σας βλάψουν αν τα εγκαταστήσετε. Στη συνέχεια επανεκκινήστε.  
   
-sudo reboot  
+```bash
+sudo reboot
+```
   
 Ελέγξτε εάν είναι διαθέσιμο το WiFi:  
   
@@ -233,12 +251,16 @@ iwconfig
 Εάν υπάρχει, τότε θα πρέπει να δείτε το “wlan0“.  
 Για να το ρυθμίσετε, εκτελέστε:  
   
-sudo /usr/local/bin/wifi_g.sh -w  
+```bash
+sudo /usr/local/bin/wifi_g.sh -w
+```
   
 Ακολουθήστε τις οδηγίες και επιλέξτε το σωστό ασύρματο δίκτυο.  
 Τώρα πρέπει να έχετε ασύρματη σύνδεση αλλά με την επανεκκίνηση θα χαθεί εάν δεν το προσθέσετε στο αρχείο "bootlocal".  
   
-sudo nano /opt/bootlocal.sh  
+```bash
+sudo nano /opt/bootlocal.sh
+```
   
 Και προσθέστε την γραμμή πριν από όλα τα άλλα:  
   

@@ -12,12 +12,19 @@ author: "Efstathios Iosifidis"
 Όταν κάνει κάποιος εγκατάσταση από LiveCD, τότε θα παρατηρήσει ότι δεν έχει εγκατεστημένο το OpenOffice. Για να εγκατασταθεί, μπορεί να δώσει από τερματικό την εντολή:  
   
 su  
-yum groupinstall "Office/Productivity"  
+
+```bash
+yum groupinstall "Office/Productivity"
+```
   
 Εναλλακτικά, μπορείτε να δώσετε  
   
-yum -y install openoffice.org*  
+```bash
+yum -y install openoffice.org*
+```
   
 Αλλά αυτό θα εγκαταστήσει όλο το openoffice που είναι περίπου 687ΜΒ. Οπότε μπορείτε απλά να δώσετε:  
   
+```bash
 yum -y install openoffice.org-writer openoffice.org-impress openoffice.org-base openoffice.org-calc openoffice.org-draw openoffice.org-math
+```

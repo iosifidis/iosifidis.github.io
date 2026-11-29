@@ -48,7 +48,9 @@ Before we start, download [Arch Linux image for Raspberry Pi](<http://downloads.
   
 1\. Now boot your Raspberry pi and update everything:  
   
-pacman -Syu  
+```bash
+pacman -Syu
+```
   
 2\. Mount the extra partition you made. How to do that?  
   
@@ -62,9 +64,14 @@ cat /proc/partitions
 Usually it's mmcblk0p3. So now mount this partition.  
   
 # you better change the permissions  
-chmod -R 777 /dev/mmcblk0p3  
+
+```bash
+chmod -R 777 /dev/mmcblk0p3
+```
   
-mkdir /mnt/sd  
+```bash
+mkdir /mnt/sd
+```
   
 # and then  
   
@@ -77,7 +84,9 @@ Now reboot your Raspberry Pi.
   
 3\. Install all needed programs (Sqlite, Lighttpd etc)  
   
-pacman -S lighttpd fcgi php-cgi php-sqlite openssl  
+```bash
+pacman -S lighttpd fcgi php-cgi php-sqlite openssl
+```
   
 4\. Change Lighttpd properties:  
   
@@ -198,8 +207,10 @@ nano /etc/lighttpd/lighttpd.conf
   
 Now run the server:  
   
-systemctl start lighttpd.service  
-systemctl enable lighttpd.service  
+```bash
+systemctl start lighttpd.service
+systemctl enable lighttpd.service
+```
   
 You can check if it works, if you point your browser to the raspberry ip.  
   
@@ -231,7 +242,9 @@ sqlite3.extension_dir = /usr/lib/php/modules/
   
 Restart your lighttpd service.  
   
-systemctl restart lighttpd.service  
+```bash
+systemctl restart lighttpd.service
+```
   
 6\. Now you can download ownCloud. Go to [Download page](<http://owncloud.org/install/#downloadModal>) and choose [tar or zip](<http://download.owncloud.org/community/owncloud-6.0.3.tar.bz2>).  
   
@@ -245,12 +258,16 @@ tar -xjf owncloud-6.0.3.tar.bz2
   
 Then you should change the permissions:  
   
-chown http:http owncloud   
-chown http:http owncloud/config  
+```bash
+chown http:http owncloud
+chown http:http owncloud/config
+```
   
 Create a directory to store data. It's safer to have your data outside your server directory.  
   
-mkdir /mnt/sd/data  
+```bash
+mkdir /mnt/sd/data
+```
   
 Check the [documentation](<http://doc.owncloud.org/server/6.0/admin_manual/installation/installation_source.html>) for some extra settings, just in case you use other servers etc.  
   

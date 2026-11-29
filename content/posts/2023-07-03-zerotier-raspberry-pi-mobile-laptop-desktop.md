@@ -32,11 +32,19 @@ author: "Efstathios Iosifidis"
 3\. Εγκαταστήστε το ZeroTier εκτελώντας τις παρακάτω κατάλληλες εντολές στο τερματικό.  
   
 **ΒΗΜΑ 1:** Πριν ξεκινήσετε, βεβαιωθείτε ότι το Raspberry Pi εκτελεί ενημερωμένο λογισμικό. Πρέπει να χρησιμοποιήσετε τις ακόλουθες δύο εντολές για να ενημερώσετε τόσο τη λίστα πακέτων όσο και τυχόν εγκατεστημένα πακέτα.  
-sudo apt update sudo apt upgrade   
+
+```bash
+sudo apt update sudo apt upgrade
+```
+
 **ΒΗΜΑ 2:** Για να εγκαταστήσετε το ZeroTier απευθείας από το αποθετήριο πακέτων στο Raspberry Pi, θα χρειαστεί να προσθέσετεε το κλειδί GPG. Αυτό το κλειδί βοηθά να επαληθεύσετε ότι τα περιεχόμενα των πακέτων που εγκαθιστάτε είναι από το ZeroTier.  
   
 Εκτελέστε την ακόλουθη εντολή για να κάνετε λήψη του κλειδιού GPG από το αποθετήριο GitHub και, στη συνέχεια, αποθηκεύστε τα περιεχόμενά του "de-armored" στον κατάλογο "/usr/share/keyrings/".  
-curl https://raw.githubusercontent.com/zerotier/ZeroTierOne/master/doc/contact%40zerotier.com.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/zerotierone-archive-keyring.gpg >/dev/null   
+
+```bash
+curl https://raw.githubusercontent.com/zerotier/ZeroTierOne/master/doc/contact%40zerotier.com.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/zerotierone-archive-keyring.gpg >/dev/null
+```
+
 **ΒΗΜΑ 3:** Με την προσθήκη του κλειδιού GPG, πρέπει να δημιουργήσετε μια λίστα πηγών που να περιέχει το αποθετήριο ZeroTier.  
   
 Πριν το κάνετε αυτό, πρέπει πρώτα να αποθηκεύσετε το κωδικό όνομα για το τρέχον λειτουργικό σύστημα σε μια μεταβλητή shell που ονομάζεται "RELEASE".  
@@ -54,7 +62,10 @@ echo "deb [signed-by=/usr/share/keyrings/zerotierone-archive-keyring.gpg] http:/
 Τώρα που έχετε εγκαταστήσει το ZeroTier στο Raspberry Pi, μπορείτε να το συνδέσετε στο δίκτυο που δημιουργήσατε νωρίτερα. Βεβαιωθείτε ότι έχετε το αναγνωριστικό του δικτύου στο οποίο θέλετε να συνδεθείτε πριν συνεχίσετε.  
   
 **ΒΗΜΑ 1:** Θα χρειαστεί να χρησιμοποιήσετε το ZeroTier CLI για να συνδεθείτε στο δίκτυο στο Raspberry Pi. Θα χρειαστεί να χρησιμοποιήσετε την ακόλουθη εντολή. Αρχικά, βεβαιωθείτε ότι έχετε αντικαταστήσει το "[NETWORKID]" με το αναγνωριστικό που πήρατε νωρίτερα.  
-sudo zerotier-cli join [NETWORKID]   
+
+```bash
+sudo zerotier-cli join [NETWORKID]
+```
   
 Εάν το Raspberry Pi συνδεθεί με επιτυχία στο δίκτυο ZeroTier, θα πρέπει να δείτε το ακόλουθο μήνυμα.  
 200 join OK   
@@ -80,26 +91,44 @@ https://my.zerotier.com/network/[NETWORKID]
 Εδώ θα προσθέσετε ως "Destination" την **192.168.1.0/23** (αντί για 24, βάλτε 23 στην μάσκα για να αποφύγετε πιθανό σφάλμα πρόσβασης) και ως "via" θα βάλετε την IP του Raspberry Pi (θα την βρείτε στο "Managed IPs" των συσκευών που έχετε πιστοποιήσει στο δίκτυό σας. Έστω ότι είναι _192.168.192.200_.  
   
 **ΒΗΜΑ 3:** Forward port μεταξύ της φυσικής διεπαφής δικτύου και της διεπαφής δικτύου του ZeroTier. Γι'αυτό, χρησιμοποιήστε την εντολή για να επεξεργαστείτε το αρχείο ρυθμίσεων.  
-sudo nano /etc/sysctl.conf   
+
+```bash
+sudo nano /etc/sysctl.conf
+```
   
 σβήστε το # από την παρακάτω γραμμή.   
 net.ipv4.ip_forward=1   
   
 Ενεργοποιήστε το port forwarding με την εντολή  
-sudo sysctl -w net.ipv4.ip_forward=1   
+
+```bash
+sudo sysctl -w net.ipv4.ip_forward=1
+```
+
 Θα σας δώσει το αποτέλεσμα στην οθόνη _net.ipv4.ip_forward = 1_.   
   
 **Ρυθμίστε το iptables:** Με την εντολή ifconfig θα βρείτε το interface των δικτύων (πχ eth0 για το φυσικό και ztwdjhgq63 για το ZeroTier). Μπορείτε εναλλακτικά να τα εισάγετε στις παρακάτω μεταβλητές στο τερματικό.  
 PHY_IFACE=eth0  
 ZT_IFACE=ztxxxxxxx Προσθέστε τα παρακάτω iptable rules (αν έχετε περάσει στις παραπάνω μεταβλητές, απλά εκτελέστε τις εντολές. Αν όχι, απλά αντικαταστήστε στις εντολές τις σωστές διεπαφές).  
-sudo iptables -t nat -A POSTROUTING -o $PHY_IFACE -j MASQUERADE  
+
+```bash
+sudo iptables -t nat -A POSTROUTING -o $PHY_IFACE -j MASQUERADE
+```
   
-sudo iptables -A FORWARD -i $ZT_IFACE -o $PHY_IFACE -j ACCEPT  
+```bash
+sudo iptables -A FORWARD -i $ZT_IFACE -o $PHY_IFACE -j ACCEPT
+```
   
-sudo iptables -A FORWARD -i $PHY_IFACE -o $ZT_IFACE -m state --state RELATED,ESTABLISHED -j ACCEPT   
+```bash
+sudo iptables -A FORWARD -i $PHY_IFACE -o $ZT_IFACE -m state --state RELATED,ESTABLISHED -j ACCEPT
+```
+
 Αποθηκεύστε τους κανόνες iptable για φόρτωση κατά την εκκίνηση.  
-sudo apt install iptables-persistent  
-sudo bash -c iptables-save > /etc/iptables/rules.v4   
+
+```bash
+sudo apt install iptables-persistent
+sudo bash -c iptables-save > /etc/iptables/rules.v4
+```
   
 
 ## Ρύθμιση του ZeroTier σε φορητό υπολογιστή

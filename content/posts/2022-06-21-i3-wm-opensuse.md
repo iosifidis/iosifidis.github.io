@@ -26,9 +26,17 @@ author: "Efstathios Iosifidis"
 ## ΕΓΚΑΤΑΣΤΑΣΗ
 
 Η εγκατάσταση είναι πολύ απλή. Υπάρχει στο [wiki στο openSUSE](<https://en.opensuse.org/I3>). Γίνεται με μια απλή εντολή:  
-sudo zypper install i3 dmenu i3status   
+
+```bash
+sudo zypper install i3 dmenu i3status
+```
+
 Επειδή θα χρειαστούμε και κάποια εργαλεία (θα αναφέρω παρακάτω) καλύτερα να τα εγκαταστήσετε με τη μία, με την εντολή:  
-sudo zypper install i3 i3status i3lock dmenu gtk-doc gobject-introspection dh-autoreconf autoconf lxappearance automake libtool glib2-devel feh arandr rofi compton gtk-chtheme libnotify4 NetworkManager-applet maim xclip byzanz feh perl-Sys-MemInfo   
+
+```bash
+sudo zypper install i3 i3status i3lock dmenu gtk-doc gobject-introspection dh-autoreconf autoconf lxappearance automake libtool glib2-devel feh arandr rofi compton gtk-chtheme libnotify4 NetworkManager-applet maim xclip byzanz feh perl-Sys-MemInfo
+```
+
 Έτοιμο...  
 ![openSUSE i3wm](/images/opensuse/i3-desktop.jpg)   
   

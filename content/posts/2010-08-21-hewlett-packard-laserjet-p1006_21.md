@@ -25,7 +25,10 @@ Linux diamond 2.6.33.6-147.fc13.i686.PAE #1 SMP Tue Jul 6 22:24:44 UTC 2010 i686
   
   
 su   
-yum install hplip-gui  
+
+```bash
+yum install hplip-gui
+```
   
 Στη συνέχεια αφού εγκατασταθεί το hplip, δώστε την εντολή:  
   

@@ -35,7 +35,10 @@ author: "Efstathios Iosifidis"
 Πρώτη κίνηση είναι να αλλάξουμε την λειτουργία του Nextcloud σε λειτουργία συντήρησης. Για να το κάνετε αυτό, μετά την είσοδο στον διακομιστή, εκτελέστε τις παρακάτω εντολές:  
   
 cd /var/www/html/nextcloud  
-sudo -u www-data php occ maintenance:mode --on   
+
+```bash
+sudo -u www-data php occ maintenance:mode --on
+```
 
 ### **Δημιουργία αντιγράφου ασφαλείας των φακέλων**
 
@@ -45,7 +48,11 @@ sudo -u www-data php occ maintenance:mode --on
 Δημιουργήστε το αντίγραφο ασφαλείας με τις παρακάτω εντολές:  
   
 cd /var/www/html/  
-sudo rsync -Aavx nextcloud/ /LOCATION/nextcloud-backup_`date +"%Y%m%d"`/   
+
+```bash
+sudo rsync -Aavx nextcloud/ /LOCATION/nextcloud-backup_`date +"%Y%m%d"`/
+```
+
 Όπου LOCATION είναι ο κατάλογος για την αποθήκευση της εγκατάστασης Nextcloud. Ανάλογα με το πόσα δεδομένα έχετε σε αυτόν τον κατάλογο, αυτό μπορεί να διαρκέσει αρκετά.  
   
 Συμπιέστε το αντίγραφο ασφαλείας με την παρακάτω εντολή:  
@@ -57,7 +64,11 @@ tar cfz /LOCATION/nextcloud-backup_DATE.tgz /LOCATION/nextcloud-backup_DATE/
 
   
 Οι κατάλογοι δεν είναι το μόνο πράγμα που πρέπει να αποθηκευτεί με το αντιγράφο ασφαλείας. Πρέπει επίσης να δημιουργήσουμε αντίγραφα ασφαλείας της βάσης δεδομένων μας. Τα παρακάτω ισχύουν με την MySQL ή με MariaDB. Για να δημιουργήσετε αντίγραφα ασφαλείας της βάσης δεδομένων, εκτελέστε την εντολή:  
-sudo mysqldump --single-transaction -h SERVER -u USER -p nextcloud > nextclouddb-backup_`date +"%Y%m%d"`.bak   
+
+```bash
+sudo mysqldump --single-transaction -h SERVER -u USER -p nextcloud > nextclouddb-backup_`date +"%Y%m%d"`.bak
+```
+
 Όπου SERVER είναι η τοποθεσία της βάσης δεδομένων - εάν φιλοξενείται στον ίδιο υπολογιστή με το Nextcloud, θα είναι localhost - και ο USER είναι χρήστης με δικαιώματα διαχειριστή MySQL.  
   
 Μόλις έχετε τόσο τη βάση δεδομένων σας όσο και τα αντίγραφα ασφαλείας του καταλόγου σας, τοποθετήστε τα σε μια ασφαλή τοποθεσία.  
@@ -70,7 +81,11 @@ sudo mysqldump --single-transaction -h SERVER -u USER -p nextcloud > nextclouddb
   
 Τώρα που αποθηκεύσατε τα αντίγραφα ασφαλείας, επαναφέρετε τον διακομιστή Nextcloud σε κανονική λειτουργία με τις εντολές:  
 cd /var/www/html/nextcloud  
-sudo -u www-data php occ maintenance:mode --off   
+
+```bash
+sudo -u www-data php occ maintenance:mode --off
+```
+
 Συγχαρητήρια, δημιουργήθηκε αντίγραφο ασφαλείας του διακομιστή Nextcloud. Τα δεδομένα σας, τα έχετε αποθηκευμένα σε διαφορετικό δίσκο.  
   
 Επόμενο βήμα είναι η δοκιμή για επαναφορά του αντιγράφου ασφαλείας, για να δείτε ότι μεταφέρθηκε σωστά.

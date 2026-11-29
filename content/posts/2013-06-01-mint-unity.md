@@ -28,7 +28,9 @@ author: "Efstathios Iosifidis"
 
 Ωραία. Τώρα πρέπει να ανοίξετε το CCSM (compizconfig-settings-manager). Σε περίπτωση που δεν το έχετε, τότε πρέπει να το εγκαταστήσετε με την εντολή:  
   
-sudo apt-get install compizconfig-settings-manager python-compizconfig compiz-fusion-plugins-extra compiz-fusion-bcop compiz-fusion-plugins-main compizconfig-backend-gconf   
+```bash
+sudo apt-get install compizconfig-settings-manager python-compizconfig compiz-fusion-plugins-extra compiz-fusion-bcop compiz-fusion-plugins-main compizconfig-backend-gconf
+```
   
 Συνήθως δεν χρειάζονται όλα. Ξεκινήστε με το **sudo apt-get install compizconfig-settings-manager** και αν δεν το βρείτε, τότε δώστε όλο το μακρινάρι που βλέπετε παραπάνω.  
   

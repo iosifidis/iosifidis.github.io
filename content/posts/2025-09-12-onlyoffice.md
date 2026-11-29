@@ -28,14 +28,18 @@ author: "Efstathios Iosifidis"
 Η κοινότητα δημιούργησε μια ειδική εικόνα Docker με τις απαραίτητες τροποποιήσεις. Η λήψη γινόταν με την παρακάτω εντολή:
     
     
-    docker pull nemskiller007/officeunleashed
+```bash
+docker pull nemskiller007/officeunleashed
+```
 
 ### Βήμα 2: Εκκίνηση του Container
 
 Η εκτέλεση του container γινόταν με την ακόλουθη εντολή, η οποία χαρτογραφούσε τη θύρα 80 του container στην 8000 του host:
     
     
-    docker run -i -t -d -p 8000:80 --restart=always nemskiller007/officeunleashed
+```bash
+docker run -i -t -d -p 8000:80 --restart=always nemskiller007/officeunleashed
+```
 
 ### Βήμα 3: (Προαιρετικά) Ορισμός κωδικού πρόσβασης (JWT)
 
@@ -43,11 +47,15 @@ author: "Efstathios Iosifidis"
 
   1. Βρείτε το CONTAINER_ID με την εντολή: 
          
-         docker ps -a
+```bash
+docker ps -a
+```
 
   2. Μπείτε στο shell του container: 
          
-         docker exec -it CONTAINER_ID /bin/bash
+```bash
+docker exec -it CONTAINER_ID /bin/bash
+```
 
   3. Επεξεργαστείτε το αρχείο ρυθμίσεων: 
          
@@ -63,8 +71,10 @@ author: "Efstathios Iosifidis"
 
   6. Αποθηκεύστε τις αλλαγές και κάντε επανεκκίνηση του container:
          
-         docker stop CONTAINER_ID
-         docker start CONTAINER_ID
+```bash
+docker stop CONTAINER_ID
+docker start CONTAINER_ID
+```
 
 ### Βήμα 4: Ρύθμιση Reverse Proxy (Nginx)
 
@@ -170,7 +180,9 @@ author: "Efstathios Iosifidis"
   * **Docker Hub (thomisus):** <https://hub.docker.com/r/thomisus/onlyoffice-documentserver-unlimited>
   * **GitHub Container Registry (ghcr.io):**
         
-        docker pull ghcr.io/thomisus/onlyoffice-documentserver-unlimited:latest
+```bash
+docker pull ghcr.io/thomisus/onlyoffice-documentserver-unlimited:latest
+```
 
   * **GitHub Repository (για releases & πηγαίο κώδικα):** <https://github.com/thomisus/server/releases>
 

@@ -25,16 +25,22 @@ author: "Efstathios Iosifidis"
   
 Πρώτα κάνετε εισαγωγή του κλειδιού.  
   
-sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc  
+```bash
+sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+```
   
 Στη συνέχεια εισάγετε το αποθετήριο από όπου θα κατεβάσετε το πρόγραμμα (και θα κάνετε τις αναβαθμίσεις κάθε φορά που βγαίνει νέα έκδοση).  
   
-sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ntype=rpm-md\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/zypp/repos.d/vscode.repo'  
+```bash
+sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ntype=rpm-md\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/zypp/repos.d/vscode.repo'
+```
   
 Κάνετε ανανέωση των αποθετηρίων και μετά εγκατάσταση του προγράμματος.  
   
-sudo zypper refresh  
-sudo zypper install code  
+```bash
+sudo zypper refresh
+sudo zypper install code
+```
   
 Εναλλακτικά, μπορείτε να μεταβείτε στην διεύθυνση <https://code.visualstudio.com/Download> όπου μπορείτε να κατεβάσετε το rpm  
   

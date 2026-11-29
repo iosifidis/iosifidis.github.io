@@ -18,7 +18,9 @@ author: "Efstathios Iosifidis"
   
 1\. Αρχικά εγκαταστήστε ως διαχειριστές το εξής:  
   
-zypper in spotify-installer  
+```bash
+zypper in spotify-installer
+```
   
 2\. Εγκαταστήστε libgcrypt.so.11 και libudev.so.0 (1 click install):  
   
@@ -53,7 +55,9 @@ install-spotify
   
 3\. Στο τερματικό, ως διαχειριστές (su), εκτελέστε την εντολή:  
   
-zypper in rpm-build  
+```bash
+zypper in rpm-build
+```
   
 4\. Στη συνέχεια, μετατρέψτε το αρχείο deb σε rpm.  
   
@@ -61,7 +65,9 @@ alien -r spotify-client_0.9.11.27.g2b1a638.81-1_amd64.deb
   
 5\. Το Spotify απαιτεί κάποια extra για το openssl (και όχι μόνο).  
   
-zypper in libxmlsec1-openssl-devel nss-compat-openssl-devel xmlsec1-openssl-devel libxmlsec1-openssl1 libudev0  
+```bash
+zypper in libxmlsec1-openssl-devel nss-compat-openssl-devel xmlsec1-openssl-devel libxmlsec1-openssl1 libudev0
+```
   
 6\. Εκτελέστε την εντολή ως διαχειριστές (su):  
   

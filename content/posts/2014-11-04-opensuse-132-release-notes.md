@@ -31,15 +31,19 @@ localectl set-x11-keymap el pc105 nodeadkeys
   
 Για να το επιλύσετε αυτό, απενεργοποιείστε το Wicked και ενεργοποιείστε ξανά το NetworkManager:  
   
-systemctl is-active network.service && systemctl stop network.service  
-systemctl is-active wickedd.service && systemctl stop wickedd.service  
-systemctl disable wicked.service  
-systemctl --force enable NetworkManager.service  
-systemctl start network.service  
+```bash
+systemctl is-active network.service && systemctl stop network.service
+systemctl is-active wickedd.service && systemctl stop wickedd.service
+systemctl disable wicked.service
+systemctl --force enable NetworkManager.service
+systemctl start network.service
+```
   
 Μετά ελέγξτε εάν όντως είναι ενεργοποιημένη η υπηρεσία NetworkManager:  
   
-systemctl -p Id show network.service  
+```bash
+systemctl -p Id show network.service
+```
   
 Και ενημερώστε το **/etc/resolv.conf** :  
   

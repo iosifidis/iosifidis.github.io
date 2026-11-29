@@ -29,7 +29,9 @@ yast -i znc
 
 Ενώ αν έχετε Ubuntu, δώστε την εντολή:  
   
-sudo apt-get install znc   
+```bash
+sudo apt-get install znc
+```
   
 Για άλλες διανομές, δείτε [εδώ](<http://wiki.znc.in/Installation>).  
   

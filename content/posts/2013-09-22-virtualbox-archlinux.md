@@ -45,7 +45,10 @@ nano /etc/fstab
 Στην περίπτωσή μου, αντί για ### γράφω 108. Ακολουθεί επανεκκίνηση και είστε έτοιμος.  
   
 Σε περίπτωση που δεν σας παίξει, εγκαταστήστε και το παρακάτω.  
-pacman -S virtualbox-host-modules   
+
+```bash
+pacman -S virtualbox-host-modules
+```
   
 **ΕΓΚΑΤΑΣΤΑΣΗ ΑΠΟ AUR**  
   
@@ -54,7 +57,10 @@ pacman -S virtualbox-host-modules
 1\. Αρχικά επισκέφθηκα την ιστοσελίδα <http://download.virtualbox.org/virtualbox/>  
   
 2\. Έδωσα την εντολή:  
-yaourt -S virtualbox-bin   
+
+```bash
+yaourt -S virtualbox-bin
+```
   
 και όταν ρωτήθηκα αν θέλω να επεξεργαστώ τι θέλω να εγκατασταθεί, επέλεξα yes.  
   
@@ -81,7 +87,11 @@ _build=
   
   
 6\. Στην περίπτωσή μου χρειάστηκε να εγκαταστήσω και το  
-pacman -S virtualbox-host-modules   
+
+```bash
+pacman -S virtualbox-host-modules
+```
+
 Για USB ακολουθήστε τις παραπάνω οδηγίες.  
   
 **ΔΙΟΡΘΩΣΗ ΣΦΑΛΜΑΤΩΝ**  
@@ -101,10 +111,17 @@ bash: /etc/rc.d/vboxdrv: No such file or directory
 Την λύση την βρήκα στην ιστοσελίδα <https://bbs.archlinux.org/viewtopic.php?id=150349>  
 Συγκεκριμένα:  
 1\. Κάντε ανανέωση του συστήματος:  
-pacman -Syyu   
+
+```bash
+pacman -Syyu
+```
   
 2\. Εγκαταστήστε (ή επανεγκαταστήστε) το virtualbox με τους drivers:  
-pacman -S virtualbox virtualbox-host-modules   
+
+```bash
+pacman -S virtualbox virtualbox-host-modules
+```
+
 Στην περίπτωσή μου χρειαζόμουν μόνο το virtualbox-host-modules.  
   
 3\. Προσθέστε τον χρήστη στο virtualbox group (ως root):  

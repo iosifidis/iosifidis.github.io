@@ -18,7 +18,11 @@ author: "Efstathios Iosifidis"
 1\. Δες την τρέχουσα τοποθεσία αποθήκευσης: docker info | grep "Docker Root Dir" Συνήθως είναι στο **/var/lib/docker** , που βρίσκεται στο root partition.   
   
 2\. Μετακίνησε το **Docker storage** στο home directory σου. Αν π.χ. θέλεις να το βάλεις στο **~/docker-data** , εκτέλεσε: sudo systemctl stop docker  
-sudo mkdir -p ~/docker-data  
+
+```bash
+sudo mkdir -p ~/docker-data
+```
+
 sudo mv /var/lib/docker ~/docker-data/ 3\. Αλλαγή διαμόρφωσης του Docker:   
   
 Άνοιξε ή δημιούργησε το αρχείο /etc/docker/daemon.json. Το αρχείο daemon.json μπορεί να μην υπάρχει από προεπιλογή, αλλά μπορείς να το δημιουργήσεις εσύ. Στις περισσότερες διανομές, το σωστό path είναι: /etc/docker/daemon.json Αν δεν υπάρχει, μπορείς να το δημιουργήσεις με: sudo touch /etc/docker/daemon.json Έπειτα, άνοιξέ το με έναν επεξεργαστή κειμένου, π.χ.: sudo nano /etc/docker/daemon.json και πρόσθεσε: 

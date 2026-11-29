@@ -21,6 +21,8 @@ author: "Efstathios Iosifidis"
   
 Και εδώ ήρθε το [forum](<https://bbs.archlinux.org/viewtopic.php?pid=1118013#p1118013>) να δώσει την απάντηση. Πολύ απλά, εγκατέστησα τα παρακάτω.  
   
-sudo pacman -S lib32-libpulse lib32-alsa-plugins lib32-libpulse  
+```bash
+sudo pacman -S lib32-libpulse lib32-alsa-plugins lib32-libpulse
+```
   
 Κάνω μια επανεκκίνηση και το Skype δουλεύει κανονικότατα.

@@ -18,16 +18,24 @@ To do that we use Dynamic DNS services. A free service (so far) is [No-IP](<http
   
 1\. First of all, install the needed programs to build the service ([same as I did with ZNC](</2015/03/znc-irc-bouncer-raspberry-pi-opensuse.html>))  
   
-zypper in gcc-c++ gcc git libopenssl-devel make nano  
+```bash
+zypper in gcc-c++ gcc git libopenssl-devel make nano
+```
+
 2\. Then  
   
-mkdir noip  
+```bash
+mkdir noip
+```
   
 cd noip  
   
 3\. Download the program  
   
-wget <http://www.no-ip.com/client/linux/noip-duc-linux.tar.gz>  
+```bash
+wget <http://www.no-ip.com/client/linux/noip-duc-linux.tar.gz>
+```
+
 and decompress it  
   
 tar vzxf noip-duc-linux.tar.gz  
@@ -82,8 +90,12 @@ WantedBy=multi-user.target
   
 3\. Start the service  
   
-systemctl start noip.service  
+```bash
+systemctl start noip.service
+```
   
 and enable the service  
   
+```bash
 systemctl enable noip.service
+```

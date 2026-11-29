@@ -101,7 +101,9 @@ deb-src http://http.kali.org/kali kali-rolling main contrib non-free
   
 after you save it, yous sould upgrade with the command.  
   
-apt dist-upgrade  
+```bash
+apt dist-upgrade
+```
   
 Here you can find the 3 icons  
   

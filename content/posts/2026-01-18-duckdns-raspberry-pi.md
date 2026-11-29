@@ -28,23 +28,31 @@ author: "Efstathios Iosifidis"
 Συνδεθείτε στο Raspberry Pi σας μέσω SSH. Πρώτα, βεβαιωθείτε ότι το σύστημά σας είναι πλήρως ενημερωμένο:
     
     
-    sudo apt update
-    sudo apt upgrade -y
+```bash
+sudo apt update
+sudo apt upgrade -y
+```
 
 Εγκαταστήστε το `curl` εάν δεν είναι ήδη εγκατεστημένο, καθώς θα χρησιμοποιηθεί για την αποστολή των αιτημάτων ενημέρωσης στο DuckDNS:
     
     
-    sudo apt install curl -y
+```bash
+sudo apt install curl -y
+```
 
 Δημιουργήστε έναν κατάλογο για τα αρχεία του DuckDNS script:
     
     
-    sudo mkdir /opt/duckdns/
+```bash
+sudo mkdir /opt/duckdns/
+```
 
 Και έναν κατάλογο για τα αρχεία καταγραφής (logs):
     
     
-    sudo mkdir /var/log/duckdns/
+```bash
+sudo mkdir /var/log/duckdns/
+```
 
 ## 3\. Δημιουργία του Script Ενημέρωσης
 
@@ -53,7 +61,9 @@ author: "Efstathios Iosifidis"
 Δημιουργήστε ένα αρχείο script με το όνομα `duck.sh`:
     
     
-    sudo nano /opt/duckdns/duck.sh
+```bash
+sudo nano /opt/duckdns/duck.sh
+```
 
 Προσθέστε τις ακόλουθες γραμμές στο αρχείο, αντικαθιστώντας `<YOUR_DOMAIN>` με το subdomain σας (π.χ., `τοονομαμου`) και `<YOUR_TOKEN>` με το token που λάβατε από το DuckDNS:
     
@@ -86,7 +96,9 @@ author: "Efstathios Iosifidis"
 Δώστε δικαιώματα εκτέλεσης στο script για λόγους ασφαλείας:
     
     
-    sudo chmod 700 /opt/duckdns/duck.sh
+```bash
+sudo chmod 700 /opt/duckdns/duck.sh
+```
 
 Αυτό διασφαλίζει ότι μόνο ο root χρήστης μπορεί να διαβάσει, να γράψει και να εκτελέσει το script.
 
@@ -97,7 +109,9 @@ author: "Efstathios Iosifidis"
 Ανοίξτε το crontab:
     
     
-    sudo crontab -e
+```bash
+sudo crontab -e
+```
 
 Προσθέστε την ακόλουθη γραμμή στο τέλος του αρχείου, η οποία θα εκτελεί το script κάθε 5 λεπτά:
     
@@ -117,7 +131,9 @@ author: "Efstathios Iosifidis"
 Μπορείτε να δοκιμάσετε να εκτελέσετε το script χειροκίνητα για να επαληθεύσετε ότι λειτουργεί σωστά:
     
     
-    sudo /opt/duckdns/duck.sh
+```bash
+sudo /opt/duckdns/duck.sh
+```
 
 Στη συνέχεια, ελέγξτε το αρχείο καταγραφής για να δείτε το αποτέλεσμα:
     

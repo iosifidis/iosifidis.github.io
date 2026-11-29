@@ -25,13 +25,18 @@ author: "Efstathios Iosifidis"
 
 Δημιουργείτε ένα νέο branch από τον κεντρικό κλάδο:  
   
-git checkout -b feature-branch main   
+```bash
+git checkout -b feature-branch main
+```
 
 ### 2\. Καταχωρίζοντας αλλαγές:
 
 Προσθέτετε τις αλλαγές σας:  
   
-git add .   
+```bash
+git add .
+```
+
 Δεσμεύετε τις αλλαγές:   
   
 git commit -m "Περιγραφή των αλλαγών"   
@@ -47,7 +52,9 @@ git commit -m "Περιγραφή των αλλαγών"
 
 Κάνετε push το branch σας στο fork σας στο GitHub.   
   
-git push origin feature-branch   
+```bash
+git push origin feature-branch
+```
 
 ### 5\. Συνένωση των αλλαγών:
 
@@ -60,8 +67,11 @@ git push origin feature-branch
 
 Ανανεώνετε τον τοπικό κώδικα σας με τις τελευταίες αλλαγές από το GitHub:   
   
-git checkout main  
-git pull origin main   
+```bash
+git checkout main
+git pull origin main
+```
+
 Αυτή η διαδικασία είναι μια απλή και συχνά χρησιμοποιούμενη διαδικασία. Ωστόσο, μπορείτε να προσαρμόσετε το workflow σας ανάλογα με τις ανάγκες του εργασιακού σας περιβάλλοντος και την προτίμηση της ομάδας σας.  
   
 

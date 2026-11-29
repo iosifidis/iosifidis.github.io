@@ -124,7 +124,9 @@ author: "Efstathios Iosifidis"
 
 Μόλις επαληθευτούν οι απαιτήσεις, η εγκατάσταση είναι τόσο απλή όσο η εκτέλεση των παρακάτω ...  
   
-wget http://download.onlyoffice.com/install/opensource-install.sh  
+```bash
+wget http://download.onlyoffice.com/install/opensource-install.sh
+```
   
 Στο τέλος της διαδικασίας προετοιμασίας του διακομιστή, ξεκινάμε την ακόλουθη εντολή.  
   

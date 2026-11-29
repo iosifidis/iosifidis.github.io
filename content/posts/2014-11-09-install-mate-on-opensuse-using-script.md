@@ -24,11 +24,15 @@ Although there's a pattern to install, you can install it using the following sc
   
 2\. Open your terminal and download the script mate.sh  
   
-wget https://copy.com/aRPE0BL1B9LiUWO9/mate.sh  
+```bash
+wget https://copy.com/aRPE0BL1B9LiUWO9/mate.sh
+```
   
 3\. Make the file mate.sh, executable.  
   
-chmod +x mate.sh  
+```bash
+chmod +x mate.sh
+```
   
 4\. Run mate.sh  
   
@@ -40,10 +44,15 @@ Here what's inside this script.
   
 1\. Install the necessary programs.  
   
-sudo zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma lightdm git  
+```bash
+sudo zypper in gnome-main-menu mate-backgrounds mate-control-center mate-dialogs caja mate-icon-theme mate-notification-daemon mate-polkit marco mate-session-manager mate-settings-daemon mate-desktop mate-panel caja-image-converter caja-open-terminal caja-sendto caja-share dconf-editor mate-dictionary mate-disk-usage-analyzer mate-icon-theme-faenza mate-netspeed mate-screenshot mate-search-tool mate-sensors-applet mate-system-log mate-user-share mozo python-caja atril engrampa eom gucharmap mate-applets mate-calc mate-power-manager mate-media mate-screensaver mate-system-monitor mate-terminal mate-themes mate-menus atril-caja caja-engrampa marco-themes mate-common mate-icon-theme-faenza-dark mate-icon-theme-faenza-gray mate-indicator-applet patterns-openSUSE-mate_basis pluma lightdm git
+```
+
 2\. It'll delete the /etc/sysconfigdisplaymanager. It will download from my git, my working displaymanager (lightdm as default).  
   
-git clone https://github.com/iosifidis/13.2.git  
+```bash
+git clone https://github.com/iosifidis/13.2.git
+```
   
 Will copy the file to /etc/sysconfig  
   

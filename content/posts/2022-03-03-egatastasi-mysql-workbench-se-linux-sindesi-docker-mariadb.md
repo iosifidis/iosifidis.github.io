@@ -37,9 +37,16 @@ author: "Efstathios Iosifidis"
 ### ΕΓΚΑΤΑΣΤΑΣΗ snap (Ubuntu)
 
 Εγκατάσταση μέσω snap είναι εύκολη. Η ιστοσελίδα είναι η <https://snapcraft.io/mysql-workbench-community> και μπορεί να εγκατασταθεί με την εντολή:  
-sudo snap install mysql-workbench-community   
+
+```bash
+sudo snap install mysql-workbench-community
+```
+
 Μετά πρέπει να εκτελέσετε την παρακάτω εντολή για να επιτρέψετε στο πακέτο να έχει πρόσβαση στην υπηρεσία.  
-sudo snap connect mysql-workbench-community:password-manager-service :password-manager-service   
+
+```bash
+sudo snap connect mysql-workbench-community:password-manager-service :password-manager-service
+```
   
 Επειδή δεν το έχω δοκιμάσει προσωπικά με την συγκεκριμένο τρόπο, πιστεύω δεν θα κάνει εγκατάσταση και την MySQL οπότε θα πρέπει να εγκαταστήσετε τον διακομιστή MySQL για να έχετε ολοκληρωμένο το πρόγραμμα.   
   
@@ -53,23 +60,40 @@ sudo snap connect mysql-workbench-community:password-manager-service :password-m
   
 Στην συνέχεια ανοίξτε το τερματικό και μετακινηθείτε στον φάκελο που έχετε αποθηκεύσει τα αρχεία και εκτελέστε την εντολή:  
 **Για Ubuntu:**  
-sudo dpkg -i mysql*.deb  
+
+```bash
+sudo dpkg -i mysql*.deb
+```
   
 **Για Fedora, openSUSE:**  
-sudo rpm -ivh mysql*.rpm   
+
+```bash
+sudo rpm -ivh mysql*.rpm
+```
+
 Αφού γίνει η εγκατάσταση, είστε έτοιμοι για το επόμενο βήμα (σύνδεση με την MySQL).  
   
 
 ### ΕΓΚΑΤΑΣΤΑΣΗ ΑΠΟ TA ΕΠΙΣΗΜΑ ΑΠΟΘΕΤΗΡΙΑ
 
 **Για Ubuntu:**  
-sudo apt install mysql-workbench-community  
+
+```bash
+sudo apt install mysql-workbench-community
+```
   
 **Για openSUSE:**  
-sudo zypper in mysql-workbench  
+
+```bash
+sudo zypper in mysql-workbench
+```
   
 **Για Arch Linux:**  
-sudo pacman -S mysql-workbench   
+
+```bash
+sudo pacman -S mysql-workbench
+```
+
 Ανοίγοντας το Workbench θα εμφανιστεί αυτή η οθόνη.  
 ![MySQL Workbench](/images/misc/workbench.png)   
   
@@ -79,25 +103,45 @@ sudo pacman -S mysql-workbench
 Ως MySQL προτιμάμε να εγκαταστήσουμε το docker. Ο κύριος λόγος είναι για να μην έχουμε εγκατεστημένο στο σύστημά μας έναν διακομιστή, ο οποίο θα ανοίξει πόρτες προς τα έξω και θα είμαστε ευάλωτοι σε επιθέσεις. Βέβαια αν ξέρεις να προφυλαχτείς, μπορείς να το κάνεις εν μέρη αλλά προτιμάμε docker κυρίως για θέματα ασφαλείας. Επίσης το docker είναι απλά ένα πακέτο, και αν θέλουμε, το διαγράφουμε με 1 εντολή. Τέλος καλό είναι να μαθαίνουμε να χρησιμοποιούμε περισσότερο το docker από ότι μια native εφαρμογή.  
   
 Αφού έχετε εγκαταστήσει το docker, μπορείτε απλά να ξεκινήσετε την διαδικασία λήψης του image. Απλά για reference, αν χρειστεί να φτιάξετε την ομάδα docker και να προσθέσετε τον χρήστη σας (εδώ yolo) στην ομάδα docker, μπορείτε να το κάνετε με τις παρακάτω εντολές:  
-sudo groupadd docker  
+
+```bash
+sudo groupadd docker
+```
   
-sudo usermod -a -G docker yolo   
+```bash
+sudo usermod -a -G docker yolo
+```
   
 
 ### ΛΗΨΗ MARIADB
 
 Υπάρχει το [image για την MySQL](<https://hub.docker.com/_/mysql>), όμως τελευταία χρησιμοποιείται η έκδοση MariaDB. Κατά την σύνδεση με το MySQL Workbench διαμαρτύρεται, αλλά λειτουργεί κανονικά. Μπορείτε να επισκευθείτε την διεύθυνση <https://hub.docker.com/_/mariadb>. Χρησιμοποιήστε την εντολή:  
-docker pull mariadb   
+
+```bash
+docker pull mariadb
+```
+
 Περιμένετε μέχρι να κατέβει και θα είστε έτοιμοι. Δείτε το image με την εντολή:  
-docker images -a   
+
+```bash
+docker images -a
+```
   
 
 ## ΕΚΤΕΛΕΣΗ MARIADB
 
 Η δημιουργία container γίνεται με την εντολή:  
-docker run -p 127.0.0.1:3306:3306 --name some-mariadb -e MARIADB_ROOT_PASSWORD=my-secret-pw -d mariadb:tag   
+
+```bash
+docker run -p 127.0.0.1:3306:3306 --name some-mariadb -e MARIADB_ROOT_PASSWORD=my-secret-pw -d mariadb:tag
+```
+
 Εδώ θα δώσω το όνομα **susemaria** και ως κωδικό **opensuse**.  
-docker run -p 127.0.0.1:3306:3306 --name susemaria -e MYSQL_ROOT_PASSWORD=opensuse -d mariadb:latest   
+
+```bash
+docker run -p 127.0.0.1:3306:3306 --name susemaria -e MYSQL_ROOT_PASSWORD=opensuse -d mariadb:latest
+```
+
 Τώρα αν ανοίξετε το MySQL Workbench θα αναγνωρίσει ότι εκτελείται ένας διακομιστής και θα σας προτρέψει να συνδεθείτε. Αν δεν το δείτε, θα πατήσετε το **+** και θα το κάνετε χειροκίνητα. Αφού συνδεθείτε, θα πληκτρολογήσετε τον κωδικό του root (εδώ είναι opensuse) και θα μπείτε στο περιβάλλον εργασίας του MySQL Workbench ([δείτε την τεκμηρίωση για το πως χρησιμοποιείται](<https://dev.mysql.com/doc/workbench/en/>)).   
 ![MySQL Workbench environment](/images/misc/workbench-select.png)   
   
@@ -108,6 +152,13 @@ docker run -p 127.0.0.1:3306:3306 --name susemaria -e MYSQL_ROOT_PASSWORD=opensu
   
 Δείτε όλα τα containers που εκτελούνται: docker ps -a   
 Σταματήστε το container που εκτελείται (επειδή το ονομάσαμε susemaria) είναι το μόνο που εκτελείται.  
-docker container stop susemaria   
+
+```bash
+docker container stop susemaria
+```
+
 Διαγράψτε το container που δημιρουγήσατε. Δεν υπάρχει φόβος γιατί αν ξαναδώσετε την παραπάνω εντολή για δημιουργία container, θα δημιουργήσετε άλλο. Υπάρχει τρόπος για να το επαναφέρετε αλλά μην μπλέκεστε με αυτό για τώρα.  
+
+```bash
 docker container rm susemaria
+```

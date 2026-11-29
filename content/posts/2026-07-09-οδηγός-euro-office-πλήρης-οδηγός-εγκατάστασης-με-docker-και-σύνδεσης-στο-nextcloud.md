@@ -70,7 +70,10 @@ _Κρατήστε αυτό το κλειδί, καθώς θα το χρειασ�
 Εκτελέστε την ακόλουθη εντολή, αντικαθιστώντας το `your-generated-secret-here` με το κλειδί που παράξατε στο Βήμα 3.1:
     
     
-    docker run -d \
+```bash
+docker run -d \
+```
+
       --name euro-office \
       --restart=unless-stopped \
       -p 127.0.0.1:8890:80 \
@@ -113,14 +116,18 @@ _Κρατήστε αυτό το κλειδί, καθώς θα το χρειασ�
 Για να σηκώσετε την υπηρεσία στο παρασκήνιο, εκτελέστε απλώς:
     
     
-    docker compose up -d
+```bash
+docker compose up -d
+```
 
 ### Βήμα 3.3: Έλεγχος υγείας
 
 Βεβαιωθείτε ότι ο διακομιστής εκτελείται κανονικά και αποκρίνεται σωστά στέλνοντας ένα αίτημα στο endpoint υγείας:
     
     
-    curl http://localhost:8890/healthcheck
+```bash
+curl http://localhost:8890/healthcheck
+```
 
 Η αναμενόμενη απάντηση του συστήματος πρέπει να είναι αυστηρά: `true`.
 
@@ -185,7 +192,9 @@ _Κρατήστε αυτό το κλειδί, καθώς θα το χρειασ�
 **Μέσω CLI (OCC):** Εναλλακτικά, εκτελέστε στο host shell του Nextcloud:
     
     
-    sudo -E -u www-data php occ app:install eurooffice
+```bash
+sudo -E -u www-data php occ app:install eurooffice
+```
 
 ### Βήμα 5.2: Ρύθμιση διεύθυνσης και JWT Secret
 

@@ -43,7 +43,9 @@ author: "Efstathios Iosifidis"
 
 Μετακινηθείτε στο τέλος της γραμμής, μετά το `ro quiet` και προσθέστε:
 
-`init=/bin/bash`
+```bash
+init=/bin/bash
+```
 
 Πατήστε **Ctrl+X** για να εκκινήσετε.
 
@@ -51,13 +53,17 @@ author: "Efstathios Iosifidis"
 
 Το σύστημα αρχείων θα είναι προσαρτημένο μόνο για ανάγνωση. Εκτελέστε:
 
-`mount -n -o remount,rw /`
+```bash
+mount -n -o remount,rw /
+```
 
 ### Βήμα 4: Αλλαγή συνθηματικού
 
 Αλλάξτε το συνθηματικό του root:
 
-`passwd`
+```bash
+passwd
+```
 
 Για άλλο χρήστη χρησιμοποιήστε: `passwd username`
 
@@ -81,7 +87,9 @@ author: "Efstathios Iosifidis"
 
 Μετακινηθείτε στο τέλος της γραμμής, μετά το `ro quiet splash` και προσθέστε:
 
-`rw init=/bin/bash`
+```bash
+rw init=/bin/bash
+```
 
 Πατήστε **Ctrl+X** ή **F10** για εκκίνηση.
 
@@ -89,13 +97,17 @@ author: "Efstathios Iosifidis"
 
 Μπορείτε να επαληθεύσετε ότι έχετε δικαιώματα εγγραφής:
 
-`mount | grep -w /`
+```bash
+mount | grep -w /
+```
 
 ### Βήμα 4: Αλλαγή συνθηματικού
 
 Αλλάξτε το συνθηματικό:
 
-`passwd root`
+```bash
+passwd root
+```
 
 Ή για άλλο χρήστη: `passwd username`
 
@@ -105,7 +117,9 @@ author: "Efstathios Iosifidis"
 
 Γράψτε **sync**. Επανεκκινήστε με:
 
-`exec /sbin/init`
+```bash
+exec /sbin/init
+```
 
 ή **Ctrl + Alt + Del**
 
@@ -124,21 +138,29 @@ author: "Efstathios Iosifidis"
 
 Στο τέλος της γραμμής, μετά το `rhgb quiet`, **ΑΝΤΙΚΑΤΑΣΤΗΣΤΕ** με:
 
-`rd.break enforcing=0`
+```bash
+rd.break enforcing=0
+```
 
 Πατήστε **Ctrl+X** ή **F10**.
 
 ### Βήμα 3: Remount του Sysroot
 
-`mount -o remount,rw /sysroot`
+```bash
+mount -o remount,rw /sysroot
+```
 
 ### Βήμα 4: Chroot στο σύστημα
 
-`chroot /sysroot`
+```bash
+chroot /sysroot
+```
 
 ### Βήμα 5: Αλλαγή συνθηματικού
 
-`passwd`
+```bash
+passwd
+```
 
 Για άλλο χρήστη: `passwd username`
 
@@ -171,23 +193,31 @@ setenforce 1`
 
 Στο τέλος της γραμμής, μετά το `splash=silent quiet` (ή `quiet`), προσθέστε:
 
-`init=/bin/bash`
+```bash
+init=/bin/bash
+```
 
 Πατήστε **Ctrl+X** ή **F10** για εκκίνηση.
 
 #### Βήμα 3: Remount με δικαιώματα εγγραφής
 
-`mount -o remount,rw /`
+```bash
+mount -o remount,rw /
+```
 
 #### Βήμα 4: Αλλαγή συνθηματικού
 
-`passwd`
+```bash
+passwd
+```
 
 Για άλλο χρήστη: `passwd username`
 
 #### Βήμα 5: Επανεκκίνηση
 
-`exec /sbin/init`
+```bash
+exec /sbin/init
+```
 
 ή γράψτε **sync** και πατήστε **Ctrl + Alt + Del**.
 
@@ -201,7 +231,9 @@ setenforce 1`
 
 Στο τέλος της γραμμής **linux** , προσθέστε:
 
-`systemd.unit=rescue.target`
+```bash
+systemd.unit=rescue.target
+```
 
 Πατήστε **Ctrl+X** για εκκίνηση.
 
@@ -226,23 +258,31 @@ reboot`
 
 Στο τέλος της γραμμής, μετά το `quiet`, προσθέστε:
 
-`init=/bin/bash`
+```bash
+init=/bin/bash
+```
 
 Πατήστε **Ctrl+X** ή **F10**.
 
 ### Βήμα 3: Remount με δικαιώματα εγγραφής
 
-`mount -n -o remount,rw /`
+```bash
+mount -n -o remount,rw /
+```
 
 ### Βήμα 4: Αλλαγή συνθηματικού
 
-`passwd`
+```bash
+passwd
+```
 
 Για άλλο χρήστη: `passwd username`
 
 ### Βήμα 5: Επανεκκίνηση
 
-`exec /sbin/init`
+```bash
+exec /sbin/init
+```
 
 [📸 Δείτε screenshots εδώ →](<https://www.tecmint.com/reset-forgotten-root-password-in-arch-linux/>)
 
