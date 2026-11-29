@@ -30,7 +30,7 @@ enableRobotsTXT = true
   licenseText = "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
   licenseUrl = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
   # Cloudflare Worker URL for live page views (leave empty to use popular: true in frontmatter)
-  viewsEndpoint = ""
+  viewsEndpoint = "https://github-page.eiosifidis.workers.dev"
 
   # Social links shown in topbar
   [[params.social]]

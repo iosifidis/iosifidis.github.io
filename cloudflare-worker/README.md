@@ -5,18 +5,18 @@
 ## Βήματα εγκατάστασης (μέσα από το Cloudflare Dashboard)
 
 1. Συνδεθείτε στο [dash.cloudflare.com](https://dash.cloudflare.com).
-2. Πηγαίνετε **Storage & Databases → KV** και πατήστε **Create a namespace** (π.χ. όνομα `iblog-views`).
-3. Πηγαίνετε **Workers & Pages → Create → Create Worker**, δώστε του όνομα (π.χ. `iblog-views`) και πατήστε **Deploy**.
-4. Πατήστε **Edit code**, διαγράψτε τον προεπιλεγμένο κώδικα, επικολλήστε το περιεχόμενο του [`worker.js`](worker.js) και πατήστε **Deploy**.
-5. Πηγαίνετε στο **Settings → Variables and Secrets (Bindings)** του Worker:
-   - Πατήστε **Add → KV namespace**
-   - Variable name: **`VIEWS`** (ακριβώς με κεφαλαία)
-   - KV namespace: επιλέξτε το `iblog-views` που φτιάξατε στο βήμα 2.
-   - Αποθηκεύστε.
-6. Αντιγράψτε το URL του Worker (π.χ. `https://iblog-views.<το-subdomain-σας>.workers.dev`) και βάλτε το στο `hugo.toml`:
+2. Πηγαίνετε **Storage & databases → Workers KV** και δημιουργήστε ένα KV namespace (π.χ. `github-page`).
+3. Πηγαίνετε **Compute → Workers & Pages → Create application → Start with Hello World!**, δώστε όνομα στον Worker (π.χ. `github-page`) και πατήστε **Deploy**.
+4. Πατήστε **Edit code** (εικονίδιο `</>` πάνω δεξιά), διαγράψτε τον προεπιλεγμένο κώδικα, επικολλήστε το περιεχόμενο του [`worker.js`](worker.js) και πατήστε **Deploy**.
+5. Πηγαίνετε στο **Settings → Bindings → Add binding**:
+   - Επιλέξτε **KV namespace** και πατήστε **Add Binding**.
+   - **Variable name:** **`VIEWS`** (ακριβώς με κεφαλαία).
+   - **KV namespace:** επιλέξτε το namespace που φτιάξατε στο βήμα 2 (π.χ. `github-page`).
+   - Πατήστε **Add Binding** (και **Deploy** αν ζητηθεί).
+6. Βάλτε το URL του Worker στο `hugo.toml`:
    ```toml
    [params]
-     viewsEndpoint = "https://iblog-views.<το-subdomain-σας>.workers.dev"
+     viewsEndpoint = "https://github-page.eiosifidis.workers.dev"
    ```
 
 ## Αλλαγή ονόματος repository σε `iosifidis.github.io`
