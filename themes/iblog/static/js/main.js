@@ -302,6 +302,7 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
   }
 
   // Randomize Hero 4-tile grid on each page load from recent posts pool
+  const usedHeroUrls = new Set();
   const heroPoolEl = document.getElementById("hero-pool");
   if (heroPoolEl) {
     try {
@@ -314,6 +315,7 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
         }
         cards.forEach((card, idx) => {
           const item = pool[idx];
+          if (item?.url) usedHeroUrls.add(item.url);
           const link = card.querySelector(".hero-link");
           const oldMedia = card.querySelector(".hero-img");
           const overlay = card.querySelector(".hero-overlay");
@@ -381,6 +383,71 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     const total = slides.length;
     if (total < 2) return;
 
+    // Populate carousel with random posts excluding those shown in the 4-tile Hero
+    const cPoolEl = carousel.querySelector("#carousel-pool");
+    if (cPoolEl) {
+      try {
+        const raw = JSON.parse(cPoolEl.textContent);
+        const filtered = Array.isArray(raw) ? raw.filter((item) => !usedHeroUrls.has(item.url)) : [];
+        if (filtered.length >= total) {
+          for (let i = filtered.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
+          }
+          slides.forEach((slide, idx) => {
+            const item = filtered[idx];
+            const link = slide.querySelector(".spotlight-link");
+            const oldMedia = slide.querySelector(".spotlight-img");
+            const caption = slide.querySelector(".carousel-caption");
+            if (!link || !caption || !item) return;
+
+            link.href = item.url;
+            if (item.image) {
+              if (oldMedia && oldMedia.tagName === "IMG") {
+                oldMedia.src = item.image;
+                oldMedia.alt = item.title;
+              } else if (oldMedia) {
+                const img = document.createElement("img");
+                img.src = item.image;
+                img.alt = item.title;
+                img.className = "spotlight-img";
+                if (idx > 0) {
+                  img.loading = "lazy";
+                  img.setAttribute("fetchpriority", "low");
+                }
+                oldMedia.replaceWith(img);
+              }
+            } else if (oldMedia && oldMedia.tagName === "IMG") {
+              const ph = document.createElement("div");
+              ph.className = "spotlight-img hero-placeholder";
+              oldMedia.replaceWith(ph);
+            }
+
+            let badge = caption.querySelector(".cat-badge");
+            if (item.category) {
+              if (!badge) {
+                badge = document.createElement("span");
+                badge.className = "cat-badge carousel-cat";
+                caption.prepend(badge);
+              }
+              badge.textContent = item.category;
+            } else if (badge) {
+              badge.remove();
+            }
+
+            const titleEl = caption.querySelector(".spotlight-title");
+            if (titleEl) titleEl.textContent = item.title;
+
+            const timeEl = caption.querySelector("time");
+            if (timeEl) {
+              timeEl.setAttribute("datetime", item.datetime);
+              timeEl.textContent = item.date;
+            }
+          });
+        }
+      } catch (_) {}
+    }
+
     const canLoop = total >= 3;
     if (!CSS.supports("order: sibling-count()")) {
       track.style.setProperty("--children-count", String(total));
@@ -426,6 +493,9 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
       markers.forEach((m, i) => {
         if (i === idx) m.setAttribute("aria-current", "true");
         else m.removeAttribute("aria-current");
+      });
+      slides.forEach((s, i) => {
+        s.classList.toggle("is-active", i === idx);
       });
     }
 
@@ -496,11 +566,18 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
       scrollToSlide(nextIdx);
     }
 
-    prevBtn?.addEventListener("click", () => step(-1));
-    nextBtn?.addEventListener("click", () => step(1));
+    prevBtn?.addEventListener("click", () => {
+      resetAutoAdvance();
+      step(-1);
+    });
+    nextBtn?.addEventListener("click", () => {
+      resetAutoAdvance();
+      step(1);
+    });
 
     markers.forEach((btn, i) => {
       btn.addEventListener("click", () => {
+        resetAutoAdvance();
         if (i === currentIdx && pendingTarget === null) return;
         if (canLoop) {
           const anchor = slides[currentIdx];
@@ -541,5 +618,47 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
       track.style.setProperty("--current", "0");
       parkSlides(0, true);
     }
+    setActiveMarker(0);
+
+    // Auto-advance every 6s (pauses on hover, focus, hidden tab, or reduced motion)
+    let autoTimer = 0;
+    let isPaused = false;
+
+    function startAutoAdvance() {
+      clearInterval(autoTimer);
+      if (reducedMotion() || isPaused || document.hidden) return;
+      autoTimer = setInterval(() => {
+        if (!isPaused && !document.hidden) step(1);
+      }, 6000);
+    }
+
+    function resetAutoAdvance() {
+      startAutoAdvance();
+    }
+
+    carousel.addEventListener("pointerenter", () => {
+      isPaused = true;
+      clearInterval(autoTimer);
+    });
+    carousel.addEventListener("pointerleave", () => {
+      isPaused = false;
+      startAutoAdvance();
+    });
+    carousel.addEventListener("focusin", () => {
+      isPaused = true;
+      clearInterval(autoTimer);
+    });
+    carousel.addEventListener("focusout", (e) => {
+      if (!carousel.contains(e.relatedTarget)) {
+        isPaused = false;
+        startAutoAdvance();
+      }
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) clearInterval(autoTimer);
+      else startAutoAdvance();
+    });
+
+    startAutoAdvance();
   });
 })();

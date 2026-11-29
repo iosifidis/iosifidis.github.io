@@ -31,13 +31,15 @@
               {{- else -}}
                 <div class="spotlight-img hero-placeholder"></div>
               {{- end -}}
-              <div class="hero-overlay">
-                {{- with index ($page.GetTerms "categories") 0 -}}
-                  <span class="cat-badge">{{ .LinkTitle }}</span>
-                {{- end -}}
-                <h2 class="spotlight-title">{{ $page.Title }}</h2>
-                <div class="hero-meta">
-                  <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "02 Jan 2006" }}</time>
+              <div class="carousel-overlay">
+                <div class="carousel-caption">
+                  {{- with index ($page.GetTerms "categories") 0 -}}
+                    <span class="cat-badge carousel-cat">{{ .LinkTitle }}</span>
+                  {{- end -}}
+                  <h2 class="spotlight-title">{{ $page.Title }}</h2>
+                  <div class="hero-meta">
+                    <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "02 Jan 2006" }}</time>
+                  </div>
                 </div>
               </div>
             </a>
@@ -47,6 +49,33 @@
 
         <p class="visually-hidden" role="status" aria-live="polite"></p>
         <nav class="carousel-markers" aria-label="Επιλογή διαφάνειας"></nav>
+        <script type="application/json" id="carousel-pool">
+        [
+          {{- $cPool := first 40 $posts -}}
+          {{- range $i, $p := $cPool -}}
+            {{- if $i }},{{ end -}}
+            {{- $img := "" -}}
+            {{- with $p.Params.featured_image -}}
+              {{- $img = . -}}
+              {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
+                {{- $img = strings.TrimPrefix "/" $img | relURL -}}
+              {{- end -}}
+            {{- end -}}
+            {{- $cat := "" -}}
+            {{- with index ($p.GetTerms "categories") 0 -}}
+              {{- $cat = .LinkTitle -}}
+            {{- end -}}
+            {
+              "title": {{ $p.Title | jsonify }},
+              "url": {{ $p.RelPermalink | jsonify }},
+              "image": {{ $img | jsonify }},
+              "category": {{ $cat | jsonify }},
+              "date": {{ $p.Date.Format "02 Jan 2006" | jsonify }},
+              "datetime": {{ $p.Date.Format "2006-01-02" | jsonify }}
+            }
+          {{- end -}}
+        ]
+        </script>
       </section>
       {{- end -}}
 
