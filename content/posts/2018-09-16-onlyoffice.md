@@ -6,10 +6,9 @@ slug: "onlyoffice"
 categories:
   - "σουίτα γραφείου"
   - "office"
-  - "libreoffice"
+  - "LibreOffice"
   - "MS Office"
   - "onlyoffice"
-  - "libre office"
 featured_image: "/images/onlyoffice/onlyoffice-logo.png"
 author: "Efstathios Iosifidis"
 ---

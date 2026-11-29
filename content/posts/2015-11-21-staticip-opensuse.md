@@ -4,9 +4,8 @@ date: 2015-11-21T17:01:00Z
 lastmod: 2019-07-30T15:38:20.704Z
 slug: "staticip-opensuse"
 categories:
-  - "static ip"
-  - "opensuse-gr"
   - "στατική IP"
+  - "opensuse-gr"
   - "openSUSE"
 featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"

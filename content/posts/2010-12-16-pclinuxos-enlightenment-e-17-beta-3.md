@@ -6,7 +6,7 @@ slug: "pclinuxos-enlightenment-e-17-beta-3"
 categories:
   - "pclinuxos"
   - "Enlightenment"
-  - "E-17"
+  - "e17"
 featured_image: "http://www.pclinuxonline.com/wp-content/uploads/2010/10/blackwood-theme6.png"
 author: "Efstathios Iosifidis"
 ---

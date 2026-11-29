@@ -4,7 +4,7 @@ date: 2012-02-13T17:15:00.002Z
 lastmod: 2012-02-24T22:35:58.031Z
 slug: "gnome-shell-extensions"
 categories:
-  - "gnome-shell"
+  - "GNOME Shell"
   - "extensions"
   - "shell"
   - "opensuse-gr"

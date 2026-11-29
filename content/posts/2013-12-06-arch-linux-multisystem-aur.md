@@ -5,7 +5,7 @@ lastmod: 2014-01-05T16:00:12.559Z
 slug: "arch-linux-multisystem-aur"
 categories:
   - "multisystem"
-  - "arch linux"
+  - "Arch Linux"
   - "liveusb"
   - "AUR"
 featured_image: "http://liveusb.info/dotclear/themes/noviny/img/top-bg.jpg"

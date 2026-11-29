@@ -4,12 +4,11 @@ date: 2015-05-19T12:00:00Z
 lastmod: 2015-05-19T12:00:02.788Z
 slug: "no-ip-and-opensuse-raspberry-pi"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "no-ip"
   - "openSUSE"
   - "dynamic dns"
   - "opensuse-en"
-  - "raspberry pi"
 author: "Efstathios Iosifidis"
 ---
 

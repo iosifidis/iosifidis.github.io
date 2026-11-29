@@ -4,10 +4,9 @@ date: 2012-08-15T21:19:00Z
 lastmod: 2013-01-04T09:13:41.578Z
 slug: "fedora-raspberry-remix-raspberry-pi"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "ARM"
   - "fedora"
-  - "raspberry pi"
 featured_image: "http://zenit.senecac.on.ca/wiki/imgs/Raspi-remix-14-horizontal.png"
 author: "Efstathios Iosifidis"
 ---

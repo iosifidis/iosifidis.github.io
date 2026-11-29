@@ -7,7 +7,6 @@ categories:
   - "openSUSE"
   - "openSUSE Leap"
   - "opensuse-gr"
-  - "leap"
   - "Spotify"
 featured_image: "/images/opensuse/spotify/spotify-opensuse.jpg"
 author: "Efstathios Iosifidis"

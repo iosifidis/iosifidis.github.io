@@ -7,8 +7,8 @@ categories:
   - "Ubuntu"
   - "elinks"
   - "opensuse-gr"
-  - "mint"
-  - "arch linux"
+  - "Linux Mint"
+  - "Arch Linux"
 featured_image: "/images/opensuse/elinks/url.png"
 author: "Efstathios Iosifidis"
 ---

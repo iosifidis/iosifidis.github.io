@@ -5,12 +5,11 @@ lastmod: 2021-08-17T08:35:39.371Z
 slug: "gnome-metafrasi"
 categories:
   - "Ubuntu"
-  - "arch linux"
+  - "Arch Linux"
   - "manjaro"
   - "openSUSE"
   - "μετάφραση"
   - "Damned Lies"
-  - "archlinux"
   - "opensuse-gr"
   - "Gnome"
 featured_image: "/images/gnome/gnome.png"

@@ -5,9 +5,8 @@ lastmod: 2013-01-12T21:55:10.019Z
 slug: "raspberrydebianraspbian-raspberry-pi"
 categories:
   - "raspbian"
-  - "raspberry"
+  - "Raspberry Pi"
   - "ARM"
-  - "raspberry pi"
 featured_image: "http://www.raspbian.org/static/common/raspbian_logo.png"
 author: "Efstathios Iosifidis"
 ---

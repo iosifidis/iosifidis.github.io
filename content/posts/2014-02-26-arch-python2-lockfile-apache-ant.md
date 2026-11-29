@@ -4,9 +4,8 @@ date: 2014-02-26T20:49:00.003Z
 lastmod: 2021-02-20T21:41:54.832Z
 slug: "arch-python2-lockfile-apache-ant"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "apache-ant"
-  - "archlinux"
   - "pacman-key"
   - "python2-lockfile"
 featured_image: "/images/arch/Archlinux-logo.png"

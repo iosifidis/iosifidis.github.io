@@ -4,7 +4,7 @@ date: 2011-05-24T00:30:00Z
 lastmod: 2012-09-10T19:41:16.535Z
 slug: "vodafone-mobile-broadband-huawei-620_1791"
 categories:
-  - "mint"
+  - "Linux Mint"
   - "broadband"
   - "mobile"
   - "Gnome"

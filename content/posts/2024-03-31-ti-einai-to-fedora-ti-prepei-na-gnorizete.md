@@ -8,12 +8,11 @@ aliases:
 categories:
   - "cinnamon"
   - "MATE"
-  - "i3"
+  - "i3wm"
   - "Silverblue"
   - "Budgie Desktop"
   - "LXQT"
   - "KDE"
-  - "i3wm"
   - "Phosh"
   - "fedora"
   - "Spins"

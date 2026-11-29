@@ -7,7 +7,7 @@ categories:
   - "openSUSE"
   - "SUSE Linux Enterprise"
   - "opensuse-gr"
-  - "leap"
+  - "openSUSE Leap"
   - "SLE"
 featured_image: "/images/opensuse/JustLeap.png"
 author: "Efstathios Iosifidis"

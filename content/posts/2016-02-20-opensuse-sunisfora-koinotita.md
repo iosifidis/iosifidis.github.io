@@ -5,7 +5,7 @@ lastmod: 2017-07-07T22:09:42.466Z
 slug: "opensuse-sunisfora-koinotita"
 categories:
   - "opensuse-gr"
-  - "κοινότητα"
+  - "community"
   - "ναυτιλομένους"
   - "συνεισφορά"
 featured_image: "https://www.dropbox.com/s/31608hwtdwselje/opensuse.png?raw=1"

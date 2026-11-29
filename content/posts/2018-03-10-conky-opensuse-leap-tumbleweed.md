@@ -9,7 +9,6 @@ categories:
   - "conky"
   - "opensuse-gr"
   - "system monitor"
-  - "leap"
   - "tumbleweed"
 featured_image: "/images/opensuse/conky.png"
 author: "Efstathios Iosifidis"

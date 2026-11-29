@@ -6,7 +6,7 @@ slug: "nautilomenous-opensuse-epilogi-ekdosis"
 categories:
   - "ναυτιλομένους"
   - "opensuse-gr"
-  - "leap"
+  - "openSUSE Leap"
   - "Gnome"
   - "KDE"
   - "tumbleweed"

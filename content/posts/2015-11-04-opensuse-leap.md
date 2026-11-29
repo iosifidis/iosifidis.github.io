@@ -12,7 +12,7 @@ categories:
   - "MATE"
   - "opensuse-gr"
   - "XFCE"
-  - "leap"
+  - "openSUSE Leap"
   - "Gnome"
   - "NET install ISO"
   - "tumbleweed"

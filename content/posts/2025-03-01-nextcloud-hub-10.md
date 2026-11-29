@@ -6,7 +6,7 @@ slug: "nextcloud-hub-10"
 categories:
   - "nextcloud"
   - "Nextcloud hub 10"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
 featured_image: "/images/nextcloud/Favorite-Files-dashboard-widget.webp"
 author: "Efstathios Iosifidis"
 ---

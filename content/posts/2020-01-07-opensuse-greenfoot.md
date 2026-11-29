@@ -8,7 +8,7 @@ categories:
   - "University of Kent"
   - "openSUSE"
   - "opensuse-gr"
-  - "leap"
+  - "openSUSE Leap"
   - "Greenfoot"
   - "Oracle"
   - "tumbleweed"

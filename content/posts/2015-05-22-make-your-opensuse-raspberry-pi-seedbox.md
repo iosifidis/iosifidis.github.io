@@ -4,7 +4,7 @@ date: 2015-05-22T12:00:00Z
 lastmod: 2015-05-22T12:00:00.102Z
 slug: "make-your-opensuse-raspberry-pi-seedbox"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "transmission"
   - "openSUSE"
   - "vftpd"
@@ -13,7 +13,6 @@ categories:
   - "opensuse-en"
   - "SAMBA"
   - "seedbox"
-  - "raspberry pi"
 featured_image: "https://lh3.ggpht.com/_hZ3551L5UR_QgrVqPYLnW_Eno04O3aVb9EEW4kluP1V84sVnQ0Y1UvHksGNYdtKStM"
 author: "Efstathios Iosifidis"
 ---

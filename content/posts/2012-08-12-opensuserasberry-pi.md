@@ -5,9 +5,8 @@ lastmod: 2017-08-14T08:29:27.871Z
 slug: "opensuserasberry-pi"
 categories:
   - "opensuse-gr"
-  - "raspberry"
+  - "Raspberry Pi"
   - "ARM"
-  - "raspberry pi"
 featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---

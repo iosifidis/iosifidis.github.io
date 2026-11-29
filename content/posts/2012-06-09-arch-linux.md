@@ -6,7 +6,7 @@ slug: "arch-linux"
 aliases:
   - "/2012/05/arch-linux.html"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "εγκατάσταση"
   - "Gnome"
 featured_image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Arch_Linux_logo.svg"

@@ -5,7 +5,7 @@ lastmod: 2013-01-04T11:41:49.641Z
 slug: "extensions-gnome-shell-3"
 categories:
   - "opensuse-gr"
-  - "gnome-shell"
+  - "GNOME Shell"
   - "extensions"
   - "Gnome"
 featured_image: "https://extensions.gnome.org/static/extension-data/screenshots/screenshot_150_2.png"

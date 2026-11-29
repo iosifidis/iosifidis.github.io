@@ -5,12 +5,10 @@ lastmod: 2018-08-13T07:58:37.859Z
 slug: "gnu-health-in-box-gnu-health-opensuse"
 categories:
   - "GNU Health in a Box"
-  - "raspberry"
+  - "Raspberry Pi"
   - "GNU Health"
   - "openSUSE"
   - "opensuse-gr"
-  - "pi"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/GNU_Health_on_a_Raspberry_pi3_and_openSUSE.png"
 author: "Efstathios Iosifidis"
 ---

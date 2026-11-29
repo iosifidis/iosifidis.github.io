@@ -4,7 +4,7 @@ date: 2014-04-10T12:48:00.001Z
 lastmod: 2017-07-07T22:34:15.168Z
 slug: "skype-arch-linux-audio-playback"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "Skype"
   - "ήχος"
 featured_image: "https://www.dropbox.com/s/ucyrqqgn9ipton3/arch-8bit.jpg?raw=1"

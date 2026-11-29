@@ -6,7 +6,7 @@ slug: "rolling-distro-mithos"
 categories:
   - "Ubuntu"
   - "rolling"
-  - "arch linux"
+  - "Arch Linux"
   - "rolling distro"
   - "fedora"
   - "opensuse-gr"

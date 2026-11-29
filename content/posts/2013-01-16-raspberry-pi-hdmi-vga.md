@@ -5,10 +5,9 @@ lastmod: 2013-02-07T01:05:15.067Z
 slug: "raspberry-pi-hdmi-vga"
 categories:
   - "hdmi"
-  - "raspberry"
+  - "Raspberry Pi"
   - "vga"
   - "convert"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/raspberry/hdmi2vga/hdmi2vga.jpg"
 author: "Efstathios Iosifidis"
 ---

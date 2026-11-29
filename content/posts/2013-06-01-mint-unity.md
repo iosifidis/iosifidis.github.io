@@ -4,7 +4,7 @@ date: 2013-06-01T11:04:00Z
 lastmod: 2013-06-04T00:11:38.941Z
 slug: "mint-unity"
 categories:
-  - "mint"
+  - "Linux Mint"
   - "unity"
   - "ευαισθησία"
   - "sensitivity"

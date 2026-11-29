@@ -4,14 +4,13 @@ date: 2015-05-25T12:00:00Z
 lastmod: 2015-05-25T12:50:13.635Z
 slug: "install-ddclient-on-your-opensuse"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "openSUSE"
   - "dynamic dns"
   - "arm6"
   - "opensuse-en"
   - "ddclient"
   - "ARM"
-  - "raspberry pi"
 author: "Efstathios Iosifidis"
 ---
 

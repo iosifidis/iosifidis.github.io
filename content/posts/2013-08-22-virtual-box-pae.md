@@ -4,7 +4,7 @@ date: 2013-08-22T05:00:00Z
 lastmod: 2013-08-22T05:00:03.001Z
 slug: "virtual-box-pae"
 categories:
-  - "virtual box"
+  - "VirtualBox"
 author: "Efstathios Iosifidis"
 ---
 

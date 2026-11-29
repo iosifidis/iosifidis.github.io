@@ -4,11 +4,10 @@ date: 2015-05-21T12:00:00Z
 lastmod: 2017-04-12T11:19:01.458Z
 slug: "set-static-ip-on-your-opensuse-raspberry-pi"
 categories:
-  - "static ip"
-  - "raspberry"
+  - "στατική IP"
+  - "Raspberry Pi"
   - "opensuse-en"
   - "openSUSE"
-  - "raspberry pi"
 featured_image: "https://www.dropbox.com/s/8wiijkjjadsphfs/1.png?raw=1"
 author: "Efstathios Iosifidis"
 ---

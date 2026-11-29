@@ -4,15 +4,13 @@ date: 2014-07-29T20:17:00.002Z
 lastmod: 2021-02-20T21:42:21.619Z
 slug: "install-owncloud-7-on-raspberry-pi-arch"
 categories:
-  - "raspberry"
-  - "arch linux"
+  - "Raspberry Pi"
+  - "Arch Linux"
   - "lighttpd"
   - "sqlite"
   - "owncloud-en"
-  - "archlinux"
   - "owncloud 7"
   - "PHP"
-  - "raspberry pi"
 featured_image: "/images/nextcloud/owncloud-heart.png"
 author: "Efstathios Iosifidis"
 ---

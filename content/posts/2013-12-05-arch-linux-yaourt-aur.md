@@ -4,7 +4,7 @@ date: 2013-12-05T13:30:00.001Z
 lastmod: 2021-02-20T21:49:03.929Z
 slug: "arch-linux-yaourt-aur"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "yaourt"
   - "AUR"
 featured_image: "/images/arch/arch-8bit.jpg"

@@ -4,11 +4,9 @@ date: 2012-08-10T18:40:00Z
 lastmod: 2013-01-04T09:03:15.765Z
 slug: "openelec-raspberry-pi"
 categories:
-  - "pi"
-  - "raspberry"
+  - "Raspberry Pi"
   - "OpenELEC"
   - "ARM"
-  - "raspberry pi"
 featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---

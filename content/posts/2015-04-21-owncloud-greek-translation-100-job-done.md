@@ -4,7 +4,7 @@ date: 2015-04-21T12:08:00.002Z
 lastmod: 2021-11-15T21:36:48.856Z
 slug: "owncloud-greek-translation-100-job-done"
 categories:
-  - "translation"
+  - "μετάφραση"
   - "opensuse-en"
   - "owncloud-en"
   - "owncloud"

@@ -5,11 +5,10 @@ lastmod: 2019-01-05T21:40:04.393Z
 slug: "nextcloudpi"
 categories:
   - "nextcloud"
-  - "raspberry"
+  - "Raspberry Pi"
   - "VM"
   - "nextcloud pi"
   - "ARM"
-  - "raspberry pi"
   - "docker"
 featured_image: "https://ownyourbits.com/wp-content/uploads/2017/11/ncp-square.png"
 author: "Efstathios Iosifidis"

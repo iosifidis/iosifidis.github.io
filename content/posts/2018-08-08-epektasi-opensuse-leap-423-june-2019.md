@@ -8,7 +8,6 @@ categories:
   - "openSUSE"
   - "openSUSE Leap"
   - "opensuse-gr"
-  - "leap"
   - "42.3"
 featured_image: "https://www.dropbox.com/s/31608hwtdwselje/opensuse.png?raw=1"
 author: "Efstathios Iosifidis"

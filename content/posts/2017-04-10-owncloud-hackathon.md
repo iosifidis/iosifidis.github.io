@@ -6,7 +6,7 @@ slug: "owncloud-hackathon"
 categories:
   - "owncloud-en"
   - "hackathon"
-  - "translation"
+  - "μετάφραση"
   - "report"
   - "Mpezes"
   - "owncloud"

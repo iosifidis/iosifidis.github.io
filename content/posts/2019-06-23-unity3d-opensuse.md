@@ -8,7 +8,7 @@ categories:
   - "openSUSE"
   - "opensuse-gr"
   - "εγκατάσταση"
-  - "leap"
+  - "openSUSE Leap"
   - "παιχνίδια"
   - "tumbleweed"
 featured_image: "/images/opensuse/Unity.png"

@@ -5,7 +5,7 @@ lastmod: 2014-07-16T08:33:56.177Z
 slug: "sound-linux-mint-17-ubuntu-1404"
 categories:
   - "Ubuntu"
-  - "mint"
+  - "Linux Mint"
   - "ήχος"
 author: "Efstathios Iosifidis"
 ---

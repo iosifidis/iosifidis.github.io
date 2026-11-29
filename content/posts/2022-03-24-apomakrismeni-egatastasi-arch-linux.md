@@ -7,8 +7,7 @@ aliases:
   - "/2021/09/apomakrismeni-egatastasi-arch-linux.html"
 categories:
   - "απομακρυσμένα"
-  - "arch linux"
-  - "archlinux"
+  - "Arch Linux"
   - "SSH"
   - "εγκατάσταση"
 featured_image: "/images/arch/Archlinux-logo.png"

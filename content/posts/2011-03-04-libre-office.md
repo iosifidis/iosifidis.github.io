@@ -4,8 +4,8 @@ date: 2011-03-04T18:52:00Z
 lastmod: 2013-12-30T11:24:46.896Z
 slug: "libre-office"
 categories:
-  - "εγκατσταση"
-  - "libreoffice"
+  - "εγκατάσταση"
+  - "LibreOffice"
 featured_image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDKZS5knrHjHUZKvKRHGPyuaShoGNCsOtaPh0h1_QHFYlKzLmZcZ2Q2Y8OOIsGw6JGqqNx9hRiHxtoIxSxlc9einX0iD8BEiANvfvLlI4DIL2T6_QAOrSbHWUXC2i4xtBN6uFxnfmCsqux/s200/LibreOffice.png"
 author: "Efstathios Iosifidis"
 ---

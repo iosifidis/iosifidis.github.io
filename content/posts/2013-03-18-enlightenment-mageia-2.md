@@ -4,7 +4,7 @@ date: 2013-03-18T10:08:00.001Z
 lastmod: 2013-04-04T22:51:04.418Z
 slug: "enlightenment-mageia-2"
 categories:
-  - "enlightment"
+  - "Enlightenment"
   - "e17"
   - "mageia"
 featured_image: "/images/misc/e17/logo.png"

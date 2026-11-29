@@ -7,7 +7,7 @@ categories:
   - "nextcloud"
   - "Berlin"
   - "Nextcloud conference"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
   - "nextcloud-en"
   - "en"
   - "conference"

@@ -9,7 +9,7 @@ categories:
   - "video verification"
   - "ubos"
   - "opensuse-gr"
-  - "on my disk"
+  - "OnMyDisk"
   - "simple signup"
   - "nextcloud pi"
   - "NEC"

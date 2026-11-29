@@ -9,7 +9,6 @@ categories:
   - "openSUSE Leap"
   - "opensuse-gr"
   - "αντιβάιρους"
-  - "leap"
   - "ClamAV"
   - "tumbleweed"
 featured_image: "/images/opensuse/clamav.png"

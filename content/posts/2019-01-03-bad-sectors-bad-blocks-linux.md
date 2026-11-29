@@ -8,7 +8,6 @@ categories:
   - "σκληρός δίσκος"
   - "smartmontools"
   - "Bad Blocks"
-  - "badblocks"
 featured_image: "/images/misc/hard-30576_640.png"
 author: "Efstathios Iosifidis"
 ---

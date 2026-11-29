@@ -5,7 +5,7 @@ lastmod: 2014-04-10T21:20:21.814Z
 slug: "alias-bashrc"
 categories:
   - "alias"
-  - "arch linux"
+  - "Arch Linux"
   - "bashrc"
 author: "Efstathios Iosifidis"
 ---

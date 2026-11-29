@@ -6,7 +6,7 @@ slug: "freeoffice-2018-opensuse"
 categories:
   - "openSUSE"
   - "opensuse-gr"
-  - "leap"
+  - "openSUSE Leap"
   - "office"
   - "FreeOffice"
   - "tumbleweed"

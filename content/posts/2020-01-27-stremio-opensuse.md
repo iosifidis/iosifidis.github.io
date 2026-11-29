@@ -8,7 +8,7 @@ categories:
   - "openSUSE"
   - "opensuse-gr"
   - "opi"
-  - "leap"
+  - "openSUSE Leap"
   - "tumbleweed"
 featured_image: "/images/opensuse/opensuse-stremio.png"
 author: "Efstathios Iosifidis"

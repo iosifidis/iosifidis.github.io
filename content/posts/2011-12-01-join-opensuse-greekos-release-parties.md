@@ -5,7 +5,7 @@ lastmod: 2011-12-01T09:39:54.854Z
 slug: "join-opensuse-greekos-release-parties"
 categories:
   - "Σέρρες"
-  - "Θεσσαλονίκη"
+  - "Thessaloniki"
   - "release party"
   - "KDE"
   - "Σάμος"

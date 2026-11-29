@@ -5,11 +5,10 @@ lastmod: 2013-06-20T22:05:07.983Z
 slug: "owncloud-on-raspberry-pi-using-opensuse"
 categories:
   - "server"
-  - "raspberry"
+  - "Raspberry Pi"
   - "opensuse-en"
   - "ARM"
   - "owncloud"
-  - "raspberry pi"
 featured_image: "/images/nextcloud/piou%20case.JPG"
 author: "Efstathios Iosifidis"
 ---

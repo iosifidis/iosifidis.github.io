@@ -4,7 +4,7 @@ date: 2013-04-07T19:38:00Z
 lastmod: 2013-08-15T22:26:31.734Z
 slug: "linux-mint-unity"
 categories:
-  - "mint"
+  - "Linux Mint"
   - "unity"
 featured_image: "/images/ubuntu/linuxmint/mint-unity.png"
 author: "Efstathios Iosifidis"

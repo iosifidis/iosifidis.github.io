@@ -1165,6 +1165,10 @@ a:hover {
   border-bottom: 0;
 }
 
+.cat-count-list a {
+  text-transform: uppercase;
+}
+
 .cat-count-list .count {
   color: var(--color-muted);
   font-size: 0.82rem;

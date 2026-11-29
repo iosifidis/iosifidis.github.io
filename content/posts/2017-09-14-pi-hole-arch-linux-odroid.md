@@ -5,10 +5,9 @@ lastmod: 2021-03-21T12:09:40.115Z
 slug: "pi-hole-arch-linux-odroid"
 categories:
   - "ODROID U3"
-  - "arch linux"
-  - "pi-hole"
+  - "Arch Linux"
+  - "Pi-hole"
   - "ODROID"
-  - "pihole"
 featured_image: "/images/opensuse/odroid/odroid.jpg"
 author: "Efstathios Iosifidis"
 ---

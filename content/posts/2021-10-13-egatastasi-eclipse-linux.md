@@ -8,11 +8,10 @@ aliases:
 categories:
   - "JAVA"
   - "Ubuntu"
-  - "arch linux"
+  - "Arch Linux"
   - "Linux"
   - "openSUSE"
   - "Eclipse"
-  - "archlinux"
   - "προγραμματισμός"
   - "opensuse-gr"
   - "Linux Mint"

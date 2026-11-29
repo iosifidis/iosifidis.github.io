@@ -8,7 +8,7 @@ categories:
   - "nextcloud"
   - "Nextcloud All In One"
   - "Nextcloud AIO"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
 featured_image: "/images/nextcloud/nextcloud.png"
 author: "Efstathios Iosifidis"
 ---

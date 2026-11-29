@@ -7,7 +7,7 @@ categories:
   - "olympic"
   - "booking"
   - "οργάνωση ταξιδίου"
-  - "συνέδριο"
+  - "conference"
   - "ταξίδι"
   - "aegean"
   - "ryanair"

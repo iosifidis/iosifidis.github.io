@@ -4,10 +4,8 @@ date: 2015-02-15T13:50:00.002Z
 lastmod: 2021-02-20T21:43:51.901Z
 slug: "staticip-arch"
 categories:
-  - "static ip"
   - "στατική IP"
-  - "arch linux"
-  - "archlinux"
+  - "Arch Linux"
 featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"
 ---

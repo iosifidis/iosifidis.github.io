@@ -4,11 +4,10 @@ date: 2015-12-28T11:02:00.003Z
 lastmod: 2021-02-20T21:28:07.799Z
 slug: "aur-arch-linux-raspberry-pi"
 categories:
-  - "raspberry"
-  - "arch linux"
+  - "Raspberry Pi"
+  - "Arch Linux"
   - "yaourt"
   - "AUR"
-  - "raspberry pi"
 featured_image: "/images/arch/Arch_Linux_ARM_logo.png"
 author: "Efstathios Iosifidis"
 ---

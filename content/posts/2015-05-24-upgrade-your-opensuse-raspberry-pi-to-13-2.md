@@ -5,12 +5,11 @@ lastmod: 2017-07-08T14:31:23.120Z
 slug: "upgrade-your-opensuse-raspberry-pi-to-13-2"
 categories:
   - "13.2"
-  - "raspberry"
+  - "Raspberry Pi"
   - "13.1"
-  - "upgrade"
+  - "αναβάθμιση"
   - "openSUSE"
   - "opensuse-en"
-  - "raspberry pi"
 featured_image: "/images/opensuse/happy_logos/openSUSE-funky.png"
 author: "Efstathios Iosifidis"
 ---

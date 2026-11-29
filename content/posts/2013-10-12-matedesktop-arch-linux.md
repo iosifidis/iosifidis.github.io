@@ -4,7 +4,7 @@ date: 2013-10-12T12:35:00Z
 lastmod: 2014-02-10T19:42:59.699Z
 slug: "matedesktop-arch-linux"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "εγκατάσταση"
   - "MATE"
 featured_image: "/images/arch/logos/MATE_trasparent.png"

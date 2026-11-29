@@ -7,7 +7,7 @@ categories:
   - "openSUSE"
   - "flatpak"
   - "opensuse-gr"
-  - "leap"
+  - "openSUSE Leap"
   - "Gnome"
   - "tumbleweed"
 featured_image: "/images/opensuse/opensuse-flatpak.png"

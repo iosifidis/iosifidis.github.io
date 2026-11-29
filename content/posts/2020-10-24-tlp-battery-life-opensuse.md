@@ -10,7 +10,7 @@ categories:
   - "openSUSE"
   - "opensuse-gr"
   - "TLP"
-  - "leap"
+  - "openSUSE Leap"
   - "μπαταρία"
   - "tumbleweed"
 featured_image: "/images/opensuse/small-lamp.jpg"

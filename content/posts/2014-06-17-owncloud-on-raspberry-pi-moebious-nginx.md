@@ -5,11 +5,10 @@ lastmod: 2014-06-17T19:32:09.115Z
 slug: "owncloud-on-raspberry-pi-moebious-nginx"
 categories:
   - "moebious"
-  - "raspberry"
+  - "Raspberry Pi"
   - "sqlite"
   - "owncloud-en"
   - "debian nginx"
-  - "raspberry pi"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/raspberry/owncloud-logo.jpg"
 author: "Efstathios Iosifidis"
 ---

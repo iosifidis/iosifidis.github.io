@@ -5,16 +5,15 @@ lastmod: 2021-10-01T19:50:31.813Z
 slug: "seedbox-raspberry-pi-lighttpd-rtorrent-rutorrent"
 categories:
   - "rtorrent"
-  - "raspberry"
+  - "Raspberry Pi"
   - "server"
-  - "arch linux"
+  - "Arch Linux"
   - "lighttpd"
   - "ftp server"
   - "ftp"
   - "rutorrent"
   - "torrent"
   - "seedbox"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/seedbox-rtorrent.png"
 author: "Efstathios Iosifidis"
 ---

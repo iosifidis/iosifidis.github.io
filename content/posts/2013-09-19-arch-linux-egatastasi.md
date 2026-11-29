@@ -4,8 +4,7 @@ date: 2013-09-19T10:37:00.563Z
 lastmod: 2021-02-21T20:05:55.205Z
 slug: "arch-linux-egatastasi"
 categories:
-  - "arch linux"
-  - "archlinux"
+  - "Arch Linux"
   - "εγκατάσταση"
   - "Gnome"
 featured_image: "/images/arch/arch-linux-EFI-system.png"

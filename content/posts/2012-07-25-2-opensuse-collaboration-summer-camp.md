@@ -12,7 +12,7 @@ categories:
   - "KDE"
   - "owncloud"
   - "summer"
-  - "libre office"
+  - "LibreOffice"
   - "camp"
   - "fedora"
   - "collaboration"

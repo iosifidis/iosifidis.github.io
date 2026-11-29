@@ -5,8 +5,7 @@ lastmod: 2017-03-26T08:26:27.472Z
 slug: "gimp-red-eyes"
 categories:
   - "κόκκινα"
-  - "red eyes"
-  - "redeyes"
+  - "Red Eyes"
   - "gimp"
   - "μάτια"
 featured_image: "https://www.dropbox.com/s/8louvc912g0debm/1.jpg?raw=1"

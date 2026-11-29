@@ -4,7 +4,7 @@ date: 2011-06-03T17:18:00Z
 lastmod: 2013-09-20T09:10:02.933Z
 slug: "hewlett-packard-laserjet-p1006-gnome-3"
 categories:
-  - "LasetJet"
+  - "LaserJet"
   - "gnome 3"
   - "printer"
   - "HP"

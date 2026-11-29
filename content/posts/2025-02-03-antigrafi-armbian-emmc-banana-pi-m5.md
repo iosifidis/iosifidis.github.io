@@ -7,7 +7,7 @@ categories:
   - "banana pi"
   - "M5"
   - "BPi-M5"
-  - "pi"
+  - "Raspberry Pi"
   - "tutorial"
 featured_image: "/images/misc/Banana_Pi_BPI-M5.jpg"
 author: "Efstathios Iosifidis"

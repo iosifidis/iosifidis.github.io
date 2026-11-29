@@ -5,7 +5,7 @@ lastmod: 2018-02-28T21:49:20.882Z
 slug: "install-mate-on-opensuse-132"
 categories:
   - "13.2"
-  - "install"
+  - "εγκατάσταση"
   - "MATE"
   - "openSUSE MATE"
   - "opensuse-en"

@@ -6,7 +6,7 @@ slug: "hewlett-packard-laserjet-p1006_21"
 categories:
   - "HP"
   - "P1006"
-  - "LasetJet"
+  - "LaserJet"
   - "printer"
 featured_image: "/images/fedora/hp_p1006/1.jpg"
 author: "Efstathios Iosifidis"

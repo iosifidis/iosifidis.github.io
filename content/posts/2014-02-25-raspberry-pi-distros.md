@@ -4,13 +4,12 @@ date: 2014-02-25T17:10:00Z
 lastmod: 2014-02-25T17:10:40.236Z
 slug: "raspberry-pi-distros"
 categories:
-  - "raspberry"
-  - "arch linux"
+  - "Raspberry Pi"
+  - "Arch Linux"
   - "moebius"
   - "raspbian"
   - "opensuse-gr"
   - "NOOBS"
-  - "raspberry pi"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/raspberry/rpi.png"
 author: "Efstathios Iosifidis"
 ---

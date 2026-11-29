@@ -5,7 +5,7 @@ lastmod: 2012-10-17T21:52:36.096Z
 slug: "gnome-shell-extensions-2"
 categories:
   - "opensuse-gr"
-  - "gnome-shell"
+  - "GNOME Shell"
   - "extensions"
   - "Gnome"
   - "shell"

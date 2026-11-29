@@ -6,7 +6,7 @@ slug: "nextcloud-hub-20"
 categories:
   - "nextcloud"
   - "nextcloud hub 20"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
 featured_image: "/images/nextcloud/nextcloud-hub.png"
 author: "Efstathios Iosifidis"
 ---

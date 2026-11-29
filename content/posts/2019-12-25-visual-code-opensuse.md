@@ -8,7 +8,7 @@ categories:
   - "προγραμματισμός"
   - "opensuse-gr"
   - "Visual Code"
-  - "leap"
+  - "openSUSE Leap"
   - "tumbleweed"
 featured_image: "/images/opensuse/opensuse-visual_studio_code.png"
 author: "Efstathios Iosifidis"

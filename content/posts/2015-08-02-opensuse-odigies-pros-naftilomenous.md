@@ -16,7 +16,7 @@ categories:
   - "openSUSE"
   - "opensuse-gr"
   - "XFCE"
-  - "leap"
+  - "openSUSE Leap"
   - "GUI"
   - "Gnome"
   - "tumbleweed"

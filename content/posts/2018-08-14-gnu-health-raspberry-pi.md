@@ -5,11 +5,10 @@ lastmod: 2018-08-14T22:03:25.821Z
 draft: true
 slug: "gnu-health-raspberry-pi"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "GNU Health"
   - "raspbian"
   - "εγκατάσταση"
-  - "raspberry pi"
 featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---

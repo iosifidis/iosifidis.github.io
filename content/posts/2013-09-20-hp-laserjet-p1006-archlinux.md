@@ -5,9 +5,9 @@ lastmod: 2013-09-20T09:09:15.029Z
 slug: "hp-laserjet-p1006-archlinux"
 categories:
   - "HP"
-  - "arch linux"
+  - "Arch Linux"
   - "P1006"
-  - "LasetJet"
+  - "LaserJet"
   - "printer"
 featured_image: "http://www.hpcenter.net/img/product/818-1349160916.jpg"
 author: "Efstathios Iosifidis"

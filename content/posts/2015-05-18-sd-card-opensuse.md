@@ -4,10 +4,9 @@ date: 2015-05-18T12:10:00Z
 lastmod: 2015-05-18T12:13:16.983Z
 slug: "sd-card-opensuse"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "opensuse-en"
   - "openSUSE"
-  - "raspberry pi"
 author: "Efstathios Iosifidis"
 ---
 

@@ -5,10 +5,9 @@ lastmod: 2015-03-23T14:27:43.829Z
 slug: "znc-irc-bouncer-raspberry-pi-opensuse"
 categories:
   - "opensuse-gr"
-  - "raspberry"
+  - "Raspberry Pi"
   - "openSUSE"
   - "ZNC"
-  - "raspberry pi"
 author: "Efstathios Iosifidis"
 ---
 

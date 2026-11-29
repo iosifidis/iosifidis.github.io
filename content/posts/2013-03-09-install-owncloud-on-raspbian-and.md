@@ -5,11 +5,9 @@ lastmod: 2014-05-18T22:40:46.463Z
 slug: "install-owncloud-on-raspbian-and"
 categories:
   - "server"
-  - "raspberry"
+  - "Raspberry Pi"
   - "raspbian"
-  - "pi"
   - "owncloud"
-  - "raspberry pi"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/raspberry/rpi.png"
 author: "Efstathios Iosifidis"
 ---

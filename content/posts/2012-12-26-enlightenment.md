@@ -5,7 +5,7 @@ lastmod: 2013-03-15T20:16:33.874Z
 slug: "enlightenment"
 categories:
   - "opensuse-gr"
-  - "enlightment"
+  - "Enlightenment"
   - "e17"
 featured_image: "https://connect.opensuse.org/pg/groupicon/42079/large/1353602288.jpg"
 author: "Efstathios Iosifidis"

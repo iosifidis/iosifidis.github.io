@@ -4,7 +4,7 @@ date: 2015-05-27T12:00:00.004Z
 lastmod: 2021-02-20T18:17:22.233Z
 slug: "arch-linux-bootstrap"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "εγκατάσταση"
   - "bootstrap"
 featured_image: "/images/arch/Archlinux-logo.png"

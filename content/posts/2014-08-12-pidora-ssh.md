@@ -4,13 +4,12 @@ date: 2014-08-12T09:46:00Z
 lastmod: 2014-08-12T09:46:46.578Z
 slug: "pidora-ssh"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "server"
   - "fedora"
   - "pidora"
   - "SSH"
   - "remix"
-  - "raspberry pi"
 featured_image: "http://zenit.senecac.on.ca/wiki/imgs/thumb/Pidora-horizontal.png/300px-Pidora-horizontal.png"
 author: "Efstathios Iosifidis"
 ---

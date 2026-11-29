@@ -5,7 +5,7 @@ lastmod: 2011-12-02T10:55:49.532Z
 slug: "gnome-shell"
 categories:
   - "opensuse-gr"
-  - "gnome-shell"
+  - "GNOME Shell"
   - "gnome 3.2"
   - "Gnome"
 featured_image: "/images/gnome/gnome-shell.jpg"

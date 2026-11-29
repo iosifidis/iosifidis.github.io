@@ -4,11 +4,10 @@ date: 2015-05-22T22:54:00Z
 lastmod: 2015-05-23T15:02:26.064Z
 slug: "run-copycom-on-your-opensuse-raspberry"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "opensuse-en"
   - "openSUSE"
   - "copy.com"
-  - "raspberry pi"
 author: "Efstathios Iosifidis"
 ---
 

@@ -5,7 +5,7 @@ lastmod: 2020-03-29T10:06:03.582Z
 slug: "egatastasi-onlyoffice-se-nextcloud-hub"
 categories:
   - "nextcloud"
-  - "nextcloudhub"
+  - "Nextcloud Hub"
   - "onlyoffice"
 featured_image: "/images/onlyoffice/Univention-appliances-Nextcloud-ONLYOFFICE.jpg"
 author: "Efstathios Iosifidis"

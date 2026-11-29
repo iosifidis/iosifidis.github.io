@@ -4,7 +4,7 @@ date: 2026-01-23T06:49:00.001Z
 lastmod: 2026-08-05T06:58:49.772Z
 slug: "epanafora-pasword-root"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "Debian"
   - "devops"
   - "fedora"

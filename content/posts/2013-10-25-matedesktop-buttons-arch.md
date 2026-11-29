@@ -4,7 +4,7 @@ date: 2013-10-25T19:50:00.001Z
 lastmod: 2013-11-05T13:15:12.418Z
 slug: "matedesktop-buttons-arch"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "buttons"
   - "MATE"
 featured_image: "/images/arch/dconf-editor.png"

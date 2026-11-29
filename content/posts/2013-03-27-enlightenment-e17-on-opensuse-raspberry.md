@@ -4,12 +4,10 @@ date: 2013-03-27T23:28:00Z
 lastmod: 2017-09-21T22:36:43.332Z
 slug: "enlightenment-e17-on-opensuse-raspberry"
 categories:
-  - "raspberry"
-  - "enlightment"
-  - "pi"
+  - "Raspberry Pi"
+  - "Enlightenment"
   - "e17"
   - "opensuse-en"
-  - "raspberry pi"
 featured_image: "https://connect.opensuse.org/pg/groupicon/42079/large/1353602288.jpg"
 author: "Efstathios Iosifidis"
 ---

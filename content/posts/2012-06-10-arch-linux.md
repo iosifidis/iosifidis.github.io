@@ -5,7 +5,7 @@ lastmod: 2017-09-22T09:14:42.717Z
 slug: "arch-linux"
 categories:
   - "αρχικές ρυθμίσεις"
-  - "arch linux"
+  - "Arch Linux"
   - "Gnome"
 featured_image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Arch_Linux_logo.svg"
 author: "Efstathios Iosifidis"

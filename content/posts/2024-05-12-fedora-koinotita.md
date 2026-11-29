@@ -6,7 +6,7 @@ slug: "fedora-koinotita"
 aliases:
   - "/2024/04/fedora-koinotita.html"
 categories:
-  - "κοινότητα"
+  - "community"
   - "fedora"
   - "ελευθερία"
   - "χαρακτηριστικά"

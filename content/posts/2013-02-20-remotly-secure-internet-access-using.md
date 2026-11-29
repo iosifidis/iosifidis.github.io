@@ -4,13 +4,12 @@ date: 2013-02-20T08:07:00Z
 lastmod: 2013-05-21T20:43:33.514Z
 slug: "remotly-secure-internet-access-using"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "proxy"
   - "security"
   - "raspbian"
   - "SSH"
   - "remote"
-  - "raspberry pi"
 featured_image: "http://dl.dropbox.com/u/20413076/owncloud/raspberry/rpi.png"
 author: "Efstathios Iosifidis"
 ---

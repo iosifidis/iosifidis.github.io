@@ -6,7 +6,7 @@ slug: "report-nextcloud-hackathon"
 categories:
   - "nextcloud"
   - "hackathon"
-  - "translation"
+  - "μετάφραση"
   - "nextcloud-en"
   - "meetup"
 featured_image: "/images/nextcloud/hackathon_feb_12_2017/DSC_0140.jpg"

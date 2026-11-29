@@ -7,12 +7,11 @@ aliases:
   - "/2021/08/apenergopoiisi-ixou-kameras-screenshot.html"
 categories:
   - "Ubuntu"
-  - "arch linux"
+  - "Arch Linux"
   - "openSUSE"
   - "κάμερα"
   - "απενεργοποίηση"
   - "ήχος"
-  - "archlinux"
   - "στιγμιότυπο οθόνης"
   - "opensuse-gr"
   - "Linux Mint"

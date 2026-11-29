@@ -9,7 +9,7 @@ categories:
   - "digital sovereignty"
   - "IONOS"
   - "XWiki"
-  - "libreoffice"
+  - "LibreOffice"
   - "OpenProject"
 featured_image: "/images/nextcloud/euro_office.webp"
 author: "Efstathios Iosifidis"

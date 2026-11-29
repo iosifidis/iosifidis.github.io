@@ -5,7 +5,7 @@ lastmod: 2015-03-26T01:18:46.205Z
 slug: "vamox-opensuse-arch-linux-fedora"
 categories:
   - "VAMOX"
-  - "arch linux"
+  - "Arch Linux"
   - "fedora"
   - "MATE"
   - "opensuse-gr"

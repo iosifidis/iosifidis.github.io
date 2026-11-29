@@ -5,12 +5,10 @@ lastmod: 2018-07-27T11:06:57.966Z
 slug: "animal-shelter-manager-raspberry-pi"
 categories:
   - "animal shelter manager"
-  - "raspberry"
+  - "Raspberry Pi"
   - "raspbian"
-  - "pi"
   - "asm"
   - "NOOBS"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/asm/version3/logo_50.png"
 author: "Efstathios Iosifidis"
 ---

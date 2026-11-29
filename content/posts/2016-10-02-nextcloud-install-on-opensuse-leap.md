@@ -10,7 +10,6 @@ categories:
   - "nextcloud-en"
   - "42.1"
   - "opensuse-en"
-  - "leap"
   - "42.2"
   - "Apache"
 featured_image: "https://www.dropbox.com/s/8ypvp3zjykfmztq/nextcloud.png?raw=1"

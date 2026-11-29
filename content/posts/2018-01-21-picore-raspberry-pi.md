@@ -4,10 +4,9 @@ date: 2018-01-21T10:00:00.001Z
 lastmod: 2021-10-01T19:58:24.824Z
 slug: "picore-raspberry-pi"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "tinycore"
   - "piCore"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/tinycore.png"
 author: "Efstathios Iosifidis"
 ---

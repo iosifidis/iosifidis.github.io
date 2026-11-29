@@ -4,14 +4,12 @@ date: 2016-11-17T16:29:00.002Z
 lastmod: 2017-07-08T14:30:48.904Z
 slug: "anava8misi-opensuse-leap-421-se-422"
 categories:
-  - "upgrade"
   - "αναβάθμιση"
   - "openSUSE"
   - "openSUSE Leap"
   - "opensuse-gr"
   - "42.1"
   - "42.2"
-  - "leap"
 featured_image: "/images/opensuse/happy_logos/openSUSE-funky.png"
 author: "Efstathios Iosifidis"
 ---

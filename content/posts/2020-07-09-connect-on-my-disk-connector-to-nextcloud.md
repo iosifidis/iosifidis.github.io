@@ -4,7 +4,7 @@ date: 2020-07-09T09:29:00.001Z
 lastmod: 2025-03-07T22:14:45.527Z
 slug: "connect-on-my-disk-connector-to-nextcloud"
 categories:
-  - "onmydisk"
+  - "OnMyDisk"
   - "nextcloud"
   - "connector"
   - "nextcloud-en"

@@ -12,7 +12,6 @@ categories:
   - "opensuse-gr"
   - "autoyast"
   - "εγκατάσταση"
-  - "leap"
   - "tumbleweed"
 featured_image: "/images/opensuse/Opensuse-logo.png"
 author: "Efstathios Iosifidis"

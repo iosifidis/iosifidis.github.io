@@ -4,7 +4,7 @@ date: 2013-08-16T11:50:00.001Z
 lastmod: 2013-08-21T16:16:08.321Z
 slug: "customize-lightdm"
 categories:
-  - "mint"
+  - "Linux Mint"
   - "lightDM"
   - "MDM"
 featured_image: "/images/ubuntu/linuxmint/lightDM.png"

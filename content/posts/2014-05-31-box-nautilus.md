@@ -10,7 +10,7 @@ categories:
   - "box"
   - "Gnome"
   - "cloud computing"
-  - "Οδηγός"
+  - "tutorial"
 featured_image: "/images/opensuse/box.com/box-banner.png"
 author: "Efstathios Iosifidis"
 ---

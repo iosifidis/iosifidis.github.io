@@ -6,7 +6,7 @@ slug: "fedora-anavathmisi-termatiko"
 categories:
   - "Fedora upgrade"
   - "fedora"
-  - "terminal"
+  - "τερματικό"
   - "tutorial"
 featured_image: "/images/fedora/Fedora_logo.png"
 author: "Efstathios Iosifidis"

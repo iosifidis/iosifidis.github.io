@@ -6,7 +6,7 @@ slug: "nextcloud-client-for-distros"
 categories:
   - "nextcloud"
   - "Ubuntu"
-  - "arch linux"
+  - "Arch Linux"
   - "android"
   - "nextcloud-en"
   - "iOS"

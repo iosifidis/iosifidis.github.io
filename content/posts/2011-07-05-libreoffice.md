@@ -5,7 +5,7 @@ lastmod: 2013-12-30T11:24:46.649Z
 slug: "libreoffice"
 categories:
   - "KDE"
-  - "libreoffice"
+  - "LibreOffice"
 featured_image: "/images/pclinuxos/2011/libreoffice/1.jpg"
 author: "Efstathios Iosifidis"
 ---

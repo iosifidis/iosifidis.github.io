@@ -6,7 +6,7 @@ slug: "opensuse-upgrade-from-123-to-131"
 categories:
   - "12.3"
   - "13.1"
-  - "upgrade"
+  - "αναβάθμιση"
   - "MATE"
   - "opensuse-gr"
   - "steam"

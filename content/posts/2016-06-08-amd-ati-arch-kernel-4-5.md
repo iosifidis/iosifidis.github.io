@@ -6,7 +6,7 @@ slug: "amd-ati-arch-kernel-4-5"
 categories:
   - "kernel 4.5"
   - "amd"
-  - "arch linux"
+  - "Arch Linux"
   - "kernel"
   - "ati"
 featured_image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Arch_Linux_logo.svg"

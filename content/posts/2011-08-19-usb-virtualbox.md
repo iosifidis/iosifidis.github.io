@@ -5,7 +5,7 @@ lastmod: 2012-02-05T18:07:34.638Z
 slug: "usb-virtualbox"
 categories:
   - "opensuse-gr"
-  - "virtual box"
+  - "VirtualBox"
   - "USB"
 author: "Efstathios Iosifidis"
 ---

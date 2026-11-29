@@ -5,7 +5,7 @@ lastmod: 2017-07-08T15:07:24.243Z
 slug: "unity-arch-linux"
 categories:
   - "unity"
-  - "arch linux"
+  - "Arch Linux"
 featured_image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Arch_Linux_logo.svg"
 author: "Efstathios Iosifidis"
 ---

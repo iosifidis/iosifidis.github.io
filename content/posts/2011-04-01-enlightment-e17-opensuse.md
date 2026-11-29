@@ -7,7 +7,7 @@ aliases:
   - "/2011/03/enlightment-e17-opensuse.html"
 categories:
   - "opensuse-gr"
-  - "enlightment"
+  - "Enlightenment"
   - "e17"
 featured_image: "http://images.maketecheasier.com/2010/01/e17karmic-logo.png"
 author: "Efstathios Iosifidis"

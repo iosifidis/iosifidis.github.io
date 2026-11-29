@@ -4,7 +4,7 @@ date: 2013-03-15T20:30:00Z
 lastmod: 2013-03-16T17:00:15.972Z
 slug: "enlightenment-e17-centos-63"
 categories:
-  - "enlightment"
+  - "Enlightenment"
   - "e17"
   - "CentOS"
 featured_image: "https://connect.opensuse.org/pg/groupicon/42079/large/1353602288.jpg"

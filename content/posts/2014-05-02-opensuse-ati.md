@@ -7,7 +7,7 @@ categories:
   - "opensuse-gr"
   - "13.1"
   - "κάρτα γραφικών"
-  - "Οδηγός"
+  - "tutorial"
   - "ati"
 featured_image: "http://owncloud.comuv.com/Upload/images/dsc00243.jpg"
 author: "Efstathios Iosifidis"

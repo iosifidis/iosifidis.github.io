@@ -7,7 +7,6 @@ categories:
   - "openSUSE"
   - "openSUSE Leap"
   - "opensuse-gr"
-  - "leap"
 featured_image: "/images/opensuse/leap-flag.jpg"
 author: "Efstathios Iosifidis"
 ---

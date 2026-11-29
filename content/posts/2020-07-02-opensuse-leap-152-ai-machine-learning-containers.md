@@ -7,7 +7,6 @@ categories:
   - "openSUSE"
   - "openSUSE Leap"
   - "opensuse-gr"
-  - "leap"
   - "κυκλοφορία"
   - "15.2"
 featured_image: "/images/opensuse/Leap-container.png"

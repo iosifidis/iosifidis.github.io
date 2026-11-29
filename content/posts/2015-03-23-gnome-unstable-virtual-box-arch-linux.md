@@ -4,9 +4,8 @@ date: 2015-03-23T00:05:00.002Z
 lastmod: 2021-02-20T21:43:31.614Z
 slug: "gnome-unstable-virtual-box-arch-linux"
 categories:
-  - "arch linux"
-  - "archlinux"
-  - "virtual box"
+  - "Arch Linux"
+  - "VirtualBox"
   - "Gnome"
   - "GNOME-Unstable"
 featured_image: "/images/arch/Archlinux-logo.png"

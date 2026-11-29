@@ -4,7 +4,7 @@ date: 2011-11-27T10:49:00Z
 lastmod: 2012-09-10T19:41:16.386Z
 slug: "open-terminal-here"
 categories:
-  - "terminal"
+  - "τερματικό"
   - "nautilus"
 author: "Efstathios Iosifidis"
 ---

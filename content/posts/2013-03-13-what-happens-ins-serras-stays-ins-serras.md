@@ -11,7 +11,6 @@ categories:
   - "SerLUG"
   - "Σέρρες"
   - "opensuse-en"
-  - "Θεσσαλονίκη"
   - "Gnome"
 featured_image: "https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-ash3/559847_433295123415097_1234618465_n.jpg"
 author: "Efstathios Iosifidis"

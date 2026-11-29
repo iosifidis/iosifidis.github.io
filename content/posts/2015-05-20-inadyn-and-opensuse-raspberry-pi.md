@@ -5,12 +5,11 @@ lastmod: 2015-05-20T11:53:26.505Z
 slug: "inadyn-and-opensuse-raspberry-pi"
 categories:
   - "freedns.afraid.org"
-  - "raspberry"
+  - "Raspberry Pi"
   - "openSUSE"
   - "inadyn"
   - "dynamic dns"
   - "opensuse-en"
-  - "raspberry pi"
 author: "Efstathios Iosifidis"
 ---
 

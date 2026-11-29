@@ -4,7 +4,6 @@ date: 2015-11-18T15:06:00Z
 lastmod: 2015-11-18T15:29:05.654Z
 slug: "owncloud-upgrade"
 categories:
-  - "upgrade"
   - "αναβάθμιση"
   - "owncloud"
 featured_image: "https://farm1.staticflickr.com/649/20716995809_8438965fc8_m.jpg"

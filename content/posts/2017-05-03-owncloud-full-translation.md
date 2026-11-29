@@ -4,7 +4,7 @@ date: 2017-05-03T17:00:00.002Z
 lastmod: 2021-11-15T21:43:51.876Z
 slug: "owncloud-full-translation"
 categories:
-  - "translation"
+  - "μετάφραση"
   - "owncloud-en"
   - "owncloud"
 featured_image: "/images/nextcloud/ownCloud-logo.jpg"

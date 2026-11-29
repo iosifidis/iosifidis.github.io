@@ -4,9 +4,8 @@ date: 2013-11-05T13:18:00.001Z
 lastmod: 2021-02-20T21:48:04.742Z
 slug: "arch-linux-enlightenment"
 categories:
-  - "arch linux"
-  - "archlinux"
-  - "enlightment"
+  - "Arch Linux"
+  - "Enlightenment"
   - "εγκατάσταση"
 featured_image: "/images/arch/arch-8bit.jpg"
 author: "Efstathios Iosifidis"

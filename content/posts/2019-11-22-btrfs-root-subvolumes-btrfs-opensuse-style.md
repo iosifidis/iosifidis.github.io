@@ -7,7 +7,7 @@ categories:
   - "openSUSE"
   - "btrfs"
   - "opensuse-gr"
-  - "leap"
+  - "openSUSE Leap"
   - "tumbleweed"
 featured_image: "/images/opensuse/openSUSE-round.png"
 author: "Efstathios Iosifidis"

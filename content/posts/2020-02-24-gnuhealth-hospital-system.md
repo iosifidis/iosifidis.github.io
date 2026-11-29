@@ -5,14 +5,13 @@ lastmod: 2020-02-24T11:08:02.622Z
 slug: "gnuhealth-hospital-system"
 categories:
   - "GNU Health in a Box"
-  - "raspberry"
+  - "Raspberry Pi"
   - "GNU Health"
   - "GNU Solidario"
   - "openSUSE"
   - "opensuse-gr"
   - "νοσοκομεία"
   - "EMR"
-  - "raspberry pi"
 featured_image: "/images/gnu-health/gnuhealth_new_banner_dna_adn-e1571264090274.png"
 author: "Efstathios Iosifidis"
 ---

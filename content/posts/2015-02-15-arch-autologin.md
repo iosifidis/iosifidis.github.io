@@ -6,7 +6,7 @@ slug: "arch-autologin"
 categories:
   - "autologin"
   - "αυτόματη είσοδος"
-  - "arch linux"
+  - "Arch Linux"
 featured_image: "https://www.dropbox.com/s/ucyrqqgn9ipton3/arch-8bit.jpg?raw=1"
 author: "Efstathios Iosifidis"
 ---

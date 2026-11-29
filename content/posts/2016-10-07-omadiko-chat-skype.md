@@ -7,7 +7,7 @@ categories:
   - "Ubuntu"
   - "opensuse-gr"
   - "Skype"
-  - "arch linux"
+  - "Arch Linux"
   - "chat"
 featured_image: "https://s0.wp.com/wp-content/themes/vip/skype-main/assets/images/logo.png"
 author: "Efstathios Iosifidis"

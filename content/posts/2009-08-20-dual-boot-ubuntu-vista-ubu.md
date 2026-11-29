@@ -5,7 +5,7 @@ lastmod: 2012-09-10T19:41:16.647Z
 slug: "dual-boot-ubuntu-vista-ubu"
 categories:
   - "Ubuntu"
-  - "Οδηγός"
+  - "tutorial"
 featured_image: "http://diamond.fileave.com/ubuntu_XP/1.jpg"
 author: "Efstathios Iosifidis"
 ---

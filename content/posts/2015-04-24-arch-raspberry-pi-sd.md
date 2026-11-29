@@ -4,10 +4,8 @@ date: 2015-04-24T07:40:00.002Z
 lastmod: 2021-02-20T21:44:07.807Z
 slug: "arch-raspberry-pi-sd"
 categories:
-  - "raspberry"
-  - "arch linux"
-  - "archlinux"
-  - "raspberry pi"
+  - "Raspberry Pi"
+  - "Arch Linux"
 featured_image: "/images/arch/Arch_Linux_ARM_logo.png"
 author: "Efstathios Iosifidis"
 ---

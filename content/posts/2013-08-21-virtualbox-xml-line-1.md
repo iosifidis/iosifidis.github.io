@@ -4,7 +4,7 @@ date: 2013-08-21T16:20:00Z
 lastmod: 2013-08-26T18:52:57.644Z
 slug: "virtualbox-xml-line-1"
 categories:
-  - "virtual box"
+  - "VirtualBox"
 author: "Efstathios Iosifidis"
 ---
 

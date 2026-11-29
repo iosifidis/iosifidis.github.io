@@ -5,9 +5,8 @@ lastmod: 2020-01-20T09:57:59.318Z
 slug: "nextcloud-hub"
 categories:
   - "nextcloud"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
   - "nextcloud-en"
-  - "nextcloudhub"
   - "onlyoffice"
 featured_image: "/images/nextcloud/Nextcloud_Hub.jpg"
 author: "Efstathios Iosifidis"

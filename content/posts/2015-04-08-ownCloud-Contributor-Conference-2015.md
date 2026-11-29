@@ -7,7 +7,6 @@ categories:
   - "Βερολίνο"
   - "ownCloud Contributor Conference"
   - "conference"
-  - "συνέδριο"
   - "owncloud"
 featured_image: "https://owncloud.org/wp-content/uploads/2015/04/big.png"
 author: "Efstathios Iosifidis"

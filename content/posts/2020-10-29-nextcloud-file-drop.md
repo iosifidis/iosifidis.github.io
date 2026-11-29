@@ -5,7 +5,7 @@ lastmod: 2020-10-29T15:37:13.279Z
 slug: "nextcloud-file-drop"
 categories:
   - "nextcloud"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
   - "κοινόχρηστος φάκελος"
   - "file drop"
 featured_image: "/images/nextcloud/nextcloud.png"

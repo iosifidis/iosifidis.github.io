@@ -6,10 +6,9 @@ slug: "egatastasi-readymedia-minidlna-sto-raspberry-pi"
 aliases:
   - "/2021/09/egatastasi-readymedia-minidlna-sto-raspberry-pi.html"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "MiniDLNA"
   - "raspbian"
-  - "raspberry pi"
   - "ReadyMedia"
 featured_image: "/images/raspberry-pi/raspberry-pi-logo.png"
 author: "Efstathios Iosifidis"

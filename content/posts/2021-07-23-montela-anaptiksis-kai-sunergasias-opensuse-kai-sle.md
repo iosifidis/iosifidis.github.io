@@ -9,7 +9,6 @@ categories:
   - "openSUSE Leap"
   - "SUSE Linux Enterprise"
   - "opensuse-gr"
-  - "leap"
   - "SLE"
   - "tumbleweed"
 featured_image: "/images/opensuse/Opensuse-logo.png"

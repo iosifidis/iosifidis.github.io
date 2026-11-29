@@ -4,7 +4,7 @@ date: 2013-07-05T21:32:00Z
 lastmod: 2017-09-22T08:05:45.238Z
 slug: "gnome-3-change-button-position-left"
 categories:
-  - "gnome-shell"
+  - "GNOME Shell"
   - "buttons"
   - "left"
   - "dconf"

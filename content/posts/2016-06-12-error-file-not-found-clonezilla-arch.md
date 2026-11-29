@@ -5,7 +5,7 @@ lastmod: 2016-07-04T08:12:26.907Z
 slug: "error-file-not-found-clonezilla-arch"
 categories:
   - "grub"
-  - "arch linux"
+  - "Arch Linux"
   - "Clonezilla"
 featured_image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Arch_Linux_logo.svg"
 author: "Efstathios Iosifidis"

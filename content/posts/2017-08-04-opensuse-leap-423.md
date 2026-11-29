@@ -8,7 +8,6 @@ categories:
   - "openSUSE"
   - "openSUSE Leap"
   - "opensuse-gr"
-  - "leap"
   - "42.3"
   - "NET install ISO"
 featured_image: "https://en.opensuse.org/images/opensuse/Leap-green.png"

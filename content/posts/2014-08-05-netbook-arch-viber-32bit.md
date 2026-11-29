@@ -4,7 +4,7 @@ date: 2014-08-05T17:05:00.002Z
 lastmod: 2019-11-04T21:31:56.965Z
 slug: "netbook-arch-viber-32bit"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "viber"
   - "Broadcom"
   - "ssd"

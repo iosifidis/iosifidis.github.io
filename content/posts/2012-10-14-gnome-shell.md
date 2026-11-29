@@ -6,7 +6,7 @@ slug: "gnome-shell"
 categories:
   - "weather"
   - "opensuse-gr"
-  - "gnome-shell"
+  - "GNOME Shell"
   - "extensions"
   - "Gnome"
 featured_image: "/images/gnome/weather2.png"

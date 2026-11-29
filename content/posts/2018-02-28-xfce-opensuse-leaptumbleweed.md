@@ -8,7 +8,6 @@ categories:
   - "openSUSE Leap"
   - "opensuse-gr"
   - "XFCE"
-  - "leap"
   - "tumbleweed"
 featured_image: "/images/opensuse/logos/geeko-head-black.png"
 author: "Efstathios Iosifidis"

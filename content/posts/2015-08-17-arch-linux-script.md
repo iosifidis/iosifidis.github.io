@@ -4,7 +4,7 @@ date: 2015-08-17T03:00:00Z
 lastmod: 2015-08-17T13:20:52.297Z
 slug: "arch-linux-script"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "εγκατάσταση"
   - "script"
 author: "Efstathios Iosifidis"

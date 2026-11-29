@@ -5,7 +5,7 @@ lastmod: 2025-03-07T22:14:24.090Z
 slug: "onmydisk-unboxing"
 categories:
   - "nextcloud"
-  - "onmydisk"
+  - "OnMyDisk"
   - "nextcloud-en"
   - "en"
 featured_image: "/images/nextcloud/on-my-disk.jpg"

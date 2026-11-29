@@ -5,7 +5,7 @@ lastmod: 2017-12-18T21:34:00.942Z
 slug: "dianomi-palaiou-upologisti"
 categories:
   - "Ubuntu"
-  - "arch linux"
+  - "Arch Linux"
   - "Enlightenment"
   - "MATE"
   - "opensuse-gr"

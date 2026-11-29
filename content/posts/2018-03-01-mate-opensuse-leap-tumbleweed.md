@@ -9,7 +9,6 @@ categories:
   - "MATE"
   - "openSUSE MATE"
   - "opensuse-gr"
-  - "leap"
   - "tumbleweed"
 featured_image: "https://en.opensuse.org/images/9/98/MATE_opensuse_black.png"
 author: "Efstathios Iosifidis"

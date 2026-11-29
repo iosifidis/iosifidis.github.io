@@ -4,10 +4,9 @@ date: 2015-05-26T12:00:00.003Z
 lastmod: 2021-02-20T21:24:40.872Z
 slug: "static-ip-on-arch-linux"
 categories:
-  - "static ip"
-  - "raspberry"
   - "στατική IP"
-  - "arch linux"
+  - "Raspberry Pi"
+  - "Arch Linux"
   - "ARM"
 featured_image: "/images/arch/arch-8bit.jpg"
 author: "Efstathios Iosifidis"

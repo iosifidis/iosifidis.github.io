@@ -7,7 +7,6 @@ categories:
   - "openSUSE Leap"
   - "opensuse-gr"
   - "dualboot"
-  - "leap"
   - "windows 10"
   - "tumbleweed"
 featured_image: "https://www.dropbox.com/s/31608hwtdwselje/opensuse.png?raw=1"

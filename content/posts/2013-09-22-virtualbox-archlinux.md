@@ -4,8 +4,8 @@ date: 2013-09-22T09:07:00Z
 lastmod: 2013-09-22T09:07:27.335Z
 slug: "virtualbox-archlinux"
 categories:
-  - "arch linux"
-  - "virtual box"
+  - "Arch Linux"
+  - "VirtualBox"
 featured_image: "/images/arch/virtualbox/1.png"
 author: "Efstathios Iosifidis"
 ---

@@ -6,7 +6,7 @@ slug: "windows-xp"
 categories:
   - "XP"
   - "windows"
-  - "Οδηγός"
+  - "tutorial"
 featured_image: "/images/misc/windows/1.png"
 author: "Efstathios Iosifidis"
 ---

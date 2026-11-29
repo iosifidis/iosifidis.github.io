@@ -5,8 +5,7 @@ lastmod: 2014-02-22T12:15:54.512Z
 slug: "antergos-install"
 categories:
   - "εγκατάσταση"
-  - "arch linux"
-  - "install"
+  - "Arch Linux"
   - "Antergos"
 featured_image: "/images/arch/antergos/1.png"
 author: "Efstathios Iosifidis"

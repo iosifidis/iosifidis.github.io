@@ -6,7 +6,7 @@ slug: "nextcloud-flow"
 categories:
   - "nextcloud"
   - "Nextcloud Flow"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
 featured_image: "/images/nextcloud/flow-logo.png"
 author: "Efstathios Iosifidis"
 ---

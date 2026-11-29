@@ -8,9 +8,8 @@ aliases:
 categories:
   - "SageMath"
   - "Ubuntu"
-  - "arch linux"
+  - "Arch Linux"
   - "manjaro"
-  - "archlinux"
   - "Linux Mint"
   - "Sage"
   - "porto"

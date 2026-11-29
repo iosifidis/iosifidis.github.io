@@ -6,7 +6,7 @@ slug: "aporripsi-apodoxi-omilias-se-sinedrio"
 aliases:
   - "/2023/07/aporripsi-apodoxi-omilias-se-sinedrio.html"
 categories:
-  - "συνέδριο"
+  - "conference"
   - "ομιλία"
 featured_image: "/images/misc/microphone.jpg"
 author: "Efstathios Iosifidis"

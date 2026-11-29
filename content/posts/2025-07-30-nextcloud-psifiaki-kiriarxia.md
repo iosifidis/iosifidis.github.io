@@ -5,7 +5,7 @@ lastmod: 2025-07-30T05:50:26.254Z
 slug: "nextcloud-psifiaki-kiriarxia"
 categories:
   - "nextcloud"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
 featured_image: "/images/nextcloud/nextcloud-hub-2025.png"
 author: "Efstathios Iosifidis"
 ---

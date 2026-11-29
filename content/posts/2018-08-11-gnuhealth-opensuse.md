@@ -4,14 +4,12 @@ date: 2018-08-11T08:03:00Z
 lastmod: 2018-08-12T10:25:27.660Z
 slug: "gnuhealth-opensuse"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "ιατρική"
   - "GNU Health"
   - "Health"
   - "opensuse-gr"
-  - "pi"
   - "EMR"
-  - "raspberry pi"
 featured_image: "/images/gnu-health/GNUHealthISO.png"
 author: "Efstathios Iosifidis"
 ---

@@ -5,9 +5,9 @@ lastmod: 2025-08-16T19:23:37.662Z
 slug: "egatastasi-nextcloud-all-in-one"
 categories:
   - "nextcloud"
-  - "install"
+  - "εγκατάσταση"
   - "Nextcloud AIO"
-  - "nextcloud hub"
+  - "Nextcloud Hub"
   - "tutorial"
 featured_image: "/images/nextcloud/Nextcloud-AIO.webp"
 author: "Efstathios Iosifidis"

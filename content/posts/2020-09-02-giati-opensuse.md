@@ -11,7 +11,6 @@ categories:
   - "Kubic"
   - "opensuse-gr"
   - "openqa"
-  - "leap"
   - "MicroOS"
   - "tumbleweed"
 featured_image: "/images/opensuse/i-love-opensuse.png"

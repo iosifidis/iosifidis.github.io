@@ -4,13 +4,11 @@ date: 2014-06-12T13:14:00.003Z
 lastmod: 2021-02-20T21:42:39.485Z
 slug: "install-owncloud-on-raspberry-pi-arch"
 categories:
-  - "raspberry"
-  - "arch linux"
+  - "Raspberry Pi"
+  - "Arch Linux"
   - "lighttpd"
   - "sqlite"
   - "owncloud-en"
-  - "archlinux"
-  - "raspberry pi"
 featured_image: "/images/nextcloud/owncloud-heart.png"
 author: "Efstathios Iosifidis"
 ---

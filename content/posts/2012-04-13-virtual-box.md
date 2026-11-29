@@ -4,7 +4,7 @@ date: 2012-04-13T19:48:00.006Z
 lastmod: 2012-05-21T17:24:34.922Z
 slug: "virtual-box"
 categories:
-  - "virtual box"
+  - "VirtualBox"
 featured_image: "/images/opensuse/vbox/vbox_error.jpg"
 author: "Efstathios Iosifidis"
 ---

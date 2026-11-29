@@ -4,7 +4,7 @@ date: 2013-03-16T17:35:00Z
 lastmod: 2013-03-18T09:49:23.958Z
 slug: "enlightenment-e17-fedora-17"
 categories:
-  - "enlightment"
+  - "Enlightenment"
   - "fedora 17"
   - "e17"
   - "fedora"

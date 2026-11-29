@@ -4,9 +4,8 @@ date: 2014-02-18T09:46:00.002Z
 lastmod: 2021-02-20T21:46:17.829Z
 slug: "arch-linux-script-aui"
 categories:
-  - "arch linux"
+  - "Arch Linux"
   - "aui"
-  - "archlinux"
   - "script"
 featured_image: "/images/arch/Archlinux-logo.png"
 author: "Efstathios Iosifidis"

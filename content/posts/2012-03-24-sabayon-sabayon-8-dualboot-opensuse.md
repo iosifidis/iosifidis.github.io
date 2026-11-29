@@ -6,7 +6,7 @@ slug: "sabayon-sabayon-8-dualboot-opensuse"
 aliases:
   - "/2012/05/sabayon-sabayon-8-dualboot-opensuse.html"
 categories:
-  - "gnome-shell"
+  - "GNOME Shell"
   - "Gnome"
   - "gnome 3"
   - "sabayon"

@@ -4,13 +4,12 @@ date: 2023-07-03T10:06:00.001Z
 lastmod: 2023-07-03T10:16:53.184Z
 slug: "zerotier-raspberry-pi-mobile-laptop-desktop"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "zerotier"
   - "vpn"
   - "ασφαλής σύνδεση."
   - "κινητό"
   - "android"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/ZeroTier_Logo.png"
 author: "Efstathios Iosifidis"
 ---

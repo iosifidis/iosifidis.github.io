@@ -5,15 +5,13 @@ lastmod: 2022-05-02T11:54:49.121Z
 slug: "raspberry-pi-contribution"
 categories:
   - "Coder Dojo"
-  - "raspberry"
+  - "Raspberry Pi"
   - "μετάφραση"
   - "εθελοντές"
   - "εθελοντής"
   - "μέντορας"
-  - "translation"
   - "hackathon"
   - "Code Club"
-  - "raspberry pi"
 featured_image: "/images/raspberry-pi/raspberry-pi-logo.png"
 author: "Efstathios Iosifidis"
 ---

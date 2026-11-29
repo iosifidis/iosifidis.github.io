@@ -8,7 +8,6 @@ categories:
   - "openSUSE"
   - "διαχειριστής παραθύρων"
   - "opensuse-gr"
-  - "i3"
 featured_image: "/images/opensuse/keyboard-layer1.png"
 author: "Efstathios Iosifidis"
 ---

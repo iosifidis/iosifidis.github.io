@@ -5,7 +5,7 @@ lastmod: 2013-10-12T11:27:00.519Z
 slug: "10gb-yandexdisk-arch-linux"
 categories:
   - "cloud"
-  - "arch linux"
+  - "Arch Linux"
   - "cloud computing"
   - "yandex"
 featured_image: "/images/nextcloud/logos/yandex.png"

@@ -4,12 +4,11 @@ date: 2013-01-12T22:26:00Z
 lastmod: 2013-03-27T23:32:30.608Z
 slug: "piscesmate-raspbian-vnc-raspberry-pi"
 categories:
-  - "raspberry"
+  - "Raspberry Pi"
   - "Pisces"
   - "MATE"
   - "raspbian"
   - "VNC"
-  - "raspberry pi"
 featured_image: "http://www.raspbian.org/static/common/raspbian_logo.png"
 author: "Efstathios Iosifidis"
 ---

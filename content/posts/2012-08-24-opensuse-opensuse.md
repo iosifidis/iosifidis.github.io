@@ -4,7 +4,7 @@ date: 2012-08-24T23:03:00Z
 lastmod: 2013-01-04T09:18:11.707Z
 slug: "opensuse-opensuse"
 categories:
-  - "κοινότητα"
+  - "community"
   - "SUSE"
   - "openSUSE"
   - "ορθογραφία"

@@ -5,7 +5,7 @@ lastmod: 2017-07-07T22:08:46.165Z
 slug: "opensuse-tropoi-evresis-voitheias"
 categories:
   - "opensuse-gr"
-  - "κοινότητα"
+  - "community"
   - "ναυτιλομένους"
 featured_image: "https://www.dropbox.com/s/31608hwtdwselje/opensuse.png?raw=1"
 author: "Efstathios Iosifidis"
