@@ -455,15 +455,16 @@ sudo zypper dup
 
 ### 14.3 Google Search Console
 1. Στο [Google Search Console](https://search.google.com/search-console), πατήστε **Add property → URL prefix** (π.χ. `https://iosifidis.github.io/` ή `https://iosifidis.gr/`).
-2. Στη μέθοδο επιβεβαίωσης επιλέξτε **HTML tag** (`<meta name="google-site-verification" content="ΚΩΔΙΚΟΣ" />`).
-3. Αντιγράψτε **μόνο** τον κωδικό μέσα στο `content="..."` και βάλτε τον στο `hugo.toml`:
-   ```toml
-   [params]
-     googleSiteVerification = "ΚΩΔΙΚΟΣ"
-   ```
-4. Αφού γίνει deploy, πατήστε **Verify** στο Search Console.
-5. **Υποβολή Sitemap:** Στο μενού **Sitemaps** του Search Console, προσθέστε `sitemap.xml` (το Hugo παράγει αυτόματα το `sitemap.xml` και το [`robots.txt`](themes/iblog/layouts/robots.txt) το δηλώνει αυτόματα).
-6. *(Όταν μετονομάσετε το repo σε `iosifidis.github.io`, απλώς προσθέστε το νέο URL property `https://iosifidis.github.io/` στο Search Console και υποβάλετε ξανά `sitemap.xml`.)*
+2. Για την επιβεβαίωση ιδιοκτησίας έχετε δύο τρόπους:
+   - **Τρόπος Α (HTML file — προτεινόμενος αν έχετε ήδη το αρχείο):** Κατεβάστε το αρχείο `googleXXXXXXXX.html` από το Search Console και βάλτε το στον φάκελο `static/` (π.χ. [`static/google6c43159f28ddb358.html`](static/google6c43159f28ddb358.html)). Θα σερβίρεται αυτόματα στη ρίζα του site.
+   - **Τρόπος Β (HTML tag):** Επιλέξτε **HTML tag** (`<meta name="google-site-verification" content="ΚΩΔΙΚΟΣ" />`), αντιγράψτε **μόνο** τον κωδικό μέσα στο `content="..."` και βάλτε τον στο `hugo.toml`:
+     ```toml
+     [params]
+       googleSiteVerification = "ΚΩΔΙΚΟΣ"
+     ```
+3. Αφού γίνει deploy, πατήστε **Verify** στο Search Console.
+4. **Υποβολή Sitemap:** Στο μενού **Sitemaps** του Search Console, προσθέστε `sitemap.xml` (το Hugo παράγει αυτόματα το `sitemap.xml` και το [`robots.txt`](themes/iblog/layouts/robots.txt) το δηλώνει αυτόματα).
+5. *(Όταν μετονομάσετε το repo σε `iosifidis.github.io`, απλώς προσθέστε το νέο URL property `https://iosifidis.github.io/` στο Search Console και υποβάλετε ξανά `sitemap.xml`.)*
 
 
 
