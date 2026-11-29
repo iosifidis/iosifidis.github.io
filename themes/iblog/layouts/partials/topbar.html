@@ -11,7 +11,11 @@
     </nav>
     <div class="topbar-social" aria-label="Social links">
       {{- range .Site.Params.social -}}
-        <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .name }}" aria-label="{{ .name }}">
+        {{- $sHref := .url -}}
+        {{- if and (strings.HasPrefix $sHref "/") (not (strings.HasPrefix $sHref "//")) -}}
+          {{- $sHref = strings.TrimPrefix "/" $sHref | relURL -}}
+        {{- end -}}
+        <a href="{{ $sHref }}" target="_blank" rel="noopener noreferrer" title="{{ .name }}" aria-label="{{ .name }}">
           {{- partial "social-icon.html" .icon -}}
         </a>
       {{- end -}}

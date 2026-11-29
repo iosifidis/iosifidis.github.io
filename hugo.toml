@@ -60,9 +60,21 @@ enableRobotsTXT = true
     icon = "youtube"
     url = "https://www.youtube.com/channel/UCVig1YKl-BgxvNxIwnpSlYg?sub_confirmation=1"
   [[params.social]]
+    name = "Flickr"
+    icon = "flickr"
+    url = "https://www.flickr.com/photos/eiosifidis/albums"
+  [[params.social]]
     name = "GitLab"
     icon = "gitlab"
     url = "https://gitlab.com/iosifidis"
+  [[params.social]]
+    name = "Reddit"
+    icon = "reddit"
+    url = "https://www.reddit.com/user/eiosifidis/"
+  [[params.social]]
+    name = "Pinterest"
+    icon = "pinterest"
+    url = "https://gr.pinterest.com/iefstathios"
   [[params.social]]
     name = "RSS"
     icon = "rss"

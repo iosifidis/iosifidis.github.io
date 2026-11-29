@@ -1,25 +1,14 @@
-<div class="header-brand-bar">
-  <div class="container header-brand-inner">
-    <a class="site-logo" href="{{ .Site.Home.RelPermalink }}">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-logo" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">
       {{- with .Site.Params.logo -}}
         {{- $logoSrc := . -}}
         {{- if and (strings.HasPrefix $logoSrc "/") (not (strings.HasPrefix $logoSrc "//")) -}}
           {{- $logoSrc = strings.TrimPrefix "/" $logoSrc | relURL -}}
         {{- end -}}
-        <img src="{{ $logoSrc | safeURL }}" alt="{{ $.Site.Title }}" width="44" height="39">
+        <img src="{{ $logoSrc | safeURL }}" alt="{{ $.Site.Title }}" width="32" height="32">
       {{- end -}}
-      <span class="site-brand-wrap">
-        <span class="site-brand-text">{{ .Site.Title }}</span>
-        {{- with .Site.Params.description -}}
-          <span class="site-brand-desc">{{ . | truncate 95 }}</span>
-        {{- end -}}
-      </span>
     </a>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="container header-inner">
     <nav class="site-nav" aria-label="Primary">
       <button
         class="menu-button"
