@@ -1,6 +1,7 @@
 :root {
   --color-topbar: #004b87;
   --color-nav: #1c1c1c;
+  --color-section-bar: #1c1c1c;
   --color-accent: #0073aa;
   --color-accent-hover: #005b87;
   --color-bg: #f4f6f8;
@@ -853,7 +854,7 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #e9edf2;
+  background: var(--color-section-bar);
   border-radius: 2px;
   margin-block-end: 1rem;
   overflow: clip;
@@ -870,12 +871,28 @@ a:hover {
   letter-spacing: 0.04em;
 }
 
-.section-bar-more,
+.section-bar-more {
+  padding: 0.25rem 0.65rem;
+  margin-inline-end: 0.45rem;
+  background: var(--color-accent);
+  color: #ffffff;
+  border-radius: 2px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.section-bar-more:hover {
+  background: var(--color-accent-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+
 .section-bar-count {
   padding-inline-end: 0.8rem;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--color-muted);
+  color: #cbd5e1;
 }
 
 /* Grids & Cards */
@@ -944,6 +961,12 @@ a:hover {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.post-card:hover .post-thumb,
+.horiz-card:hover .post-thumb {
+  transform: scale(1.03);
 }
 
 .post-thumb--placeholder {
