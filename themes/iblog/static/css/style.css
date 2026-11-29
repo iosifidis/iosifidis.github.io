@@ -360,10 +360,41 @@ a:hover {
   white-space: normal;
 }
 
-.mega-grid {
+.site-header.is-wide .mega-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1rem;
+}
+
+.site-header:not(.is-wide) .mega-panel {
+  padding-block: 0.25rem 0.5rem;
+}
+
+.site-header:not(.is-wide) .mega-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.site-header:not(.is-wide) .mega-thumb {
+  display: none;
+}
+
+.site-header:not(.is-wide) .mega-card {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.84rem;
+}
+
+.site-header:not(.is-wide) .mega-title {
+  display: block;
+  -webkit-line-clamp: unset;
+}
+
+.site-header:not(.is-wide) .mega-footer {
+  text-align: start;
+  margin-block-start: 0.35rem;
+  padding-inline-start: 0.6rem;
+  font-weight: 600;
 }
 
 .mega-card {
