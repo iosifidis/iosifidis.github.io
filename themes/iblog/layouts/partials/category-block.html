@@ -42,11 +42,7 @@
           <article class="horiz-card">
             <a href="{{ .RelPermalink }}" class="horiz-thumb-wrap">
               {{- with .Params.featured_image -}}
-                {{- $imgSrc := . -}}
-                {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
-                  {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
-                {{- end -}}
-                <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" class="post-thumb" loading="lazy">
+                <img src="{{ partial "resolve-url.html" . }}" alt="{{ $page.Title }}" class="post-thumb" loading="lazy">
               {{- else -}}
                 <div class="post-thumb post-thumb--placeholder"><span>{{ substr .Title 0 1 }}</span></div>
               {{- end -}}

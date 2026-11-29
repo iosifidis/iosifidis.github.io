@@ -53,4 +53,4 @@ author: "Efstathios Iosifidis"
 \- Desktop/laptop: openSUSE Tumbleweed 64bit με GNOME ή KDE  
 \- Παλιό 32bit Desktop: openSUSE Tumbleweed 32bit με XFCE, LXDE, MATE ή Enlightenment (εξαρτάται τον χρήστη)  
   
-Ότι και να επιλέξεις, μπορείς να ακολουθήσεις έναν [οδηγό πρώτων ενεργειών μετά την εγκατάσταση του Leap](</2015/11/opensuse-leap-421-energeies.html>).
+Ότι και να επιλέξεις, μπορείς να ακολουθήσεις έναν [οδηγό πρώτων ενεργειών μετά την εγκατάσταση του Leap](</2015/11/opensuse-leap.html>).

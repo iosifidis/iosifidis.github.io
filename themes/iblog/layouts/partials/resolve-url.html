@@ -1,0 +1,5 @@
+{{- $u := . | default "" -}}
+{{- if and (strings.HasPrefix $u "/") (not (strings.HasPrefix $u "//")) -}}
+  {{- $u = strings.TrimPrefix "/" $u | relURL -}}
+{{- end -}}
+{{- $u | safeURL -}}

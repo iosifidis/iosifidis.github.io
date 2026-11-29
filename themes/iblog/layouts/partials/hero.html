@@ -19,11 +19,7 @@
         <article class="{{ $slot }}">
           <a href="{{ $p.RelPermalink }}" class="hero-link">
             {{- with $p.Params.featured_image -}}
-              {{- $imgSrc := . -}}
-              {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
-                {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
-              {{- end -}}
-              <img src="{{ $imgSrc | safeURL }}" alt="{{ $p.Title }}" class="hero-img"{{ if eq $i 0 }} fetchpriority="high"{{ end }}>
+              <img src="{{ partial "resolve-url.html" . }}" alt="{{ $p.Title }}" class="hero-img">
             {{- else -}}
               <div class="hero-img hero-placeholder"></div>
             {{- end -}}
@@ -47,10 +43,7 @@
   {{- range $pool -}}
     {{- $img := "" -}}
     {{- with .Params.featured_image -}}
-      {{- $img = . -}}
-      {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
-        {{- $img = strings.TrimPrefix "/" $img | relURL -}}
-      {{- end -}}
+      {{- $img = printf "%s" (partial "resolve-url.html" .) -}}
     {{- end -}}
     {{- $cat := "" -}}
     {{- with index (.GetTerms "categories") 0 -}}

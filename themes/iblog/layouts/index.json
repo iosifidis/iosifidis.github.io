@@ -5,10 +5,7 @@
   {{- if $i }},{{ end -}}
   {{- $img := "" -}}
   {{- with $p.Params.featured_image -}}
-    {{- $img = . -}}
-    {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
-      {{- $img = strings.TrimPrefix "/" $img | relURL -}}
-    {{- end -}}
+    {{- $img = printf "%s" (partial "resolve-url.html" .) -}}
   {{- end -}}
   {
     "title": {{ $p.Title | jsonify }},

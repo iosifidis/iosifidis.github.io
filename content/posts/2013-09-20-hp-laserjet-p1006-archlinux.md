@@ -15,7 +15,7 @@ author: "Efstathios Iosifidis"
 
 ![](http://www.hpcenter.net/img/product/818-1349160916.jpg)  
   
-Είδαμε την πλήρη [εγκατάσταση του Arch Linux](</2013/09/arch-linux-2013-09-01.html>). Προσωπικά έχω και τον εκτυπωτή HP LaserJet P1006. Πως θα τον κάνω να δουλέψει; Ακολούθησα κάποια βήματα που βρήκα αρχικά στο [link](<https://bbs.archlinux.org/viewtopic.php?id=163680>) αλλά νομίζω την πλήρη λύση δώθηκε στο [link](<http://superuser.com/questions/490713/arch-linux-cannot-start-cups-service-with-systemd>) σχετικά με το systemd.  
+Είδαμε την πλήρη [εγκατάσταση του Arch Linux](</2013/09/arch-linux-egatastasi.html>). Προσωπικά έχω και τον εκτυπωτή HP LaserJet P1006. Πως θα τον κάνω να δουλέψει; Ακολούθησα κάποια βήματα που βρήκα αρχικά στο [link](<https://bbs.archlinux.org/viewtopic.php?id=163680>) αλλά νομίζω την πλήρη λύση δώθηκε στο [link](<http://superuser.com/questions/490713/arch-linux-cannot-start-cups-service-with-systemd>) σχετικά με το systemd.  
   
 1\. Αρχικά εγκαταστήστε τα _hplip_ και _hplip-plugin_ από το AUR.  
 yaourt -S hplip hplip-plugin   

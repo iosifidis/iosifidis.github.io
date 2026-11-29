@@ -1,12 +1,20 @@
 /**
- * Cloudflare Worker for iBlog page view counter & Top Popular Posts.
+ * Cloudflare Worker for iBlog page view counter & Top Popular Posts (D1-backed).
  *
  * Bindings required in Cloudflare Dashboard:
- *   - KV Namespace binding name: VIEWS
+ *   - D1 Database binding name: DB
+ *
+ * Table schema (run once in Cloudflare D1 Console):
+ *   CREATE TABLE IF NOT EXISTS page_views (
+ *     slug TEXT PRIMARY KEY,
+ *     views INTEGER NOT NULL DEFAULT 0,
+ *     updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+ *   );
  *
  * Endpoints:
- *   - POST /hit?slug=/2026/11/example.html/   -> increments view count
- *   - GET  /top?limit=3                       -> returns top N posts sorted by views
+ *   - POST /hit?slug=/2026/11/example.html/   -> atomic increment (rate-limited per IP)
+ *   - GET  /top?limit=3                       -> top N posts sorted by views
+ *   - GET  /stats                             -> total views + top 50 posts
  */
 
 const ALLOWED_ORIGINS = new Set([
@@ -37,6 +45,19 @@ function jsonResponse(data, status, request, extraHeaders = {}) {
   });
 }
 
+async function isRateLimited(request, slug) {
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const cache = caches.default;
+  const keyUrl = `https://rate-limit.internal/${encodeURIComponent(ip)}/${encodeURIComponent(slug)}`;
+  const cached = await cache.match(keyUrl);
+  if (cached) return true;
+  await cache.put(
+    keyUrl,
+    new Response("1", { headers: { "Cache-Control": "max-age=30" } })
+  );
+  return false;
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") {
@@ -51,38 +72,56 @@ export default {
         return jsonResponse({ error: "Invalid slug" }, 400, request);
       }
 
-      // Normalize: strip /iblog prefix if ever sent, ensure leading slash
       const slug = "/" + rawSlug.replace(/^\/iblog\//, "").replace(/^\/+/, "");
-      const key = `views:${slug}`;
-      const current = Number((await env.VIEWS.get(key)) || "0");
-      const next = current + 1;
-      await env.VIEWS.put(key, String(next));
+      if (await isRateLimited(request, slug)) {
+        return jsonResponse({ slug, rateLimited: true }, 200, request);
+      }
 
-      return jsonResponse({ slug, views: next }, 200, request);
+      const row = await env.DB.prepare(
+        `INSERT INTO page_views (slug, views, updated_at)
+         VALUES (?, 1, CURRENT_TIMESTAMP)
+         ON CONFLICT(slug) DO UPDATE SET
+           views = views + 1,
+           updated_at = CURRENT_TIMESTAMP
+         RETURNING views`
+      )
+        .bind(slug)
+        .first();
+
+      return jsonResponse({ slug, views: row?.views ?? 1 }, 200, request);
     }
 
     if (url.pathname === "/top" && request.method === "GET") {
       const limit = Math.min(Math.max(Number(url.searchParams.get("limit") || "3"), 1), 100);
-      const entries = [];
-      let cursor;
+      const { results } = await env.DB.prepare(
+        "SELECT slug, views FROM page_views ORDER BY views DESC LIMIT ?"
+      )
+        .bind(limit)
+        .all();
 
-      do {
-        const list = await env.VIEWS.list({ prefix: "views:", cursor });
-        const values = await Promise.all(list.keys.map((k) => env.VIEWS.get(k.name)));
-        list.keys.forEach((k, i) => {
-          entries.push({
-            slug: k.name.slice("views:".length),
-            views: Number(values[i] || "0"),
-          });
-        });
-        cursor = list.list_complete ? undefined : list.cursor;
-      } while (cursor);
-
-      entries.sort((a, b) => b.views - a.views);
-
-      return jsonResponse(entries.slice(0, limit), 200, request, {
+      return jsonResponse(results || [], 200, request, {
         "Cache-Control": "public, max-age=60",
       });
+    }
+
+    if (url.pathname === "/stats" && request.method === "GET") {
+      const totalRow = await env.DB.prepare(
+        "SELECT COUNT(*) AS pages, COALESCE(SUM(views), 0) AS total_views FROM page_views"
+      ).first();
+      const { results } = await env.DB.prepare(
+        "SELECT slug, views, updated_at FROM page_views ORDER BY views DESC LIMIT 50"
+      ).all();
+
+      return jsonResponse(
+        {
+          pages: totalRow?.pages ?? 0,
+          totalViews: totalRow?.total_views ?? 0,
+          top: results || [],
+        },
+        200,
+        request,
+        { "Cache-Control": "public, max-age=30" }
+      );
     }
 
     return jsonResponse({ error: "Not found" }, 404, request);

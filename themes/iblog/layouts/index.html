@@ -23,11 +23,7 @@
           <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ add $i 1 }} από {{ $total }}" data-marker-name="Μετάβαση στη διαφάνεια {{ add $i 1 }}">
             <a href="{{ $page.RelPermalink }}" class="spotlight-link">
               {{- with $page.Params.featured_image -}}
-                {{- $imgSrc := . -}}
-                {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
-                  {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
-                {{- end -}}
-                <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" class="spotlight-img"{{ if gt $i 0 }} loading="lazy" fetchpriority="low"{{ end }}>
+                <img src="{{ partial "resolve-url.html" . }}" alt="{{ $page.Title }}" class="spotlight-img"{{ if gt $i 0 }} loading="lazy" fetchpriority="low"{{ end }}>
               {{- else -}}
                 <div class="spotlight-img hero-placeholder"></div>
               {{- end -}}
@@ -49,14 +45,12 @@
 
         <p class="visually-hidden" role="status" aria-live="polite"></p>
         <nav class="carousel-markers" aria-label="Επιλογή διαφάνειας"></nav>
+
         {{- $cPoolData := slice -}}
         {{- range first 40 $posts -}}
           {{- $img := "" -}}
           {{- with .Params.featured_image -}}
-            {{- $img = . -}}
-            {{- if and (strings.HasPrefix $img "/") (not (strings.HasPrefix $img "//")) -}}
-              {{- $img = strings.TrimPrefix "/" $img | relURL -}}
-            {{- end -}}
+            {{- $img = printf "%s" (partial "resolve-url.html" .) -}}
           {{- end -}}
           {{- $cat := "" -}}
           {{- with index (.GetTerms "categories") 0 -}}
@@ -68,34 +62,32 @@
       </section>
       {{- end -}}
 
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "nextcloud" "title" "NEXTCLOUD" "layout" "featured-plus-list" "limit" 5) -}}
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "opensuse" "title" "OPENSUSE" "layout" "grid3" "limit" 3) -}}
-
-      <div class="dual-blocks">
-        {{- partial "category-block.html" (dict "Site" .Site "slug" "ubuntu" "title" "UBUNTU" "layout" "stacked" "limit" 3) -}}
-        {{- partial "category-block.html" (dict "Site" .Site "slug" "fedora" "title" "FEDORA" "layout" "stacked" "limit" 3) -}}
-      </div>
-
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "onlyoffice" "title" "ONLYOFFICE" "layout" "horizontal-list" "limit" 3) -}}
-
-      <section class="cat-block">
-        <div class="section-bar">
-          <h2 class="section-bar-title">ΠΡΟΣΦΑΤΕΣ ΑΝΑΡΤΗΣΕΙΣ</h2>
-          <a class="section-bar-more" href="{{ "posts/" | relURL }}">ΕΜΦΑΝΙΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ &rsaquo;</a>
-        </div>
-        <div class="grid-2">
-          {{- range first 6 $posts -}}
-            {{- partial "post-card.html" (dict "page" . "showExcerpt" false) -}}
-          {{- end -}}
-        </div>
-        <div class="load-more-wrap">
-          <a href="{{ "posts/" | relURL }}" class="btn-primary">Περισσότερες αναρτήσεις</a>
-        </div>
-      </section>
-
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "community" "title" "COMMUNITY" "layout" "grid3" "limit" 3) -}}
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "conference" "title" "CONFERENCE" "layout" "grid3" "limit" 3) -}}
-      {{- partial "category-block.html" (dict "Site" .Site "slug" "tutorial" "title" "TUTORIALS" "layout" "grid3" "limit" 3) -}}
+      {{- range .Site.Data.homepage.sections -}}
+        {{- if eq .type "category" -}}
+          {{- partial "category-block.html" (dict "Site" $.Site "slug" .slug "title" .title "layout" .layout "limit" .limit) -}}
+        {{- else if eq .type "dual" -}}
+          <div class="dual-blocks">
+            {{- range .items -}}
+              {{- partial "category-block.html" (dict "Site" $.Site "slug" .slug "title" .title "layout" .layout "limit" .limit) -}}
+            {{- end -}}
+          </div>
+        {{- else if eq .type "recent" -}}
+          <section class="cat-block">
+            <div class="section-bar">
+              <h2 class="section-bar-title">{{ .title }}</h2>
+              <a class="section-bar-more" href="{{ "posts/" | relURL }}">ΕΜΦΑΝΙΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ &rsaquo;</a>
+            </div>
+            <div class="grid-2">
+              {{- range first (.limit | default 6) $posts -}}
+                {{- partial "post-card.html" (dict "page" . "showExcerpt" false) -}}
+              {{- end -}}
+            </div>
+            <div class="load-more-wrap">
+              <a href="{{ "posts/" | relURL }}" class="btn-primary">Περισσότερες αναρτήσεις</a>
+            </div>
+          </section>
+        {{- end -}}
+      {{- end -}}
     </div>
 
     {{- partial "sidebar.html" . -}}

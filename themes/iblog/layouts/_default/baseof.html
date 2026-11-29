@@ -14,6 +14,8 @@
 
   {{- partial "footer.html" . -}}
   {{- partial "search-dialog.html" . -}}
-  <script src="{{ "js/main.js" | relURL }}?v={{ now.Unix }}" defer></script>
+  {{- partial "consent-banner.html" . -}}
+  {{- $js := resources.Get "js/main.js" | js.Build (dict "minify" hugo.IsProduction) | fingerprint -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 </body>
 </html>

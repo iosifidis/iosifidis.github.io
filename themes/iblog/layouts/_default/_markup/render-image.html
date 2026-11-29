@@ -1,7 +1,4 @@
-{{- $src := .Destination -}}
-{{- if and (strings.HasPrefix $src "/") (not (strings.HasPrefix $src "//")) -}}
-  {{- $src = strings.TrimPrefix "/" $src | relURL -}}
-{{- end -}}
+{{- $src := partial "resolve-url.html" .Destination -}}
 {{- $title := .Title -}}
 {{- $style := "" -}}
 {{- if hasPrefix $title "width=" -}}
@@ -9,4 +6,4 @@
   {{- $style = printf "width: %s; height: auto;" $w -}}
   {{- $title = "" -}}
 {{- end -}}
-<img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with $title }} title="{{ . }}"{{ end }}{{ with $style }} style="{{ . | safeCSS }}"{{ end }} loading="lazy" />
+<img src="{{ $src }}" alt="{{ .Text }}"{{ with $title }} title="{{ . }}"{{ end }}{{ with $style }} style="{{ . | safeCSS }}"{{ end }} loading="lazy" />

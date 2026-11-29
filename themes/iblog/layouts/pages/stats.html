@@ -1,0 +1,66 @@
+{{- define "main" -}}
+<div class="container site-shell">
+  <div class="main-col">
+    <article class="single-article">
+      <header class="article-header">
+        <h1 class="article-title">{{ .Title }}</h1>
+      </header>
+      <div id="stats-dashboard" data-endpoint="{{ .Site.Params.viewsEndpoint }}" data-index-url="{{ "index.json" | relURL }}">
+        <p id="stats-summary">Φόρτωση στατιστικών...</p>
+        <table class="stats-table" id="stats-table" hidden>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Άρθρο</th>
+              <th>Επισκέψεις</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </article>
+  </div>
+  {{- partial "sidebar.html" . -}}
+</div>
+<script>
+(async function () {
+  const root = document.getElementById("stats-dashboard");
+  if (!root) return;
+  const ep = (root.dataset.endpoint || "").replace(/\/+$/, "");
+  const idxUrl = root.dataset.indexUrl || "/index.json";
+  const summaryEl = document.getElementById("stats-summary");
+  const tableEl = document.getElementById("stats-table");
+  const tbody = tableEl?.querySelector("tbody");
+  if (!ep || !summaryEl || !tableEl || !tbody) {
+    if (summaryEl) summaryEl.textContent = "Δεν έχει ρυθμιστεί viewsEndpoint στο hugo.toml.";
+    return;
+  }
+  try {
+    const [statsRes, idxRes] = await Promise.all([fetch(`${ep}/stats`), fetch(idxUrl)]);
+    if (!statsRes.ok) throw new Error("Worker error");
+    const stats = await statsRes.json();
+    const posts = idxRes.ok ? await idxRes.json() : [];
+    const bySlug = new Map(posts.map((p) => [p.slug, p]));
+    summaryEl.textContent = `Συνολικές επισκέψεις: ${stats.totalViews || 0} σε ${stats.pages || 0} σελίδες.`;
+    (stats.top || []).forEach((row, i) => {
+      const tr = document.createElement("tr");
+      const post = bySlug.get(row.slug);
+      const tdIdx = document.createElement("td");
+      tdIdx.textContent = String(i + 1);
+      const tdTitle = document.createElement("td");
+      const a = document.createElement("a");
+      a.href = post ? post.url : row.slug;
+      a.textContent = post ? post.title : row.slug;
+      tdTitle.appendChild(a);
+      const tdViews = document.createElement("td");
+      tdViews.textContent = String(row.views);
+      tr.append(tdIdx, tdTitle, tdViews);
+      tbody.appendChild(tr);
+    });
+    tableEl.hidden = false;
+  } catch (err) {
+    summaryEl.textContent = "Αποτυχία φόρτωσης στατιστικών (βεβαιωθείτε ότι έχει γίνει η αναβάθμιση του Worker σε D1).";
+  }
+})();
+</script>
+{{- end -}}

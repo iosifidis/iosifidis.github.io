@@ -179,25 +179,22 @@
 
 ## 5. Αλλαγή Κατηγοριών στην Αρχική Σελίδα (Εκτός Πρόσφατων, Mega Menu & Carousel)
 
-Οι ενότητες κατηγοριών που εμφανίζονται στην αρχική σελίδα (`Nextcloud`, `openSUSE`, `Ubuntu`, `Fedora`, `ONLYOFFICE`, `Community`, `Conference`, `Tutorials`) ορίζονται στο αρχείο `themes/iblog/layouts/index.html`.
+Οι ενότητες κατηγοριών της αρχικής σελίδας (`Nextcloud`, `openSUSE`, `Ubuntu`, `Fedora`, `ONLYOFFICE`, `Community`, `Conference`, `Tutorials`) ορίζονται πλέον καθαρά στο αρχείο δεδομένων [`data/homepage.yaml`](data/homepage.yaml):
 
-Κάθε ενότητα καλεί το `category-block.html` με 4 παραμέτρους:
-
-```go-html-template
-{{- partial "category-block.html" (dict "Site" .Site "slug" "opensuse" "title" "OPENSUSE" "layout" "grid3" "limit" 3) -}}
+```yaml
+  - type: "category"
+    slug: "opensuse"
+    title: "OPENSUSE"
+    layout: "grid3"
+    limit: 3
 ```
 
 - **`slug`**: Το slug της κατηγορίας/tag **με πεζά γράμματα και παύλες** αντί για κενά (π.χ. `"arch-linux"`, `"raspberry-pi"`, `"kde"`, `"gnu-health"`).
 - **`title`**: Ο τίτλος που εμφανίζεται στο μπλε πλαίσιο αριστερά της μπάρας (π.χ. `"ARCH LINUX"`).
 - **`limit`**: Πόσα άρθρα θα εμφανίζει η ενότητα.
-- **`layout`**: Η διάταξη της ενότητας:
-  - `"featured-plus-list"` — 1 μεγάλο άρθρο αριστερά + λίστα μικρών δεξιά (π.χ. `limit` 5)
-  - `"grid3"` — Πλέγμα 3 στηλών (π.χ. `limit` 3)
-  - `"grid2"` — Πλέγμα 2 στηλών με περίληψη (π.χ. `limit` 2)
-  - `"stacked"` — 1 μεγάλο επάνω + μικρά από κάτω (χρησιμοποιείται στις 2 στήλες πλάι-πλάι μέσα στο `<div class="dual-blocks">`)
-  - `"horizontal-list"` — Οριζόντιες κάρτες η μία κάτω από την άλλη (π.χ. `limit` 3)
+- **`layout`**: Η διάταξη της ενότητας (`"featured-plus-list"`, `"grid3"`, `"grid2"`, `"stacked"`, `"horizontal-list"`).
 
-**Παράδειγμα:** Για να αλλάξετε την ενότητα `FEDORA` σε `ARCH LINUX`, αλλάζετε το `"slug" "fedora" "title" "FEDORA"` σε `"slug" "arch-linux" "title" "ARCH LINUX"`.
+**Παράδειγμα:** Για να αλλάξετε την ενότητα `FEDORA` σε `ARCH LINUX`, αλλάζετε το `slug: "fedora"` / `title: "FEDORA"` σε `slug: "arch-linux"` / `title: "ARCH LINUX"` στο `data/homepage.yaml`.
 
 ---
 
@@ -266,35 +263,28 @@ communities:
 
 ## 9. Δεξιά Μπάρα (Sidebar Boxes / Widgets)
 
-Τα πλαίσια («διαφημίσεις» / badges / widgets) στη δεξιά στήλη βρίσκονται στο αρχείο [`themes/iblog/layouts/partials/sidebar.html`](themes/iblog/layouts/partials/sidebar.html).
-
-Κάθε box ακολουθεί αυτή την απλή δομή:
-
-```html
-  <section class="widget">
-    <h2 class="widget-title">ΤΙΤΛΟΣ ΤΟΥ BOX</h2>
-    <div class="widget-body center-text">
-      <!-- Εδώ μπαίνει οποιοσδήποτε κώδικας HTML, εικόνα, banner ή script -->
-    </div>
-  </section>
-```
+Τα πλαίσια («διαφημίσεις» / badges / widgets) στη δεξιά στήλη ορίζονται πλέον στο αρχείο δεδομένων [`data/sidebar.yaml`](data/sidebar.yaml) (χωρίς να αγγίζετε κώδικα του θέματος).
 
 ### Πώς προσθέτω νέο box:
-1. Ανοίξτε το `themes/iblog/layouts/partials/sidebar.html`.
-2. Επικολλήστε το παραπάνω `<section class="widget">...</section>` στη θέση που θέλετε (π.χ. στην κορυφή ή κάτω από άλλο widget).
-3. Βάλτε τον τίτλο στο `<h2 class="widget-title">...</h2>` και τον κώδικα/HTML μέσα στο `<div class="widget-body center-text">`.
-   - **Παράδειγμα με τοπική εικόνα + σύνδεσμο** (προσοχή: χωρίς `/` στην αρχή μέσα στο `relURL`):
-     ```html
-     <a href="https://example.com" target="_blank" rel="noopener noreferrer">
-       <img src="{{ "images/events/banner.png" | relURL }}" alt="Περιγραφή" loading="lazy" class="sidebar-img">
-     </a>
-     ```
-   - **Παράδειγμα με εξωτερικό HTML / embed κώδικα (όπως το PayPal με εικονίδια καρτών):**
-     Μπορείτε να επικολλήσετε απευθείας τον HTML κώδικα μέσα στο `<div class="widget-body center-text">...</div>`.
+Ανοίξτε το `data/sidebar.yaml` και προσθέστε ένα νέο block στη θέση που θέλετε:
+- **Με εικόνα + σύνδεσμο:**
+  ```yaml
+  - type: "image"
+    title: "ΤΙΤΛΟΣ ΤΟΥ BOX"
+    url: "https://example.com"
+    image: "/images/events/banner.png"
+    alt: "Περιγραφή"
+  ```
+- **Με ελεύθερο HTML / embed κώδικα:**
+  ```yaml
+  - type: "html"
+    title: "ΤΙΤΛΟΣ ΤΟΥ BOX"
+    html: '<p>Οποιοσδήποτε HTML κώδικας</p>'
+  ```
 
 ### Πώς αφαιρώ ή αλλάζω σειρά σε ένα box:
-- **Αφαίρεση:** Διαγράψτε ολόκληρο το αντίστοιχο `<section class="widget"> ... </section>`.
-- **Αλλαγή σειράς:** Μετακινήστε το `<section class="widget"> ... </section>` πιο πάνω ή πιο κάτω μέσα στο `sidebar.html`.
+- **Αφαίρεση:** Διαγράψτε το αντίστοιχο `- type: ...` block από το `data/sidebar.yaml`.
+- **Αλλαγή σειράς:** Μετακινήστε το block πιο πάνω ή πιο κάτω μέσα στο `data/sidebar.yaml`.
 
 ---
 
@@ -402,10 +392,11 @@ sudo zypper dup
      ```markdown
      ![Περιγραφή εικόνας](/images/opensuse/screenshot.png)
      ```
-   - Μικρότερο μέγεθος (π.χ. `50%` ή `400px`) προσθέτοντας `"width=..."`:
+   - Μικρότερο μέγεθος (π.χ. `50%` ή `400px`) με shortcode:
      ```markdown
-     ![Περιγραφή εικόνας](/images/opensuse/screenshot.png "width=50%")
+     {{</* img src="/images/opensuse/screenshot.png" alt="Περιγραφή εικόνας" width="50%" */>}}
      ```
+     *(Υποστηρίζεται επίσης και το `![Περιγραφή](/images/opensuse/screenshot.png "width=50%")`.)*
 
 ### 12.5 Εισαγωγή βίντεο YouTube & Embedded κώδικα
 Επειδή το `unsafe = true` είναι ενεργό στο `hugo.toml`, μπορείτε να επικολλάτε **απευθείας** οποιονδήποτε embed κώδικα HTML (`<iframe>`, `<script>`, φόρμες, CodePen, PeerTube κ.λπ.) μέσα στο `.md` αρχείο (αφήνοντας μια κενή γραμμή πριν και μετά):
@@ -443,18 +434,26 @@ sudo zypper dup
 
 ---
 
-## 14. Google Analytics 4 & Google Search Console
+## 14. Analytics (Cloudflare Web Analytics + GA4 με GDPR) & Search Console
 
-### 14.1 Google Analytics 4 (GA4)
-1. Στο [Google Analytics](https://analytics.google.com/), πηγαίνετε **Admin → Data Streams → Web** και αντιγράψτε το **Measurement ID** (έχει τη μορφή `G-XXXXXXXXXX`).
+### 14.1 Cloudflare Web Analytics (χωρίς cookies, πάντα ενεργό)
+1. Στο Cloudflare Dashboard → **Analytics & Logs → Web Analytics**, προσθέστε το site σας και αντιγράψτε το **Site Token**.
+2. Βάλτε το στο `hugo.toml`:
+   ```toml
+   [params]
+     cloudflareAnalyticsToken = "ΤΟ_TOKEN_ΣΑΣ"
+   ```
+
+### 14.2 Google Analytics 4 (GA4 — με banner συγκατάθεσης GDPR)
+1. Στο [Google Analytics](https://analytics.google.com/), πηγαίνετε **Admin → Data Streams → Web** και αντιγράψτε το **Measurement ID** (`G-XXXXXXXXXX`).
 2. Βάλτε το στο `hugo.toml` κάτω από `[params]`:
    ```toml
    [params]
      googleAnalyticsId = "G-XXXXXXXXXX"
    ```
-3. Όταν το `googleAnalyticsId` είναι κενό (`""`), δεν φορτώνεται κανένα script.
+3. Όταν συμπληρωθεί, εμφανίζεται διακριτικό banner στο κάτω μέρος. Το GA4 φορτώνεται **μόνο** αν ο επισκέπτης πατήσει «Αποδοχή».
 
-### 14.2 Google Search Console
+### 14.3 Google Search Console
 1. Στο [Google Search Console](https://search.google.com/search-console), πατήστε **Add property → URL prefix** (π.χ. `https://iosifidis.github.io/iblog/` ή αργότερα `https://iosifidis.github.io/`).
 2. Στη μέθοδο επιβεβαίωσης επιλέξτε **HTML tag** (`<meta name="google-site-verification" content="ΚΩΔΙΚΟΣ" />`).
 3. Αντιγράψτε **μόνο** τον κωδικό μέσα στο `content="..."` και βάλτε τον στο `hugo.toml`:

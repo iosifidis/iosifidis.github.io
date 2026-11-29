@@ -50,6 +50,11 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
 
+      - name: Check internal links and assets
+        run: |
+          BASE_PATH=$(python3 -c 'import urllib.parse, sys; print(urllib.parse.urlparse(sys.argv[1]).path.rstrip("/"))' "${{ steps.pages.outputs.base_url }}")
+          python3 scripts/check_links.py --dir ./public --base-path "$BASE_PATH"
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

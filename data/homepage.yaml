@@ -1,0 +1,51 @@
+sections:
+  - type: "category"
+    slug: "nextcloud"
+    title: "NEXTCLOUD"
+    layout: "featured-plus-list"
+    limit: 5
+
+  - type: "category"
+    slug: "opensuse"
+    title: "OPENSUSE"
+    layout: "grid3"
+    limit: 3
+
+  - type: "dual"
+    items:
+      - slug: "ubuntu"
+        title: "UBUNTU"
+        layout: "stacked"
+        limit: 3
+      - slug: "fedora"
+        title: "FEDORA"
+        layout: "stacked"
+        limit: 3
+
+  - type: "category"
+    slug: "onlyoffice"
+    title: "ONLYOFFICE"
+    layout: "horizontal-list"
+    limit: 3
+
+  - type: "recent"
+    title: "ΠΡΟΣΦΑΤΕΣ ΑΝΑΡΤΗΣΕΙΣ"
+    limit: 6
+
+  - type: "category"
+    slug: "community"
+    title: "COMMUNITY"
+    layout: "grid3"
+    limit: 3
+
+  - type: "category"
+    slug: "conference"
+    title: "CONFERENCE"
+    layout: "grid3"
+    limit: 3
+
+  - type: "category"
+    slug: "tutorial"
+    title: "TUTORIALS"
+    layout: "grid3"
+    limit: 3

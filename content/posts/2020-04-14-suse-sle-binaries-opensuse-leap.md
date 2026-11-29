@@ -14,7 +14,7 @@ author: "Efstathios Iosifidis"
 ---
 
 [![openSUSE Leap](/images/opensuse/JustLeap.png)](</categories/opensuse/>)  
-Η SUSE έστειλε μια [πρόταση στην κοινότητα του openSUSE](<https://lists.opensuse.org/opensuse-project/2020-04/msg00002.html>) σχετικά με την προσέγγιση των πηγών κώδικα τόσο του SUSE Linux Enterprise όσο και του [openSUSE Leap](</categories/leap/>). Η πρόταση περιλαμβάνει τα SLE binaries για την έκδοση της κοινότητας.  
+Η SUSE έστειλε μια [πρόταση στην κοινότητα του openSUSE](<https://lists.opensuse.org/opensuse-project/2020-04/msg00002.html>) σχετικά με την προσέγγιση των πηγών κώδικα τόσο του SUSE Linux Enterprise όσο και του [openSUSE Leap](</categories/opensuse-leap/>). Η πρόταση περιλαμβάνει τα SLE binaries για την έκδοση της κοινότητας.  
   
 Η προσέγγιση των πηγών κώδικα πιο κοντά ώστε να παρέχουν πλήρη συμβατότητα παρέχει αρκετά πλεονεκτήματα στην κοινότητα, όπως η χρήση κώδικα υψηλότερης ποιότητας λόγω του καθαρισμού των αρχείων spec, η βελτίωση της σχέσης μεταξύ των δύο διανομών, η ευκολότερη αναφορά σφαλμάτων, λιγότερες ροές κώδικα για τη συντήρηση, διεξοδική δοκιμή πακέτων και συμπερίληψη υποστηριζόμενων αρχιτεκτονικών SLE όπως s390x.  
   

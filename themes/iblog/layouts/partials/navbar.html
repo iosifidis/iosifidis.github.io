@@ -2,11 +2,7 @@
   <div class="container header-inner">
     <a class="site-logo" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">
       {{- with .Site.Params.logo -}}
-        {{- $logoSrc := . -}}
-        {{- if and (strings.HasPrefix $logoSrc "/") (not (strings.HasPrefix $logoSrc "//")) -}}
-          {{- $logoSrc = strings.TrimPrefix "/" $logoSrc | relURL -}}
-        {{- end -}}
-        <img src="{{ $logoSrc | safeURL }}" alt="{{ $.Site.Title }}" width="32" height="32">
+        <img src="{{ partial "resolve-url.html" . }}" alt="{{ $.Site.Title }}" width="32" height="32">
       {{- end -}}
     </a>
     <nav class="site-nav" aria-label="Primary">
@@ -49,11 +45,7 @@
                       {{- $page := . -}}
                       <a href="{{ .RelPermalink }}" class="mega-card">
                         {{- with .Params.featured_image -}}
-                          {{- $imgSrc := . -}}
-                          {{- if and (strings.HasPrefix $imgSrc "/") (not (strings.HasPrefix $imgSrc "//")) -}}
-                            {{- $imgSrc = strings.TrimPrefix "/" $imgSrc | relURL -}}
-                          {{- end -}}
-                          <img src="{{ $imgSrc | safeURL }}" alt="{{ $page.Title }}" loading="lazy" fetchpriority="low" class="mega-thumb">
+                          <img src="{{ partial "resolve-url.html" . }}" alt="{{ $page.Title }}" loading="lazy" fetchpriority="low" class="mega-thumb">
                         {{- else -}}
                           <div class="mega-thumb post-thumb--placeholder"><span>{{ substr .Title 0 1 }}</span></div>
                         {{- end -}}

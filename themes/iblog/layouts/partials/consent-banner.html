@@ -1,0 +1,14 @@
+{{- with .Site.Params.googleAnalyticsId -}}
+<aside id="consent-banner" class="consent-banner" role="region" aria-label="Ρυθμίσεις cookies" data-ga-id="{{ . }}" hidden>
+  <div class="container consent-inner">
+    <p class="consent-text">
+      Χρησιμοποιούμε Google Analytics (cookies) μόνο με τη συγκατάθεσή σας για στατιστικά επισκεψιμότητας.
+      <a href="{{ partial "resolve-url.html" "/p/privacypolicy.html" }}">Πολιτική Απορρήτου</a>
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn consent-btn--reject" data-consent="reject">Απόρριψη</button>
+      <button type="button" class="consent-btn consent-btn--accept" data-consent="accept">Αποδοχή</button>
+    </div>
+  </div>
+</aside>
+{{- end -}}

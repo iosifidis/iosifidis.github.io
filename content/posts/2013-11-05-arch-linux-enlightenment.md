@@ -11,9 +11,9 @@ featured_image: "/images/arch/arch-8bit.jpg"
 author: "Efstathios Iosifidis"
 ---
 
-![Εγκατάσταση Enlightenment 17](/images/arch/arch-8bit.jpg) Έχουμε δει στο παρεθόν την εγκατάσταση του [GNOME](</2013/09/arch-linux-2013-09-01.html>) και του [MATE](</2013/10/matedesktop-arch-linux.html>). Σε αυτό το άρθρο θα δούμε πως εγκαθιστούμε το Enlightenment. Την στιγμή αυτή, η έκδοση του Enlightenment είναι η 0.17.4. Υπάρχουν πλήρεις οδηγίες στο [wiki](<https://wiki.archlinux.org/index.php/Enlightenment>). Σε γενικές γραμμές ακολουθούμε τις ίδιες οδηγίες.  
+![Εγκατάσταση Enlightenment 17](/images/arch/arch-8bit.jpg) Έχουμε δει στο παρεθόν την εγκατάσταση του [GNOME](</2013/09/arch-linux-egatastasi.html>) και του [MATE](</2013/10/matedesktop-arch-linux.html>). Σε αυτό το άρθρο θα δούμε πως εγκαθιστούμε το Enlightenment. Την στιγμή αυτή, η έκδοση του Enlightenment είναι η 0.17.4. Υπάρχουν πλήρεις οδηγίες στο [wiki](<https://wiki.archlinux.org/index.php/Enlightenment>). Σε γενικές γραμμές ακολουθούμε τις ίδιες οδηγίες.  
   
-1\. Εγκατάσταση βασικού συστήματος όπως περιγράφεται σε [προηγούμενη ανάρτηση](</2013/09/arch-linux-2013-09-01.html>). Σταματάμε στο σημείο που έχουμε εγκαταστήσει την κάρτα γραφικών μας.  
+1\. Εγκατάσταση βασικού συστήματος όπως περιγράφεται σε [προηγούμενη ανάρτηση](</2013/09/arch-linux-egatastasi.html>). Σταματάμε στο σημείο που έχουμε εγκαταστήσει την κάρτα γραφικών μας.  
 ΠΡΟΟΧΗ: Για δίκτυο χρησιμοποιούμε το Network Manager (οπως περιγράφεται στον οδηγό). Εάν δεν είναι εγκατεστημένο, το εγκαθιστούμε με την εντολή:  
 pacman -S networkmanager network-manager-applet   
   
@@ -53,7 +53,7 @@ ExecStart=-/usr/bin/agetty --autologin (username) --noclear %I 38400 linux
   
 Όπου (username) βάζετε το όνομα χρήστη που θέλετε να μπαίνει αυτόματα.  
   
-4\. Ακολουθούμε τις οδηγίες που περιγράφονται [εδώ](</2013/09/arch-linux-2013-09-01.html>), από το σημείο 6 (που περιγράφει για linux-headers). Στην εγκατάσταση προγραμμάτων, μην επιέγετε αυτά που υποπτεύεστε ότι θα εγκαταστήσουν πχ όλο το GNOME. ΠΧ τερματικό έκανα εγκατάσταση το **terminology** (_yaourt -S terminology_).  
+4\. Ακολουθούμε τις οδηγίες που περιγράφονται [εδώ](</2013/09/arch-linux-egatastasi.html>), από το σημείο 6 (που περιγράφει για linux-headers). Στην εγκατάσταση προγραμμάτων, μην επιέγετε αυτά που υποπτεύεστε ότι θα εγκαταστήσουν πχ όλο το GNOME. ΠΧ τερματικό έκανα εγκατάσταση το **terminology** (_yaourt -S terminology_).  
   
 5\. Στον υπολογιστή που το έκανα εγκατάσταση, αρνιόταν να παίξει ήχος. Την λύση την βρήκα στο [forum του Arch Linux](<https://bbs.archlinux.org/viewtopic.php?id=155804>). Απεγκατέστησα το alsa.  
 pacman -R alsa-utils alsa-oss pulseaudio-alsa   

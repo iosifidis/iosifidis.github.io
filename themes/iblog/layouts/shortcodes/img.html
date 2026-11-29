@@ -1,0 +1,4 @@
+{{- $src := partial "resolve-url.html" (.Get "src") -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $width := .Get "width" | default "" -}}
+<img src="{{ $src }}" alt="{{ $alt }}"{{ with $width }} style="width: {{ . | safeCSS }}; height: auto;"{{ end }} loading="lazy" />

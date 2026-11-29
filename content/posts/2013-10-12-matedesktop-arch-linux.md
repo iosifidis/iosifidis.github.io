@@ -13,7 +13,7 @@ author: "Efstathios Iosifidis"
 
 ![](/images/arch/logos/MATE_trasparent.png)  
   
-Έχουμε δει έναν εκτενή [οδηγό εγκατάστασης του Arch Linux](</2013/09/arch-linux-2013-09-01.html>) με το GNOME. Όμως μερικοί χρήστες είναι ευχαριστημένοι με το παλιό καλό GNOME 2.x που πλέον ονομάζεται [MATE Desktop](<http://mate-desktop.org/>). Πως λοιπόν μπορούμε να το εγκαταστήσουμε στο Arch Linux; Υπάρχουν αναλυτικές οδηγίες στο [wiki](<https://wiki.archlinux.org/index.php/MATE>).  
+Έχουμε δει έναν εκτενή [οδηγό εγκατάστασης του Arch Linux](</2013/09/arch-linux-egatastasi.html>) με το GNOME. Όμως μερικοί χρήστες είναι ευχαριστημένοι με το παλιό καλό GNOME 2.x που πλέον ονομάζεται [MATE Desktop](<http://mate-desktop.org/>). Πως λοιπόν μπορούμε να το εγκαταστήσουμε στο Arch Linux; Υπάρχουν αναλυτικές οδηγίες στο [wiki](<https://wiki.archlinux.org/index.php/MATE>).  
   
 1\. Ακολουθήστε τον παραπάνω οδηγό. Εγκαταστήστε ΜΟΝΟ το [LightDM](<https://wiki.archlinux.org/index.php/LightDM>):  
 pacman -S lightdm-gtk2-greeter   

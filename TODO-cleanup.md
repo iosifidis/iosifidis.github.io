@@ -1,0 +1,140 @@
+# Λίστα Καθαρισμού (Μεγάλα Αρχεία & Χαμένες Εικόνες)
+
+Αυτό το αρχείο δημιουργήθηκε αυτόματα για να ξέρετε ποια μεγάλα αρχεία και ποιες παλιές εικόνες χρειάζονται καθάρισμα/αντικατάσταση.
+
+## 1. Μεγάλα αρχεία (>= 10 MB) στο `static/` (23)
+
+- **`static/files/Programs/opensuse/64bit/Oracle_VM_VirtualBox_Extension_Pack-4.3.18-96516.vbox-extpack`** (15.1 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/Programs/opensuse/64bit/Viber.zip`** (42.3 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/Programs/opensuse/64bit/VirtualBox-4.3-4.3.18_96516_openSUSE123-1.x86_64.rpm`** (64.3 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/Programs/opensuse/64bit/skype-4.3.0.37-suse.i586.rpm`** (14.4 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/Programs/opensuse/64bit/smartgithg-generic-6_0_8.tar.gz`** (19.6 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/Programs/opensuse/64bit/teamviewer_linux.rpm`** (21.8 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/Programs/opensuse/64bit/viber.rpm`** (42.2 MB)
+  - Αναφέρεται στο: `content/posts/2015-04-13-xfce-opensuse-tumbleweed.md`
+  - Αναφέρεται στο: `content/posts/2015-04-30-mate-opensuse-tumbleweed.md`
+  - Αναφέρεται στο: `content/posts/2015-11-04-opensuse-leap.md`
+  - Αναφέρεται στο: `content/posts/2018-06-10-15-opensuse-leap-15.md`
+- **`static/files/Thessaloniki/use-it-thessaloniki.tar.gz`** (45.7 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/fakelos_ksekinimatos/11. Πληροφορίες.ppt`** (18.6 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/opensuse/presentations/11.4-GreekCom.odp`** (11.6 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/opensuse/presentations/114presentation.odp`** (18.9 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/opensuse/presentations/GNOME_3-6.pdf`** (12.2 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/opensuse/raspberry_pi/copy/copy_agent-3.2.01.0481.tgz`** (49.4 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/opensuse/spotify/spotify-client_0.9.11.27.g2b1a638.81-1_amd64.deb`** (52.5 MB)
+  - Αναφέρεται στο: `content/posts/2014-11-17-spotify-opensuse.md`
+- **`static/files/opensuse/spotify/spotify-client_0.9.4.183.g644e24e.428-1_i386.deb`** (39.8 MB)
+  - Αναφέρεται στο: `content/posts/2014-11-17-spotify-opensuse.md`
+- **`static/files/ubuntu/gnome/14.10/ubuntu_gnome_wallpapers.zip`** (70.1 MB)
+  - *Δεν αναφέρεται σε κανένα άρθρο (ορφανό αρχείο — μπορεί να διαγραφεί άμεσα).*
+- **`static/files/xpud/codecs.opt`** (13.9 MB)
+  - Αναφέρεται στο: `content/posts/2012-09-22-xpud.md`
+- **`static/files/xpud/driver.opt`** (22.9 MB)
+  - Αναφέρεται στο: `content/posts/2012-09-22-xpud.md`
+- **`static/files/xpud/dropbox.opt`** (17.9 MB)
+  - Αναφέρεται στο: `content/posts/2012-09-22-xpud.md`
+- **`static/files/xpud/skype.opt`** (25.7 MB)
+  - Αναφέρεται στο: `content/posts/2012-09-22-xpud.md`
+- **`static/files/xpud/xpud-0.9.2-image`** (45.8 MB)
+  - Αναφέρεται στο: `content/posts/2012-09-22-xpud.md`
+- **`static/images/nextcloud/nextcloudconf26-outside.webp`** (14.4 MB)
+  - Αναφέρεται στο: `content/posts/2026-09-22-ten-years-of-nextcloud-what-it-looks.md`
+- **`static/images/opensuse/virtual_11_4/tri-folio-page1.svg`** (12.7 MB)
+  - Αναφέρεται στο: `content/posts/2011-02-10-launch-party-opensuse-114.md`
+
+## 2. Εικόνες που λείπουν από το `static/images/` (82 μοναδικές διαδρομές)
+
+- `/images/0/01/Install-V4_0-3.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/0/07/Button-oci.png` → `content/posts/2012-10-31-cinnamon-opensuse-122.md`
+- `/images/0/0f/Install-V4_0-8.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/1.png` → `content/posts/2014-05-23-gnome-312-opensuse-131-tubleweed.md`
+- `/images/1/17/Zypper-cheat-sheet-1.pdf` → `content/posts/2016-11-17-anava8misi-opensuse-leap-421-se-422.md`
+- `/images/1/1e/8_Enable_Service.png` → `content/posts/2011-12-16-openemr.md`
+- `/images/2/2a/MATE_NET_install_software_42.1.png` → `content/posts/2015-11-04-opensuse-leap.md`
+- `/images/2/2f/Install-V4_0-5.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/2010/Nov/GtkSE-Cover-450x348.png` → `content/posts/2010-11-19-pclinuxos-xfce-lxde.md`
+- `/images/2010/Oct/cli-cover-452x350.png` → `content/posts/2010-10-17-blog-post.md`
+- `/images/2010/Sept/KDE4Special-452x350.png` → `content/posts/2010-09-15-kde.md`
+- `/images/2011/ScribusSE/ScribusSE_Cover2.jpg` → `content/posts/2011-12-24-pclinuxos-scribus.md`
+- `/images/2011/e17se/e17-SE-452x350.png` → `content/posts/2011-05-24-enlightment.md`
+- `/images/20423431.jpg` → `content/posts/2015-03-26-vamox-opensuse-arch-linux-fedora.md`, `content/posts/2015-04-13-xfce-opensuse-tumbleweed.md`, `content/posts/2015-04-30-mate-opensuse-tumbleweed.md`
+- `/images/3/36/OS1320_SPG_Geolocation.png` → `content/posts/2014-10-25-opensuse-132-gnome.md`
+- `/images/3/3d/Icon-i3.png` → `content/posts/2016-03-02-i3-window-manager.md`
+- `/images/39169921.jpg` → `content/posts/2015-03-26-vamox-opensuse-arch-linux-fedora.md`
+- `/images/4/4a/OS1320_SPG_Maps-directions.png` → `content/posts/2014-10-25-opensuse-132-gnome.md`
+- `/images/5/5d/Login-V4_0-1.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/6.png` → `content/posts/2014-05-23-gnome-312-opensuse-131-tubleweed.md`
+- `/images/6/69/OS11.2RC2-yast2-control-center-qt.png` → `content/posts/2013-11-20-opensuse-112.md`
+- `/images/6/6d/Opensuse_weekly_news_banner.png` → `content/posts/2010-12-05-opensuse-member.md`
+- `/images/7.png` → `content/posts/2014-05-23-gnome-312-opensuse-131-tubleweed.md`
+- `/images/7/75/MATE_menu_favorites_42.2.png` → `content/posts/2018-03-01-mate-opensuse-leap-tumbleweed.md`
+- `/images/7/79/Openelec_logo_transp_270x135.png` → `content/posts/2012-08-10-openelec-raspberry-pi.md`
+- `/images/7/7c/MyKiwiHeaderBG.gif` → `content/posts/2012-11-25-opensuse-kiwi.md`
+- `/images/8/86/Install-V4_0-6.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/81245200.jpg` → `content/posts/2015-03-26-vamox-opensuse-arch-linux-fedora.md`
+- `/images/9/90/Install-V4_0-1.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/9/92/Xfce-main-menu-42.2.png` → `content/posts/2018-02-28-xfce-opensuse-leaptumbleweed.md`
+- `/images/9/96/7_Start_Now.png` → `content/posts/2011-12-16-openemr.md`
+- `/images/9/98/MATE_opensuse_black.png` → `content/posts/2014-11-04-install-mate-on-opensuse-132.md`, `content/posts/2014-11-08-install-mate-on-opensuse-132-using-net.md`, `content/posts/2014-11-09-install-mate-on-opensuse-using-script.md`, `content/posts/2018-03-01-mate-opensuse-leap-tumbleweed.md`
+- `/images/](` → `content/posts/2015-09-17-openSUSE-banana-pi-m1-image-with-MATE.md`
+- `/images/a/a2/LXDE_-_Menu_42.2.png` → `content/posts/2018-03-02-lxde-opensuse-leap-tumbleweed.md`
+- `/images/a/a8/Install-V4_0-2.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/b/b7/Afisa_teliko.png` → `content/posts/2011-03-09-opensuse-114-release-party-133.md`
+- `/images/c/c9/Install-V4_0-7.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/csc0177.jpg` → `content/posts/2014-05-14-report-opensuse-conference-2014.md`
+- `/images/d/d1/OS132_SPG_New-apps.png` → `content/posts/2014-10-25-opensuse-132-gnome.md`
+- `/images/d/d2/OS1320_SPG_Applications_Overview.png` → `content/posts/2014-10-25-opensuse-132-gnome.md`
+- `/images/d/d6/FOSSCOMM2013_small.jpg` → `content/posts/2013-04-14-fosscomm-2013.md`
+- `/images/d/db/OpenEMR_4.0_Users_Guide.pdf` → `content/posts/2011-12-15-openemr_15.md`, `content/posts/2011-12-16-openemr.md`
+- `/images/dsc00243.jpg` → `content/posts/2014-05-02-opensuse-ati.md`
+- `/images/dsc0200.jpg` → `content/posts/2014-05-14-report-opensuse-conference-2014.md`
+- `/images/e/e4/Install-V4_0-4.png` → `content/posts/2011-12-15-openemr_15.md`
+- `/images/e/e7/Cinnamon_yast_menu_42.2.png` → `content/posts/2018-03-03-cinnamon-opensuse-leap-tumbleweed.md`
+- `/images/f13launch.png` → `content/posts/2010-06-07-fedora-13-release-party_7.md`
+- `/images/gnomer.jpg` → `content/posts/2014-10-30-gnome-ali8eies-gnwmes-apopseis.md`
+- `/images/gtranslato.png` → `content/posts/2011-06-29-gtranslator.md`
+- `/images/iso/` → `content/posts/2013-04-13-gnome-38-opensuse-123.md`
+- `/images/iso/GNOME_3.i686-1.0.0-Build1.1.iso` → `content/posts/2011-04-07-opensuse-114-gnome-3-10.md`
+- `/images/iso/GNOME_3.i686-1.3.0-Build1.3.iso` → `content/posts/2011-07-07-livecd-gnome-3-opensuse.md`
+- `/images/kde.png` → `content/posts/2014-05-29-antergos-20140526-mate-kde.md`, `content/posts/2018-06-10-15-opensuse-leap-15.md`
+- `/images/logo.png` → `content/posts/2011-12-02-2-dropbox.md`, `content/posts/2012-08-16-gnome-14-gnome.md`, `content/posts/2016-10-07-omadiko-chat-skype.md`
+- `/images/logo3.png` → `content/posts/2011-05-03-opensuse-fosscomm-2011.md`
+- `/images/meeks.jpg` → `content/posts/2014-05-14-report-opensuse-conference-2014.md`
+- `/images/netboot/mini.iso` → `content/posts/2017-07-11-parrot-security-37.md`
+- `/images/openSUSE-13.1-ARM-JeOS-raspberrypi.armv7l.raw.xz` → `content/posts/2015-05-18-sd-card-opensuse.md`
+- `/images/openSUSE-Tumbleweed-ARM-JeOS-bananapi.armv7l-Current.raw.xz` → `content/posts/2015-09-17-openSUSE-banana-pi-m1-image-with-MATE.md`
+- `/images/openSUSE-Tumbleweed-ARM-JeOS.armv7-rootfs.armv7l-Current.tbz` → `content/posts/2015-09-17-openSUSE-banana-pi-m1-image-with-MATE.md`
+- `/images/openemr_login.png` → `content/posts/2011-11-05-pclinuxos-medical-201111.md`
+- `/images/openemr_patient_login.png` → `content/posts/2011-11-05-pclinuxos-medical-201111.md`
+- `/images/openemr_patient_portal.png` → `content/posts/2011-11-05-pclinuxos-medical-201111.md`
+- `/images/openemr_search_patient.png` → `content/posts/2011-11-05-pclinuxos-medical-201111.md`
+- `/images/opensuse12.jpg` → `content/posts/2012-09-06-opensuse-122-mantis-green-means-go.md`
+- `/images/osc13_logo.png` → `content/posts/2013-06-23-osc-speakers.md`, `content/posts/2013-06-24-osc13-volunteers.md`
+- `/images/pclinuxos_gnome_zen.png` → `content/posts/2011-11-05-pclinuxos-medical-201111.md`
+- `/images/pclinuxosm.jpg` → `content/posts/2012-07-04-pclinuxos.md`
+- `/images/products/Tablet_Lenovo_Ideapad_A1000F_dos_ad_l.jpg` → `content/posts/2015-05-28-how-to-root-lenovo-a1000-f-tablet.md`
+- `/images/raspbian/2012-12-16-wheezy-raspbian/2012-12-16-wheezy-raspbian.zip` → `content/posts/2013-02-20-remotly-secure-internet-access-using.md`, `content/posts/2013-03-09-install-owncloud-on-raspbian-and.md`
+- `/images/raspbian/2013-02-09-wheezy-raspbian/2013-02-09-wheezy-raspbian.zip` → `content/posts/2013-03-09-install-owncloud-on-raspbian-and.md`, `content/posts/2013-03-14-use-raspberry-pi-as-torrent-download.md`
+- `/images/safeimagep.png` → `content/posts/2012-07-04-pclinuxos.md`
+- `/images/site_images/thematologia/stallman_poster.png` → `content/posts/2010-05-22-richard-m-stallman.md`
+- `/images/sponsors/canonical.jpg` → `content/posts/2019-08-09-guadec-sponsors.md`
+- `/images/sponsors/endless.png` → `content/posts/2019-08-09-guadec-sponsors.md`
+- `/images/sponsors/pia.png` → `content/posts/2019-08-09-guadec-sponsors.md`
+- `/images/sponsors/redhat.png` → `content/posts/2019-08-09-guadec-sponsors.md`
+- `/images/ssd.png` → `content/posts/2015-02-06-ssd.md`
+- `/images/stallman1s.jpg` → `content/posts/2010-06-02-stallman.md`
+- `/images/tobime.jpg` → `content/posts/2014-05-14-report-opensuse-conference-2014.md`
+- `/images/unity1.png` → `content/posts/2014-05-03-ubuntu-unity-ram.md`
+- `/images/unity2.png` → `content/posts/2014-05-03-ubuntu-unity-ram.md`

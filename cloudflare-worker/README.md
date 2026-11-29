@@ -1,25 +1,28 @@
-# Cloudflare Worker — Μετρητής Επισκέψεων & Δημοφιλείς Αναρτήσεις
+# Cloudflare Worker + D1 — Μετρητής Επισκέψεων & Dashboard
 
-Αυτός ο Worker τρέχει στο **δωρεάν πλάνο** του Cloudflare (100.000 requests/ημέρα) και αποθηκεύει τις επισκέψεις ανά άρθρο σε Cloudflare KV.
+Αυτός ο Worker τρέχει στο **δωρεάν πλάνο** του Cloudflare (Workers + D1 SQLite) με ατομικό `UPDATE` ανά επίσκεψη και rate-limit ανά IP (ώστε να μη φουσκώνουν τεχνητά οι μετρήσεις).
 
-## Βήματα εγκατάστασης (μέσα από το Cloudflare Dashboard)
+## Βήματα εγκατάστασης / αναβάθμισης σε D1
 
 1. Συνδεθείτε στο [dash.cloudflare.com](https://dash.cloudflare.com).
-2. Πηγαίνετε **Storage & databases → Workers KV** και δημιουργήστε ένα KV namespace (π.χ. `github-page`).
-3. Πηγαίνετε **Compute → Workers & Pages → Create application → Start with Hello World!**, δώστε όνομα στον Worker (π.χ. `github-page`) και πατήστε **Deploy**.
-4. Πατήστε **Edit code** (εικονίδιο `</>` πάνω δεξιά), διαγράψτε τον προεπιλεγμένο κώδικα, επικολλήστε το περιεχόμενο του [`worker.js`](worker.js) και πατήστε **Deploy**.
-5. Πηγαίνετε στο **Settings → Bindings → Add binding**:
-   - Επιλέξτε **KV namespace** και πατήστε **Add Binding**.
-   - **Variable name:** **`VIEWS`** (ακριβώς με κεφαλαία).
-   - **KV namespace:** επιλέξτε το namespace που φτιάξατε στο βήμα 2 (π.χ. `github-page`).
-   - Πατήστε **Add Binding** (και **Deploy** αν ζητηθεί).
-6. Βάλτε το URL του Worker στο `hugo.toml`:
-   ```toml
-   [params]
-     viewsEndpoint = "https://github-page.eiosifidis.workers.dev"
+2. Πηγαίνετε **Storage & databases → D1 SQL Database** και πατήστε **Create**:
+   - Δώστε όνομα (π.χ. `iblog-views-db`) και πατήστε **Create**.
+3. Ανοίξτε τη βάση → καρτέλα **Console**, επικολλήστε την παρακάτω εντολή SQL και πατήστε **Execute**:
+   ```sql
+   CREATE TABLE IF NOT EXISTS page_views (
+     slug TEXT PRIMARY KEY,
+     views INTEGER NOT NULL DEFAULT 0,
+     updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+   );
    ```
+4. Πηγαίνετε **Compute → Workers & Pages** → επιλέξτε τον Worker σας (`github-page`).
+5. Πηγαίνετε **Settings → Bindings → Add binding**:
+   - Επιλέξτε **D1 database** → **Add Binding**.
+   - **Variable name:** **`DB`** (ακριβώς με κεφαλαία).
+   - **D1 database:** επιλέξτε το `iblog-views-db` που φτιάξατε στο βήμα 2.
+   - Πατήστε **Add Binding**.
+6. Πατήστε **Edit code** (`</>`), αντικαταστήστε τον κώδικα με το νέο περιεχόμενο του [`worker.js`](worker.js) και πατήστε **Deploy**.
 
-## Αλλαγή ονόματος repository σε `iosifidis.github.io`
-**Δεν χρειάζεται καμία αλλαγή στον Worker!**
-- Το CORS επιτρέπει ήδη το origin `https://iosifidis.github.io` (που καλύπτει τόσο το `/iblog/` όσο και τη ρίζα `/`) καθώς και το `https://iosifidis.gr`.
-- Τα slugs αποθηκεύονται χωρίς το `/iblog/` (π.χ. `/2026/11/example.html/`), οπότε οι μετρήσεις διατηρούνται ακριβώς όπως είναι.
+## Κρυφό Dashboard Στατιστικών
+Μόλις συνδεθεί το D1, μπορείτε να βλέπετε τα στατιστικά σας στη σελίδα:
+- `https://iosifidis.github.io/iblog/p/stats-dashboard.html` (δεν υπάρχει link πουθενά στο μενού, είναι `noindex`).

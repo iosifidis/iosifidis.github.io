@@ -1,0 +1,47 @@
+widgets:
+  - type: "paypal"
+    title: "BUY ME A COFFEE OR BEER"
+    url: "https://www.paypal.com/donate/?business=SZA88U9LBMX66&currency_code=EUR"
+    label: "Donate via PayPal"
+
+  - type: "categories"
+    title: "ΚΑΤΗΓΟΡΙΕΣ"
+
+  - type: "image"
+    title: "GDG CLOUD THESSALONIKI"
+    url: "https://gdg.community.dev/gdg-cloud-thessaloniki/"
+    image: "/images/events/GDG-Cloud-Thessaloniki-white-square.png"
+    alt: "GDG Cloud Thessaloniki"
+
+  - type: "projects"
+    title: "MY PROJECTS"
+
+  - type: "youtube"
+    title: "ΤΕΛΕΥΤΑΙΟ ΒΙΝΤΕΟ ΜΟΥ"
+
+  - type: "image"
+    title: "GUADEC 2019"
+    url: "https://events.gnome.org/event/11/"
+    image: "/images/events/19GUADEC-webabdgesgeneral.png"
+    alt: "GUADEC 2019"
+
+  - type: "image"
+    title: "KDE AKADEMY 2023"
+    url: "https://akademy.kde.org/2023/"
+    image: "/images/events/kde_akademy_2023.jpeg"
+    alt: "KDE Akademy 2023"
+
+  - type: "image"
+    title: "DOWNLOAD OPENSUSE LEAP"
+    url: "https://counter.opensuse.org/link/"
+    image: "https://countdown.opensuse.org/medium.png"
+    alt: "Download openSUSE Leap"
+
+  - type: "image"
+    title: "ΕΠΙΣΚΕΠΤΕΣ"
+    url: "https://s07.flagcounter.com/more/IH5t"
+    image: "https://s07.flagcounter.com/count/IH5t/bg=FFFFFF/txt=000000/border=CCCCCC/columns=2/maxflags=10/viewers=0/labels=0/pageviews=1/"
+    alt: "free counters"
+
+  - type: "license"
+    title: "LICENCE"
