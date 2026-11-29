@@ -3,121 +3,266 @@ title: "Communities"
 date: 2026-01-04T10:02:00Z
 lastmod: 2026-01-06T08:11:17.680Z
 url: "/p/communities.html"
+layout: "communities"
+communities:
+  - name: "GNOME"
+    icon: "gnome"
+    color: "#4a86cf"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://www.gnome.org/"
+        kind: "home"
+      - label: "Discourse"
+        url: "https://discourse.gnome.org/"
+        kind: "forum"
+      - label: "Membership"
+        url: "https://foundation.gnome.org/membership/"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://l10n.gnome.org/languages/el/"
+        kind: "translate"
+      - label: "Κώδικας (GitLab)"
+        url: "https://gitlab.gnome.org/"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://developer.gnome.org/"
+        kind: "docs"
+      - label: "Συνέδριο GUADEC"
+        url: "https://guadec.org/"
+        kind: "event"
+      - label: "Travel Support"
+        url: "https://wiki.gnome.org/Travel"
+        kind: "travel"
+
+  - name: "openSUSE"
+    icon: "opensuse"
+    color: "#73ba25"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://www.opensuse.org/"
+        kind: "home"
+      - label: "Forums"
+        url: "https://forums.opensuse.org/"
+        kind: "forum"
+      - label: "Μέλος"
+        url: "https://en.opensuse.org/openSUSE:Members"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://l10n.opensuse.org/"
+        kind: "translate"
+      - label: "Κώδικας (GitHub)"
+        url: "https://github.com/openSUSE"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://doc.opensuse.org/"
+        kind: "docs"
+      - label: "openSUSE Conference"
+        url: "https://events.opensuse.org/"
+        kind: "event"
+      - label: "Travel Support"
+        url: "https://tsp.opensuse.org/"
+        kind: "travel"
+
+  - name: "Fedora"
+    icon: "fedora"
+    color: "#3c6eb4"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://fedoraproject.org/"
+        kind: "home"
+      - label: "Discussion"
+        url: "https://discussion.fedoraproject.org/"
+        kind: "forum"
+      - label: "Ambassadors"
+        url: "https://fedoraproject.org/wiki/Ambassadors"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://docs.fedoraproject.org/en-US/localization/"
+        kind: "translate"
+      - label: "Κώδικας (Pagure)"
+        url: "https://src.fedoraproject.org/"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://docs.fedoraproject.org/"
+        kind: "docs"
+      - label: "Flock to Fedora"
+        url: "https://flocktofedora.org/"
+        kind: "event"
+      - label: "Fedora Reimbursement Requests (FRRs)"
+        url: "https://docs.fedoraproject.org/en-US/mindshare-committee/policy/reimbursements/"
+        kind: "travel"
+
+  - name: "Ubuntu"
+    icon: "ubuntu"
+    color: "#e95420"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://ubuntu.com/"
+        kind: "home"
+      - label: "Discourse"
+        url: "https://discourse.ubuntu.com/"
+        kind: "forum"
+      - label: "Ελληνική Κοινότητα"
+        url: "https://discourse.ubuntu.com/c/locos/ubuntu-greece/150"
+        kind: "community"
+      - label: "Membership"
+        url: "https://ubuntu.com/community/membership"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://translations.launchpad.net/"
+        kind: "translate"
+      - label: "Κώδικας (Launchpad)"
+        url: "https://code.launchpad.net/ubuntu"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://docs.ubuntu.com/"
+        kind: "docs"
+      - label: "Ubuntu Summit"
+        url: "https://ubuntu.com/summit"
+        kind: "event"
+      - label: "Travel Support"
+        url: "https://warthogs.atlassian.net/servicedesk/customer/portal/1/group/1"
+        kind: "travel"
+
+  - name: "Nextcloud"
+    icon: "nextcloud"
+    color: "#0082c9"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://nextcloud.com/"
+        kind: "home"
+      - label: "Help Forum"
+        url: "https://help.nextcloud.com/"
+        kind: "forum"
+      - label: "Ελληνική Κοινότητα"
+        url: "https://help.nextcloud.com/t/greek-nextcloud-community/96802"
+        kind: "community"
+      - label: "Συνεισφορά"
+        url: "https://nextcloud.com/contribute/"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://app.transifex.com/nextcloud/"
+        kind: "translate"
+      - label: "Κώδικας (GitHub)"
+        url: "https://github.com/nextcloud"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://docs.nextcloud.com/"
+        kind: "docs"
+      - label: "Nextcloud Conf"
+        url: "https://nextcloud.com/conference/"
+        kind: "event"
+
+  - name: "GNU Health"
+    icon: "gnuhealth"
+    color: "#2b6cb0"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://www.gnuhealth.org/"
+        kind: "home"
+      - label: "Mailing Lists"
+        url: "https://savannah.gnu.org/mail/?group=health"
+        kind: "forum"
+      - label: "Κοινότητα openSUSE"
+        url: "https://en.opensuse.org/GNUHealth_on_openSUSE"
+        kind: "community"
+      - label: "Localization"
+        url: "https://translate.codeberg.org/projects/gnuhealth/"
+        kind: "translate"
+      - label: "Κώδικας (Savannah)"
+        url: "https://savannah.gnu.org/p/health"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://docs.gnuhealth.org/"
+        kind: "docs"
+      - label: "Docs Wikibooks"
+        url: "https://en.wikibooks.org/wiki/GNU_Health"
+        kind: "docs"
+      - label: "GHCon"
+        url: "https://www.gnuhealth.org/ghcon/"
+        kind: "event"
+
+  - name: "ONLYOFFICE"
+    icon: "onlyoffice"
+    color: "#ff6f3d"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://www.onlyoffice.com/"
+        kind: "home"
+      - label: "Forum"
+        url: "https://forum.onlyoffice.com/"
+        kind: "forum"
+      - label: "Συνεισφορά"
+        url: "https://www.onlyoffice.com/contribute"
+        kind: "community"
+      - label: "Campus Ambassador"
+        url: "https://www.onlyoffice.com/blog/2023/05/onlyoffice-campus-ambassador-program"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://translate.onlyoffice.com/"
+        kind: "translate"
+      - label: "Κώδικας (GitHub)"
+        url: "https://github.com/ONLYOFFICE"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://helpcenter.onlyoffice.com/"
+        kind: "docs"
+      - label: "Events"
+        url: "https://www.onlyoffice.com/events.aspx"
+        kind: "event"
+
+  - name: "Raspberry Pi"
+    icon: "raspberrypi"
+    color: "#c51a4a"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://www.raspberrypi.com/"
+        kind: "home"
+      - label: "Forums"
+        url: "https://forums.raspberrypi.com/"
+        kind: "forum"
+      - label: "Educators"
+        url: "https://www.raspberrypi.org/teach/"
+        kind: "badge"
+      - label: "Μετάφραση"
+        url: "https://raspberrypitranslation.atlassian.net/jira/core/projects/GR/board"
+        kind: "translate"
+      - label: "Κώδικας (GitHub)"
+        url: "https://github.com/raspberrypi"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://www.raspberrypi.com/documentation/"
+        kind: "docs"
+      - label: "Events"
+        url: "https://www.raspberrypi.org/community/"
+        kind: "event"
+
+  - name: "GDG"
+    icon: "gdg"
+    color: "#4285f4"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://developers.google.com/community/gdg"
+        kind: "home"
+      - label: "GDG Cloud Thessaloniki"
+        url: "https://gdg.community.dev/gdg-cloud-thessaloniki/"
+        kind: "community"
+      - label: "Βρες chapter/event"
+        url: "https://gdg.community.dev/"
+        kind: "event"
+      - label: "Developer Profile"
+        url: "https://g.dev/iosifidis"
+        kind: "badge"
+      - label: "Κώδικας (GitHub)"
+        url: "https://github.com/google"
+        kind: "code"
+      - label: "Documentation"
+        url: "https://developers.google.com/"
+        kind: "docs"
+      - label: "Conference Grants"
+        url: "https://buildyourfuture.withgoogle.com/scholarships"
+        kind: "travel"
+      - label: "DevFest"
+        url: "https://gdg.community.dev/events/details/google-gdg-cloud-thessaloniki-presents-devfest-2025/cohost-gdg-cloud-thessaloniki/"
+        kind: "event"
 ---
-
-__
-
-## GNOME
-
-  * [__Αρχική Σελίδα](<https://www.gnome.org/>)
-  * [__Discourse](<https://discourse.gnome.org/>)
-  * [__Membership](<https://foundation.gnome.org/membership/>)
-  * [__Μετάφραση](<https://l10n.gnome.org/languages/el/>)
-  * [__Κώδικας (GitLab)](<https://gitlab.gnome.org/>)
-  * [__Documentation](<https://developer.gnome.org/>)
-  * [__Συνέδριο GUADEC](<https://guadec.org/>)
-  * [__Travel Support](<https://wiki.gnome.org/Travel>)
-
-__
-
-## openSUSE
-
-  * [__Αρχική Σελίδα](<https://www.opensuse.org/>)
-  * [__Forums](<https://forums.opensuse.org/>)
-  * [__Μέλος](<https://en.opensuse.org/openSUSE:Members>)
-  * [__Μετάφραση](<https://l10n.opensuse.org/>)
-  * [__Κώδικας (GitHub)](<https://github.com/openSUSE>)
-  * [__Documentation](<https://doc.opensuse.org/>)
-  * [__openSUSE Conference](<https://events.opensuse.org/>)
-  * [__Travel Support](<https://tsp.opensuse.org/>)
-
-__
-
-## Fedora
-
-  * [__Αρχική Σελίδα](<https://fedoraproject.org/>)
-  * [__Discussion](<https://discussion.fedoraproject.org/>)
-  * [__Ambassadors](<https://fedoraproject.org/wiki/Ambassadors>)
-  * [__Μετάφραση](<https://docs.fedoraproject.org/en-US/localization/>)
-  * [__Κώδικας (Pagure)](<https://src.fedoraproject.org/>)
-  * [__Documentation](<https://docs.fedoraproject.org/>)
-  * [__Flock to Fedora](<https://flocktofedora.org/>)
-  * [__Fedora Reimbursement Requests (FRRs)](<https://docs.fedoraproject.org/en-US/mindshare-committee/policy/reimbursements/>)
-
-__
-
-## Ubuntu
-
-  * [__Αρχική Σελίδα](<https://ubuntu.com/>)
-  * [__Discourse](<https://discourse.ubuntu.com/>)
-  * [__Ελληνική Κοινότητα](<https://discourse.ubuntu.com/c/locos/ubuntu-greece/150>)
-  * [__Membership](<https://ubuntu.com/community/membership>)
-  * [__Μετάφραση](<https://translations.launchpad.net/>)
-  * [__Κώδικας (Launchpad)](<https://code.launchpad.net/ubuntu>)
-  * [__Documentation](<https://docs.ubuntu.com/>)
-  * [__Ubuntu Summit](<https://ubuntu.com/summit>)
-  * [__Travel Support](<https://warthogs.atlassian.net/servicedesk/customer/portal/1/group/1>)
-
-__
-
-## Nextcloud
-
-  * [__Αρχική Σελίδα](<https://nextcloud.com/>)
-  * [__Help Forum](<https://help.nextcloud.com/>)
-  * [__Ελληνική Κοινότητα](<https://help.nextcloud.com/t/greek-nextcloud-community/96802>)
-  * [__Συνεισφορά](<https://nextcloud.com/contribute/>)
-  * [__Μετάφραση](<https://app.transifex.com/nextcloud/>)
-  * [__Κώδικας (GitHub)](<https://github.com/nextcloud>)
-  * [__Documentation](<https://docs.nextcloud.com/>)
-  * [__Nextcloud Conf](<https://nextcloud.com/conference/>)
-
-__
-
-## GNU Health
-
-  * [__Αρχική Σελίδα](<https://www.gnuhealth.org/>)
-  * [__Mailing Lists](<https://savannah.gnu.org/mail/?group=health>)
-  * [__Κοινότητα openSUSE](<https://en.opensuse.org/GNUHealth_on_openSUSE>)
-  * [__Localization](<https://translate.codeberg.org/projects/gnuhealth/>)
-  * [__Κώδικας (Savannah)](<https://savannah.gnu.org/p/health>)
-  * [__Documentation](<https://docs.gnuhealth.org/>)
-  * [__Docs Wikibooks](<https://en.wikibooks.org/wiki/GNU_Health>)
-  * [__GHCon](<https://www.gnuhealth.org/ghcon/>)
-
-__
-
-## ONLYOFFICE
-
-  * [__Αρχική Σελίδα](<https://www.onlyoffice.com/>)
-  * [__Forum](<https://forum.onlyoffice.com/>)
-  * [__Συνεισφορά](<https://www.onlyoffice.com/contribute>)
-  * [__Campus Ambassador](<https://www.onlyoffice.com/blog/2023/05/onlyoffice-campus-ambassador-program>)
-  * [__Μετάφραση](<https://translate.onlyoffice.com/>)
-  * [__Κώδικας (GitHub)](<https://github.com/ONLYOFFICE>)
-  * [__Documentation](<https://helpcenter.onlyoffice.com/>)
-  * [__Events](<https://www.onlyoffice.com/events.aspx>)
-
-__
-
-## Raspberry Pi
-
-  * [__Αρχική Σελίδα](<https://www.raspberrypi.com/>)
-  * [__Forums](<https://forums.raspberrypi.com/>)
-  * [__Educators](<https://www.raspberrypi.org/teach/>)
-  * [__Μετάφραση](<https://raspberrypitranslation.atlassian.net/jira/core/projects/GR/board>)
-  * [__Κώδικας (GitHub)](<https://github.com/raspberrypi>)
-  * [__Documentation](<https://www.raspberrypi.com/documentation/>)
-  * [__Events](<https://www.raspberrypi.org/community/>)
-
-__
-
-## GDG
-
-  * [__Αρχική Σελίδα](<https://developers.google.com/community/gdg>)
-  * [__GDG Cloud Thessaloniki](<https://gdg.community.dev/gdg-cloud-thessaloniki/>)
-  * [__Βρες chapter/event](<https://gdg.community.dev/>)
-  * [__Developer Profile](<https://g.dev/iosifidis>)
-  * [__Κώδικας (GitHub)](<https://github.com/google>)
-  * [__Documentation](<https://developers.google.com/>)
-  * [__Conference Grants](<https://buildyourfuture.withgoogle.com/scholarships>)
-  * [__DevFest](<https://gdg.community.dev/events/details/google-gdg-cloud-thessaloniki-presents-devfest-2025/cohost-gdg-cloud-thessaloniki/>)

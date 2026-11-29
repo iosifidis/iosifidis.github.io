@@ -1,0 +1,46 @@
+{{- define "main" -}}
+<div class="container site-shell">
+  <div class="main-col">
+    <article class="single-article">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ .Site.Home.RelPermalink }}">Αρχική</a>
+        <span>/</span>
+        <span aria-current="page">{{ .Title }}</span>
+      </nav>
+
+      <header class="article-header">
+        <h1 class="article-title">{{ .Title }}</h1>
+      </header>
+
+      {{- with .Params.communities -}}
+        <div class="communities-grid">
+          {{- range . -}}
+            <section class="community-card" style="--community-accent: {{ .color | default "#0073aa" }};">
+              <h2 class="community-card-header">
+                <span class="community-card-icon">
+                  {{- partial "community-icon.html" (.icon | default "link") -}}
+                </span>
+                <span>{{ .name }}</span>
+              </h2>
+              <ul class="community-links">
+                {{- range .links -}}
+                  <li>
+                    <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" class="community-link-item">
+                      <span class="community-link-icon">
+                        {{- partial "community-icon.html" (.kind | default "link") -}}
+                      </span>
+                      <span>{{ .label }}</span>
+                    </a>
+                  </li>
+                {{- end -}}
+              </ul>
+            </section>
+          {{- end -}}
+        </div>
+      {{- end -}}
+    </article>
+  </div>
+
+  {{- partial "sidebar.html" . -}}
+</div>
+{{- end -}}

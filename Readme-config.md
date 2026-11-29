@@ -239,6 +239,30 @@
 - **Αλλαγή συνδέσμου/ονόματος:** Αλλάξτε το `name` ή το `url` στο αντίστοιχο block.
 - **Διαγραφή συνδέσμου:** Σβήστε ολόκληρο το `[[menu.footer]]` block που δεν θέλετε.
 
+---
+
+## 8. Σελίδα Communities (`/p/communities.html`)
+
+Η σελίδα **Communities** εμφανίζει κάρτες σε πλέγμα 3 στηλών. Όλες οι κοινότητες και οι σύνδεσμοί τους βρίσκονται στο αρχείο [`content/pages/communities.md`](content/pages/communities.md) μέσα στο frontmatter (`communities:`):
+
+```yaml
+communities:
+  - name: "GNOME"
+    icon: "gnome"
+    color: "#4a86cf"
+    links:
+      - label: "Αρχική Σελίδα"
+        url: "https://www.gnome.org/"
+        kind: "home"
+```
+
+- **Προσθήκη νέας κοινότητας:** Προσθέστε ένα νέο block `- name: "..."` με:
+  - `icon`: ένα από τα `gnome`, `opensuse`, `fedora`, `ubuntu`, `nextcloud`, `gnuhealth`, `onlyoffice`, `raspberrypi`, `gdg` (ή `link` για γενικό εικονίδιο).
+  - `color`: το χρώμα (hex) της επάνω γραμμής της κάρτας και του εικονιδίου.
+  - `links`: λίστα με `label`, `url` και προαιρετικά `kind` (`home`, `forum`, `community`, `badge`, `translate`, `code`, `docs`, `event`, `travel`, `link`).
+- **Αλλαγή ή διαγραφή συνδέσμου:** Επεξεργαστείτε ή σβήστε το αντίστοιχο `- label` / `url` / `kind` κάτω από την κοινότητα. Όλοι οι σύνδεσμοι ανοίγουν αυτόματα σε νέα καρτέλα.
+
+
 
 
 

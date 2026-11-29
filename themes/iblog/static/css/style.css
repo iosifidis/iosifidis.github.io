@@ -1593,3 +1593,84 @@ a:hover {
   font-size: 0.78rem;
   color: var(--color-muted);
 }
+
+/* Communities Grid Page */
+.communities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+  margin-block-start: 1rem;
+}
+
+.community-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-block-start: 3px solid var(--community-accent, var(--color-accent));
+  border-radius: var(--radius);
+  padding: 0.9rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.community-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  padding-block-end: 0.6rem;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.community-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--community-accent, var(--color-accent));
+  flex-shrink: 0;
+}
+
+.community-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.community-link-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  background: #f8fafc;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text);
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.community-link-item:hover {
+  background: #eef4fb;
+  border-color: var(--community-accent, var(--color-accent));
+  color: var(--community-accent, var(--color-accent));
+  text-decoration: none;
+}
+
+.community-link-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-muted);
+  flex-shrink: 0;
+}
+
+.community-link-item:hover .community-link-icon {
+  color: var(--community-accent, var(--color-accent));
+}
