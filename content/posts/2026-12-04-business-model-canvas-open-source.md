@@ -12,8 +12,6 @@ featured_image: "/images/misc/business_model_canvas/bmc.webp"
 author: "Efstathios Iosifidis"
 ---
 
-# Business Model Canvas για Εταιρία Ανοικτού Λογισμικού: Πλήρης Οδηγός & Ανάλυση
-
 Όταν σκεφτόμαστε το ανοικτό λογισμικό (Free and Open Source Software – FOSS), το μυαλό μας πηγαίνει συχνά στον ελεύθερο κώδικα, τις παγκόσμιες κοινότητες προγραμματιστών και την ελευθερία χρήσης χωρίς περιοριστικές άδειες. Πώς όμως μετατρέπεται ένα τέτοιο οικοσύστημα σε μια βιώσιμη, κερδοφόρα και ανταγωνιστική επιχείρηση; Πώς μπορεί μια εταιρεία να παράγει σταθερά έσοδα όταν ο πυρήνας της τεχνολογίας της διατίθεται ανοικτά σε όλους;
 
 Η απάντηση βρίσκεται στον σωστό επιχειρηματικό σχεδιασμό. Ένα από τα πιο ισχυρά και διαδεδομένα εργαλεία στρατηγικής ανάλυσης παγκοσμίως είναι το **Business Model Canvas (Επιχειρηματικός Καμβάς)**. Σε αυτόν τον αναλυτικό οδηγό θα εξετάσουμε τι ακριβώς είναι ο καμβάς, πώς γεννήθηκε, ποια είναι η πρακτική του χρησιμότητα και, στη συνέχεια, θα αναλύσουμε βήμα προς βήμα ένα ολοκληρωμένο, πρότυπο επιχειρηματικό μοντέλο για μια σύγχρονη εταιρεία ανοικτού λογισμικού.
@@ -142,7 +140,7 @@ author: "Efstathios Iosifidis"
 * **Λειτουργικά & Νομικά Έξοδα (Operations):** Εσωτερικά εργαλεία (CRM, ticketing, monitoring), καθώς και νομικές υπηρεσίες για συμβάσεις πελατών, SLAs και συμμόρφωση με τον GDPR.
 * **Τέλη Συνεργατών (Partner Fees):** Πιθανά κόστη για επίσημες πιστοποιήσεις συνεργατών ή εμπορική υποστήριξη ανώτερου επιπέδου (upstream vendor support).
 
-![Business Model Canvas](/images/misc/business_model_canvas/Business-Model-Canvas-open-source.jpg)
+[![Business Model Canvas](/images/misc/business_model_canvas/Business-Model-Canvas-open-source.jpg)](/images/misc/business_model_canvas/Business-Model-Canvas-open-source.jpg)
 
 ## Συνοπτικός Πίνακας του Επιχειρηματικού Μοντέλου
 
@@ -164,7 +162,7 @@ author: "Efstathios Iosifidis"
 
 ### Παράδειγμα Red Hat
 
-![Business Model Canvas Red Hat](/images/misc/business_model_canvas/redhat-business-model-canvas.png)
+[![Business Model Canvas Red Hat](/images/misc/business_model_canvas/redhat-business-model-canvas.png)](/images/misc/business_model_canvas/redhat-business-model-canvas.png)
 
 ## Πηγές & Χρήσιμοι Σύνδεσμοι
 
