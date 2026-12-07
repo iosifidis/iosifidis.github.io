@@ -39,9 +39,9 @@ widgets:
 
   - type: "image"
     title: "ΕΠΙΣΚΕΠΤΕΣ"
-    url: "https://s07.flagcounter.com/more/IH5t"
-    image: "https://s07.flagcounter.com/count/IH5t/bg=FFFFFF/txt=000000/border=CCCCCC/columns=2/maxflags=10/viewers=0/labels=0/pageviews=1/"
-    alt: "free counters"
+    url: "https://liveflagcounter.com/stats/nn7GbuxK"
+    image: "https://liveflagcounter.com/c/nn7GbuxK.png"
+    alt: "Live Flag Counter"
 
   - type: "license"
     title: "LICENCE"
