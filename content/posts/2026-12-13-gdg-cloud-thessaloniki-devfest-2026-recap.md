@@ -6,6 +6,7 @@ slug: "gdg-cloud-thessaloniki-devfest-2026-recap"
 categories:
 - "Devfest"
 - "Devfest 2026"
+- "Conference"
 - "GDG Cloud Thessaloniki"
 - "GDG"
 featured_image: "/images/gdg/devfest26/devfest26.png"
