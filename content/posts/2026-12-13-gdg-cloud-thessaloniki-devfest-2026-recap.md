@@ -1,7 +1,7 @@
 ---
 title: "GDG Cloud Thessaloniki DevFest 2026: A Full-House celebration of Cloud, AI, and Open Community"
 date: 2026-12-13T17:00:02.329Z
-lastmod: 2026-12-13T17:07:13.084Z
+lastmod: 2026-12-16T17:07:13.084Z
 slug: "gdg-cloud-thessaloniki-devfest-2026-recap"
 categories:
 - "Devfest"
@@ -51,7 +51,7 @@ Running a full-day, 100% free conference is only possible through collective eff
 We are equally grateful to our institutional hosts, sponsors, and community partners for keeping DevFest accessible to everyone:
 
 * **Institutional Hosts:** Municipality of Thessaloniki and OK!Thess
-* **Sponsors & Partners:** Fiji Solutions, MongoDB, Airgop!, Cloud Native Computing Foundation (CNCF), Packt, ONLYOFFICE, Georgakas Greek Honey, and pygm.art
+* **Sponsors & Partners:** [Fiji Solutions](https://www.fijisolutions.net/el), MongoDB, Airgop!, Cloud Native Computing Foundation (CNCF), Packt, [ONLYOFFICE](https://www.onlyoffice.com), Georgakas Greek Honey, and pygm.art
 
 [![Thank you Devfest Thessaloniki](/images/gdg/devfest26/post-event-cartoon.webp)](/images/gdg/devfest26/post-event-cartoon.webp)
 
