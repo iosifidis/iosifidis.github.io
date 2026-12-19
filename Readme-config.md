@@ -464,7 +464,7 @@ sudo zypper dup
        googleSiteVerification = "ΚΩΔΙΚΟΣ"
      ```
 3. Αφού γίνει deploy, πατήστε **Verify** στο Search Console.
-4. **Υποβολή Sitemap:** Στο μενού **Sitemaps** του Search Console, προσθέστε `sitemap.xml` (το Hugo παράγει αυτόματα το `sitemap.xml` και το [`robots.txt`](themes/iblog/layouts/robots.txt) το δηλώνει αυτόματα).
+4. **Υποβολή Sitemap:** Στο μενού **Sitemaps** του Search Console, προσθέστε **`sitemap.xml`** (το Google Search Console δέχεται μόνο XML sitemap, όχι `.html`). Το Hugo παράγει αυτόματα το `sitemap.xml` (χωρίς `noindex` σελίδες), το [`robots.txt`](themes/iblog/layouts/robots.txt) το δηλώνει αυτόματα, ενώ υπάρχει και ανθρώπινα αναγνώσιμος χάρτης στο `/sitemap.html`.
 5. *(Όταν μετονομάσετε το repo σε `iosifidis.github.io`, απλώς προσθέστε το νέο URL property `https://iosifidis.github.io/` στο Search Console και υποβάλετε ξανά `sitemap.xml`.)*
 
 

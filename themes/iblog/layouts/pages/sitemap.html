@@ -1,0 +1,43 @@
+{{- define "main" -}}
+<div class="container site-shell">
+  <div class="main-col">
+    <article class="single-article">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ .Site.Home.RelPermalink }}">Αρχική</a>
+        <span>/</span>
+        <span aria-current="page">{{ .Title }}</span>
+      </nav>
+
+      <header class="article-header">
+        <h1 class="article-title">{{ .Title }}</h1>
+      </header>
+
+      <div class="article-content">
+        <h2>Σελίδες</h2>
+        <ul>
+          {{- range where .Site.RegularPages "Section" "pages" -}}
+            {{- if not (in (.Params.robots | default "") "noindex") -}}
+              <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+            {{- end -}}
+          {{- end -}}
+        </ul>
+
+        <h2>Άρθρα ανά Έτος</h2>
+        {{- range (where .Site.RegularPages "Section" "posts").GroupByDate "2006" -}}
+          <h3>{{ .Key }} ({{ len .Pages }})</h3>
+          <ul>
+            {{- range .Pages -}}
+              <li>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time> —
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              </li>
+            {{- end -}}
+          </ul>
+        {{- end -}}
+      </div>
+    </article>
+  </div>
+
+  {{- partial "sidebar.html" . -}}
+</div>
+{{- end -}}
