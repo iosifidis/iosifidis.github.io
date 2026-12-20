@@ -1,15 +1,16 @@
 ---
 title: "Conference Captive Portal & Linktree: A Standalone Wi-Fi Onboarding Hub with Banana Pi BPI-Leaf-S3"
 date: 2026-12-20T09:00:00.000Z
-lastmod: 2026-12-20T09:00:00.000Z
+lastmod: 2026-12-20T09:10:00.000Z
 slug: "conference-captive-portal-linktree-banana-pi-bpi-leaf-s3"
 categories:
   - "esp32"
-  - "banana-pi"
+  - "Banana-pi"
   - "bpi-leaf-s3"
-  - "open-source"
-  - "linux"
-  - "hardware"
+  - "Open-source"
+  - "Linux"
+  - "Hardware"
+  - "Conference"
 featured_image: "/images/bpi/leaf-s3/bpi_leaf_s3_banner.jpg"
 author: "Efstathios Iosifidis"
 ---
