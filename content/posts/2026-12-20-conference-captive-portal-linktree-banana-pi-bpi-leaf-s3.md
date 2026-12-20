@@ -4,13 +4,13 @@ date: 2026-12-20T09:00:00.000Z
 lastmod: 2026-12-20T09:10:00.000Z
 slug: "conference-captive-portal-linktree-banana-pi-bpi-leaf-s3"
 categories:
+  - "Conference"
   - "esp32"
   - "Banana-pi"
   - "bpi-leaf-s3"
   - "Open-source"
   - "Linux"
   - "Hardware"
-  - "Conference"
 featured_image: "/images/bpi/leaf-s3/bpi_leaf_s3_banner.jpg"
 author: "Efstathios Iosifidis"
 ---
