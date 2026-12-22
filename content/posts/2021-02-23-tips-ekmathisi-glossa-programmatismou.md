@@ -5,6 +5,7 @@ lastmod: 2021-02-23T22:00:01.731Z
 slug: "tips-ekmathisi-glossa-programmatismou"
 aliases:
   - "/2020/01/tips-ekmathisi-glossa-programmatismou.html"
+  - "/tips-ekmathisi-glossa-programmatismou/"
 categories:
   - "JAVA"
   - "Ubuntu"

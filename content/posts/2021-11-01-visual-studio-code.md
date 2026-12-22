@@ -5,6 +5,7 @@ lastmod: 2021-12-20T20:37:34.813Z
 slug: "visual-studio-code"
 aliases:
   - "/2021/08/visual-studio-code.html"
+  - "/visual-studio-code/"
 categories:
   - "Ubuntu"
   - "Arch Linux"

@@ -5,6 +5,7 @@ lastmod: 2021-09-07T09:03:44.141Z
 slug: "apenergopoiisi-ixou-kameras-screenshot"
 aliases:
   - "/2021/08/apenergopoiisi-ixou-kameras-screenshot.html"
+  - "/apenergopoiisi-ixou-kameras-screenshot/"
 categories:
   - "Ubuntu"
   - "Arch Linux"
