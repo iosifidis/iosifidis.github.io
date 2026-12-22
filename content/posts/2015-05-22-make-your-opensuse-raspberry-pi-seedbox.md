@@ -27,27 +27,39 @@ Finally set a static IP (to use it with port forward of your router).
   
 **INSTALL TRANSMISSION**  
 First install transmission:  
+
+```bash
 $ zypper in transmission transmission-daemon   
+```
+
 Create 2 folders for incomplete torrents and completed torrents:  
+
+```bash
 $ mkdir -p /torrents/incomplete && mkdir /torrents/complete  
-  
+```
+
 Configure proper permissions for transmission:  
+```bash
 $ chgrp transmission /torrents/incomplete  
 $ chgrp transmission /torrents/complete  
 $ chmod 770 /torrents/incomplete  
 $ chmod 777 /torrents/complete   
-
+```
 <!--more-->
 
   
 Now edit transmission **settings.json** file using:  
+```bash
 $ cp /var/lib/transmission/.config/transmission/settings.json /var/lib/transmission/.config/transmission/settings.json.old  
 $ rm /var/lib/transmission/.config/transmission/settings.json  
   
 and   
   
 $ nano /var/lib/transmission/.config/transmission/settings.json   
+```
+
 Here is the content of your file:  
+```bash
 {  
 "alt-speed-down": 50,  
 "alt-speed-enabled": false,  
@@ -118,15 +130,21 @@ Here is the content of your file:
 "upload-slots-per-torrent": 14,  
 "utp-enabled": true  
 }   
+```
+
+```
 Username: transmission  
 Password: transmission  
 Port: 9091  
-  
+```  
+
 Start and enable the service.  
-  
+
+```bash  
 $ systemctl start transmission-daemon  
 $ systemctl enable transmission-daemon  
-  
+```
+
 You're done. All you have to do is to open your browser to **http://RASPI.IP.ADDRESS:9091/** and use the login/password (default for above config _transmission/transmission_)  
   
 **[INSTALL FTP SERVER](<http://www.unixmen.com/setup-ftp-server-opensuse-13-213-1/>)**  
@@ -153,15 +171,23 @@ Set password for the new user.
 passwd seedbox  
   
 Now you should change few things:  
+```bash
 nano /etc/vsftpd.conf   
+```
+
 And uncomment:  
+```bash
 local_enable=YES  
 write_enable=YES   
+```
+
 Start the service and you're done:  
+```bash
 $ systemctl start vsftpd  
   
 $ systemctl enable vsftpd  
-  
+```
+
 Personally I use the program [filezilla](<https://filezilla-project.org/>) but you can also use the Firefox addon [FireFTP](<https://addons.mozilla.org/el/firefox/addon/fireftp/>).  
   
 **INSTALL SAMBA**  
@@ -174,11 +200,13 @@ zypper in samba
 ```
 
 Then all you have to do is to change SAMBA configuration file.  
+```bash
 $ cp /etc/samba/smb.conf /etc/samba/smb.cnf  
 $ nano /etc/samba/smb.cnf  
-  
+```  
   
 Just add the following lines:  
+```bash
 [Seedbox]  
 comment = Public Shares  
 path = /torrents/complete  
@@ -188,11 +216,14 @@ create mask = 0777
 directory mask = 0777  
 browseable = Yes  
 public = yes   
-  
+```
+
 You should restart SAMBA or you can reboot your Pi.  
+```bash
 $ systemctl start smb nmb  
   
 $ systemctl enable smb nmb   
+```
   
 Now you can access your Pi from Nautilus ([check here how to do that](<http://www.cyberciti.biz/tips/browse-a-samba-or-ms-windows-share-in-nautilus.html>)).  
   
