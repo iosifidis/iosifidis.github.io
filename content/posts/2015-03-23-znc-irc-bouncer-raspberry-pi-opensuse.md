@@ -3,6 +3,8 @@ title: "ZNC (IRC Bouncer) στο Raspberry Pi με openSUSE"
 date: 2015-03-23T14:26:00.002Z
 lastmod: 2015-03-23T14:27:43.829Z
 slug: "znc-irc-bouncer-raspberry-pi-opensuse"
+aliases:
+  - "/raspberry-pi-seedbox-ircbouncer/"
 categories:
   - "opensuse-gr"
   - "Raspberry Pi"
